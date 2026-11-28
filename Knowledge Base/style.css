@@ -32,3 +32,14 @@ details.variant-card > details { margin-top: 1rem; }
 .entry h2{overflow-wrap:anywhere}
 .tags .quiet{font-size:.875rem}
 .evidence-review li{margin:.5rem 0}
+
+/* Clinical treatment evidence remains separate from editorial approval. */
+[hidden]{display:none!important}
+.clinical-assessment{margin:1rem 0;padding:1rem 1.2rem;border:1px solid #c9d2dc;border-left:4px solid #728297;border-radius:.5rem;background:#f4f6f8}
+.clinical-assessment h3{font-size:1rem;margin-bottom:.55rem}
+.clinical-assessment p{margin-top:.55rem}
+.clinical-established{border-left-color:#167264;background:#edf7f3}
+.clinical-setting{margin-top:1rem;padding-top:.8rem;border-top:1px solid #cedbd6}
+.clinical-label{font-weight:600;font-size:.82rem;line-height:1.5;color:#284760}
+#fusion-evidence-summary{margin-top:.5rem}
+#fusion-evidence-field{grid-column:1/-1}

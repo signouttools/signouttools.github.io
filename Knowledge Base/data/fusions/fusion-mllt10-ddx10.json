@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "1113d1022c22d2a941b62e4ed44010cb007409dbd6306e61f9e15df4f7409299"
+  "text_sha256": "1113d1022c22d2a941b62e4ed44010cb007409dbd6306e61f9e15df4f7409299",
+  "clinical_assessment": {
+    "label": "MLLT10::DDX10",
+    "record_text_sha256": "1113d1022c22d2a941b62e4ed44010cb007409dbd6306e61f9e15df4f7409299",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "No qualifying directed-pair clinical response verified; DDX10 or MLLT10 fusions with other partners cannot substitute."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "2fc94109f059b0e99ed91bb1a2c6dec646dbf412b52aa5f44a5e02982e5b9600"
+  "text_sha256": "2fc94109f059b0e99ed91bb1a2c6dec646dbf412b52aa5f44a5e02982e5b9600",
+  "clinical_assessment": {
+    "label": "ERC2::RAF1",
+    "record_text_sha256": "2fc94109f059b0e99ed91bb1a2c6dec646dbf412b52aa5f44a5e02982e5b9600",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The original RAF1 melanoma source does not establish an ERC2-specific patient response. Neither other RAF1 partners nor BRAF indications fill the gap."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -117,5 +117,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "41b9d80b4312bddeec0b868de58a8c0d4a0f2d220207cdc2b269a0c1903a75cf"
+  "text_sha256": "41b9d80b4312bddeec0b868de58a8c0d4a0f2d220207cdc2b269a0c1903a75cf",
+  "clinical_assessment": {
+    "label": "CLIP2::ALK",
+    "record_text_sha256": "41b9d80b4312bddeec0b868de58a8c0d4a0f2d220207cdc2b269a0c1903a75cf",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "An exact-pair IMT case is documented. A separate IMT cohort mentions CLIP2 and three crizotinib-treated recurrences without establishing multi-patient CLIP2-specific response linkage. ALK-positive IMT approval alone does not supply that linkage."
+    }
+  },
+  "clinical_disease_ids": []
 }

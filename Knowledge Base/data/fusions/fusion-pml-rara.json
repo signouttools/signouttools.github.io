@@ -128,5 +128,49 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "7097cb42655c5160c0445100815ac5671d143060036015c44a8b01a0333c2022"
+  "text_sha256": "7097cb42655c5160c0445100815ac5671d143060036015c44a8b01a0333c2022",
+  "clinical_assessment": {
+    "label": "PML::RARA",
+    "record_text_sha256": "7097cb42655c5160c0445100815ac5671d143060036015c44a8b01a0333c2022",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Arsenic trioxide plus tretinoin",
+        "tumor_scope": "Newly diagnosed low-risk adult APL",
+        "disease_ids": [
+          "refseq-tumor-e4b6d9013f36"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 77,
+        "clinical_result": "APL0406 ATO/tretinoin arm n=77; 2-year event-free survival 94%, with CR and molecular-remission criteria.",
+        "clinical_source_ids": [
+          "cta-arsenic-label"
+        ],
+        "clinical_location": "Sections 1.1 and 14.1, APL0406",
+        "indication": "Adults with newly diagnosed low-risk APL characterized by t(15;17) or PML/RAR-alpha expression.",
+        "regulatory_source_ids": [
+          "cta-arsenic-label"
+        ],
+        "limitations": "PML-RARA isoforms are documented in the trial. Do not transfer to alternative RARA/RARB partners."
+      }
+    ],
+    "source_ids": [
+      "cta-arsenic-label"
+    ],
+    "retained_claim_source_ids": [
+      "pml-rara-differentiation-primary",
+      "aml"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "refseq-tumor-e4b6d9013f36"
+  ]
 }

@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "64483c1903fbcde164640f884537138c08ee8dcaf3c18073598d19d545e80cb9"
+  "text_sha256": "64483c1903fbcde164640f884537138c08ee8dcaf3c18073598d19d545e80cb9",
+  "clinical_assessment": {
+    "label": "KLHL7::MET",
+    "record_text_sha256": "64483c1903fbcde164640f884537138c08ee8dcaf3c18073598d19d545e80cb9",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The MET glioblastoma lead does not establish a KLHL7-specific patient response; general MET inhibitor activity is insufficient and exon-14-skipping indications do not cover a fusion claim."
+    }
+  },
+  "clinical_disease_ids": []
 }

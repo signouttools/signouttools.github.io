@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202"
+  "text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202",
+  "clinical_assessment": {
+    "label": "EWSR1::KLF15",
+    "record_text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Separate pazopanib case reports include tumor reduction and a later complete-remission title. They are not a qualifying primary response cohort or a validated fusion-selected indication; no drug-specific response estimate is pooled from them."
+    }
+  },
+  "clinical_disease_ids": []
 }

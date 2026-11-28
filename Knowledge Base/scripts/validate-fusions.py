@@ -64,6 +64,37 @@ check(queue['claim_count']==len(claims),'Review queue count mismatch')
 check(collections.Counter((c['fusion_id'],c['section_kind'],c['claim_sha256']) for c in queue['claims'])==collections.Counter(claims),'Review queue does not match exact claims')
 stats=load('data/fusion-drafting-review.json')
 check(stats['total_entries']==len(records),'Coverage count mismatch')
+clinical_audit=load('curation/fusions/clinical-treatment-audit.json')
+check(load('data/fusion-clinical-audit.json')==clinical_audit,'Published clinical audit is stale')
+clinical_by_label={e['label']:e for e in clinical_audit['entries']}
+check(set(clinical_by_label)=={r['label'] for r in records},'Clinical audit omitted or duplicated records')
+check(len(clinical_by_label)==len(clinical_audit['entries'])==clinical_audit['entry_count'],'Clinical classification count mismatch')
+clinical_counts=collections.Counter(e['classification'] for e in clinical_audit['entries'])
+check(dict(clinical_counts)==clinical_audit['classification_counts']==stats['clinical_treatment_classifications'],'Clinical classification totals differ')
+disease_ids={d['id'] for d in load('data/diseases.json')+load('data/fusion-diseases.json')}
+allowed_classes={'clinically_established','limited_clinical','indication_only','other_supported','observation_only'}
+for r,listing in zip(records,index['records']):
+    e=r['clinical_assessment'];label=r['label']
+    check(e==clinical_by_label[label]==listing['clinical_assessment'],label+' clinical audit differs between views')
+    check(e['classification'] in allowed_classes,label+' unknown clinical classification')
+    check(e['record_text_sha256']==r['text_sha256'],label+' clinical classification bypassed the record hash guard')
+    check(e['specialist_approved'] is False,label+' evidence classification became editorial approval')
+    check(e['meets_clinical_threshold']==(e['classification']=='clinically_established')==bool(e['settings']),label+' clinical threshold and evidence receipts disagree')
+    check(set(e['source_ids'])<=source_map.keys(),label+' missing clinical-audit source')
+    expected_ids=list(dict.fromkeys(d for setting in e['settings'] for d in setting['disease_ids']))
+    check(r['clinical_disease_ids']==listing['clinical_disease_ids']==expected_ids,label+' clinical tumor scope differs between views')
+    for setting in e['settings']:
+        check(setting['exact_pair_patients_min']>=2,label+' treatment proof is a single-patient subset')
+        check(setting['clinical_result'] and setting['clinical_location'] and setting['indication'],label+' missing exact clinical outcome/indication receipt')
+        check(setting['disease_ids'] and set(setting['disease_ids'])<=disease_ids,label+' clinical treatment has an unknown tumor scope')
+        check(set(setting['clinical_source_ids']+setting['regulatory_source_ids'])<=set(e['source_ids']),label+' clinical citations differ from audit')
+        check(all(source_map[s]['access_level'] in ['primary_fulltext','primary_main_body_web','official_regulatory_trial_results'] for s in setting['clinical_source_ids']),label+' treatment proof relies on a case abstract or class label alone')
+        check(all(source_map[s]['access_level'] in ['official_regulatory','official_regulatory_trial_results','official_label_or_approval_excerpt'] for s in setting['regulatory_source_ids']),label+' established indication lacks a regulatory source')
+    if e['classification']=='observation_only':check(r['evidence_scope']=='cohort_observation',label+' diagnostic/biological evidence mislabeled as detection only')
+for label in ['ALK::BIRC6','EGFR::RAD51','GKAP1::NTRK2','FAM131B::BRAF','KMT2A::ABI1']:
+    check(not clinical_by_label[label]['meets_clinical_threshold'],label+' inherited unsupported exact-pair treatment proof')
+check(clinical_by_label['ATP1B1::NRG1']['settings'][0]['disease_ids']==['atlas-v-pancreatic-ductal-adenocarcinoma'],'ATP1B1 pancreatic response became lung response')
+check(clinical_by_label['NCOA4::RET']['settings'][0]['disease_ids']==['fusion-clinical-other-ret-solid'],'NCOA4 non-lung response became lung response')
 original={r['label'] for r in load('inventory/fusion-roster.json')['fusion_candidates']}
 written={r['label'] for r in records}
 held={r['label'] for r in stats['deferred']}

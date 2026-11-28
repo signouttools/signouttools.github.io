@@ -128,5 +128,25 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "5d5ee6a8fe15e461d671eec910856fa4beeac32f37dc897f50741c2e4b79e82e"
+  "text_sha256": "5d5ee6a8fe15e461d671eec910856fa4beeac32f37dc897f50741c2e4b79e82e",
+  "clinical_assessment": {
+    "label": "CARS1::ALK",
+    "record_text_sha256": "5d5ee6a8fe15e461d671eec910856fa4beeac32f37dc897f50741c2e4b79e82e",
+    "reviewed_on": "2026-11-28",
+    "classification": "indication_only",
+    "meets_clinical_threshold": false,
+    "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "cars-alk",
+      "fda-criz"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
 }

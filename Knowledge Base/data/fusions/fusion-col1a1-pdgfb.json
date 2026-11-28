@@ -126,5 +126,49 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6"
+  "text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6",
+  "clinical_assessment": {
+    "label": "COL1A1::PDGFB",
+    "record_text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Imatinib",
+        "tumor_scope": "Advanced dermatofibrosarcoma protuberans",
+        "disease_ids": [
+          "fusion-context-a49e6064ad0f"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 23,
+        "clinical_result": "Phase II pooled cohort: 23 fusion-positive cases; responses in fusion-positive DFSP, including fibrosarcomatous tumors.",
+        "clinical_source_ids": [
+          "audit-sarcoma-dfsp"
+        ],
+        "clinical_location": "Primary trial Table 1 and eligible-patient response analysis; imatinib section 1.7",
+        "indication": "Adults with unresectable, recurrent and/or metastatic DFSP.",
+        "regulatory_source_ids": [
+          "cta-imatinib-label"
+        ],
+        "limitations": "One fusion-negative/non-DFSP ineligible patient is not counted as an exact-pair case; no transfer to other PDGFB partners."
+      }
+    ],
+    "source_ids": [
+      "audit-sarcoma-dfsp",
+      "cta-imatinib-label"
+    ],
+    "retained_claim_source_ids": [
+      "audit-sarcoma-dfsp"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "fusion-context-a49e6064ad0f"
+  ]
 }

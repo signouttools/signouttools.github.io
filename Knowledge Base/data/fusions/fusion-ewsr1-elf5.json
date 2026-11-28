@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf"
+  "text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf",
+  "clinical_assessment": {
+    "label": "EWSR1::ELF5",
+    "record_text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "An AML case was refractory to intensified chemotherapy including transplantation; mechanistic p53/p21 experiments do not establish an exact-pair targeted treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

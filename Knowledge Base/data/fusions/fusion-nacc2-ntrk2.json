@@ -130,5 +130,51 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813"
+  "text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813",
+  "clinical_assessment": {
+    "label": "NACC2::NTRK2",
+    "record_text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Larotrectinib",
+        "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+        "disease_ids": [
+          "curation-intogen-PAST",
+          "fusion-context-b9a624b1c3b1"
+        ],
+        "scope_type": "solid_tumors",
+        "exact_pair_patients_min": 3,
+        "clinical_result": "Exact-partner subgroup n=3; ORR 33%.",
+        "clinical_source_ids": [
+          "cta-laro-label"
+        ],
+        "clinical_location": "Table 7; sections 1 and 2.1",
+        "indication": "Adult/pediatric solid tumors with NTRK fusion and no known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression after treatment; select using an FDA-approved test.",
+        "regulatory_source_ids": [
+          "cta-laro-label"
+        ],
+        "limitations": "Partner outcomes are pooled across solid-tumor histologies, not an organ-specific response estimate. The 14 inferred ETV6 cases are excluded from the 102 exact-pair cases."
+      }
+    ],
+    "source_ids": [
+      "cta-laro-label"
+    ],
+    "retained_claim_source_ids": [
+      "audit-solid-ntrk2-pa",
+      "fda-laro"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "curation-intogen-PAST",
+    "fusion-context-b9a624b1c3b1"
+  ]
 }

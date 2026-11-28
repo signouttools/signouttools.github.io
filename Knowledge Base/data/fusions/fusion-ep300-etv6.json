@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "4d985ed26f8dbe283eafe06e13b3b687a805622e96f302a93d70bdaa265404ee"
+  "text_sha256": "4d985ed26f8dbe283eafe06e13b3b687a805622e96f302a93d70bdaa265404ee",
+  "clinical_assessment": {
+    "label": "EP300::ETV6",
+    "record_text_sha256": "4d985ed26f8dbe283eafe06e13b3b687a805622e96f302a93d70bdaa265404ee",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The ETV6 review is discovery material; the focused search did not verify an exact-pair clinical response cohort with an established treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "2e7889736f2a7a61e4ce29ac53a1a1dc9e707ce1dec2f9b74b05f44db4974e75"
+  "text_sha256": "2e7889736f2a7a61e4ce29ac53a1a1dc9e707ce1dec2f9b74b05f44db4974e75",
+  "clinical_assessment": {
+    "label": "MYBL1::MAML2",
+    "record_text_sha256": "2e7889736f2a7a61e4ce29ac53a1a1dc9e707ce1dec2f9b74b05f44db4974e75",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "CRTC1::MAML2 findings cannot establish MYBL1::MAML2-directed therapy; no qualifying exact-pair clinical response verified."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -119,5 +119,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "35bbce06a0050723009064bca88b1bdcb798ca5379bba06fd4060363471a0abc"
+  "text_sha256": "35bbce06a0050723009064bca88b1bdcb798ca5379bba06fd4060363471a0abc",
+  "clinical_assessment": {
+    "label": "FGFR2::CTNNA3",
+    "record_text_sha256": "35bbce06a0050723009064bca88b1bdcb798ca5379bba06fd4060363471a0abc",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-threshold-followup.json",
+      "finding": "New primary cohort identifies one CTNNA3/IDH1 co-altered patient with a partial response to pemigatinib. This does not meet the exact-pair multi-patient threshold; prior mixed-response/resistance case evidence is not pooled into an unverified efficacy estimate."
+    }
+  },
+  "clinical_disease_ids": []
 }

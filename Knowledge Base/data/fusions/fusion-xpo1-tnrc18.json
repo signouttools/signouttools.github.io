@@ -112,5 +112,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "0e1c6565ce1b63ef9993572e3c98c59e45e22de66fa3de2d57b141d8a91bab9d"
+  "text_sha256": "0e1c6565ce1b63ef9993572e3c98c59e45e22de66fa3de2d57b141d8a91bab9d",
+  "clinical_assessment": {
+    "label": "XPO1::TNRC18",
+    "record_text_sha256": "0e1c6565ce1b63ef9993572e3c98c59e45e22de66fa3de2d57b141d8a91bab9d",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The primary Chinese pediatric AML landscape identifies the fusion; it does not establish clinical response to XPO1 inhibition or a fusion-selected indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

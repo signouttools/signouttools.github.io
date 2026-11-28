@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "46eafe316d3deb6ae16a96a86aa2081e262927c9ed1316f0f7ec1ccb335d62c6"
+  "text_sha256": "46eafe316d3deb6ae16a96a86aa2081e262927c9ed1316f0f7ec1ccb335d62c6",
+  "clinical_assessment": {
+    "label": "CIC::FOXO4",
+    "record_text_sha256": "46eafe316d3deb6ae16a96a86aa2081e262927c9ed1316f0f7ec1ccb335d62c6",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Rare sarcoma descriptions and conventional treatment histories do not establish a fusion-directed therapy. CIC::DUX4 marker or therapeutic studies do not establish this pair's response."
+    }
+  },
+  "clinical_disease_ids": []
 }

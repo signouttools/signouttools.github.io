@@ -128,5 +128,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "2456af9b6478cda819afaa87e91c25bceb59baaa6e2037a5add49112b7c28ae7"
+  "text_sha256": "2456af9b6478cda819afaa87e91c25bceb59baaa6e2037a5add49112b7c28ae7",
+  "clinical_assessment": {
+    "label": "FIP1L1::PDGFRA",
+    "record_text_sha256": "2456af9b6478cda819afaa87e91c25bceb59baaa6e2037a5add49112b7c28ae7",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Imatinib",
+        "tumor_scope": "FIP1L1::PDGFRA-associated eosinophilic myeloid disease",
+        "disease_ids": [
+          "fusion-context-147f56eeaa22"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 44,
+        "clinical_result": "44 exact-pair patients; complete hematologic response in all and frequent complete molecular responses.",
+        "clinical_source_ids": [
+          "cta-fip1l1-cohort"
+        ],
+        "clinical_location": "44-patient study: response to imatinib and molecular follow-up; imatinib HES/CEL indication",
+        "indication": "Adults with HES/CEL with FIP1L1-PDGFRA fusion kinase, subject to the imatinib label.",
+        "regulatory_source_ids": [
+          "cta-imatinib-label"
+        ],
+        "limitations": "Chronic eosinophilic disease evidence; not a response rate for every acute/blast-phase presentation."
+      }
+    ],
+    "source_ids": [
+      "cta-fip1l1-cohort",
+      "cta-imatinib-label"
+    ],
+    "retained_claim_source_ids": [
+      "mln-registry-primary",
+      "icc-eo"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "fusion-context-147f56eeaa22"
+  ]
 }

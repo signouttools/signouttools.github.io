@@ -128,5 +128,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "b860579b9c82630927d5256cad1075593410f944a301636837ddd7e101472bb6"
+  "text_sha256": "b860579b9c82630927d5256cad1075593410f944a301636837ddd7e101472bb6",
+  "clinical_assessment": {
+    "label": "NPM1::ALK",
+    "record_text_sha256": "b860579b9c82630927d5256cad1075593410f944a301636837ddd7e101472bb6",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Crizotinib",
+        "tumor_scope": "Relapsed/refractory systemic ALK-positive ALCL",
+        "disease_ids": [
+          "fusion-context-73c82e08355b"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 13,
+        "clinical_result": "13 patients had greater than 75% NPM-ALK transcript reduction within one month.",
+        "clinical_source_ids": [
+          "cta-npm1-alk-cog"
+        ],
+        "clinical_location": "COG primary trial, ALK-fusion burden Results and Figure 3",
+        "indication": "Pediatric patients at least 1 year old and young adults with relapsed/refractory systemic ALK-positive ALCL.",
+        "regulatory_source_ids": [
+          "fda-criz"
+        ],
+        "limitations": "Exact-pair molecular response is distinguished from the ORR of the full ALCL cohort; no extrapolation to older adults."
+      }
+    ],
+    "source_ids": [
+      "cta-npm1-alk-cog",
+      "fda-criz"
+    ],
+    "retained_claim_source_ids": [
+      "npm-alk-dnmt1-primary",
+      "fda-criz"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "fusion-context-73c82e08355b"
+  ]
 }

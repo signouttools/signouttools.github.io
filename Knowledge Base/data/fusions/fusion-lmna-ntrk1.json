@@ -128,5 +128,49 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "bda5604a512431bebc54acb76c5018c0c04f43a8fe82828b16cff1b0c9e83baf"
+  "text_sha256": "bda5604a512431bebc54acb76c5018c0c04f43a8fe82828b16cff1b0c9e83baf",
+  "clinical_assessment": {
+    "label": "LMNA::NTRK1",
+    "record_text_sha256": "bda5604a512431bebc54acb76c5018c0c04f43a8fe82828b16cff1b0c9e83baf",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Larotrectinib",
+        "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+        "disease_ids": [
+          "colorectal"
+        ],
+        "scope_type": "solid_tumors",
+        "exact_pair_patients_min": 29,
+        "clinical_result": "Exact-partner subgroup n=29; ORR 69%.",
+        "clinical_source_ids": [
+          "cta-laro-label"
+        ],
+        "clinical_location": "Table 7; sections 1 and 2.1",
+        "indication": "Adult/pediatric solid tumors with NTRK fusion and no known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression after treatment; select using an FDA-approved test.",
+        "regulatory_source_ids": [
+          "cta-laro-label"
+        ],
+        "limitations": "Partner outcomes are pooled across solid-tumor histologies, not an organ-specific response estimate. The 14 inferred ETV6 cases are excluded from the 102 exact-pair cases."
+      }
+    ],
+    "source_ids": [
+      "cta-laro-label"
+    ],
+    "retained_claim_source_ids": [
+      "ntrk-colon",
+      "fda-laro"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "colorectal"
+  ]
 }

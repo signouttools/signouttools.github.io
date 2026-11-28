@@ -133,5 +133,49 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "deac449b2e4a1b0501429cca86e974a06acb35658c10cec00e8a1010e15f339b"
+  "text_sha256": "deac449b2e4a1b0501429cca86e974a06acb35658c10cec00e8a1010e15f339b",
+  "clinical_assessment": {
+    "label": "BCR::ABL1",
+    "record_text_sha256": "deac449b2e4a1b0501429cca86e974a06acb35658c10cec00e8a1010e15f339b",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Imatinib",
+        "tumor_scope": "Newly diagnosed chronic-phase CML",
+        "disease_ids": [
+          "atlas-h-cml"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 553,
+        "clinical_result": "IRIS imatinib arm: 96.6% complete hematologic response; BCR-ABL transcript reduction measured molecularly.",
+        "clinical_source_ids": [
+          "cta-imatinib-label"
+        ],
+        "clinical_location": "Section 14.1, Table 18 and BCR-ABL molecular response paragraph",
+        "indication": "Newly diagnosed adult Ph-positive chronic-phase CML; other BCR::ABL1 diseases require their own treatment criteria.",
+        "regulatory_source_ids": [
+          "cta-imatinib-label"
+        ],
+        "limitations": "This assessment verifies the CML setting only; it does not establish a treatment indication for rare de novo AML."
+      }
+    ],
+    "source_ids": [
+      "cta-imatinib-label"
+    ],
+    "retained_claim_source_ids": [
+      "bcr-abl-murine-primary",
+      "all"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-h-cml"
+  ]
 }

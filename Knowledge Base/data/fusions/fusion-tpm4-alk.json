@@ -126,5 +126,25 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "5631da361250aae6ed2c43444887257efad19b29288b129d2913212b045e6ccb"
+  "text_sha256": "5631da361250aae6ed2c43444887257efad19b29288b129d2913212b045e6ccb",
+  "clinical_assessment": {
+    "label": "TPM4::ALK",
+    "record_text_sha256": "5631da361250aae6ed2c43444887257efad19b29288b129d2913212b045e6ccb",
+    "reviewed_on": "2026-11-28",
+    "classification": "indication_only",
+    "meets_clinical_threshold": false,
+    "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "imt-kinases",
+      "fda-criz"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
 }

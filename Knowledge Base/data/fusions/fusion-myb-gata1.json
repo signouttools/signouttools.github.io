@@ -118,5 +118,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "f8daceaf35367026fa66cc81c9f89ed67520ef5bcdaf4f45e7fb2b9b2a2d24df"
+  "text_sha256": "f8daceaf35367026fa66cc81c9f89ed67520ef5bcdaf4f45e7fb2b9b2a2d24df",
+  "clinical_assessment": {
+    "label": "MYB::GATA1",
+    "record_text_sha256": "f8daceaf35367026fa66cc81c9f89ed67520ef5bcdaf4f45e7fb2b9b2a2d24df",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "A congenital leukemia case achieved remission with reduced-dose AML chemotherapy. One conventional-treatment outcome and mixed genomic cohorts do not establish a fusion-directed response cohort; the broad query was fully paginated."
+    }
+  },
+  "clinical_disease_ids": []
 }

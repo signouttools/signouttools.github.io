@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "d1ae450acd8da5633b940ff7872daa6bac70b51f85433cca6a19c42580a7775e"
+  "text_sha256": "d1ae450acd8da5633b940ff7872daa6bac70b51f85433cca6a19c42580a7775e",
+  "clinical_assessment": {
+    "label": "ETV6::INO80D",
+    "record_text_sha256": "d1ae450acd8da5633b940ff7872daa6bac70b51f85433cca6a19c42580a7775e",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "ETV6 partner catalogs or an alternative PRKCE::ETV6 case do not verify INO80D-pair treatment responses. No qualifying clinical indication verified."
+    }
+  },
+  "clinical_disease_ids": []
 }

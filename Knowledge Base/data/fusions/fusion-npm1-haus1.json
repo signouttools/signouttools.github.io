@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "c6a0d43bf88e882bbde304bcaeb6c0234b4a2348d42183f1c652ef76928b4e2a"
+  "text_sha256": "c6a0d43bf88e882bbde304bcaeb6c0234b4a2348d42183f1c652ef76928b4e2a",
+  "clinical_assessment": {
+    "label": "NPM1::HAUS1",
+    "record_text_sha256": "c6a0d43bf88e882bbde304bcaeb6c0234b4a2348d42183f1c652ef76928b4e2a",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Cytoplasmic localization and recurrent fusion discovery are not clinical menin-response evidence. Susceptible NPM1 mutation indications cannot automatically be assigned to NPM1::HAUS1."
+    }
+  },
+  "clinical_disease_ids": []
 }

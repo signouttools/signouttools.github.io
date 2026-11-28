@@ -116,5 +116,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e"
+  "text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e",
+  "clinical_assessment": {
+    "label": "CBFA2T3::GLIS3",
+    "record_text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "A primary infant AML case documents chemotherapy-refractory disease. The GLIS2-directed original lead and its risk framework cannot be transferred to GLIS3; no qualifying treatment indication verified."
+    }
+  },
+  "clinical_disease_ids": []
 }

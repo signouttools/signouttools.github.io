@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "753706499124d52383d99974589e8d24e60a516bba593174c8db2d8f787ba2d3"
+  "text_sha256": "753706499124d52383d99974589e8d24e60a516bba593174c8db2d8f787ba2d3",
+  "clinical_assessment": {
+    "label": "EWSR1::CREM",
+    "record_text_sha256": "753706499124d52383d99974589e8d24e60a516bba593174c8db2d8f787ba2d3",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The two-patient pazopanib report has inconsistent response descriptions: patient narratives report stable disease at 28 and 23 months, whereas abstract/discussion call partial responses; patient 2 also received pelvic radiation and later progressed. Pazopanib's adult post-chemotherapy STS indication is disease-based; this series and an additional single case do not validate CREM as a predictive biomarker or establish the required multi-patient objective response."
+    }
+  },
+  "clinical_disease_ids": []
 }

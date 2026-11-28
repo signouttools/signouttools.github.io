@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "97abc5146ffce453ebcdef55abff463bdced25f8d1c38a8ffe0c1f4a47ce3a86"
+  "text_sha256": "97abc5146ffce453ebcdef55abff463bdced25f8d1c38a8ffe0c1f4a47ce3a86",
+  "clinical_assessment": {
+    "label": "GATA2::ERG",
+    "record_text_sha256": "97abc5146ffce453ebcdef55abff463bdced25f8d1c38a8ffe0c1f4a47ce3a86",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The supplied mechanistic source studies FUS::ERG. Neither GATA2 expression nor another ERG fusion supports a GATA2::ERG treatment claim."
+    }
+  },
+  "clinical_disease_ids": []
 }

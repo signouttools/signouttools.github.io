@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "9505142a0fc503c5b5e9c26f3f1f8df49bb2298903aabdbe1cee478ceee286c7"
+  "text_sha256": "9505142a0fc503c5b5e9c26f3f1f8df49bb2298903aabdbe1cee478ceee286c7",
+  "clinical_assessment": {
+    "label": "SLMAP::NTRK2",
+    "record_text_sha256": "9505142a0fc503c5b5e9c26f3f1f8df49bb2298903aabdbe1cee478ceee286c7",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-threshold-followup.json",
+      "finding": "Established NTRK-fusion indication is verified. Exact-pair multi-patient response linkage is unresolved in the accessible body/label; the detailed trial appendices remain inaccessible. Absence from a table with a minimum subgroup-size cutoff is not a negative result."
+    }
+  },
+  "clinical_disease_ids": []
 }

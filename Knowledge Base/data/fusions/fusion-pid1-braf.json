@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "203a2ec42ad5b574364f1930a18e4380307c8b4078569816e92dfbf612be5e07"
+  "text_sha256": "203a2ec42ad5b574364f1930a18e4380307c8b4078569816e92dfbf612be5e07",
+  "clinical_assessment": {
+    "label": "PID1::BRAF",
+    "record_text_sha256": "203a2ec42ad5b574364f1930a18e4380307c8b4078569816e92dfbf612be5e07",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-threshold-followup.json",
+      "finding": "Established BRAF-altered pLGG indication is verified. A pooled BRAF-fusion response rate and protocol eligibility do not establish this exact partner’s multi-patient outcome."
+    }
+  },
+  "clinical_disease_ids": []
 }

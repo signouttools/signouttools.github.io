@@ -112,5 +112,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "dc6a1d0b1114c6ef54b0b7f5c887b3833fc11899ad36c46350a1dff2a8465491"
+  "text_sha256": "dc6a1d0b1114c6ef54b0b7f5c887b3833fc11899ad36c46350a1dff2a8465491",
+  "clinical_assessment": {
+    "label": "TBL1XR1::RARB",
+    "record_text_sha256": "dc6a1d0b1114c6ef54b0b7f5c887b3833fc11899ad36c46350a1dff2a8465491",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "RARB cases show heterogeneous/attenuated retinoid response, including combination-therapy remission followed by relapse. PML::RARA/t(15;17)-based arsenic indications are not transferred; no established RARB-selected regimen meeting the threshold verified."
+    }
+  },
+  "clinical_disease_ids": []
 }

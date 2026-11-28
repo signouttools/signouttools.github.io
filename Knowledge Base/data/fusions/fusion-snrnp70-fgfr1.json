@@ -119,5 +119,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "ee43a7bfda4b11389d60d3c86630121415a79d7c3f420493679cce61de2f8f3f"
+  "text_sha256": "ee43a7bfda4b11389d60d3c86630121415a79d7c3f420493679cce61de2f8f3f",
+  "clinical_assessment": {
+    "label": "SNRNP70::FGFR1",
+    "record_text_sha256": "ee43a7bfda4b11389d60d3c86630121415a79d7c3f420493679cce61de2f8f3f",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The primary pediatric MDS/MPN study identifies this fusion and predicts kinase retention, without a pemigatinib response. The FGFR1-rearranged adult relapsed/refractory MLN indication does not supply exact-pair response evidence or a pediatric indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "4b677c00fc10976d961b505f44458b8ab7ae6857dddca8279e121bdcf7ebb9d8"
+  "text_sha256": "4b677c00fc10976d961b505f44458b8ab7ae6857dddca8279e121bdcf7ebb9d8",
+  "clinical_assessment": {
+    "label": "TRIM24::ROS1",
+    "record_text_sha256": "4b677c00fc10976d961b505f44458b8ab7ae6857dddca8279e121bdcf7ebb9d8",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The supplied ROS1 review and historical TIF1/ROS-name follow-up did not verify a multi-patient TRIM24::ROS1 response. TRIM24::RET, BRAF, MET or NTRK2 results cannot substitute; ROS1-positive NSCLC approval alone is insufficient."
+    }
+  },
+  "clinical_disease_ids": []
 }

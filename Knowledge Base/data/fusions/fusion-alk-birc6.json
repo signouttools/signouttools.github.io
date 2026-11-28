@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "f33177b63a2802826359cb2c9fc1969e2aee7cbb6bf457cb0237db1434ce1416"
+  "text_sha256": "f33177b63a2802826359cb2c9fc1969e2aee7cbb6bf457cb0237db1434ce1416",
+  "clinical_assessment": {
+    "label": "ALK::BIRC6",
+    "record_text_sha256": "f33177b63a2802826359cb2c9fc1969e2aee7cbb6bf457cb0237db1434ce1416",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The lung-cancer treatment reports concern BIRC6::ALK, including a double fusion with EML4::ALK, rather than the directed ALK::BIRC6 observation. Reverse orientation is not interchangeable."
+    }
+  },
+  "clinical_disease_ids": []
 }

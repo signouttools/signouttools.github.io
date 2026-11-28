@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "72e672f33f6d60cbc5c319c235db9071d91b54437ec529a76a99dfde05a17f0d"
+  "text_sha256": "72e672f33f6d60cbc5c319c235db9071d91b54437ec529a76a99dfde05a17f0d",
+  "clinical_assessment": {
+    "label": "TEC::MLLT10",
+    "record_text_sha256": "72e672f33f6d60cbc5c319c235db9071d91b54437ec529a76a99dfde05a17f0d",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "A mixed pediatric AMKL genomic/outcome cohort and KMT2A::MLLT10 original lead do not establish a TEC-pair targeted response or indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

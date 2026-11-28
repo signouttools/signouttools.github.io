@@ -126,5 +126,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "75e8bdb643d8fa1e0407ec565d04d244be11d386c9ff8391b9a69622d4d5c719"
+  "text_sha256": "75e8bdb643d8fa1e0407ec565d04d244be11d386c9ff8391b9a69622d4d5c719",
+  "clinical_assessment": {
+    "label": "FGFR2::BICC1",
+    "record_text_sha256": "75e8bdb643d8fa1e0407ec565d04d244be11d386c9ff8391b9a69622d4d5c719",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Pemigatinib",
+        "tumor_scope": "Previously treated advanced cholangiocarcinoma",
+        "disease_ids": [
+          "atlas-v-intrahepatic-cholangiocarcinoma"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 31,
+        "clinical_result": "10 confirmed responders among 31 exact-partner cases.",
+        "clinical_source_ids": [
+          "cta-pemi-fda-trial"
+        ],
+        "clinical_location": "FDA review Table 19, PDF page 91",
+        "indication": "Adults with previously treated unresectable locally advanced/metastatic CCA and an FGFR2 fusion/rearrangement detected by an FDA-approved test.",
+        "regulatory_source_ids": [
+          "cta-pemi-label"
+        ],
+        "limitations": "This proof is for pemigatinib in CCA; it does not turn the existing futibatinib class statement into exact-pair futibatinib evidence."
+      }
+    ],
+    "source_ids": [
+      "cta-pemi-fda-trial",
+      "cta-pemi-label"
+    ],
+    "retained_claim_source_ids": [
+      "fgfr2",
+      "fda-fgfr2"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-intrahepatic-cholangiocarcinoma"
+  ]
 }

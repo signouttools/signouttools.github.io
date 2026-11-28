@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "ca11bf83d6dfd6f9a7b15bd5ac0ca3ea9ec9804714fc53ed8f2dbb06e930e1a8"
+  "text_sha256": "ca11bf83d6dfd6f9a7b15bd5ac0ca3ea9ec9804714fc53ed8f2dbb06e930e1a8",
+  "clinical_assessment": {
+    "label": "HNRNPA2B1::MET",
+    "record_text_sha256": "ca11bf83d6dfd6f9a7b15bd5ac0ca3ea9ec9804714fc53ed8f2dbb06e930e1a8",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The original MET-fusion glioblastoma report does not verify this partner's clinical response; the exact-phrase follow-up retrieved no matching record. MET exon-14-skipping NSCLC approval is not a MET-fusion indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

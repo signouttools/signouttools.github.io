@@ -120,5 +120,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "7c1781ae8f9b199732c1aae8f623353d4aa0440570a74616287abe7ab5a002b2"
+  "text_sha256": "7c1781ae8f9b199732c1aae8f623353d4aa0440570a74616287abe7ab5a002b2",
+  "clinical_assessment": {
+    "label": "YAP1::SIRAL1",
+    "record_text_sha256": "7c1781ae8f9b199732c1aae8f623353d4aa0440570a74616287abe7ab5a002b2",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Current and historical FAM118B names were searched. The YAP1 review and pathway inhibition proposals do not verify exact-pair clinical response or an established treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

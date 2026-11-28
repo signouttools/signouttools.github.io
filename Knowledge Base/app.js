@@ -81,9 +81,45 @@ function searchable(gene) {
     ...fusionsForGene(gene).flatMap(f => [f.label, ...f.aliases])].join(' '));
 }
 const fusionNormalize = text => normalize(text).replace(/[^a-z0-9]+/g, ' ').trim();
+const clinicalClassNames = {
+  clinically_established: 'Clinically proven treatment evidence',
+  limited_clinical: 'Limited clinical evidence · treatment not established',
+  indication_only: 'Indication context only · exact-pair response unverified',
+  other_supported: 'Other supported evidence · treatment not established',
+  observation_only: 'Unproven observation'
+};
+function fusionClinicalSettings(fusion) {
+  return (fusion.clinical_assessment?.settings || []).filter(setting =>
+    !($('category').value || $('tumor').value) ||
+    (setting.scope_type === 'solid_tumors' ?
+      (!$('category').value || ['solid', 'cns', 'pan_cancer'].includes($('category').value)) &&
+      (!$('tumor').value || ['solid', 'cns'].includes(disease($('tumor').value)?.category)) :
+      setting.disease_ids.some(matchesDisease)));
+}
+function fusionClinicalClass(fusion) {
+  const category = fusion.clinical_assessment?.classification || 'observation_only';
+  return category === 'clinically_established' && !fusionClinicalSettings(fusion).length ? 'other_context' : category;
+}
+function fusionClinicalLabel(fusion) {
+  const category = fusionClinicalClass(fusion);
+  return category === 'other_context' ? 'Treatment evidence established in another tumor setting' : clinicalClassNames[category];
+}
+function fusionScopeLabel(fusion) {
+  const settings = fusionClinicalSettings(fusion);
+  return settings.length ? 'Treatment evidence: ' + settings.map(s => s.tumor_scope).join(' · ') : fusion.tumor_contexts.join(' · ');
+}
+function fusionClinicalMatches(fusion) {
+  const selected = $('fusion-evidence').value;
+  const category = fusionClinicalClass(fusion);
+  return !selected || (selected === 'not_established' ? category !== 'clinically_established' : category === selected);
+}
+function fusionSearchable(fusion) {
+  return fusionNormalize([fusion.label, ...fusion.aliases, ...fusion.partners.map(p => p.symbol), ...fusion.tumor_contexts,
+    ...fusion.sections.map(s => s.text), ...((fusion.clinical_assessment?.settings || []).flatMap(s => [s.therapy, s.tumor_scope, s.indication]))].join(' '));
+}
 function fusionsForGene(gene) { return state.fusions.filter(f => f.partners.some(p => p.hgnc_id === gene.id)); }
 function fusionInContext(fusion) {
-  return !($('category').value || $('tumor').value) || fusion.disease_ids.some(matchesDisease);
+  return !($('category').value || $('tumor').value) || [...fusion.disease_ids, ...(fusion.clinical_disease_ids || [])].some(matchesDisease) || fusionClinicalSettings(fusion).length > 0;
 }
 function matchingFusions() {
   const tokens = fusionNormalize($('search').value).split(/\s+/).filter(Boolean);
@@ -92,7 +128,7 @@ function matchingFusions() {
     return tokens.every(token => words.includes(token)) ? (words.length === tokens.length ? 2 : 1) : 0;
   })) : 0;
   return state.fusions.filter(f => (!state.letter || f.label.startsWith(state.letter)) &&
-    tokens.every(token => state.fusionSearchMap.get(f.id).includes(token)) && fusionInContext(f))
+    tokens.every(token => state.fusionSearchMap.get(f.id).includes(token)) && fusionInContext(f) && fusionClinicalMatches(f))
     .sort((a, b) => nameScore(b) - nameScore(a) || a.label.localeCompare(b.label));
 }
 function setMode(mode) {
@@ -119,15 +155,16 @@ function updateURL() {
   if (state.mode === 'genes' && state.tab === 'fusions') params.set('view', 'fusions');
   if (state.mode === 'fusions') { params.set('mode', 'fusions'); if (state.selected) params.set('fusion', state.selected); params.delete('view'); }
   else if (state.selected) params.set('gene', state.selected);
+  if (state.mode === 'fusions' && $('fusion-evidence').value) params.set('evidence', $('fusion-evidence').value);
   history.replaceState(null, '', `${location.pathname}${params.size ? '?' + params : ''}`);
 }
 function populateTumors() {
   const previous = $('tumor').value;
   $('tumor').replaceChildren(el('option', {value: ''}, 'All tumor types'));
-  const somaticIDs = new Set(state.mode === 'fusions' ? state.fusions.flatMap(f => f.disease_ids) : state.genes.flatMap(g => g.somatic_associations.map(a => a.disease_id)));
+  const somaticIDs = new Set(state.mode === 'fusions' ? state.fusions.flatMap(f => [...f.disease_ids, ...(f.clinical_disease_ids || [])]) : state.genes.flatMap(g => g.somatic_associations.map(a => a.disease_id)));
   if (state.mode === 'genes') {
     state.hotspots.forEach(h => h.disease_ids.forEach(id => somaticIDs.add(id)));
-    state.fusions.forEach(f => f.disease_ids.forEach(id => somaticIDs.add(id)));
+    state.fusions.forEach(f => [...f.disease_ids, ...(f.clinical_disease_ids || [])].forEach(id => somaticIDs.add(id)));
   }
   for (const id of [...somaticIDs]) {
     somaticIDs.delete(id);
@@ -158,6 +195,8 @@ function render() {
   $('copy-status').textContent = '';
   for (const mode of ['genes', 'fusions']) $(`mode-${mode}`).setAttribute('aria-pressed', String(state.mode === mode));
   $('browse-title').textContent = state.mode === 'fusions' ? 'Browse fusions' : 'Browse genes';
+  $('fusion-evidence-field').hidden = state.mode !== 'fusions';
+  $('fusion-evidence-summary').hidden = state.mode !== 'fusions';
   $('search').placeholder = state.mode === 'fusions' ? 'Fusion, partner, alias, tumor, or therapy…' : 'Gene, alias, pathway, disease, or hotspot…';
   $('search-help').textContent = state.mode === 'fusions' ? 'Try “EML4::ALK”, “ALK EML4”, “MLL”, or “synovial”. Either partner order finds the same catalog entry.' : 'Try “p53”, “MAPK”, “AML”, or “R132H”. All search words must match.';
   if (state.mode === 'fusions') { renderFusionBrowser(); updateURL(); return; }
@@ -189,11 +228,13 @@ function renderFusionBrowser() {
   const rows = matchingFusions();
   if (!rows.some(f => f.id === state.selected)) state.selected = rows[0]?.id || null;
   $('result-count').textContent = `${rows.length} of ${state.fusions.length} fusion drafts`;
+  const proven = state.fusions.filter(f => f.clinical_assessment?.meets_clinical_threshold).length;
+  $('fusion-evidence-summary').textContent = `${proven} entries meet the clinical treatment threshold in a listed setting. The remaining ${state.fusions.length - proven} retain their separate evidence status. Tumor filters also restrict the verified treatment setting.`;
   renderAlphabet(); $('gene-list').replaceChildren();
   for (const fusion of rows) {
     const item = el('li');
     const button = el('button', {type: 'button', class: 'gene-button', 'aria-current': String(state.selected === fusion.id), 'aria-controls': 'entry'});
-    button.append(el('strong', {}, fusion.label), el('span', {}, fusion.tumor_contexts.join(' · ')), el('span', {class: 'gene-meta'}, fusionEvidenceLabel(fusion)));
+    button.append(el('strong', {}, fusion.label), el('span', {}, fusionScopeLabel(fusion)), el('span', {class: 'gene-meta clinical-label'}, fusionClinicalLabel(fusion)), el('span', {class: 'gene-meta'}, fusionEvidenceLabel(fusion)));
     button.addEventListener('click', () => { state.selected = fusion.id; render(); });
     item.append(button); $('gene-list').append(item);
   }
@@ -207,7 +248,8 @@ function renderFusionBrowser() {
   const heading = el('div', {class: 'entry-heading'});
   heading.append(el('h2', {}, fusion.label), el('span', {class: 'badge'}, 'Draft · specialist review pending')); entry.append(heading);
   entry.append(el('p', {class: 'notice entry-disclaimer'}, DISCLAIMER));
-  entry.append(el('p', {class: 'context'}, fusion.tumor_contexts.join(' · ')));
+  entry.append(el('p', {class: 'context'}, 'Reported biological/occurrence contexts: ' + fusion.tumor_contexts.join(' · ')));
+  entry.append(renderFusionClinicalAssessment(fusion));
   if (fusion.evidence_scope === 'cohort_observation') entry.append(el('p', {class: 'notice'}, 'Cohort observation. The cited study reports this fusion in the listed specimens. Functional significance, diagnostic specificity, prognosis and treatment response have not been adjudicated for this entry.'));
   entry.append(el('p', {class: 'metadata'}, `${fusion.event_class.replaceAll('_', ' ')}${fusion.aliases.length ? ' · Also known as ' + fusion.aliases.join(', ') : ''}`));
   const partnerLinks = el('div', {class: 'tags', 'aria-label': 'Gene partners'});
@@ -220,10 +262,10 @@ function renderFusionBrowser() {
     } else partnerLinks.append(el('span', {class: 'tag'}, partner.symbol));
   }
   entry.append(partnerLinks);
-  const sections = fusion.sections, ids = fusion.report_comment.source_ids;
+  const sections = fusion.sections, ids = [...new Set([...fusion.report_comment.source_ids, ...fusionClinicalSettings(fusion).flatMap(s => [...s.clinical_source_ids, ...s.regulatory_source_ids])])];
   const sectionHeading = el('div', {class: 'section-heading'});
   const copy = el('button', {type: 'button', class: 'quiet'}, fusion.evidence_scope === 'cohort_observation' ? 'Copy observation draft' : 'Copy fusion draft');
-  copy.addEventListener('click', () => copyDraft((fusion.evidence_scope === 'cohort_observation' ? 'Cohort observation; functional and clinical significance not adjudicated. ' : '') + sections.map(s => `${s.text} ${citationText(s.source_ids, state.fusionSources)}`).join(' '), ids, state.fusionSources, fusion.audit?.audited_on || fusion.editorial.drafted_on));
+  copy.addEventListener('click', () => copyDraft(fusionClinicalCopyPrefix(fusion) + (fusion.evidence_scope === 'cohort_observation' ? 'Cohort observation; functional and clinical significance not adjudicated. ' : '') + sections.map(s => `${s.text} ${citationText(s.source_ids, state.fusionSources)}`).join(' '), ids, state.fusionSources, fusion.audit?.audited_on || fusion.editorial.drafted_on));
   sectionHeading.append(el('h3', {}, fusion.evidence_scope === 'cohort_observation' ? 'Fusion observation' : 'Report paragraph'), copy); entry.append(sectionHeading);
   const paragraph = el('p', {class: 'paragraph'});
   sections.forEach((s, i) => { if (i) paragraph.append(document.createTextNode(' ')); paragraph.append(citeText(s, ids, 'span', state.fusionSources)); }); entry.append(paragraph);
@@ -246,6 +288,30 @@ function fusionEvidenceLabel(fusion) {
   if (fusion.evidence_scope === 'cohort_observation') return 'Cohort observation · Draft';
   if (fusion.evidence_scope === 'pair_specific_review') return 'Pair-specific evidence · Draft';
   return fusion.audit?.status === 'primary_fulltext_supported' ? 'Primary results checked · Draft' : 'Reference-supported · Draft';
+}
+function fusionClinicalCopyPrefix(fusion) {
+  const settings = fusionClinicalSettings(fusion);
+  return `${fusionClinicalLabel(fusion)}. ${settings.length ? 'Verified settings: ' + settings.map(s => `${s.therapy} — ${s.tumor_scope}. ${s.clinical_result} ${citationText(s.clinical_source_ids, state.fusionSources)} Indication: ${s.indication} ${citationText(s.regulatory_source_ids, state.fusionSources)} ${s.limitations}`).join(' ') : 'No established exact-pair treatment claim is assigned in the selected setting.'} `;
+}
+function renderFusionClinicalAssessment(fusion) {
+  const assessment = fusion.clinical_assessment;
+  const box = el('section', {class: `clinical-assessment ${fusionClinicalClass(fusion) === 'clinically_established' ? 'clinical-established' : ''}`, 'aria-label': 'Clinical treatment evidence'});
+  box.append(el('h3', {}, fusionClinicalLabel(fusion)), el('p', {}, assessment?.reason || 'Clinical treatment evidence has not been verified.'));
+  if (fusionClinicalClass(fusion) === 'other_context') box.append(el('p', {}, 'The verified treatment evidence below applies to a different tumor setting from the selected filter.'));
+  for (const setting of assessment?.settings || []) {
+    const detail = el('div', {class: 'clinical-setting'});
+    detail.append(el('strong', {}, `${setting.therapy} · ${setting.tumor_scope}`), el('p', {}, setting.clinical_result), el('p', {}, `Indication: ${setting.indication}`));
+    if (setting.limitations) detail.append(el('p', {class: 'metadata'}, setting.limitations));
+    const ids = [...new Set([...setting.clinical_source_ids, ...setting.regulatory_source_ids])];
+    detail.append(renderSources(ids, state.fusionSources));
+    box.append(detail);
+  }
+  if (assessment?.focused_check) {
+    box.append(el('p', {class: 'metadata'}, assessment.focused_check.finding));
+    box.append(el('a', {href: `curation/fusions/${assessment.focused_check.ledger}`}, 'Focused clinical review sources and limits'));
+  }
+  box.append(el('p', {class: 'metadata'}, 'Treatment classification is separate from diagnostic validity and biological evidence. An unverified exact-pair result does not establish nonactionability or rule out eligibility under a broader biomarker indication.'));
+  return box;
 }
 function citationText(ids, registry = state.sources) {
   return `(${ids.map(id => citationLabel(registry.find(s => s.id === id))).join(', ')})`;
@@ -297,8 +363,8 @@ function renderEntry(gene) {
     if (!relatedFusions.length) panel.append(el('p', {class: 'empty'}, 'No audited fusion draft for this partner matches the selected tumor scope.'));
     for (const fusion of relatedFusions) {
       const button = el('button', {type: 'button', class: 'quiet fusion-link'}, fusion.label);
-      button.addEventListener('click', () => { state.mode = 'fusions'; state.selected = fusion.id; state.letter = ''; $('search').value = ''; $('category').value = ''; $('tumor').value = ''; populateTumors(); render(); });
-      panel.append(button, el('p', {class: 'metadata'}, fusion.tumor_contexts.join(' · ')));
+      button.addEventListener('click', () => { state.mode = 'fusions'; state.selected = fusion.id; state.letter = ''; $('fusion-evidence').value = ''; $('search').value = ''; $('category').value = ''; $('tumor').value = ''; populateTumors(); render(); });
+      panel.append(button, el('p', {class: 'metadata'}, fusionScopeLabel(fusion)), el('p', {class: 'clinical-label'}, fusionClinicalLabel(fusion)));
     }
   }
   else {
@@ -501,7 +567,7 @@ async function copyDraft(text, ids, registry = state.sources, checkedOn = '2026-
   }
 }
 function resetFilters() {
-  $('search').value = ''; $('category').value = ''; $('tumor').value = ''; state.letter = '';
+  $('search').value = ''; $('category').value = ''; $('tumor').value = ''; $('fusion-evidence').value = ''; state.letter = '';
   populateTumors(); render();
 }
 async function loadJSON(path) {
@@ -532,9 +598,10 @@ async function init() {
     state.hotspotMap = new Map(hotspots.map(h => [h.gene_id, h]));
     configureTumorTypes(tumorTypes);
     state.searchMap = new Map(genes.map(g => [g.id, searchable(g)]));
-    state.fusionSearchMap = new Map(state.fusions.map(f => [f.id, fusionNormalize([f.label, ...f.aliases, ...f.partners.map(p => p.symbol), ...f.tumor_contexts, ...f.sections.map(s => s.text)].join(' '))]));
+    state.fusionSearchMap = new Map(state.fusions.map(f => [f.id, fusionSearchable(f)]));
     const params = new URLSearchParams(location.search);
     state.mode = params.get('mode') === 'fusions' ? 'fusions' : 'genes';
+    if (['clinically_established','not_established','limited_clinical','indication_only','other_supported','observation_only'].includes(params.get('evidence'))) $('fusion-evidence').value = params.get('evidence');
     $('search').value = params.get('q') || '';
     if (Object.hasOwn(categories, params.get('category'))) $('category').value = params.get('category');
     populateTumors();
@@ -550,8 +617,9 @@ async function init() {
     for (const mode of ['genes', 'fusions']) { $(`mode-${mode}`).disabled = false; $(`mode-${mode}`).addEventListener('click', () => setMode(mode)); }
     $('category').addEventListener('change', () => { populateTumors(); render(); });
     $('tumor').addEventListener('change', render);
+    $('fusion-evidence').addEventListener('change', render);
     $('reset').addEventListener('click', resetFilters);
-    for (const id of ['search', 'category', 'tumor', 'reset']) $(id).disabled = false;
+    for (const id of ['search', 'category', 'tumor', 'fusion-evidence', 'reset']) $(id).disabled = false;
     render();
   } catch (error) {
     $('result-count').textContent = 'Examples unavailable';

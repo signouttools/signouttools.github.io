@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "af0915349616b1df5c9a1b776d5671b0b44a4346aaa367f3827d5cbf060306dd"
+  "text_sha256": "af0915349616b1df5c9a1b776d5671b0b44a4346aaa367f3827d5cbf060306dd",
+  "clinical_assessment": {
+    "label": "BCAS1::RAF1",
+    "record_text_sha256": "af0915349616b1df5c9a1b776d5671b0b44a4346aaa367f3827d5cbf060306dd",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The supplied melanoma RAF1 lead does not verify this partner's clinical response. BRAF treatment indications cannot be assigned to a RAF1 fusion."
+    }
+  },
+  "clinical_disease_ids": []
 }

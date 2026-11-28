@@ -128,5 +128,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "baee7427d7cac88071947cc87caf37f38dd63fd9a683306d0bf09d9d1cd8785f"
+  "text_sha256": "baee7427d7cac88071947cc87caf37f38dd63fd9a683306d0bf09d9d1cd8785f",
+  "clinical_assessment": {
+    "label": "NCOA4::RET",
+    "record_text_sha256": "baee7427d7cac88071947cc87caf37f38dd63fd9a683306d0bf09d9d1cd8785f",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Selpercatinib",
+        "tumor_scope": "Other advanced RET-fusion-positive solid tumors (non-lung/non-thyroid trial cohort)",
+        "disease_ids": [
+          "fusion-clinical-other-ret-solid"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 16,
+        "clinical_result": "Five confirmed responders among 16 NCOA4 cases.",
+        "clinical_source_ids": [
+          "cta-ret-fda-trial"
+        ],
+        "clinical_location": "FDA review Table 8-8, PDF page 106 (printed 72)",
+        "indication": "Adults and pediatric patients at least 2 years old with locally advanced/metastatic RET-fusion-positive solid tumors after progression on or following prior systemic treatment or with no satisfactory alternatives; FDA-approved testing.",
+        "regulatory_source_ids": [
+          "cta-ret-label"
+        ],
+        "limitations": "Exact-pair responses verified in the non-lung/non-thyroid cohort. The existing lung occurrence and NSCLC class label alone do not verify an NCOA4-specific lung response."
+      }
+    ],
+    "source_ids": [
+      "cta-ret-fda-trial",
+      "cta-ret-label"
+    ],
+    "retained_claim_source_ids": [
+      "rtk-cohort",
+      "fda-ret"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "fusion-clinical-other-ret-solid"
+  ]
 }

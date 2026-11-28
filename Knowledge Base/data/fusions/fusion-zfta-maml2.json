@@ -117,5 +117,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c"
+  "text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c",
+  "clinical_assessment": {
+    "label": "ZFTA::MAML2",
+    "record_text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Exact-pair tumor descriptions and nuclear-localization/microtubule experiments do not establish a clinically proven treatment. Findings for ZFTA::RELA are not transferred."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -136,5 +136,59 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "40dcfe86262c96a0ad429dd60cd713e367ea91d1be71c587426eae2d12b81170"
+  "text_sha256": "40dcfe86262c96a0ad429dd60cd713e367ea91d1be71c587426eae2d12b81170",
+  "clinical_assessment": {
+    "label": "EML4::ALK",
+    "record_text_sha256": "40dcfe86262c96a0ad429dd60cd713e367ea91d1be71c587426eae2d12b81170",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Crizotinib / ALK inhibition",
+        "tumor_scope": "Adult metastatic NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 24,
+        "clinical_result": "Crizotinib variant 1: n=11, ORR 36%; variant 3: n=13, ORR 77%.",
+        "clinical_source_ids": [
+          "cta-crown-asian"
+        ],
+        "clinical_location": "CROWN Asian subgroup Table 3",
+        "indication": "Adult ALK-positive metastatic NSCLC detected by an FDA-approved test; the clinical class indication is not separate approval of every fusion variant.",
+        "regulatory_source_ids": [
+          "fda-criz"
+        ],
+        "limitations": "Variant-specific denominators retained; no universal response or benefit in other tumors inferred."
+      }
+    ],
+    "source_ids": [
+      "cta-crown-asian",
+      "fda-criz"
+    ],
+    "retained_claim_source_ids": [
+      "eml4-alk",
+      "fda-criz",
+      "fda-alk"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

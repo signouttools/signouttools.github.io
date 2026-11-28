@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "7d5eb441e416783f4911a7c3e7ffcd1b8f1581a967e987972b7159a3ba6a49dc"
+  "text_sha256": "7d5eb441e416783f4911a7c3e7ffcd1b8f1581a967e987972b7159a3ba6a49dc",
+  "clinical_assessment": {
+    "label": "IKZF1::ZEB2",
+    "record_text_sha256": "7d5eb441e416783f4911a7c3e7ffcd1b8f1581a967e987972b7159a3ba6a49dc",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The original lead concerns ZEB2::BCL11B. It does not establish IKZF1::ZEB2 clinical significance or a fusion-directed treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

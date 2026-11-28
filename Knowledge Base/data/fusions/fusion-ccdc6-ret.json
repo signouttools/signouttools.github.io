@@ -128,5 +128,58 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "78a382cdcb1ab88615954d850a4d96a6c4b1179d7eeebe9098a2941d14eb48ae"
+  "text_sha256": "78a382cdcb1ab88615954d850a4d96a6c4b1179d7eeebe9098a2941d14eb48ae",
+  "clinical_assessment": {
+    "label": "CCDC6::RET",
+    "record_text_sha256": "78a382cdcb1ab88615954d850a4d96a6c4b1179d7eeebe9098a2941d14eb48ae",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Selpercatinib",
+        "tumor_scope": "Adult advanced RET-fusion-positive NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 53,
+        "clinical_result": "Previously treated CCDC6 subgroup n=53; ORR 81.1%.",
+        "clinical_source_ids": [
+          "cta-ret-ema-trial"
+        ],
+        "clinical_location": "EMA clinical assessment: LIBRETTO-001 exact-partner NSCLC subgroup",
+        "indication": "Adults with locally advanced/metastatic RET-fusion-positive NSCLC; FDA-approved testing.",
+        "regulatory_source_ids": [
+          "cta-ret-label"
+        ],
+        "limitations": "Exploratory subgroup; not a comparison of fusion-partner efficacy."
+      }
+    ],
+    "source_ids": [
+      "cta-ret-ema-trial",
+      "cta-ret-label"
+    ],
+    "retained_claim_source_ids": [
+      "rtk-cohort",
+      "fda-ret"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

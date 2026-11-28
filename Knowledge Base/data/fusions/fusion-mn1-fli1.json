@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "997af6144650ce0c3e6f45e4bdd61ba567743d51437d7de50599b38bb3fddb19"
+  "text_sha256": "997af6144650ce0c3e6f45e4bdd61ba567743d51437d7de50599b38bb3fddb19",
+  "clinical_assessment": {
+    "label": "MN1::FLI1",
+    "record_text_sha256": "997af6144650ce0c3e6f45e4bdd61ba567743d51437d7de50599b38bb3fddb19",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Murine AMKL transformation provides model evidence; the original EWSR1::FLI1 prognosis paper does not establish MN1::FLI1 clinical treatment efficacy."
+    }
+  },
+  "clinical_disease_ids": []
 }

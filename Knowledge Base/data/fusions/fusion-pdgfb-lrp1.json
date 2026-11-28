@@ -117,5 +117,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "54c45c0ceb6bdb2d90fb7f73f91a052b97eb9a823d3d11abde00f8b2149dab41"
+  "text_sha256": "54c45c0ceb6bdb2d90fb7f73f91a052b97eb9a823d3d11abde00f8b2149dab41",
+  "clinical_assessment": {
+    "label": "PDGFB::LRP1",
+    "record_text_sha256": "54c45c0ceb6bdb2d90fb7f73f91a052b97eb9a823d3d11abde00f8b2149dab41",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Pediatric glioma studies report this directed fusion but do not verify a multi-patient imatinib response. The adult DFSP indication and COL1A1::PDGFB efficacy do not establish PDGFB::LRP1 glioma treatment."
+    }
+  },
+  "clinical_disease_ids": []
 }

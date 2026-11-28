@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "758873b4063e1e4ba2bf3fd7c3e0e390a8db15785d3e354b70659a4fa5139abc"
+  "text_sha256": "758873b4063e1e4ba2bf3fd7c3e0e390a8db15785d3e354b70659a4fa5139abc",
+  "clinical_assessment": {
+    "label": "STAG2::AFF2",
+    "record_text_sha256": "758873b4063e1e4ba2bf3fd7c3e0e390a8db15785d3e354b70659a4fa5139abc",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The primary pediatric PTCL genomic series identifies this fusion; it does not establish an AFF2-pair drug-response cohort or treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

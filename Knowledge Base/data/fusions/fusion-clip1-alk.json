@@ -169,5 +169,78 @@
     "audited_on": "2026-11-28",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820"
+  "text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820",
+  "clinical_assessment": {
+    "label": "CLIP1::ALK",
+    "record_text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "ALK inhibitors (patient-level regimens listed in source)",
+        "tumor_scope": "Adult advanced NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 3,
+        "clinical_result": "1 CR, 2 PR",
+        "clinical_source_ids": [
+          "clinical-rare-alk-2026"
+        ],
+        "clinical_location": "Supplementary patient table, rows 2, 36, 43",
+        "indication": "Adult ALK-positive metastatic NSCLC detected by an FDA-approved test; the clinical class indication is not separate approval of every fusion variant.",
+        "regulatory_source_ids": [
+          "clinical-alectinib-fda-2026"
+        ],
+        "limitations": "Small retrospective subgroup with heterogeneous outcomes and therapies; no precise drug-specific response rate inferred.",
+        "patient_row_receipts": [
+          {
+            "table_row": 2,
+            "therapy": "Lorlatinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 36,
+            "therapy": "Alectinib",
+            "response": "CR"
+          },
+          {
+            "table_row": 43,
+            "therapy": "Lorlatinib",
+            "response": "PR"
+          }
+        ],
+        "patient_table_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+      }
+    ],
+    "source_ids": [
+      "clinical-rare-alk-2026",
+      "clinical-alectinib-fda-2026"
+    ],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort",
+      "clinical-rare-alk-2026",
+      "clinical-alectinib-fda-2026"
+    ],
+    "retained_evidence_types": [
+      "clinical_cohort_response",
+      "regulatory_indication",
+      "tumor_relevance"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

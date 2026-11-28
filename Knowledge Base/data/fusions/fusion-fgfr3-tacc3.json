@@ -159,5 +159,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "80cf1306e16132156ad9f6d782d69f01b2217020f133e6cd00ecacb78b998bce"
+  "text_sha256": "80cf1306e16132156ad9f6d782d69f01b2217020f133e6cd00ecacb78b998bce",
+  "clinical_assessment": {
+    "label": "FGFR3::TACC3",
+    "record_text_sha256": "80cf1306e16132156ad9f6d782d69f01b2217020f133e6cd00ecacb78b998bce",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Erdafitinib",
+        "tumor_scope": "Advanced urothelial carcinoma",
+        "disease_ids": [
+          "atlas-e-uro"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 2,
+        "clinical_result": "Both FGFR3-fusion responders had FGFR3::TACC3_V1; no TACC3-only denominator is asserted.",
+        "clinical_source_ids": [
+          "cta-erda-label"
+        ],
+        "clinical_location": "BLC2001 Table 11 footnote and current indication",
+        "indication": "Adults with locally advanced/metastatic urothelial carcinoma and susceptible FGFR3 alteration after at least one prior systemic therapy; not recommended before PD-1/PD-L1 therapy in eligible patients; approved testing.",
+        "regulatory_source_ids": [
+          "cta-erda-label"
+        ],
+        "limitations": "Two exact-pair responders establish clinical activity; the n=18 pooled FGFR3-fusion denominator is not a TACC3-only response rate. No glioma indication."
+      }
+    ],
+    "source_ids": [
+      "cta-erda-label"
+    ],
+    "retained_claim_source_ids": [
+      "audit-solid-fgfr-tacc",
+      "fda-erdafitinib",
+      "fgfr3-cdx"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-e-uro"
+  ]
 }

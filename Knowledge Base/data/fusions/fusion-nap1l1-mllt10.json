@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b"
+  "text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b",
+  "clinical_assessment": {
+    "label": "NAP1L1::MLLT10",
+    "record_text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The exact-pair T-ALL report describes poor treatment response and HOXA activation. It does not establish an effective fusion-directed treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

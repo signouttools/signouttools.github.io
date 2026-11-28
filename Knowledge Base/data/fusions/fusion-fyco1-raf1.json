@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "6ecfa750b47725f837083ab2e4ef8d31e91dad81e07553d2c1760bdd7d44ba32"
+  "text_sha256": "6ecfa750b47725f837083ab2e4ef8d31e91dad81e07553d2c1760bdd7d44ba32",
+  "clinical_assessment": {
+    "label": "FYCO1::RAF1",
+    "record_text_sha256": "6ecfa750b47725f837083ab2e4ef8d31e91dad81e07553d2c1760bdd7d44ba32",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "A melanoma targeted-treatment cohort contains an FYCO1::RAF1 lead; the later RAF1 summary leaves response type unspecified for that patient. Pediatric model activation and an isolated off-label MEK-treatment observation do not establish the required indication and multi-patient exact-pair response."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -142,5 +142,25 @@
     "audited_on": "2026-11-28",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "4037b240d1c3b26847cff3c25cc132490fa41e964ff4b89e47eef6e3977f794e"
+  "text_sha256": "4037b240d1c3b26847cff3c25cc132490fa41e964ff4b89e47eef6e3977f794e",
+  "clinical_assessment": {
+    "label": "KANK1::NTRK2",
+    "record_text_sha256": "4037b240d1c3b26847cff3c25cc132490fa41e964ff4b89e47eef6e3977f794e",
+    "reviewed_on": "2026-11-28",
+    "classification": "limited_clinical",
+    "meets_clinical_threshold": false,
+    "reason": "Patient-level or limited clinical findings are retained, but the required exact-pair multi-patient evidence plus matching established indication was not verified.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort",
+      "actionable-startrk-ng"
+    ],
+    "retained_evidence_types": [
+      "case_response",
+      "tumor_relevance"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
 }

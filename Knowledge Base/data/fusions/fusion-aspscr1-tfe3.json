@@ -138,5 +138,26 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "aa91758c984c675ab1d9e2fbba23cffd516b4a79c976fbd973aa4bd74025c172"
+  "text_sha256": "aa91758c984c675ab1d9e2fbba23cffd516b4a79c976fbd973aa4bd74025c172",
+  "clinical_assessment": {
+    "label": "ASPSCR1::TFE3",
+    "record_text_sha256": "aa91758c984c675ab1d9e2fbba23cffd516b4a79c976fbd973aa4bd74025c172",
+    "reviewed_on": "2026-11-28",
+    "classification": "indication_only",
+    "meets_clinical_threshold": false,
+    "reason": "Atezolizumab approval is for ASPS histology; exact fusion-confirmed response linkage was not verified by this audit and the indication does not extend to TFE3-rearranged renal cancer.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "audit-sarcoma-asps-function",
+      "audit-sarcoma-asps-renal",
+      "audit-sarcoma-fda-asps"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
 }

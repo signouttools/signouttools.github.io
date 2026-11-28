@@ -116,5 +116,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "7e1800849db9496b53c96b9d0d2d2ee1b15075109e76409f1293ef59bacd857e"
+  "text_sha256": "7e1800849db9496b53c96b9d0d2d2ee1b15075109e76409f1293ef59bacd857e",
+  "clinical_assessment": {
+    "label": "PAX5::AUTS2",
+    "record_text_sha256": "7e1800849db9496b53c96b9d0d2d2ee1b15075109e76409f1293ef59bacd857e",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Relapse/outcome data and a CARCIK-treated xenograft do not establish a PAX5::AUTS2-directed clinical therapy. CD19 selection is separate from fusion selection."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -116,5 +116,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "35f3c41d57c3b172cab7a88ba655392736b2f18a2180452cf8e7306e5fb87caa"
+  "text_sha256": "35f3c41d57c3b172cab7a88ba655392736b2f18a2180452cf8e7306e5fb87caa",
+  "clinical_assessment": {
+    "label": "NRCAM::PRKCB",
+    "record_text_sha256": "35f3c41d57c3b172cab7a88ba655392736b2f18a2180452cf8e7306e5fb87caa",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The supplied pigmented epithelioid melanocytoma report concerns CD63::PRKCB. PRKCB-family findings do not establish NRCAM-pair treatment response or an established indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

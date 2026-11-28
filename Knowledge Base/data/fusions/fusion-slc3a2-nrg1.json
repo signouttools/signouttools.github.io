@@ -126,5 +126,58 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "2d7f5561ab6137cbec8a27417504bd266df18009112f3777bd090de89c728073"
+  "text_sha256": "2d7f5561ab6137cbec8a27417504bd266df18009112f3777bd090de89c728073",
+  "clinical_assessment": {
+    "label": "SLC3A2::NRG1",
+    "record_text_sha256": "2d7f5561ab6137cbec8a27417504bd266df18009112f3777bd090de89c728073",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Zenocutuzumab",
+        "tumor_scope": "Adult advanced NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 14,
+        "clinical_result": "5 confirmed responders among 14 exact-partner cases.",
+        "clinical_source_ids": [
+          "cta-nrg1-fda-trial"
+        ],
+        "clinical_location": "FDA review Table 12, PDF page 108",
+        "indication": "Adults with advanced unresectable/metastatic NRG1-fusion-positive NSCLC after progression on or after prior systemic therapy.",
+        "regulatory_source_ids": [
+          "fda-nrg1"
+        ],
+        "limitations": "No transfer to other tumors or NRG1 partners."
+      }
+    ],
+    "source_ids": [
+      "cta-nrg1-fda-trial",
+      "fda-nrg1"
+    ],
+    "retained_claim_source_ids": [
+      "audit-solid-nrg1-registry",
+      "fda-nrg1"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

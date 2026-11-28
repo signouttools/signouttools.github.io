@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "07a157fd03695c99776f5db9ec2e4e3fe55d1e27a24a21f418f6266a086b6c88"
+  "text_sha256": "07a157fd03695c99776f5db9ec2e4e3fe55d1e27a24a21f418f6266a086b6c88",
+  "clinical_assessment": {
+    "label": "HSPA8::FLI1",
+    "record_text_sha256": "07a157fd03695c99776f5db9ec2e4e3fe55d1e27a24a21f418f6266a086b6c88",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The original prognostic cohort is EWSR1::FLI1, not HSPA8::FLI1. No qualifying exact-pair treatment evidence verified."
+    }
+  },
+  "clinical_disease_ids": []
 }

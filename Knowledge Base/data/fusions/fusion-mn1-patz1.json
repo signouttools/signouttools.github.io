@@ -125,5 +125,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "47b4b763e01f3fc18fa213ab5776ef03707d75fb79bef00bb63ed9234d650094"
+  "text_sha256": "47b4b763e01f3fc18fa213ab5776ef03707d75fb79bef00bb63ed9234d650094",
+  "clinical_assessment": {
+    "label": "MN1::PATZ1",
+    "record_text_sha256": "47b4b763e01f3fc18fa213ab5776ef03707d75fb79bef00bb63ed9234d650094",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "Molecular tumor classification and recurrence/immune profiling do not establish a validated fusion-selected treatment. Immune-expression findings are not an immunotherapy response biomarker."
+    }
+  },
+  "clinical_disease_ids": []
 }

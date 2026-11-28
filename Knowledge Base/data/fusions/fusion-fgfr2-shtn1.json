@@ -120,5 +120,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b"
+  "text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b",
+  "clinical_assessment": {
+    "label": "FGFR2::SHTN1",
+    "record_text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-threshold-followup.json",
+      "finding": "Established adult CCA FGFR2 indication is verified; the available partner-level observations do not establish a multi-patient exact-pair response. No extrapolation to pediatric brain tumors."
+    }
+  },
+  "clinical_disease_ids": []
 }

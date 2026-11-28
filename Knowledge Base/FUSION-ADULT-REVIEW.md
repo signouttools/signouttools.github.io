@@ -1,5 +1,7 @@
 # Adult solid-tumor expansion and cohort significance review
 
+Clinical treatment audit · 2026-11-28: **31 of 445 entries meet the exact-pair clinical-evidence plus established-indication threshold in a listed setting.** The other entries are separated into 19 with limited clinical evidence, 31 with indication context only, 134 with other supported findings and 230 unproven observations. These are treatment-evidence classes, separate from diagnostic validity and editorial approval. See [FUSION-CLINICAL-AUDIT.md](FUSION-CLINICAL-AUDIT.md).
+
 2026-11-28 · Pathologist review needed — LLM-generated summary/review.
 
 The library now contains **445 entries: 215 interpretive drafts and 230 cohort-observation drafts**. The adult expansion added **63 fusion pairs** and primary findings to **13 existing observations**. The subsequent kinase-priority review adds **24 claims across 21 more observations**. The first narrower clinical follow-up added six claims to three entries, including two newly adjudicated observations. Of the **196** original cohort additions, **36** now have additional primary findings and **160** remain open for exact-claim review. Fifteen open entries have a reviewed literature lead that does not establish the exact pair; this is not evidence that those fusions lack significance. The final focused clinical screen checked all 110 remaining entries without adding clinical claims: all 160 open observations now have a recorded clinical-source check, with none awaiting a first check. No entry has specialist approval.

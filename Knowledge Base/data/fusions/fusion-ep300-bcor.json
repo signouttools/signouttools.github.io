@@ -116,5 +116,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304"
+  "text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304",
+  "clinical_assessment": {
+    "label": "EP300::BCOR",
+    "record_text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "CNS tumor characterization and proposed model/CDK4 vulnerabilities do not establish an EP300::BCOR clinical treatment indication. A glioma-model conference lead is not patient response evidence."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -135,5 +135,116 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "74461b8505c5c2e3f4ee0a6f55e70662f6e0d9bad36f96790ac7035001cd8295"
+  "text_sha256": "74461b8505c5c2e3f4ee0a6f55e70662f6e0d9bad36f96790ac7035001cd8295",
+  "clinical_assessment": {
+    "label": "KIF5B::ALK",
+    "record_text_sha256": "74461b8505c5c2e3f4ee0a6f55e70662f6e0d9bad36f96790ac7035001cd8295",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "ALK inhibitors (patient-level regimens listed in source)",
+        "tumor_scope": "Adult advanced NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 11,
+        "clinical_result": "8 PR, 2 SD, 1 PD",
+        "clinical_source_ids": [
+          "clinical-rare-alk-2026"
+        ],
+        "clinical_location": "Supplementary patient table, rows 5, 6, 12, 15, 17, 22, 23, 24, 30, 31, 37",
+        "indication": "Adult ALK-positive metastatic NSCLC detected by an FDA-approved test; the clinical class indication is not separate approval of every fusion variant.",
+        "regulatory_source_ids": [
+          "clinical-alectinib-fda-2026"
+        ],
+        "limitations": "Small retrospective subgroup with heterogeneous outcomes and therapies; no precise drug-specific response rate inferred.",
+        "patient_row_receipts": [
+          {
+            "table_row": 5,
+            "therapy": "Alectinib",
+            "response": "PD"
+          },
+          {
+            "table_row": 6,
+            "therapy": "Lorlatinib",
+            "response": "SD"
+          },
+          {
+            "table_row": 12,
+            "therapy": "Lorlatinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 15,
+            "therapy": "Crizotinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 17,
+            "therapy": "Crizotinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 22,
+            "therapy": "Alectinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 23,
+            "therapy": "Alectinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 24,
+            "therapy": "Alectinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 30,
+            "therapy": "Crizotinib",
+            "response": "SD"
+          },
+          {
+            "table_row": 31,
+            "therapy": "Alectinib",
+            "response": "PR"
+          },
+          {
+            "table_row": 37,
+            "therapy": "Alectinib",
+            "response": "PR"
+          }
+        ],
+        "patient_table_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+      }
+    ],
+    "source_ids": [
+      "clinical-rare-alk-2026",
+      "clinical-alectinib-fda-2026"
+    ],
+    "retained_claim_source_ids": [
+      "kif5b-alk",
+      "fda-criz"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

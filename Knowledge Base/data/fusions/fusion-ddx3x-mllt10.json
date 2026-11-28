@@ -117,5 +117,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc"
+  "text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc",
+  "clinical_assessment": {
+    "label": "DDX3X::MLLT10",
+    "record_text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "A tofacitinib-treated T-ALL case with coexisting JAK3 mutations did not achieve an objective response. This is neither a positive fusion-directed cohort nor an established MLLT10 treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

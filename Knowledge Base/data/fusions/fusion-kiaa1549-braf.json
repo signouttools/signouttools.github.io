@@ -126,5 +126,50 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "8c250a6ec615879d2a0f36969991aeb22fa1c9fe5ab5f7d64009482c32acc7e9"
+  "text_sha256": "8c250a6ec615879d2a0f36969991aeb22fa1c9fe5ab5f7d64009482c32acc7e9",
+  "clinical_assessment": {
+    "label": "KIAA1549::BRAF",
+    "record_text_sha256": "8c250a6ec615879d2a0f36969991aeb22fa1c9fe5ab5f7d64009482c32acc7e9",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Tovorafenib",
+        "tumor_scope": "Relapsed/refractory pediatric low-grade glioma",
+        "disease_ids": [
+          "curation-intogen-PAST"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 56,
+        "clinical_result": "KIAA1549::BRAF subgroup ORR 52% by RAPNO-LGG, which includes minor responses.",
+        "clinical_source_ids": [
+          "cta-tovo-fda-trial"
+        ],
+        "clinical_location": "FDA multidisciplinary review benefit-risk assessment and efficacy subgroup",
+        "indication": "Age at least 6 months with relapsed/refractory pLGG harboring BRAF fusion/rearrangement or V600 mutation.",
+        "regulatory_source_ids": [
+          "fda-braf"
+        ],
+        "limitations": "Endpoint includes minor responses, not just RECIST CR/PR. No transfer to FAM131B or other rare BRAF partners."
+      }
+    ],
+    "source_ids": [
+      "cta-tovo-fda-trial",
+      "fda-braf"
+    ],
+    "retained_claim_source_ids": [
+      "audit-solid-kiaa-braf",
+      "fda-braf"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "curation-intogen-PAST"
+  ]
 }

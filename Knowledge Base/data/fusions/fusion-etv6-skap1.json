@@ -115,5 +115,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "87f8c26c3e933f54302d1d2234064d205336338860bf9562b5b6592d810f3e13"
+  "text_sha256": "87f8c26c3e933f54302d1d2234064d205336338860bf9562b5b6592d810f3e13",
+  "clinical_assessment": {
+    "label": "ETV6::SKAP1",
+    "record_text_sha256": "87f8c26c3e933f54302d1d2234064d205336338860bf9562b5b6592d810f3e13",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The review lead and focused query did not establish a multi-patient exact-pair response or a fusion-directed treatment indication."
+    }
+  },
+  "clinical_disease_ids": []
 }

@@ -114,5 +114,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "55e7144f3655ebd64bc62b8a51051e1668063f76e08fa0ceb9f901944f3ea173"
+  "text_sha256": "55e7144f3655ebd64bc62b8a51051e1668063f76e08fa0ceb9f901944f3ea173",
+  "clinical_assessment": {
+    "label": "EGFR::ZNRF3",
+    "record_text_sha256": "55e7144f3655ebd64bc62b8a51051e1668063f76e08fa0ceb9f901944f3ea173",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "The original EGFR clinical paper reports other partners, chiefly RAD51. Those patient responses and EGFR mutation indications do not establish EGFR::ZNRF3 efficacy."
+    }
+  },
+  "clinical_disease_ids": []
 }

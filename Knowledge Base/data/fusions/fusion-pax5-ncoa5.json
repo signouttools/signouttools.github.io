@@ -113,5 +113,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "62c84ca6db5106a0b05a4e36b844ccb6ae53e0c0d9eb87346519e5b404dd4a29"
+  "text_sha256": "62c84ca6db5106a0b05a4e36b844ccb6ae53e0c0d9eb87346519e5b404dd4a29",
+  "clinical_assessment": {
+    "label": "PAX5::NCOA5",
+    "record_text_sha256": "62c84ca6db5106a0b05a4e36b844ccb6ae53e0c0d9eb87346519e5b404dd4a29",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-focus-completion.json",
+      "finding": "No qualifying exact-pair clinical response and established treatment indication verified; other PAX5 or NCOA partners are not substituted."
+    }
+  },
+  "clinical_disease_ids": []
 }

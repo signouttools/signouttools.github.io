@@ -136,5 +136,59 @@
     "audited_on": "2026-11-27",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "01c136ef2d49ebe3efa7e0c6f2d1aced8980f946f1cbfe57014dd71819d4847a"
+  "text_sha256": "01c136ef2d49ebe3efa7e0c6f2d1aced8980f946f1cbfe57014dd71819d4847a",
+  "clinical_assessment": {
+    "label": "CD74::ROS1",
+    "record_text_sha256": "01c136ef2d49ebe3efa7e0c6f2d1aced8980f946f1cbfe57014dd71819d4847a",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
+    "settings": [
+      {
+        "therapy": "Crizotinib",
+        "tumor_scope": "Adult advanced ROS1-positive NSCLC",
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma",
+          "gencc-MONDO-0005233",
+          "curation-intogen-NSCLC",
+          "fusion-context-e9f19e5ea462",
+          "fusion-context-1c00840790f2"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 90,
+        "clinical_result": "ORR 88.9%",
+        "clinical_source_ids": [
+          "cta-ros1-cohort"
+        ],
+        "clinical_location": "Results: first-line crizotinib response by exact fusion partner",
+        "indication": "Adult metastatic ROS1-positive NSCLC detected by an FDA-approved test.",
+        "regulatory_source_ids": [
+          "fda-criz"
+        ],
+        "limitations": "Retrospective cohort; no transfer to ROS1-positive glioma or other drugs."
+      }
+    ],
+    "source_ids": [
+      "cta-ros1-cohort",
+      "fda-criz"
+    ],
+    "retained_claim_source_ids": [
+      "ros1",
+      "fda-repotrectinib",
+      "fda-ros1"
+    ],
+    "retained_evidence_types": [
+      "fusion_mechanism",
+      "therapeutics"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-lung-adenocarcinoma",
+    "gencc-MONDO-0005233",
+    "curation-intogen-NSCLC",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
+  ]
 }

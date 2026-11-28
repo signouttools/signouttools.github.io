@@ -1,0 +1,88 @@
+# Fusion clinical treatment classification audit
+
+2026-11-28 · Specialist review pending — LLM-generated evidence audit.
+
+**All 445 existing entries are classified. 31 meet the clinical treatment threshold in a specified setting; 414 do not meet that threshold in this audit.** This classification does not certify specialist approval, diagnostic validity or clinical eligibility for an individual patient.
+
+[Browse verified treatment evidence](index.html?mode=fusions&evidence=clinically_established) · [Browse unproven observations](index.html?mode=fusions&evidence=observation_only) · [All 445 decisions and evidence receipts](curation/fusions/clinical-treatment-audit.json) · [Published machine-readable audit](data/fusion-clinical-audit.json)
+
+## Evidence classes
+
+| Class | Entries | Meaning |
+| --- | ---: | --- |
+| Clinically proven treatment evidence | 31 | Exact directed-pair multi-patient clinical evidence plus an established treatment indication in the listed setting. |
+| Limited clinical evidence | 19 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
+| Indication context only | 31 | A class- or histology-based indication is documented; exact-pair clinical response linkage is unverified. |
+| Other supported evidence | 134 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
+| Unproven observations | 230 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
+
+“Treatment threshold not met” includes all four non-established classes. An established diagnostic fusion such as RUNX1::RUNX1T1 is not mislabeled as a detection-only observation merely because it lacks a fusion-selected treatment claim in this audit.
+
+## Required evidence and boundaries
+
+A positive decision requires the correct directed pair, clinical response evidence from a multi-patient exact-pair cohort or primary regulatory trial-results subgroup, and an established treatment indication in the matching tumor/age/prior-treatment setting. Objective, hematologic and molecular responses are distinguished; the endpoint is stated with each receipt. Single-patient subsets, isolated reports, laboratory sensitivity and pooled family outcomes do not clear the gate. A primary FDA/EMA patient-outcome table is clinical evidence; its outcome receipt is distinct from an indication paragraph.
+
+The browser has separate evidence filters and an evidence panel for every entry. Search includes verified therapies. Gene-to-fusion links show the classification, copied drafts retain status and source citations, and the Markdown export includes each decision. Tumor filters test the treatment setting separately from the original occurrence scope. Historical report paragraphs and their exact hashes are preserved; the new clinical assessments are separately audited metadata.
+
+The positive classification is scoped. In particular:
+
+- FGFR3::TACC3 proof here is urothelial and includes two TACC3_V1 responders; the mixed FGFR3-fusion denominator is not a TACC3-only response rate and no glioma indication is assigned.
+- ATP1B1::NRG1 proof here is pancreatic, while its original database observation is lung. These scopes remain separate.
+- NCOA4::RET exact-pair outcomes here come from the non-lung/non-thyroid trial cohort. It does not pass a lung-specific clinical filter solely from those outcomes.
+- HIP1::ALK, CLIP1::ALK and DCTN1::ALK lung evidence is not transferred to pediatric brain tumors. The source HIP1 summary/patient-row inconsistency remains recorded.
+- NTRK exact-partner results are pooled across solid-tumor histologies; their established tumor-agnostic solid-tumor indication remains available across solid/CNS filters, while no organ-specific response rate or hematologic indication is inferred. The 14 inferred ETV6 cases are excluded from the exact ETV6::NTRK3 subgroup.
+- NPM1::ALK molecular transcript reduction is not assigned the ORR of the entire ALCL cohort. KIAA1549::BRAF RAPNO responses include minor responses and are not described as RECIST CR/PR alone.
+
+## Verified list
+
+Every entry below remains an editorial draft. The source links support the specified clinical outcome and indication; the class label is not separate approval of each fusion partner.
+
+| Fusion | Therapy | Verified treatment setting | Exact-pair clinical evidence |
+| --- | --- | --- | --- |
+| ATP1B1::NRG1 | Zenocutuzumab | Adult advanced pancreatic adenocarcinoma | 7 confirmed responders among 14 exact-partner cases. [FDA zenocutuzumab clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761352Orig1s000MultidisciplineR.pdf); [FDA zenocutuzumab label (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761352s010lbl.pdf) |
+| BCR::ABL1 | Imatinib | Newly diagnosed chronic-phase CML | IRIS imatinib arm: 96.6% complete hematologic response; BCR-ABL transcript reduction measured molecularly. [Imatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e409f7-20b4-4c80-8a6a-f95995ffad78) |
+| CCDC6::RET | Selpercatinib | Adult advanced RET-fusion-positive NSCLC | Previously treated CCDC6 subgroup n=53; ORR 81.1%. [EMA selpercatinib assessment: LIBRETTO-001 partner subgroups](https://www.ema.europa.eu/en/documents/variation-report/retsevmo-h-c-005375-ii-0011-epar-assessment-report-variation_en.pdf); [Selpercatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
+| CD74::NRG1 | Zenocutuzumab | Adult advanced NSCLC | 12 confirmed responders among 37 exact-partner cases. [FDA zenocutuzumab clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761352Orig1s000MultidisciplineR.pdf); [FDA zenocutuzumab label (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761352s010lbl.pdf) |
+| CD74::ROS1 | Crizotinib | Adult advanced ROS1-positive NSCLC | ORR 88.9% [First-line crizotinib in ROS1-rearranged NSCLC: multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436549/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| CLIP1::ALK | ALK inhibitors (patient-level regimens listed in source) | Adult advanced NSCLC | 1 CR, 2 PR [Leßmann et al. (2026), multicenter clinical outcomes in rare ALK NSCLC](https://www.nature.com/articles/s41698-026-01486-y); [FDA ALECENSA prescribing information, revised August 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf) |
+| COL1A1::PDGFB | Imatinib | Advanced dermatofibrosarcoma protuberans | Phase II pooled cohort: 23 fusion-positive cases; responses in fusion-positive DFSP, including fibrosarcomatous tumors. [Imatinib in advanced DFSP pooled phase II trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC3040044/); [Imatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e409f7-20b4-4c80-8a6a-f95995ffad78) |
+| DCTN1::ALK | ALK inhibitors (patient-level regimens listed in source) | Adult advanced NSCLC | 2 PR, 1 SD, 1 PD [Leßmann et al. (2026), multicenter clinical outcomes in rare ALK NSCLC](https://www.nature.com/articles/s41698-026-01486-y); [FDA ALECENSA prescribing information, revised August 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf) |
+| EML4::ALK | Crizotinib / ALK inhibition | Adult metastatic NSCLC | Crizotinib variant 1: n=11, ORR 36%; variant 3: n=13, ORR 77%. [CROWN randomized phase III Asian subgroup analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10200970/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| EML4::NTRK3 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=6; ORR 50%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| ETV6::NTRK3 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=102; ORR 80%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| EZR::ROS1 | Crizotinib | Adult advanced ROS1-positive NSCLC | ORR 85.7% [First-line crizotinib in ROS1-rearranged NSCLC: multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436549/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| FGFR2::AHCYL1 | Pemigatinib | Previously treated advanced cholangiocarcinoma | 2 confirmed responders among 3 exact-partner cases. [FDA pemigatinib clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213736Orig1s000MultidisciplineR.pdf); [Pemigatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
+| FGFR2::BICC1 | Pemigatinib | Previously treated advanced cholangiocarcinoma | 10 confirmed responders among 31 exact-partner cases. [FDA pemigatinib clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213736Orig1s000MultidisciplineR.pdf); [Pemigatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
+| FGFR3::TACC3 | Erdafitinib | Advanced urothelial carcinoma | Both FGFR3-fusion responders had FGFR3::TACC3_V1; no TACC3-only denominator is asserted. [Erdafitinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee) |
+| FIP1L1::PDGFRA | Imatinib | FIP1L1::PDGFRA-associated eosinophilic myeloid disease | 44 exact-pair patients; complete hematologic response in all and frequent complete molecular responses. [French Eosinophil Network study of 44 FIP1L1::PDGFRA cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC4553979/); [Imatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e409f7-20b4-4c80-8a6a-f95995ffad78) |
+| HIP1::ALK | ALK inhibitors (patient-level regimens listed in source) | Adult advanced NSCLC | 5 PR, 1 SD [Leßmann et al. (2026), multicenter clinical outcomes in rare ALK NSCLC](https://www.nature.com/articles/s41698-026-01486-y); [FDA ALECENSA prescribing information, revised August 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf) |
+| KIAA1549::BRAF | Tovorafenib | Relapsed/refractory pediatric low-grade glioma | KIAA1549::BRAF subgroup ORR 52% by RAPNO-LGG, which includes minor responses. [FDA tovorafenib multidisciplinary review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217700Orig1s000%2C%20218033Orig1s000MultidisciplineR.pdf); [FDA tovorafenib approval](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tovorafenib-patients-relapsed-or-refractory-braf-altered-pediatric) |
+| KIF5B::ALK | ALK inhibitors (patient-level regimens listed in source) | Adult advanced NSCLC | 8 PR, 2 SD, 1 PD [Leßmann et al. (2026), multicenter clinical outcomes in rare ALK NSCLC](https://www.nature.com/articles/s41698-026-01486-y); [FDA ALECENSA prescribing information, revised August 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf) |
+| KIF5B::RET | Selpercatinib | Adult advanced RET-fusion-positive NSCLC | Previously treated KIF5B subgroup n=153; ORR 56%. [FDA selpercatinib clinical review, supplement 8](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/213246Orig1s008.pdf); [Selpercatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
+| LMNA::NTRK1 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=29; ORR 69%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| NACC2::NTRK2 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=3; ORR 33%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| NCOA4::RET | Selpercatinib | Other advanced RET-fusion-positive solid tumors (non-lung/non-thyroid trial cohort) | Five confirmed responders among 16 NCOA4 cases. [FDA selpercatinib clinical review, supplement 8](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/213246Orig1s008.pdf); [Selpercatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
+| NPM1::ALK | Crizotinib | Relapsed/refractory systemic ALK-positive ALCL | 13 patients had greater than 75% NPM-ALK transcript reduction within one month. [COG phase II crizotinib trial in ALCL and IMT](https://pmc.ncbi.nlm.nih.gov/articles/PMC5617123/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| PML::RARA | Arsenic trioxide plus tretinoin | Newly diagnosed low-risk adult APL | APL0406 ATO/tretinoin arm n=77; 2-year event-free survival 94%, with CR and molecular-remission criteria. [Arsenic trioxide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e1d2b63-ccb2-4e97-a009-5983eabf65e4) |
+| SDC4::ROS1 | Crizotinib | Adult advanced ROS1-positive NSCLC | ORR 91.3% [First-line crizotinib in ROS1-rearranged NSCLC: multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436549/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| SLC3A2::NRG1 | Zenocutuzumab | Adult advanced NSCLC | 5 confirmed responders among 14 exact-partner cases. [FDA zenocutuzumab clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761352Orig1s000MultidisciplineR.pdf); [FDA zenocutuzumab label (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761352s010lbl.pdf) |
+| SQSTM1::NTRK1 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=3; ORR 67%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| TPM3::NTRK1 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=63; ORR 67%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+| TPM3::ROS1 | Crizotinib | Adult advanced ROS1-positive NSCLC | ORR 91.7% [First-line crizotinib in ROS1-rearranged NSCLC: multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436549/); [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf) |
+| TPR::NTRK1 | Larotrectinib | Qualifying NTRK-fusion-positive solid tumors | Exact-partner subgroup n=10; ORR 60%. [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display) |
+
+Full indication restrictions, exact source locations, patient-row receipts and limitations are in the decision ledger and displayed clinical evidence panel.
+
+## Why other treatment leads remain separate
+
+Class approval is not exact-pair outcome verification. For example, the retained ETV6::PDGFRB cohort contains 18 exact-pair patients but reports pooled PDGFRB outcomes; this audit did not assign a partner-specific response rate. KMT2A and FGFR1 class indications likewise do not automatically clear every named partner. SS18::SSX cellular-therapy eligibility depends on HLA and MAGE-A4, while DDIT3 liposarcoma and ASPS approvals are histology-based; exact-pair clinical linkage was not cleared here. These entries are not declared clinically ineffective.
+
+The previous 160 focused clinical checks remain available, including wrong-pair leads, sparse response reports and access gaps. None of those entries was promoted by this classification pass. EWSR1::CREM pazopanib response terminology remains inconsistent across its two-patient source; disease-level STS approval is not used to call that fusion a validated predictive biomarker.
+
+## Coverage, provenance and validation
+
+All 445 records were audited against retained evidence and explicit positive clinical receipts. This pass did not perform a fresh exhaustive literature search for every non-established entry; “not verified in this audit” is retained where evidence linkage is incomplete. It is not a claim that no supporting literature exists or that a patient cannot qualify under a broader biomarker indication.
+
+The authoring source is `curation/fusions/clinical-treatment-audit.json`, generated by `scripts/audit-fusion-treatment-evidence.py` from the reviewed public-source cache. Each decision is anchored to the existing record text SHA-256. The runtime builder requires complete coverage and rejects missing/stale classifications. Future claim edits or new records require a new classification decision. Patient-outcome receipts are validated separately from regulatory receipts, and no single-patient subset may become a positive classification.
+
+The original 445 entries, 1,501 retained claim placements, source-specific tumor contexts and report-text hashes are preserved. Classification is available in each record, the index, browser bundle, full export and dedicated clinical-audit JSON. All entries remain specialist-unapproved drafts.

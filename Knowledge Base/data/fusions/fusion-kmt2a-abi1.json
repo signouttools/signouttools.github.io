@@ -116,5 +116,27 @@
     "audited_on": "2026-11-27",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "dc763bc7a13e8a4bea3f41d21debf7877ef67c676d1eb6c716820d40c83b33ff"
+  "text_sha256": "dc763bc7a13e8a4bea3f41d21debf7877ef67c676d1eb6c716820d40c83b33ff",
+  "clinical_assessment": {
+    "label": "KMT2A::ABI1",
+    "record_text_sha256": "dc763bc7a13e8a4bea3f41d21debf7877ef67c676d1eb6c716820d40c83b33ff",
+    "reviewed_on": "2026-11-28",
+    "classification": "observation_only",
+    "meets_clinical_threshold": false,
+    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "liu-2023-pediatric-cohort"
+    ],
+    "retained_evidence_types": [
+      "tumor_relevance"
+    ],
+    "specialist_approved": false,
+    "focused_check": {
+      "ledger": "clinical-threshold-followup.json",
+      "finding": "Established KMT2A-translocation indication is verified, but the inspected results do not verify a multi-patient response for this named rare partner. Do not convert a cytogenetic band or unknown-partner subgroup into a gene-pair response."
+    }
+  },
+  "clinical_disease_ids": []
 }
