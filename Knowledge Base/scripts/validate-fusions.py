@@ -254,5 +254,31 @@ if completion_path.exists():
         check(bool(re.fullmatch('[0-9a-f]{64}',receipt['response_sha256'])),e['label']+' search receipt hash is invalid')
         pages=[r for r in e['supplemental_search_receipts'] if r['role']=='pagination_continuation']
         check(receipt['retrieved_record_count']+sum(r['retrieved_record_count'] for r in pages)==receipt['hit_count'],e['label']+' source query was truncated')
+report_review_path=ROOT/'curation/fusions/report-remaining140-review.json'
+if report_review_path.exists():
+    report=load('curation/fusions/report-remaining140-review.json')
+    outcomes=report['entries'];starting=report['starting_expressions']
+    check(len(starting)==len(set(starting))==report['starting_expression_count'],'Duplicate or stale report starting queue')
+    check({e['report_expression'] for e in outcomes}==set(starting) and len(outcomes)==report['reviewed_expression_count']==len(starting),'Report review omitted or duplicated an expression')
+    check(dict(collections.Counter(e['disposition'] for e in outcomes))==report['disposition_counts'],'Report dispositions stale')
+    added=[e for e in outcomes if e['disposition']=='added_primary_supported']
+    check(len(added)==report['added_entry_count'],'Report added count stale')
+    by_label={r['label']:r for r in records}
+    for e in outcomes:
+        check(len(e['search_receipts'])==2,e['report_expression']+' lost discovery provenance')
+        for receipt in e['search_receipts']:
+            check(receipt['retrieved_record_count']<=receipt['hit_count'] and re.fullmatch('[0-9a-f]{64}',receipt['response_sha256']),e['report_expression']+' invalid bounded search receipt')
+        if e['disposition']=='added_primary_supported':
+            r=by_label.get(e['kb_label']);check(r is not None,e['report_expression']+' reviewed addition absent from runtime')
+            check(e['claim'] in [s['text'] for s in r['sections']],e['report_expression']+' reviewed claim lost')
+            check(not r['clinical_assessment']['meets_clinical_threshold'] and not r['clinical_assessment']['settings'],e['report_expression']+' diagnostic/case finding became treatment proof')
+            check(all(x['access_level']=='primary_fulltext' and x['location'] for x in e['evidence']),e['report_expression']+' missing primary body receipt')
+        else:
+            check(e['kb_label'] is None and e['reason'] and e['report_expression'] not in by_label,e['report_expression']+' held lead leaked into runtime')
+    comparison=load('curation/fusions/report-comparison.json')
+    check(set(comparison['remaining_missing_explicit_expressions'])=={e['report_expression'] for e in outcomes if e['disposition']!='added_primary_supported'},'Report comparison disagrees with held expressions')
+    check(by_label['EWSR1::NFATC1']['event_class']=='gene_rearrangement','DNA-only observation incorrectly became a confirmed RNA transcript')
+    clip=by_label['CLIP1::LTK']
+    check(clip['clinical_assessment']['classification']=='limited_clinical' and any(s.get('evidence_type')=='case_response' for s in clip['sections']),'Single-patient LTK response lost its limited clinical classification')
 print(f'Validated {len(records)} draft entries, {len(sources)} sources and {len(claims)} exact-hash claim-review placements.')
 print('Checked partner IDs, retained-source evidence, exact audit hashes, runtime/index/export consistency, held-candidate exclusion and disease filters.')

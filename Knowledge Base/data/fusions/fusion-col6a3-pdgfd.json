@@ -1,0 +1,133 @@
+{
+  "id": "fusion-col6a3-pdgfd",
+  "label": "COL6A3::PDGFD",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "COL6A3",
+      "hgnc_id": "HGNC:2213",
+      "ncbi_gene_id": "1293"
+    },
+    {
+      "symbol": "PDGFD",
+      "hgnc_id": "HGNC:30620",
+      "ncbi_gene_id": "80310"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Dermatofibrosarcoma protuberans"
+  ],
+  "disease_ids": [
+    "fusion-context-a49e6064ad0f"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "COL6A3",
+      "text": "COL6A3 encodes collagen type VI alpha 3 chain.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "c7b7fc218a5597e06aa39115897aeb885a9509641f37621378bf9479d705de95",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2213",
+          "location": "Frozen HGNC TSV: HGNC:2213, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PDGFD",
+      "text": "PDGFD encodes platelet derived growth factor D.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "075d30b3f44f6a2b115162566ac5ecc10ba321eb82f0d1dabece23bd2e162819",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30620",
+          "location": "Frozen HGNC TSV: HGNC:30620, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "COL6A3::PDGFD was characterized as an alternative fusion in dermatofibrosarcoma protuberans, including breast tumors. Evidence for the common COL1A1::PDGFB fusion is not substituted for exact-pair treatment outcomes.",
+      "source_ids": [
+        "report140-pmc6762016"
+      ],
+      "tumor_contexts": [
+        "Dermatofibrosarcoma protuberans"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "1a794a70c57f4a965a5fa88678ab868cc77125845181e4a182fe6c9ad5cbd91e",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6762016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6762016/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair COL6A3::PDGFD. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "83bb9152406df0bce17948702b2a007efc98dc520922a17116806fbe59f01675"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "COL6A3 encodes collagen type VI alpha 3 chain. PDGFD encodes platelet derived growth factor D. COL6A3::PDGFD was characterized as an alternative fusion in dermatofibrosarcoma protuberans, including breast tumors. Evidence for the common COL1A1::PDGFB fusion is not substituted for exact-pair treatment outcomes.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6762016"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "fdfedc30d6c916367c866a18217e41240cbbf4c653e3a48e68325ed8e1198cc8",
+  "clinical_assessment": {
+    "label": "COL6A3::PDGFD",
+    "record_text_sha256": "fdfedc30d6c916367c866a18217e41240cbbf4c653e3a48e68325ed8e1198cc8",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6762016"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "fusion-ctla4-cd28",
+  "label": "CTLA4::CD28",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CTLA4",
+      "hgnc_id": "HGNC:2505",
+      "ncbi_gene_id": "1493"
+    },
+    {
+      "symbol": "CD28",
+      "hgnc_id": "HGNC:1653",
+      "ncbi_gene_id": "940"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Cutaneous T-cell lymphoma"
+  ],
+  "disease_ids": [
+    "fusion-context-af77d232afff"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CTLA4",
+      "text": "CTLA4 encodes cytotoxic T-lymphocyte associated protein 4.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6457284ba0f1e96a70f58f0d4ee8038ba75c7595fb7afd8723de60c66c0e6792",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2505",
+          "location": "Frozen HGNC TSV: HGNC:2505, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "CD28",
+      "text": "CD28 encodes CD28 molecule.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "7b53b385301185dce5b7748f7adc13c5456f1b3927b58abf6dd5e55f0be77a2c",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1653",
+          "location": "Frozen HGNC TSV: HGNC:1653, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy.",
+      "source_ids": [
+        "report140-pmc6091217"
+      ],
+      "tumor_contexts": [
+        "Cutaneous T-cell lymphoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "2544a3a02751199c2bf9839f1916b4e90be3e3a12f6051826b156b1429b5967a",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6091217",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091217/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CTLA4::CD28. Inspected body location: INTRO.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2fdb886818a1290a8db383ceff4f0341bf5871f5b4c27f5467b016723d4b82cf"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CTLA4 encodes cytotoxic T-lymphocyte associated protein 4. CD28 encodes CD28 molecule. CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6091217"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d0b4fa2d8b70f4b5f63a87036aaeed3edad01d91bbba2272494e677b33d67d2e",
+  "clinical_assessment": {
+    "label": "CTLA4::CD28",
+    "record_text_sha256": "d0b4fa2d8b70f4b5f63a87036aaeed3edad01d91bbba2272494e677b33d67d2e",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6091217"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "fusion-actb-gli1",
+  "label": "ACTB::GLI1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ACTB",
+      "hgnc_id": "HGNC:132",
+      "ncbi_gene_id": "60"
+    },
+    {
+      "symbol": "GLI1",
+      "hgnc_id": "HGNC:4317",
+      "ncbi_gene_id": "2735"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "GLI1-rearranged mesenchymal neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-ac26aa17cb44"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ACTB",
+      "text": "ACTB encodes actin beta.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a8d8b5a57746e08dfdf760e4ebc83bdeecd7f466a3d479d77a4098f402363be7",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:132",
+          "location": "Frozen HGNC TSV: HGNC:132, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "GLI1",
+      "text": "GLI1 encodes GLI family zinc finger 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "651308fac3391d43b4e29eabdaacb9cc89081e4e1f2319d48077b7b2b1f2b49e",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4317",
+          "location": "Frozen HGNC TSV: HGNC:4317, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior.",
+      "source_ids": [
+        "report140-pmc6851481"
+      ],
+      "tumor_contexts": [
+        "GLI1-rearranged mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "cd159010a7b708f623ada71241e4803b3fb2184614da66aaa8472d666617e74a",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6851481",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851481/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ACTB::GLI1. Inspected body location: HTML paragraph 11.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "0bff357dd0d93673c585ac40013e8626527a86a9ebdbc03882cff88e4be7ba82"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ACTB encodes actin beta. GLI1 encodes GLI family zinc finger 1. ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6851481"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "687f4d4dbc4254edf938c1c4a6d8d5740e3c5f2575acd9b1992d93b277156c08",
+  "clinical_assessment": {
+    "label": "ACTB::GLI1",
+    "record_text_sha256": "687f4d4dbc4254edf938c1c4a6d8d5740e3c5f2575acd9b1992d93b277156c08",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6851481"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

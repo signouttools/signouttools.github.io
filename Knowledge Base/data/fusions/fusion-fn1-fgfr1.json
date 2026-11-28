@@ -1,0 +1,134 @@
+{
+  "id": "fusion-fn1-fgfr1",
+  "label": "FN1::FGFR1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FN1",
+      "hgnc_id": "HGNC:3778",
+      "ncbi_gene_id": "2335"
+    },
+    {
+      "symbol": "FGFR1",
+      "hgnc_id": "HGNC:3688",
+      "ncbi_gene_id": "2260"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Phosphaturic mesenchymal tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-e3902065db3b"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FN1",
+      "text": "FN1 encodes fibronectin, an extracellular-matrix adhesion protein.",
+      "source_ids": [
+        "ncbi-2335"
+      ],
+      "claim_sha256": "f586c4584ed417ed07687be8fa666478d698eb4e1022ebf18e3d09e464b12ac2",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2335",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2335",
+          "location": "NCBI Gene 2335 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "bc0bf0385e8acc4871d57058ae923f987eb9c9b1b7f309251f0fc136bda5ee5f"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FGFR1",
+      "text": "FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-2260"
+      ],
+      "claim_sha256": "0873ffc09ea58b6367f10070d7afa2c8ce61ca270f9f201036a60596a76a9dfd",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2260",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2260",
+          "location": "NCBI Gene 2260 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "7ea841889cae5e4418d7d07782dfcfec4a162f88cbc338606418fec3cefd1bf4"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FN1::FGFR1 was confirmed in phosphaturic mesenchymal tumor in the molecular series. The tumor association does not establish a fusion-specific FGFR-inhibitor treatment indication.",
+      "source_ids": [
+        "report140-pmc13417894"
+      ],
+      "tumor_contexts": [
+        "Phosphaturic mesenchymal tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f64820fb4cf566093e475a603292b871996f318bb9175d82081a733d5d4b749f",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc13417894",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13417894/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair FN1::FGFR1. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "1e2ac0f5c0e18dc871ee53cfc5c8efa7c95e251685f992790e7e39bed27991d6"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FN1 encodes fibronectin, an extracellular-matrix adhesion protein. FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase. FN1::FGFR1 was confirmed in phosphaturic mesenchymal tumor in the molecular series. The tumor association does not establish a fusion-specific FGFR-inhibitor treatment indication.",
+    "source_ids": [
+      "ncbi-2335",
+      "ncbi-2260",
+      "report140-pmc13417894"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "735a0a8b23e54475752c8b29d1e561f534ca452039436e916305f5d39306f3df",
+  "clinical_assessment": {
+    "label": "FN1::FGFR1",
+    "record_text_sha256": "735a0a8b23e54475752c8b29d1e561f534ca452039436e916305f5d39306f3df",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc13417894"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

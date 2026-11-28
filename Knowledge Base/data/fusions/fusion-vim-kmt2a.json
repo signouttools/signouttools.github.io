@@ -1,0 +1,134 @@
+{
+  "id": "fusion-vim-kmt2a",
+  "label": "VIM::KMT2A",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "VIM",
+      "hgnc_id": "HGNC:12692",
+      "ncbi_gene_id": "7431"
+    },
+    {
+      "symbol": "KMT2A",
+      "hgnc_id": "HGNC:7132",
+      "ncbi_gene_id": "4297"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "KMT2A-rearranged soft tissue sarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-59647a498ac7"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "VIM",
+      "text": "VIM encodes vimentin.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "4aed8454e0984c156960fd86edeb49aa8b97b10a2b42bedc772d4c53073720b1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12692",
+          "location": "Frozen HGNC TSV: HGNC:12692, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "KMT2A",
+      "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes.",
+      "source_ids": [
+        "ncbi-4297"
+      ],
+      "claim_sha256": "c257e4998bc6d8098c06af38ca697e49286f7baa3cbab9619ff250d5f0dc8867",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4297",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4297",
+          "location": "NCBI Gene 4297 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "bf3f50410478a1303104b1305d6540516727418367060f3b054f3b3d73a7dfae"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "VIM::KMT2A was identified in two soft tissue sarcomas in the pan-sarcoma molecular study. KMT2A-translocated leukemia treatment indications do not establish eligibility for these solid tumors.",
+      "source_ids": [
+        "report140-pmc7581494"
+      ],
+      "tumor_contexts": [
+        "KMT2A-rearranged soft tissue sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "b34aeea43f4b1b4f920d1fad7201c45b053b2d6bd1d11db232fd088884ad4712",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc7581494",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581494/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair VIM::KMT2A. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "4e365cbb471b8be5d19cc01003bbaa6bb7b868f5139cb94d79f19ad7a36d4ceb"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "VIM encodes vimentin. KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. VIM::KMT2A was identified in two soft tissue sarcomas in the pan-sarcoma molecular study. KMT2A-translocated leukemia treatment indications do not establish eligibility for these solid tumors.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-4297",
+      "report140-pmc7581494"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d5cc2c6c8ab8087ebded6d57829b8665b58f0a3640933bbaab75fa741b58ac54",
+  "clinical_assessment": {
+    "label": "VIM::KMT2A",
+    "record_text_sha256": "d5cc2c6c8ab8087ebded6d57829b8665b58f0a3640933bbaab75fa741b58ac54",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc7581494"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

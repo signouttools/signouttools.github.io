@@ -1,0 +1,134 @@
+{
+  "id": "fusion-etv6-lyn",
+  "label": "ETV6::LYN",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ETV6",
+      "hgnc_id": "HGNC:3495",
+      "ncbi_gene_id": "2120"
+    },
+    {
+      "symbol": "LYN",
+      "hgnc_id": "HGNC:6735",
+      "ncbi_gene_id": "4067"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma"
+  ],
+  "disease_ids": [
+    "fusion-context-108edd3793e3"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ETV6",
+      "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain.",
+      "source_ids": [
+        "ncbi-2120"
+      ],
+      "claim_sha256": "29c0d74196efce14586190a11ce746e42b310a6ecfceab0432e5c26993db5b5f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2120",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2120",
+          "location": "NCBI Gene 2120 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "58eb5b3ad4f1b9c2bb002888a2235e5e3eb720af7047c72570347fdc21459035"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "LYN",
+      "text": "LYN encodes LYN proto-oncogene, Src family tyrosine kinase.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "5d07d90b3d4a64588532a4b43a7358ccbc7a0d0034642e9e477c2f80400ff04a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6735",
+          "location": "Frozen HGNC TSV: HGNC:6735, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ETV6::LYN was confirmed by RT-PCR and sequencing in a myeloproliferative neoplasm with eosinophilia and T-lymphoblastic lymphoma. A kinase fusion does not by itself establish sensitivity to every ABL-class inhibitor.",
+      "source_ids": [
+        "report140-pmc4855251"
+      ],
+      "tumor_contexts": [
+        "Myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "aba44f51f9c2d30f8215da357a191076098005f25eb4bf72acaf681d6f5f84e3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4855251",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855251/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ETV6::LYN. Inspected body location: Body.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "7ca5be6783fa9bd96f909c2a69f96d45b598b4ffd6b9554dcc7ca3dd6c5da9e9"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. LYN encodes LYN proto-oncogene, Src family tyrosine kinase. ETV6::LYN was confirmed by RT-PCR and sequencing in a myeloproliferative neoplasm with eosinophilia and T-lymphoblastic lymphoma. A kinase fusion does not by itself establish sensitivity to every ABL-class inhibitor.",
+    "source_ids": [
+      "ncbi-2120",
+      "hgnc",
+      "report140-pmc4855251"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "cce55739542355ebf5e179779728f45de684b9a5d8b2e9e122210ca843c5a1aa",
+  "clinical_assessment": {
+    "label": "ETV6::LYN",
+    "record_text_sha256": "cce55739542355ebf5e179779728f45de684b9a5d8b2e9e122210ca843c5a1aa",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4855251"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

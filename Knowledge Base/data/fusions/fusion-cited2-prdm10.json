@@ -1,0 +1,134 @@
+{
+  "id": "fusion-cited2-prdm10",
+  "label": "CITED2::PRDM10",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CITED2",
+      "hgnc_id": "HGNC:1987",
+      "ncbi_gene_id": "10370"
+    },
+    {
+      "symbol": "PRDM10",
+      "hgnc_id": "HGNC:13995",
+      "ncbi_gene_id": "56980"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "PRDM10-rearranged fibroblastic soft tissue tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-fc1ef2ebaa44"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CITED2",
+      "text": "CITED2 encodes a transcriptional cofactor that interacts with CBP/p300.",
+      "source_ids": [
+        "ncbi-10370"
+      ],
+      "claim_sha256": "d36aa67d8aeffa8c9cfe22e75466c5d14d90dab1472e5978921acf47cd98eafb",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10370",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10370",
+          "location": "NCBI Gene 10370 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "9ef86062612de390167a22d5625f3fd6f6ac0d03e509436e8664696dda3fb512"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRDM10",
+      "text": "PRDM10 encodes PR/SET domain 10.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "fe74511a5977513edbf14a644cada16787118fd3f6ddb66efd5abb4832fc7a26",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13995",
+          "location": "Frozen HGNC TSV: HGNC:13995, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker.",
+      "source_ids": [
+        "report140-prdm10-2022"
+      ],
+      "tumor_contexts": [
+        "PRDM10-rearranged fibroblastic soft tissue tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "83f2417efe6bd6123d36b805b85ece811b4279d9830841c7659499677430ffd3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-prdm10-2022",
+          "url": "https://www.nature.com/articles/s41379-021-00991-8",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CITED2::PRDM10.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary Results/table body inspected through indexed publisher/PMC web text; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CITED2 encodes a transcriptional cofactor that interacts with CBP/p300. PRDM10 encodes PR/SET domain 10. CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker.",
+    "source_ids": [
+      "ncbi-10370",
+      "hgnc",
+      "report140-prdm10-2022"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "4264727fc489ab86a3ec7fd36fa0789fe9bcc1f73ca731a222cb6a3e30f2711c",
+  "clinical_assessment": {
+    "label": "CITED2::PRDM10",
+    "record_text_sha256": "4264727fc489ab86a3ec7fd36fa0789fe9bcc1f73ca731a222cb6a3e30f2711c",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-prdm10-2022"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

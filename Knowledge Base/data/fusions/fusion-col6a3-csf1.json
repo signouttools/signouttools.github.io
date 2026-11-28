@@ -1,0 +1,133 @@
+{
+  "id": "fusion-col6a3-csf1",
+  "label": "COL6A3::CSF1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "COL6A3",
+      "hgnc_id": "HGNC:2213",
+      "ncbi_gene_id": "1293"
+    },
+    {
+      "symbol": "CSF1",
+      "hgnc_id": "HGNC:2432",
+      "ncbi_gene_id": "1435"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Tenosynovial giant cell tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-94c571b41a83"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "COL6A3",
+      "text": "COL6A3 encodes collagen type VI alpha 3 chain.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "c7b7fc218a5597e06aa39115897aeb885a9509641f37621378bf9479d705de95",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2213",
+          "location": "Frozen HGNC TSV: HGNC:2213, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "CSF1",
+      "text": "CSF1 encodes colony stimulating factor 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "e869c37468aa276fc0d07c770908943162999e97685e797d304d32a63063e526",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2432",
+          "location": "Frozen HGNC TSV: HGNC:2432, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner.",
+      "source_ids": [
+        "report140-pmc9691341"
+      ],
+      "tumor_contexts": [
+        "Tenosynovial giant cell tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "997a459e91be8fca65bca554a90defadf8b61a4743c989f29d920da22d17c29d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc9691341",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9691341/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair COL6A3::CSF1. Inspected body location: DISCUSS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "7eeec9444f0c29e7aa634f57b765abfd28fba8d78114632e3647b48880771603"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "COL6A3 encodes collagen type VI alpha 3 chain. CSF1 encodes colony stimulating factor 1. COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc9691341"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d8d6113d452844b31388472db82f460505f3793f3fcb15cbe693daf37e9e82b2",
+  "clinical_assessment": {
+    "label": "COL6A3::CSF1",
+    "record_text_sha256": "d8d6113d452844b31388472db82f460505f3793f3fcb15cbe693daf37e9e82b2",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc9691341"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "fusion-mir143-notch2",
+  "label": "MIR143::NOTCH2",
+  "event_class": "regulatory_fusion",
+  "partners": [
+    {
+      "symbol": "MIR143",
+      "hgnc_id": "HGNC:31530",
+      "ncbi_gene_id": "406935"
+    },
+    {
+      "symbol": "NOTCH2",
+      "hgnc_id": "HGNC:7882",
+      "ncbi_gene_id": "4853"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Glomus tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-f4e92a82f5fb"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "MIR143",
+      "text": "MIR143 is the approved microRNA 143 locus.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "12db2b55fe2ca4f52bfbe22bbc4af15840c2e312e5c8b3a7af0cbf1490245658",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31530",
+          "location": "Frozen HGNC TSV: HGNC:31530, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NOTCH2",
+      "text": "NOTCH2 encodes notch receptor 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b910efedfd83eaa92e41cc37e7da84dfb6a699d403bb4dd13797bf12a566422a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7882",
+          "location": "Frozen HGNC TSV: HGNC:7882, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "MIR143/NOTCH2 rearrangement was reported in a malignant hepatic glomus tumor with supportive morphology and immunophenotype. The noncoding MIR143 partner is distinguished from a conventional protein-coding fusion partner.",
+      "source_ids": [
+        "report140-pmc9696860"
+      ],
+      "tumor_contexts": [
+        "Glomus tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "e63c8ab7aa3d5b04444adafaf923677f4177ac1d6f4e95fdd8d0d841878900ac",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc9696860",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9696860/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair MIR143::NOTCH2. Inspected body location: INTRO.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e4920fcfc540849c057ec33f050662a18fb5874c1ebfc45be4e702f72f562a11"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "MIR143 is the approved microRNA 143 locus. NOTCH2 encodes notch receptor 2. MIR143/NOTCH2 rearrangement was reported in a malignant hepatic glomus tumor with supportive morphology and immunophenotype. The noncoding MIR143 partner is distinguished from a conventional protein-coding fusion partner.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc9696860"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "fd5a6b85c9562cba2c64b72f31296d46a455c1130e592dd071da61cab24dbbee",
+  "clinical_assessment": {
+    "label": "MIR143::NOTCH2",
+    "record_text_sha256": "fd5a6b85c9562cba2c64b72f31296d46a455c1130e592dd071da61cab24dbbee",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc9696860"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

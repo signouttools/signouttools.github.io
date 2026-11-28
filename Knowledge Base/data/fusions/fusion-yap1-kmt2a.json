@@ -1,0 +1,134 @@
+{
+  "id": "fusion-yap1-kmt2a",
+  "label": "YAP1::KMT2A",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "YAP1",
+      "hgnc_id": "HGNC:16262",
+      "ncbi_gene_id": "10413"
+    },
+    {
+      "symbol": "KMT2A",
+      "hgnc_id": "HGNC:7132",
+      "ncbi_gene_id": "4297"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "MUC4-negative sclerosing epithelioid fibrosarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-17fcf401be20"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "YAP1",
+      "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling.",
+      "source_ids": [
+        "ncbi-10413"
+      ],
+      "claim_sha256": "1a8bd583ad13c35afcf7349c401739f077529104c1fc58ab3a152b7e58f79c01",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10413",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10413",
+          "location": "NCBI Gene 10413 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "e80aa0a2311bfb61df3c96c7f5b5525a70c20667d9236ead51ca5676615a7fa4"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "KMT2A",
+      "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes.",
+      "source_ids": [
+        "ncbi-4297"
+      ],
+      "claim_sha256": "c257e4998bc6d8098c06af38ca697e49286f7baa3cbab9619ff250d5f0dc8867",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4297",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4297",
+          "location": "NCBI Gene 4297 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "bf3f50410478a1303104b1305d6540516727418367060f3b054f3b3d73a7dfae"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "YAP1::KMT2A transcripts were identified in three index MUC4-negative sclerosing epithelioid fibrosarcomas. Reciprocal and complex transcripts were also observed; leukemia-specific KMT2A treatment indications are not inferred.",
+      "source_ids": [
+        "report140-pmc7012758"
+      ],
+      "tumor_contexts": [
+        "MUC4-negative sclerosing epithelioid fibrosarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "a05bb57659834a334199c223150997755eac17393a119cf31704ce82c90e99e8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc7012758",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012758/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair YAP1::KMT2A. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "38350c80bb703e2f4e4cb6fb573eaf91bffb0523184988b8632e5c193a40a102"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. YAP1::KMT2A transcripts were identified in three index MUC4-negative sclerosing epithelioid fibrosarcomas. Reciprocal and complex transcripts were also observed; leukemia-specific KMT2A treatment indications are not inferred.",
+    "source_ids": [
+      "ncbi-10413",
+      "ncbi-4297",
+      "report140-pmc7012758"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "328f74e5367b9c031a49a596ce3b7753cbbab2def1f626e02ebe2a1d0556fa5a",
+  "clinical_assessment": {
+    "label": "YAP1::KMT2A",
+    "record_text_sha256": "328f74e5367b9c031a49a596ce3b7753cbbab2def1f626e02ebe2a1d0556fa5a",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc7012758"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

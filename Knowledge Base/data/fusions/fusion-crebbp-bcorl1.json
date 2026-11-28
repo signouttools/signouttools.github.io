@@ -1,0 +1,134 @@
+{
+  "id": "fusion-crebbp-bcorl1",
+  "label": "CREBBP::BCORL1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CREBBP",
+      "hgnc_id": "HGNC:2348",
+      "ncbi_gene_id": "1387"
+    },
+    {
+      "symbol": "BCORL1",
+      "hgnc_id": "HGNC:25657",
+      "ncbi_gene_id": "63035"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Ossifying fibromyxoid tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-b8b17dd73888"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CREBBP",
+      "text": "CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase.",
+      "source_ids": [
+        "ncbi-1387"
+      ],
+      "claim_sha256": "43a6e96a30a4771e89808e611aebdf5266cf684ed1231f1555c3997b48422fa1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-1387",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/1387",
+          "location": "NCBI Gene 1387 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "bf6a65c8add04db4ba7aafda377c66fb1fac279b6e862fc4a896dd1cfac1f023"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BCORL1",
+      "text": "BCORL1 encodes BCL6 corepressor like 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6618d5c6a482c53f75f63a19d5efa12348738be62efa4273be94a2070d22449a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25657",
+          "location": "Frozen HGNC TSV: HGNC:25657, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors.",
+      "source_ids": [
+        "report140-pmc5570549"
+      ],
+      "tumor_contexts": [
+        "Ossifying fibromyxoid tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "6a3484a5624ee62919c2cd2cc331a8be312daba8205685da64c011a8d22d29b4",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc5570549",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5570549/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CREBBP::BCORL1. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "9e89e694f0c7f9cfdf9583776320b1d598852b6f7ec6f5c660564d6bbb4a2b16"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase. BCORL1 encodes BCL6 corepressor like 1. CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors.",
+    "source_ids": [
+      "ncbi-1387",
+      "hgnc",
+      "report140-pmc5570549"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "20bde306439e9f75ae6e60d95a3bfa547bd98e78b68c498b5d3da8b451d8a097",
+  "clinical_assessment": {
+    "label": "CREBBP::BCORL1",
+    "record_text_sha256": "20bde306439e9f75ae6e60d95a3bfa547bd98e78b68c498b5d3da8b451d8a097",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc5570549"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

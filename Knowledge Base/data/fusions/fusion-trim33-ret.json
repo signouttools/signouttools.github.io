@@ -1,0 +1,134 @@
+{
+  "id": "fusion-trim33-ret",
+  "label": "TRIM33::RET",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "TRIM33",
+      "hgnc_id": "HGNC:16290",
+      "ncbi_gene_id": "51592"
+    },
+    {
+      "symbol": "RET",
+      "hgnc_id": "HGNC:9967",
+      "ncbi_gene_id": "5979"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "RET-rearranged lung adenocarcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-b3dacb2c1935"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "TRIM33",
+      "text": "TRIM33 encodes tripartite motif containing 33.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a02256aa22e86db4005116315e063421c46d15dade7a6bcc3e6c9ef8495db7d9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16290",
+          "location": "Frozen HGNC TSV: HGNC:16290, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "RET",
+      "text": "RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors.",
+      "source_ids": [
+        "ncbi-5979"
+      ],
+      "claim_sha256": "bff0a244e3a9197f328d10b7c579776e547a11b6ffc49e5b9b553fee8aa3397f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-5979",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5979",
+          "location": "NCBI Gene 5979 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "f6b42810849ebc40626b1a8e42ffd99b3be404a68ce2496dcbaf99c2453cdc8d"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "TRIM33::RET was confirmed by sequencing in a metastatic lung adenocarcinoma in the cabozantinib study. The partner-specific patient observation does not independently establish a multi-patient exact-pair treatment indication.",
+      "source_ids": [
+        "report140-pmc4160032"
+      ],
+      "tumor_contexts": [
+        "RET-rearranged lung adenocarcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f84ecb0a4aa9e8e99e561266424e83d8b81059c6986c3e6bc46a75b91d7d8e05",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4160032",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4160032/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair TRIM33::RET. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "4a6186103d3ad9d45b41844de2c1c85f6c0fca5e0b7c711d39f73efb40bbcc0d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "TRIM33 encodes tripartite motif containing 33. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. TRIM33::RET was confirmed by sequencing in a metastatic lung adenocarcinoma in the cabozantinib study. The partner-specific patient observation does not independently establish a multi-patient exact-pair treatment indication.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-5979",
+      "report140-pmc4160032"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "693327f9d8c0ec806a0a3ae4c2fb6d967787e7adf4e46c94c5c73ea71914f69f",
+  "clinical_assessment": {
+    "label": "TRIM33::RET",
+    "record_text_sha256": "693327f9d8c0ec806a0a3ae4c2fb6d967787e7adf4e46c94c5c73ea71914f69f",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4160032"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

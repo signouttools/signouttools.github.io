@@ -1,0 +1,134 @@
+{
+  "id": "fusion-crtc1-trim11",
+  "label": "CRTC1::TRIM11",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CRTC1",
+      "hgnc_id": "HGNC:16062",
+      "ncbi_gene_id": "23373"
+    },
+    {
+      "symbol": "TRIM11",
+      "hgnc_id": "HGNC:16281",
+      "ncbi_gene_id": "81559"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Cutaneous melanocytic tumor with CRTC1::TRIM11 fusion"
+  ],
+  "disease_ids": [
+    "fusion-context-39595273c2d1"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CRTC1",
+      "text": "CRTC1 encodes a coactivator of CREB-dependent transcription.",
+      "source_ids": [
+        "ncbi-23373"
+      ],
+      "claim_sha256": "43711d08b0bc3b0cd2c8a5dc300fffb0ed6ab631bd273392470f266272283327",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-23373",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/23373",
+          "location": "NCBI Gene 23373 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "84050b7908a16ce2ed5086255d90c2e062a9ff85107d656a5ea514aae74322df"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "TRIM11",
+      "text": "TRIM11 encodes tripartite motif containing 11.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "c5601104f2ffceda965473148518d640f2a024d90cae41101850bb15239379ff",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16281",
+          "location": "Frozen HGNC TSV: HGNC:16281, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CRTC1::TRIM11 was documented in a cutaneous melanocytic tumor with subsequent local recurrence and lung metastasis. The report demonstrates that this molecular category cannot uniformly be assumed to behave benignly.",
+      "source_ids": [
+        "report140-pmc11340804"
+      ],
+      "tumor_contexts": [
+        "Cutaneous melanocytic tumor with CRTC1::TRIM11 fusion"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "3cc0e7f76eccb49191163bd7f789b061dd5f10f1b7f89ab1c61689cd7b1d3220",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc11340804",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11340804/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CRTC1::TRIM11. Inspected body location: Body.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "dd0ebda7012f145ae94513f1f7c70bb52c23d39e7d12959f7d348df286b1e87a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CRTC1 encodes a coactivator of CREB-dependent transcription. TRIM11 encodes tripartite motif containing 11. CRTC1::TRIM11 was documented in a cutaneous melanocytic tumor with subsequent local recurrence and lung metastasis. The report demonstrates that this molecular category cannot uniformly be assumed to behave benignly.",
+    "source_ids": [
+      "ncbi-23373",
+      "hgnc",
+      "report140-pmc11340804"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "023f7236a0dd23e1e5aa6ae236e970fc7cfa8942cb29885c6e1d00dd6daadfca",
+  "clinical_assessment": {
+    "label": "CRTC1::TRIM11",
+    "record_text_sha256": "023f7236a0dd23e1e5aa6ae236e970fc7cfa8942cb29885c6e1d00dd6daadfca",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc11340804"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

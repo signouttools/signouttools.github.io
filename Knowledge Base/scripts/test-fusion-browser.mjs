@@ -20,6 +20,9 @@ vm.runInContext(`state.fusions=records; state.fusionSources=fusionSources; state
 const result=()=>JSON.parse(vm.runInContext('JSON.stringify(matchingFusions().map(f=>f.label))',context));
 const query=q=>{fields.search.value=q;return result();};
 assert(query('EML4::ALK').includes('EML4::ALK'));
+assert(query('IGH::IL3').includes('IGH / IL3'),'reported double-colon alias finds the regulatory locus event');
+assert(query('MNX1 ETV6').includes('MNX1 / ETV6'),'regulatory event remains searchable without claiming a protein');
+assert(query('GLIS3 PAX8').includes('PAX8::GLIS3'),'new diagnostic fusion is searchable');
 assert(query('ALK EML4').includes('EML4::ALK'));
 assert(query('ALK-EML4').includes('EML4::ALK'));
 assert(query('MLL AF6').includes('KMT2A::AFDN'),'legacy fusion alias');
@@ -63,10 +66,11 @@ fields.search.value='';fields.category.value='';fields.tumor.value='';fields['fu
 assert.equal(result().length,34);
 for (const label of ['EML4::ALK','HIP1::ALK','CLIP1::ALK','DCTN1::ALK','FGFR2::BICC1','ETV6::NTRK3','BCR::ABL1','RBPMS::NTRK3','ETV6::PDGFRB','PTPRZ1::MET']) assert(result().includes(label));
 for (const label of ['ATP1B1::PRKACA','ATP1B1::PRKACB','YAP1::NUTM1','YAP1::MAML2','EIF3E::RSPO2','PTPRK::RSPO3']) assert(!result().includes(label),label+' diagnostic/biological support must not become treatment proof');
+for (const label of ['CLIP1::LTK','VCL::ALK','FGFR1::HOOK3','ESR1::PCDH11X','VIM::KMT2A','YAP1::KMT2A','NR4A3::PGR','PAX8::GLIS3','MALAT1::GLI1','TCF4::HLF']) assert(!result().includes(label),label+' must not inherit kinase-family, reciprocal-pair, model or diagnostic treatment proof');
 assert(context.records.find(f=>f.label==='PTPRZ1::MET').clinical_assessment.settings[0].jurisdiction==='China NMPA');
 assert(context.records.find(f=>f.label==='DNAJB1::PRKACA').tumor_contexts.includes('Pancreatic intraductal oncocytic papillary neoplasm'));
 for (const label of ['ALK::BIRC6','KMT2A::ABI1','KMT2A::AFF1','AGK::BRAF','EGFR::RAD51','FAM131B::BRAF','GKAP1::NTRK2']) assert(!result().includes(label),label+' must not inherit treatment proof');
-fields['fusion-evidence'].value='not_established';assert.equal(result().length,417);
+fields['fusion-evidence'].value='not_established';assert.equal(result().length,526);
 fields['fusion-evidence'].value='observation_only';assert.equal(result().length,229);
 fields['fusion-evidence'].value='clinically_established';fields.tumor.value='atlas-v-lung-adenocarcinoma';
 assert(!result().includes('ATP1B1::NRG1'),'pancreatic response cannot become lung proof');

@@ -1,0 +1,134 @@
+{
+  "id": "fusion-erg-dux4",
+  "label": "ERG::DUX4",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ERG",
+      "hgnc_id": "HGNC:3446",
+      "ncbi_gene_id": "2078"
+    },
+    {
+      "symbol": "DUX4",
+      "hgnc_id": "HGNC:50800",
+      "ncbi_gene_id": "100288687"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "DUX4-rearranged B-lymphoblastic leukemia"
+  ],
+  "disease_ids": [
+    "fusion-context-46a5d616729d"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ERG",
+      "text": "ERG encodes an ETS-family transcription factor involved in vascular and hematopoietic development.",
+      "source_ids": [
+        "ncbi-2078"
+      ],
+      "claim_sha256": "1f39dff201608e93a1735c1006918c0cb4f9ed68ca87dc66c89d34a3be019c37",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2078",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2078",
+          "location": "NCBI Gene 2078 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "fdcd254ddd17a0a9d903aebfff988a346549274dca371869a7088c3c58df1585"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "DUX4",
+      "text": "DUX4 encodes a double-homeobox transcription factor from a repetitive subtelomeric locus.",
+      "source_ids": [
+        "ncbi-100288687"
+      ],
+      "claim_sha256": "217d229ad52e8cd932d0152261a60a2eb4a6f4efb664ed02c61c075d86530c15",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-100288687",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/100288687",
+          "location": "NCBI Gene 100288687 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "3dc860e933a13ebd6c6c10820fb67ff0530b0df895006b5a64adab10d02619e8"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ERG::DUX4 was identified in two B-cell precursor ALL cases across the study cohorts, within the DUX4-rearranged molecular group. A fusion transcript is distinguished from the much more common ERG deletion associated with this group.",
+      "source_ids": [
+        "report140-pmc4897744"
+      ],
+      "tumor_contexts": [
+        "DUX4-rearranged B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "24be22ce5bb4531513e92e5ec4bd7a91cd0e9c9481368860a170139d6524b769",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4897744",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897744/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ERG::DUX4. Inspected body location: Body.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "a50a4ecc957e3e9a8d491ac1b9bbd1a4259aa7dce08dda2f7765719de57a2c77"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ERG encodes an ETS-family transcription factor involved in vascular and hematopoietic development. DUX4 encodes a double-homeobox transcription factor from a repetitive subtelomeric locus. ERG::DUX4 was identified in two B-cell precursor ALL cases across the study cohorts, within the DUX4-rearranged molecular group. A fusion transcript is distinguished from the much more common ERG deletion associated with this group.",
+    "source_ids": [
+      "ncbi-2078",
+      "ncbi-100288687",
+      "report140-pmc4897744"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "397d51174b90427be952203c72b357b8bd5c152898c70133c582e5deba61de47",
+  "clinical_assessment": {
+    "label": "ERG::DUX4",
+    "record_text_sha256": "397d51174b90427be952203c72b357b8bd5c152898c70133c582e5deba61de47",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4897744"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

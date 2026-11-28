@@ -1,0 +1,136 @@
+{
+  "id": "fusion-mnx1-etv6",
+  "label": "MNX1 / ETV6",
+  "event_class": "regulatory_rearrangement",
+  "partners": [
+    {
+      "symbol": "MNX1",
+      "hgnc_id": "HGNC:4979",
+      "ncbi_gene_id": "3110"
+    },
+    {
+      "symbol": "ETV6",
+      "hgnc_id": "HGNC:3495",
+      "ncbi_gene_id": "2120"
+    }
+  ],
+  "aliases": [
+    "MNX1::ETV6"
+  ],
+  "tumor_contexts": [
+    "Pediatric AML with t(7;12)(q36;p13)"
+  ],
+  "disease_ids": [
+    "fusion-context-7badb625ce28"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "MNX1",
+      "text": "MNX1 encodes motor neuron and pancreas homeobox 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "8086d72c1172af8c5ad84884a374749f84213b758d3f430093c47be0a5fda11f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4979",
+          "location": "Frozen HGNC TSV: HGNC:4979, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ETV6",
+      "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain.",
+      "source_ids": [
+        "ncbi-2120"
+      ],
+      "claim_sha256": "29c0d74196efce14586190a11ce746e42b310a6ecfceab0432e5c26993db5b5f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2120",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2120",
+          "location": "NCBI Gene 2120 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "58eb5b3ad4f1b9c2bb002888a2235e5e3eb720af7047c72570347fdc21459035"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "The t(7;12) MNX1/ETV6-associated abnormality was detected cytogenetically in pediatric AML but missed by the RNA fusion panel in the study. The event can deregulate MNX1 without a consistently detectable functional fusion transcript or protein.",
+      "source_ids": [
+        "report140-pmc10912021"
+      ],
+      "tumor_contexts": [
+        "Pediatric AML with t(7;12)(q36;p13)"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "d74b876392d7cce3859f20e8be4c0132054afaf511ab60fe2d8a0ca1ba13ea18",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc10912021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10912021/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair MNX1::ETV6. Inspected body location: Comparison of risk-relevant fusion genes detected by RNA-FS or CCG.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "62cfeb9081cec4370cec8d3f2b34f8587b9b529c4ec8837b9ab28262cf3a288a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "MNX1 encodes motor neuron and pancreas homeobox 1. ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. The t(7;12) MNX1/ETV6-associated abnormality was detected cytogenetically in pediatric AML but missed by the RNA fusion panel in the study. The event can deregulate MNX1 without a consistently detectable functional fusion transcript or protein.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-2120",
+      "report140-pmc10912021"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "9ae8f78e675aa5dbd3af7897c61d3ef296152e7e0f8a392e9ca72d0f2286baf4",
+  "clinical_assessment": {
+    "label": "MNX1 / ETV6",
+    "record_text_sha256": "9ae8f78e675aa5dbd3af7897c61d3ef296152e7e0f8a392e9ca72d0f2286baf4",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc10912021"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

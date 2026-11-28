@@ -1,0 +1,133 @@
+{
+  "id": "fusion-htn3-msantd3",
+  "label": "HTN3::MSANTD3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "HTN3",
+      "hgnc_id": "HGNC:5284",
+      "ncbi_gene_id": "3347"
+    },
+    {
+      "symbol": "MSANTD3",
+      "hgnc_id": "HGNC:23370",
+      "ncbi_gene_id": "91283"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Salivary acinic cell carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-90b09df24dd0"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "HTN3",
+      "text": "HTN3 encodes histatin 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "0635634d2f74585cba5d5ce35870dc24b92603efe655f380e23c382839e1d9bc",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5284",
+          "location": "Frozen HGNC TSV: HGNC:5284, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MSANTD3",
+      "text": "MSANTD3 encodes Myb/SANT DNA binding domain containing 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "218b1ec445b7f9dd934f39ca85c10c3d03a5c4db677cb34a036218918ad0610d",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23370",
+          "location": "Frozen HGNC TSV: HGNC:23370, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "HTN3::MSANTD3 transcripts were detected by RT-PCR in six of seven rearranged acinic cell carcinomas with available material in the study. This defines a molecular subset rather than a requirement for all acinic cell carcinomas.",
+      "source_ids": [
+        "report140-pmc8191383"
+      ],
+      "tumor_contexts": [
+        "Salivary acinic cell carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "63822d7be035215349ce8676468cfc5b179f7e163d42ec7f50b5d76b8f2acd21",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8191383",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8191383/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair HTN3::MSANTD3. Inspected body location: INTRO.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "3c12f718c9a3b265b6898440464c9e4d44fb218fc8e2e6bd0d5412cb99b9e187"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "HTN3 encodes histatin 3. MSANTD3 encodes Myb/SANT DNA binding domain containing 3. HTN3::MSANTD3 transcripts were detected by RT-PCR in six of seven rearranged acinic cell carcinomas with available material in the study. This defines a molecular subset rather than a requirement for all acinic cell carcinomas.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc8191383"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "5d6766c378a4878d4c98fac3023b2e86a8943a7181f605ba1af541890ddcc44f",
+  "clinical_assessment": {
+    "label": "HTN3::MSANTD3",
+    "record_text_sha256": "5d6766c378a4878d4c98fac3023b2e86a8943a7181f605ba1af541890ddcc44f",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8191383"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

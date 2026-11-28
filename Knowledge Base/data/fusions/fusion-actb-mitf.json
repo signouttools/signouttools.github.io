@@ -1,0 +1,133 @@
+{
+  "id": "fusion-actb-mitf",
+  "label": "ACTB::MITF",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ACTB",
+      "hgnc_id": "HGNC:132",
+      "ncbi_gene_id": "60"
+    },
+    {
+      "symbol": "MITF",
+      "hgnc_id": "HGNC:7105",
+      "ncbi_gene_id": "4286"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "MITF-rearranged cutaneous mesenchymal neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-46e0dfb48cbf"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ACTB",
+      "text": "ACTB encodes actin beta.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a8d8b5a57746e08dfdf760e4ebc83bdeecd7f466a3d479d77a4098f402363be7",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:132",
+          "location": "Frozen HGNC TSV: HGNC:132, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MITF",
+      "text": "MITF encodes melanocyte inducing transcription factor.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "bda012f46f1e4236079ba5f6d1afcc055d3225b6a1060a438a782ac4a1dc1e03",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7105",
+          "location": "Frozen HGNC TSV: HGNC:7105, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment.",
+      "source_ids": [
+        "report140-pmc13442851"
+      ],
+      "tumor_contexts": [
+        "MITF-rearranged cutaneous mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "1ea764f832ef202fbad4104f04acb16ddaf1c925fa2bd11981fd0ea9ca2138f5",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc13442851",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13442851/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ACTB::MITF. Inspected body location: HTML paragraph 18.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "840e9a893047fcec984fc35985d473343cbee655eed166ae5ebbd7a7cf8f918f"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ACTB encodes actin beta. MITF encodes melanocyte inducing transcription factor. ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc13442851"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "e3f0ae5cb96f04ba818c4fae746d23f4a1210718cde8f8f924796c167f04a8ea",
+  "clinical_assessment": {
+    "label": "ACTB::MITF",
+    "record_text_sha256": "e3f0ae5cb96f04ba818c4fae746d23f4a1210718cde8f8f924796c167f04a8ea",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc13442851"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

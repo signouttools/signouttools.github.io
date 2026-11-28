@@ -1,0 +1,136 @@
+{
+  "id": "fusion-igh-bcl3",
+  "label": "IGH / BCL3",
+  "event_class": "regulatory_rearrangement",
+  "partners": [
+    {
+      "symbol": "IGH",
+      "hgnc_id": "HGNC:5477",
+      "ncbi_gene_id": "3492"
+    },
+    {
+      "symbol": "BCL3",
+      "hgnc_id": "HGNC:998",
+      "ncbi_gene_id": "602"
+    }
+  ],
+  "aliases": [
+    "IGH::BCL3"
+  ],
+  "tumor_contexts": [
+    "Chronic lymphocytic leukemia with IGH/BCL3 rearrangement"
+  ],
+  "disease_ids": [
+    "fusion-context-18bfeeee584f"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "IGH",
+      "text": "IGH is the immunoglobulin heavy-chain locus involved in B-cell antigen-receptor diversity.",
+      "source_ids": [
+        "ncbi-3492"
+      ],
+      "claim_sha256": "1c2d0fcd302999c9b42e205d3a13b261b4a6e8535db90e1e091b21b37ae1da43",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-3492",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/3492",
+          "location": "NCBI Gene 3492 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "18459ea4cf0f732a438373575e5a24310f7e7f972c07a31164aef676d351806a"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BCL3",
+      "text": "BCL3 encodes BCL3 transcription coactivator.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "1369568d5e4a011ee89d15802b0cf2d0da10d3ce3df6979a4c1238a835758a8a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:998",
+          "location": "Frozen HGNC TSV: HGNC:998, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "IGH/BCL3 rearrangement was documented by FISH in 16 of 1684 CLL patients in the cohort. It is a regulatory immunoglobulin-locus event; the study's clinical associations do not establish an exact-pair drug indication.",
+      "source_ids": [
+        "report140-pmc6625355"
+      ],
+      "tumor_contexts": [
+        "Chronic lymphocytic leukemia with IGH/BCL3 rearrangement"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "2c2f2b3f772eda66d882b0537677b501bc862684be46f095b83ea5cdf0a73a29",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6625355",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6625355/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair IGH::BCL3. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "71625f073d84db8f84897049c4202d089c96124f7cca46223478c213988fd8cf"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "IGH is the immunoglobulin heavy-chain locus involved in B-cell antigen-receptor diversity. BCL3 encodes BCL3 transcription coactivator. IGH/BCL3 rearrangement was documented by FISH in 16 of 1684 CLL patients in the cohort. It is a regulatory immunoglobulin-locus event; the study's clinical associations do not establish an exact-pair drug indication.",
+    "source_ids": [
+      "ncbi-3492",
+      "hgnc",
+      "report140-pmc6625355"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "223d87da9bc08b1129f15fb20505e50208cfe03636fb0e106b189167f226cf72",
+  "clinical_assessment": {
+    "label": "IGH / BCL3",
+    "record_text_sha256": "223d87da9bc08b1129f15fb20505e50208cfe03636fb0e106b189167f226cf72",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6625355"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

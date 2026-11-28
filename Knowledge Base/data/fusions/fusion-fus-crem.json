@@ -1,0 +1,134 @@
+{
+  "id": "fusion-fus-crem",
+  "label": "FUS::CREM",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FUS",
+      "hgnc_id": "HGNC:4010",
+      "ncbi_gene_id": "2521"
+    },
+    {
+      "symbol": "CREM",
+      "hgnc_id": "HGNC:2352",
+      "ncbi_gene_id": "1390"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Intra-abdominal malignant epithelioid mesenchymal neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-27da86bb0419"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FUS",
+      "text": "FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation.",
+      "source_ids": [
+        "ncbi-2521"
+      ],
+      "claim_sha256": "0ce24096162a78b80758a33babc09d83d481540ddb61714262d49b7ac871a266",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2521",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2521",
+          "location": "NCBI Gene 2521 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "9d8cd2faf51dfa0b225d38645707bda36b1c20af12c9ce6c814fac17d71fc8ae"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "CREM",
+      "text": "CREM encodes cAMP responsive element modulator.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b90e867be25eb5a389aa9300495ad031e554eafdf4e5a452b3b669ca8ae938f0",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2352",
+          "location": "Frozen HGNC TSV: HGNC:2352, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FUS::CREM was identified by targeted RNA sequencing with supportive FUS FISH in a mesenteric malignant epithelioid neoplasm. The association does not assign the tumor to every other FET::CREB-family entity.",
+      "source_ids": [
+        "report140-pmc8986664"
+      ],
+      "tumor_contexts": [
+        "Intra-abdominal malignant epithelioid mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "007a8059b906f4e49911d659f2d30243bfa807be324cd5c51a8413c0767b83ea",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8986664",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986664/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair FUS::CREM. Inspected body location: Molecular findings.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "811de8c77b7ff39b5807d85a4e8000982132e5c22b170b3c0cfbc5c50ed81439"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. CREM encodes cAMP responsive element modulator. FUS::CREM was identified by targeted RNA sequencing with supportive FUS FISH in a mesenteric malignant epithelioid neoplasm. The association does not assign the tumor to every other FET::CREB-family entity.",
+    "source_ids": [
+      "ncbi-2521",
+      "hgnc",
+      "report140-pmc8986664"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "7c64be7c8f0046a22eba011df9abf47d508a5e262b25de930636a85683676de6",
+  "clinical_assessment": {
+    "label": "FUS::CREM",
+    "record_text_sha256": "7c64be7c8f0046a22eba011df9abf47d508a5e262b25de930636a85683676de6",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8986664"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

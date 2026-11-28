@@ -1,0 +1,134 @@
+{
+  "id": "fusion-zfp64-ncoa2",
+  "label": "ZFP64::NCOA2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ZFP64",
+      "hgnc_id": "HGNC:15940",
+      "ncbi_gene_id": "55734"
+    },
+    {
+      "symbol": "NCOA2",
+      "hgnc_id": "HGNC:7669",
+      "ncbi_gene_id": "10499"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Adult spindle cell rhabdomyosarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-b624f022ea99"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ZFP64",
+      "text": "ZFP64 encodes ZFP64 zinc finger protein.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "465d90c2fcd6e867cf631fa5a991d1329e01f634a3a497da10a283fbd89479ea",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15940",
+          "location": "Frozen HGNC TSV: HGNC:15940, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NCOA2",
+      "text": "NCOA2 encodes a nuclear-receptor transcriptional coactivator.",
+      "source_ids": [
+        "ncbi-10499"
+      ],
+      "claim_sha256": "ffe285d3866ef36d8e8edaab61e7944117b10c44b8a7c09c35790ea5efb9c241",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10499",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10499",
+          "location": "NCBI Gene 10499 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "ada4ba34be6da07d64e4607e6c566083fcda408536b6b5dc28690cd0814a7a05"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ZFP64::NCOA2 was identified in six of 14 spindle cell rhabdomyosarcomas in the clinicopathologic study, joining ZFP64 exon 5 to NCOA2 exon 14. This supports a molecular subgroup; treatment outcomes pooled with NCOA3 fusions are not exact-pair efficacy evidence.",
+      "source_ids": [
+        "report140-pmc13173375"
+      ],
+      "tumor_contexts": [
+        "Adult spindle cell rhabdomyosarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "74e18955802b8035fec09d35bea415532bd4089dc1a5a611796477dafabdd662",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc13173375",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13173375/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ZFP64::NCOA2.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary Results/table body inspected through indexed publisher/PMC web text; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ZFP64 encodes ZFP64 zinc finger protein. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ZFP64::NCOA2 was identified in six of 14 spindle cell rhabdomyosarcomas in the clinicopathologic study, joining ZFP64 exon 5 to NCOA2 exon 14. This supports a molecular subgroup; treatment outcomes pooled with NCOA3 fusions are not exact-pair efficacy evidence.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-10499",
+      "report140-pmc13173375"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "da8ab3d98f850ec78e6a465c314dc9bfe82964f2517800ca4b8945c7070bc685",
+  "clinical_assessment": {
+    "label": "ZFP64::NCOA2",
+    "record_text_sha256": "da8ab3d98f850ec78e6a465c314dc9bfe82964f2517800ca4b8945c7070bc685",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc13173375"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

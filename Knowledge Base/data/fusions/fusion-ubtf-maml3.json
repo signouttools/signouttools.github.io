@@ -1,0 +1,134 @@
+{
+  "id": "fusion-ubtf-maml3",
+  "label": "UBTF::MAML3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "UBTF",
+      "hgnc_id": "HGNC:12511",
+      "ncbi_gene_id": "7343"
+    },
+    {
+      "symbol": "MAML3",
+      "hgnc_id": "HGNC:16272",
+      "ncbi_gene_id": "55534"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Pheochromocytoma and paraganglioma"
+  ],
+  "disease_ids": [
+    "fusion-context-c375d30a67b3"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "UBTF",
+      "text": "UBTF encodes upstream binding transcription factor.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "cb590f5c085a6c024fcefd0d395747fcf616e6d4dd55bb28de7d13dbd66005c9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12511",
+          "location": "Frozen HGNC TSV: HGNC:12511, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MAML3",
+      "text": "MAML3 encodes a transcriptional coactivator in Notch signaling.",
+      "source_ids": [
+        "ncbi-55534"
+      ],
+      "claim_sha256": "c154efc729ba4ea94c75142200c84f863539a5b3868992f82112857b0318a4de",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-55534",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/55534",
+          "location": "NCBI Gene 55534 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "9f24a042f3dbeef53e97f189e04e41031659496f68dc4fd076b053cdf45f0f1e"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "UBTF::MAML3 was detected by RT-PCR in four of 55 pheochromocytoma/paraganglioma samples in the independent cohort. The molecular association does not establish a MAML3-directed approved therapy.",
+      "source_ids": [
+        "report140-pmc8419063"
+      ],
+      "tumor_contexts": [
+        "Pheochromocytoma and paraganglioma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "135e2f383e65a3f1290d58db1823e01750b250c3555a0b743a18d1f0c710ac43",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8419063",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8419063/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair UBTF::MAML3. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "8dbecf31b68dfb948f52ab3ffd1d4c052e0f45c35b094f2e89ec124019338efb"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "UBTF encodes upstream binding transcription factor. MAML3 encodes a transcriptional coactivator in Notch signaling. UBTF::MAML3 was detected by RT-PCR in four of 55 pheochromocytoma/paraganglioma samples in the independent cohort. The molecular association does not establish a MAML3-directed approved therapy.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-55534",
+      "report140-pmc8419063"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "8fce32dfc3f5e6a0d3f5b73fb5069c98ceb898882e9bf4f2b0c81df98563315b",
+  "clinical_assessment": {
+    "label": "UBTF::MAML3",
+    "record_text_sha256": "8fce32dfc3f5e6a0d3f5b73fb5069c98ceb898882e9bf4f2b0c81df98563315b",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8419063"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

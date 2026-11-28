@@ -1,0 +1,134 @@
+{
+  "id": "fusion-mxd4-nutm1",
+  "label": "MXD4::NUTM1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "MXD4",
+      "hgnc_id": "HGNC:13906",
+      "ncbi_gene_id": "10608"
+    },
+    {
+      "symbol": "NUTM1",
+      "hgnc_id": "HGNC:29919",
+      "ncbi_gene_id": "256646"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Ovarian undifferentiated small round cell sarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-9922732e2767"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "MXD4",
+      "text": "MXD4 encodes MAX dimerization protein 4.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "5b2dbcf90a0c6e91910a0cded22d221947465cecf1b231454d9bfd15686e5133",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13906",
+          "location": "Frozen HGNC TSV: HGNC:13906, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NUTM1",
+      "text": "NUTM1 encodes NUT family member 1.",
+      "source_ids": [
+        "ncbi-256646"
+      ],
+      "claim_sha256": "edc158c79253e143c8da7811b9b6caa650572ce21a07a01ece4bce1479f61c46",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-256646",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/256646",
+          "location": "NCBI Gene 256646 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "625140a91ec612bd0edaea025643709930b5dddf00d28d0775be9f4b8a57d0dc"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment.",
+      "source_ids": [
+        "report140-pmc6221051"
+      ],
+      "tumor_contexts": [
+        "Ovarian undifferentiated small round cell sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "e936f87e921a4c402df02f788a184afe684d4ca5f9b18f48f12c750dd6643481",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6221051",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6221051/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair MXD4::NUTM1. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e4b5d8f775498e84e8230ea3b383e469072f80521f401580dd3715fa4f2c8f68"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "MXD4 encodes MAX dimerization protein 4. NUTM1 encodes NUT family member 1. MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-256646",
+      "report140-pmc6221051"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "64c13a18bf65bbc2074cdf4df779da595913b603b30ebb4f757281982beacfee",
+  "clinical_assessment": {
+    "label": "MXD4::NUTM1",
+    "record_text_sha256": "64c13a18bf65bbc2074cdf4df779da595913b603b30ebb4f757281982beacfee",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6221051"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

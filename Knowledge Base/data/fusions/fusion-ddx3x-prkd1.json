@@ -1,0 +1,133 @@
+{
+  "id": "fusion-ddx3x-prkd1",
+  "label": "DDX3X::PRKD1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "DDX3X",
+      "hgnc_id": "HGNC:2745",
+      "ncbi_gene_id": "1654"
+    },
+    {
+      "symbol": "PRKD1",
+      "hgnc_id": "HGNC:9407",
+      "ncbi_gene_id": "5587"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Cribriform adenocarcinoma of salivary gland origin"
+  ],
+  "disease_ids": [
+    "fusion-context-f0e84608c0b9"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "DDX3X",
+      "text": "DDX3X encodes DEAD-box helicase 3 X-linked.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "5ac4704eb821422d08108dbd17d6151c948fdbbc4d5203d80cf5e28ee4eef7c1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2745",
+          "location": "Frozen HGNC TSV: HGNC:2745, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRKD1",
+      "text": "PRKD1 encodes protein kinase D1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "17145c200e0c72c3389a5d51cdd0df76432b365aa3fbe47eeebf2ca209271db0",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9407",
+          "location": "Frozen HGNC TSV: HGNC:9407, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "DDX3X::PRKD1 was identified in salivary cribriform adenocarcinoma case SA6, with transcript-junction confirmation by RT-PCR and Sanger sequencing. This supports a diagnostic molecular association; PRKD-directed treatment efficacy was not established.",
+      "source_ids": [
+        "report140-prkd1-2014"
+      ],
+      "tumor_contexts": [
+        "Cribriform adenocarcinoma of salivary gland origin"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "0c8967fa0bfa2810be790db995cc5152ab6a587d15e0a124675da9fb51f5042c",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-prkd1-2014",
+          "url": "https://doi.org/10.1002/gcc.22195",
+          "location": "Molecular Results, case SA6; RT-PCR/Sanger confirmation.",
+          "scope": "Exact pair and named diagnostic setting only; no established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary article body/table inspected through indexed author/repository PDF; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "DDX3X encodes DEAD-box helicase 3 X-linked. PRKD1 encodes protein kinase D1. DDX3X::PRKD1 was identified in salivary cribriform adenocarcinoma case SA6, with transcript-junction confirmation by RT-PCR and Sanger sequencing. This supports a diagnostic molecular association; PRKD-directed treatment efficacy was not established.",
+    "source_ids": [
+      "hgnc",
+      "report140-prkd1-2014"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied a lead only; primary exact-pair evidence retained separately from treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "efa537a8f1416a203f0a8cea2ef5887fa30f1e65391b0bb3a7fbe7eee82f6306",
+  "clinical_assessment": {
+    "label": "DDX3X::PRKD1",
+    "record_text_sha256": "efa537a8f1416a203f0a8cea2ef5887fa30f1e65391b0bb3a7fbe7eee82f6306",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-prkd1-2014"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

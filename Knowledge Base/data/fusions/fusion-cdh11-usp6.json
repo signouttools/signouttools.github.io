@@ -1,0 +1,133 @@
+{
+  "id": "fusion-cdh11-usp6",
+  "label": "CDH11::USP6",
+  "event_class": "promoter_substitution",
+  "partners": [
+    {
+      "symbol": "CDH11",
+      "hgnc_id": "HGNC:1750",
+      "ncbi_gene_id": "1009"
+    },
+    {
+      "symbol": "USP6",
+      "hgnc_id": "HGNC:12629",
+      "ncbi_gene_id": "9098"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Primary aneurysmal bone cyst"
+  ],
+  "disease_ids": [
+    "fusion-context-2a54ef5bd430"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CDH11",
+      "text": "CDH11 encodes cadherin 11.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b3de41f036b16b6c793f33996fd70426746278c7bc484e610dd926b0ccda6424",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1750",
+          "location": "Frozen HGNC TSV: HGNC:1750, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "USP6",
+      "text": "USP6 encodes ubiquitin specific peptidase 6.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "bd4b3ca4d49103d61c972c72ac4a3d9f16bb6a97da70e21db557d9775a5bd0d6",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12629",
+          "location": "Frozen HGNC TSV: HGNC:12629, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CDH11/USP6 abnormalities were studied in primary aneurysmal bone cysts and localized to the neoplastic spindle-cell component. The rearrangement places USP6 under CDH11 regulatory control; it is not a conventional kinase fusion.",
+      "source_ids": [
+        "report140-pmc3278819"
+      ],
+      "tumor_contexts": [
+        "Primary aneurysmal bone cyst"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "335e1924d2aa9c537a710f29e806e34ba0fc5a2364527442eb83dd6499698c39",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc3278819",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278819/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CDH11::USP6. Inspected body location: HTML paragraph 14.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "671cf0a9408ac583d62e82b6607dfe0158e76f79caa04cd16c571a34020abbb8"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CDH11 encodes cadherin 11. USP6 encodes ubiquitin specific peptidase 6. CDH11/USP6 abnormalities were studied in primary aneurysmal bone cysts and localized to the neoplastic spindle-cell component. The rearrangement places USP6 under CDH11 regulatory control; it is not a conventional kinase fusion.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc3278819"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "640d35bd95c20c4c14e47edbd97663e875c5cd2c16a116a89778451b21ae991f",
+  "clinical_assessment": {
+    "label": "CDH11::USP6",
+    "record_text_sha256": "640d35bd95c20c4c14e47edbd97663e875c5cd2c16a116a89778451b21ae991f",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc3278819"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

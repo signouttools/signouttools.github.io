@@ -1,0 +1,133 @@
+{
+  "id": "fusion-zfp36-fosb",
+  "label": "ZFP36::FOSB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ZFP36",
+      "hgnc_id": "HGNC:12862",
+      "ncbi_gene_id": "7538"
+    },
+    {
+      "symbol": "FOSB",
+      "hgnc_id": "HGNC:3797",
+      "ncbi_gene_id": "2354"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Epithelioid hemangioma"
+  ],
+  "disease_ids": [
+    "fusion-context-f92b101db000"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ZFP36",
+      "text": "ZFP36 encodes ZFP36 zinc finger CCCH-type.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "227c421d95b01424d72fc08241d823fb6e7bd5d6a774377b894ff226aad59602",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12862",
+          "location": "Frozen HGNC TSV: HGNC:12862, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FOSB",
+      "text": "FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "aba3863649fe227ee060225323524cf3aa8857133cafb2a1a33c1e479516fb00",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3797",
+          "location": "Frozen HGNC TSV: HGNC:3797, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ZFP36::FOSB was identified in epithelioid hemangioma and validated by RT-PCR, FISH and genomic junction analysis. FOSB rearrangement is interpreted with the vascular tumor morphology rather than as a treatment-selection marker.",
+      "source_ids": [
+        "report140-pmc4229947"
+      ],
+      "tumor_contexts": [
+        "Epithelioid hemangioma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "9a5eecd9da60a2953040b363146abc7fec98233489c8ac474d0b0fbecf66e2f7",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4229947",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4229947/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ZFP36::FOSB. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "4e85f3aa146ef9178b057c23d70e39f9ec45247bb9bf13cdccf601eb6fc67dac"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ZFP36 encodes ZFP36 zinc finger CCCH-type. FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ZFP36::FOSB was identified in epithelioid hemangioma and validated by RT-PCR, FISH and genomic junction analysis. FOSB rearrangement is interpreted with the vascular tumor morphology rather than as a treatment-selection marker.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc4229947"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "75f3efb9926fa59d8b67273d2f850c9ae0d4a371d41fc810c6253c71a1b2df2a",
+  "clinical_assessment": {
+    "label": "ZFP36::FOSB",
+    "record_text_sha256": "75f3efb9926fa59d8b67273d2f850c9ae0d4a371d41fc810c6253c71a1b2df2a",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4229947"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

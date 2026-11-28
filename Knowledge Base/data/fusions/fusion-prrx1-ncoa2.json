@@ -1,0 +1,134 @@
+{
+  "id": "fusion-prrx1-ncoa2",
+  "label": "PRRX1::NCOA2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PRRX1",
+      "hgnc_id": "HGNC:9142",
+      "ncbi_gene_id": "5396"
+    },
+    {
+      "symbol": "NCOA2",
+      "hgnc_id": "HGNC:7669",
+      "ncbi_gene_id": "10499"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "PRRX1-rearranged fibroblastic tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-a7abda73ad21"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PRRX1",
+      "text": "PRRX1 encodes paired related homeobox 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "8068a640e025476c7c5ba6a7438b14277afe6df5af533c4eb00e83d77dfc6d7e",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9142",
+          "location": "Frozen HGNC TSV: HGNC:9142, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NCOA2",
+      "text": "NCOA2 encodes a nuclear-receptor transcriptional coactivator.",
+      "source_ids": [
+        "ncbi-10499"
+      ],
+      "claim_sha256": "ffe285d3866ef36d8e8edaab61e7944117b10c44b8a7c09c35790ea5efb9c241",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10499",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10499",
+          "location": "NCBI Gene 10499 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "ada4ba34be6da07d64e4607e6c566083fcda408536b6b5dc28690cd0814a7a05"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PRRX1::NCOA2 was confirmed by RNA sequencing and RT-PCR in a distinctive fibroblastic neoplasm. Reciprocal transcripts were also present, and the study did not establish which protein orientation is pathogenic.",
+      "source_ids": [
+        "report140-pmc7104602"
+      ],
+      "tumor_contexts": [
+        "PRRX1-rearranged fibroblastic tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "d3c33d0c186cbeedec514abdc0a20bf3ee396947a4be708064be28f751d5f358",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc7104602",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7104602/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair PRRX1::NCOA2. Inspected body location: METHODS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "a9872c6439fda3d61cbab4ec38778b53964b31201a208fdd734b84aa9c612f27"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PRRX1 encodes paired related homeobox 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. PRRX1::NCOA2 was confirmed by RNA sequencing and RT-PCR in a distinctive fibroblastic neoplasm. Reciprocal transcripts were also present, and the study did not establish which protein orientation is pathogenic.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-10499",
+      "report140-pmc7104602"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "7ef7d59fa52b6f89664282ae279148aa2365777bcde63febc264374f3996bae7",
+  "clinical_assessment": {
+    "label": "PRRX1::NCOA2",
+    "record_text_sha256": "7ef7d59fa52b6f89664282ae279148aa2365777bcde63febc264374f3996bae7",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc7104602"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

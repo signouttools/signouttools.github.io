@@ -1,0 +1,133 @@
+{
+  "id": "fusion-actb-fosb",
+  "label": "ACTB::FOSB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ACTB",
+      "hgnc_id": "HGNC:132",
+      "ncbi_gene_id": "60"
+    },
+    {
+      "symbol": "FOSB",
+      "hgnc_id": "HGNC:3797",
+      "ncbi_gene_id": "2354"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Pseudomyogenic hemangioendothelioma"
+  ],
+  "disease_ids": [
+    "fusion-context-e46fedd98339"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ACTB",
+      "text": "ACTB encodes actin beta.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a8d8b5a57746e08dfdf760e4ebc83bdeecd7f466a3d479d77a4098f402363be7",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:132",
+          "location": "Frozen HGNC TSV: HGNC:132, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FOSB",
+      "text": "FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "aba3863649fe227ee060225323524cf3aa8857133cafb2a1a33c1e479516fb00",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3797",
+          "location": "Frozen HGNC TSV: HGNC:3797, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation.",
+      "source_ids": [
+        "report140-pmc6486453"
+      ],
+      "tumor_contexts": [
+        "Pseudomyogenic hemangioendothelioma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f7b5c1c36d8be2a3a75e8191e98df1659b6f9b14821eb19784f8f4c78fd9cd93",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6486453",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486453/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ACTB::FOSB. Inspected body location: Summary of recurrent and novel gene fusions:.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "74c684b17540c378739c798310bdcd1105057da1999b85ca485c5d9f3ab73c68"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ACTB encodes actin beta. FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6486453"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
+  "clinical_assessment": {
+    "label": "ACTB::FOSB",
+    "record_text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6486453"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

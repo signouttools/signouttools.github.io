@@ -1,0 +1,134 @@
+{
+  "id": "fusion-kmt2d-bcor",
+  "label": "KMT2D::BCOR",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "KMT2D",
+      "hgnc_id": "HGNC:7133",
+      "ncbi_gene_id": "8085"
+    },
+    {
+      "symbol": "BCOR",
+      "hgnc_id": "HGNC:20893",
+      "ncbi_gene_id": "54880"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Undifferentiated round cell sarcoma with BCOR alteration"
+  ],
+  "disease_ids": [
+    "fusion-context-b710b804c9bb"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "KMT2D",
+      "text": "KMT2D encodes lysine methyltransferase 2D.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "299cbf29c983a3c48e8671339644a9e9435d9c6b20c0f667be6bcdb2f0b91728",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7133",
+          "location": "Frozen HGNC TSV: HGNC:7133, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BCOR",
+      "text": "BCOR encodes a BCL6-interacting transcriptional corepressor.",
+      "source_ids": [
+        "ncbi-54880"
+      ],
+      "claim_sha256": "58f9e6337523f6660522073dae1ad3e7ca781cf8151993d456ef02b7c8e016fa",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-54880",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/54880",
+          "location": "NCBI Gene 54880 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "da085aa0dd08fa844b35e7ef62b80b2572dee3df540b2fb55e43173d601bb123"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "KMT2D::BCOR was identified by RNA sequencing in a pediatric round/spindle cell sarcoma, with downstream BCOR upregulation. The fusion direction is distinguished from the reciprocal BCOR::KMT2D transcript.",
+      "source_ids": [
+        "report140-pmc5893395"
+      ],
+      "tumor_contexts": [
+        "Undifferentiated round cell sarcoma with BCOR alteration"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "80c78441de5d1660e188ae1fce453afad84e69d27c4625934e755606c2af4d5f",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc5893395",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893395/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair KMT2D::BCOR. Inspected body location: HTML paragraph 76.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "0dca8fbee8dfb82894c343f5604232562b896823dee8b895e3d0e0218c5fd88e"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "KMT2D encodes lysine methyltransferase 2D. BCOR encodes a BCL6-interacting transcriptional corepressor. KMT2D::BCOR was identified by RNA sequencing in a pediatric round/spindle cell sarcoma, with downstream BCOR upregulation. The fusion direction is distinguished from the reciprocal BCOR::KMT2D transcript.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-54880",
+      "report140-pmc5893395"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "9fca8be49a1a298bf2109b497b64836b490885c96472f865024f1bf53b8c43a0",
+  "clinical_assessment": {
+    "label": "KMT2D::BCOR",
+    "record_text_sha256": "9fca8be49a1a298bf2109b497b64836b490885c96472f865024f1bf53b8c43a0",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc5893395"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

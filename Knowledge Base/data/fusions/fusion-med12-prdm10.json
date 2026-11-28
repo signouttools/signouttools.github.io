@@ -1,0 +1,133 @@
+{
+  "id": "fusion-med12-prdm10",
+  "label": "MED12::PRDM10",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "MED12",
+      "hgnc_id": "HGNC:11957",
+      "ncbi_gene_id": "9968"
+    },
+    {
+      "symbol": "PRDM10",
+      "hgnc_id": "HGNC:13995",
+      "ncbi_gene_id": "56980"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "PRDM10-rearranged fibroblastic soft tissue tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-fc1ef2ebaa44"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "MED12",
+      "text": "MED12 encodes mediator complex subunit 12.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "d8c228ac0969b8f76cb131e7d0094b264b93512b4523d783e1f0e755254f490e",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11957",
+          "location": "Frozen HGNC TSV: HGNC:11957, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRDM10",
+      "text": "PRDM10 encodes PR/SET domain 10.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "fe74511a5977513edbf14a644cada16787118fd3f6ddb66efd5abb4832fc7a26",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13995",
+          "location": "Frozen HGNC TSV: HGNC:13995, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "MED12::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The diagnostic overlap does not establish a fusion-specific drug indication or uniform malignant behavior.",
+      "source_ids": [
+        "report140-prdm10-2022"
+      ],
+      "tumor_contexts": [
+        "PRDM10-rearranged fibroblastic soft tissue tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "0d40fcaeb662440b4afe228178bbf1445e08ca60478b04ea1f4615bc5097c0ad",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-prdm10-2022",
+          "url": "https://www.nature.com/articles/s41379-021-00991-8",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair MED12::PRDM10.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary Results/table body inspected through indexed publisher/PMC web text; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "MED12 encodes mediator complex subunit 12. PRDM10 encodes PR/SET domain 10. MED12::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The diagnostic overlap does not establish a fusion-specific drug indication or uniform malignant behavior.",
+    "source_ids": [
+      "hgnc",
+      "report140-prdm10-2022"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "8c224ff87a80d7afa5c53ec91605db82ab7923d6797296d0a0f36e0770df4b9d",
+  "clinical_assessment": {
+    "label": "MED12::PRDM10",
+    "record_text_sha256": "8c224ff87a80d7afa5c53ec91605db82ab7923d6797296d0a0f36e0770df4b9d",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-prdm10-2022"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

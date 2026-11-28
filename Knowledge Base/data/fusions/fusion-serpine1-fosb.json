@@ -1,0 +1,133 @@
+{
+  "id": "fusion-serpine1-fosb",
+  "label": "SERPINE1::FOSB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "SERPINE1",
+      "hgnc_id": "HGNC:8583",
+      "ncbi_gene_id": "5054"
+    },
+    {
+      "symbol": "FOSB",
+      "hgnc_id": "HGNC:3797",
+      "ncbi_gene_id": "2354"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Pseudomyogenic hemangioendothelioma"
+  ],
+  "disease_ids": [
+    "fusion-context-e46fedd98339"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "SERPINE1",
+      "text": "SERPINE1 encodes serpin family E member 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "dfd1765b928002afa2192b734e372e173125e521b9bc3e6a0936b1f08b635bfe",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8583",
+          "location": "Frozen HGNC TSV: HGNC:8583, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FOSB",
+      "text": "FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "aba3863649fe227ee060225323524cf3aa8857133cafb2a1a33c1e479516fb00",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3797",
+          "location": "Frozen HGNC TSV: HGNC:3797, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "SERPINE1::FOSB was detected in eight of 15 pseudomyogenic hemangioendotheliomas in the molecular series, while the other seven had ACTB::FOSB. This supports a partner-specific diagnostic association rather than uniform treatment sensitivity.",
+      "source_ids": [
+        "report140-pmc6608746"
+      ],
+      "tumor_contexts": [
+        "Pseudomyogenic hemangioendothelioma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "e1fa5d90b625416f0c4fb3195915a2d7ee14386dd867b16a80750ab033c1d4c7",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6608746",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608746/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair SERPINE1::FOSB. Inspected body location: HTML paragraph 8.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "782a7c70353b573ed171cad3f8b9a07f66b56da2963e76778db0f6d9cc30a55f"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "SERPINE1 encodes serpin family E member 1. FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. SERPINE1::FOSB was detected in eight of 15 pseudomyogenic hemangioendotheliomas in the molecular series, while the other seven had ACTB::FOSB. This supports a partner-specific diagnostic association rather than uniform treatment sensitivity.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6608746"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "892942407b405413f346d7b4295c55d86cf775ca3b665faa07257afc116a1e75",
+  "clinical_assessment": {
+    "label": "SERPINE1::FOSB",
+    "record_text_sha256": "892942407b405413f346d7b4295c55d86cf775ca3b665faa07257afc116a1e75",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6608746"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "fusion-irf2bp2-cdx1",
+  "label": "IRF2BP2::CDX1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "IRF2BP2",
+      "hgnc_id": "HGNC:21729",
+      "ncbi_gene_id": "359948"
+    },
+    {
+      "symbol": "CDX1",
+      "hgnc_id": "HGNC:1805",
+      "ncbi_gene_id": "1044"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Mesenchymal chondrosarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-ac924ec4f7f5"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "IRF2BP2",
+      "text": "IRF2BP2 encodes interferon regulatory factor 2 binding protein 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "1d7583ad25292d4ae15cb63258e827223b5dd231ca6d957e5da5eb1c974c4330",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21729",
+          "location": "Frozen HGNC TSV: HGNC:21729, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "CDX1",
+      "text": "CDX1 encodes caudal type homeobox 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6daa6614fa5d9264689778ed928160f6f57f4f2a30c33ec13b8082eba5137b0b",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1805",
+          "location": "Frozen HGNC TSV: HGNC:1805, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "IRF2BP2::CDX1 was identified and confirmed at RNA and genomic junction levels in a mesenchymal chondrosarcoma. This rare reported association is distinguished from the more common HEY1::NCOA2 fusion.",
+      "source_ids": [
+        "report140-pmc3504151"
+      ],
+      "tumor_contexts": [
+        "Mesenchymal chondrosarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "7cc045ff5b51a08e752ed7ee312bd1337a4e1ac15f3d6a3ad3e1556b756661c6",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc3504151",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3504151/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair IRF2BP2::CDX1. Inspected body location: Results.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "1c3543a962afbd6759fce3c5010135ad2f04ed402869b4fcea5206b0f83e09bd"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "IRF2BP2 encodes interferon regulatory factor 2 binding protein 2. CDX1 encodes caudal type homeobox 1. IRF2BP2::CDX1 was identified and confirmed at RNA and genomic junction levels in a mesenchymal chondrosarcoma. This rare reported association is distinguished from the more common HEY1::NCOA2 fusion.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc3504151"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "e98800422c743fa5190ed26bfafdd67c647e2e77e57e006687a9d79386c71830",
+  "clinical_assessment": {
+    "label": "IRF2BP2::CDX1",
+    "record_text_sha256": "e98800422c743fa5190ed26bfafdd67c647e2e77e57e006687a9d79386c71830",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc3504151"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

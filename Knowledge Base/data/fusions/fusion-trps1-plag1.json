@@ -1,0 +1,134 @@
+{
+  "id": "fusion-trps1-plag1",
+  "label": "TRPS1::PLAG1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "TRPS1",
+      "hgnc_id": "HGNC:12340",
+      "ncbi_gene_id": "7227"
+    },
+    {
+      "symbol": "PLAG1",
+      "hgnc_id": "HGNC:9045",
+      "ncbi_gene_id": "5324"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Myoepithelial tumor of soft tissue"
+  ],
+  "disease_ids": [
+    "fusion-context-53f893f46668"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "TRPS1",
+      "text": "TRPS1 encodes transcriptional repressor GATA binding 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "fa6db2455d9312e211a56268968b6064e4b4471b8862de3c641e3d9fbc287bd8",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12340",
+          "location": "Frozen HGNC TSV: HGNC:12340, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PLAG1",
+      "text": "PLAG1 encodes a developmentally regulated zinc-finger protein.",
+      "source_ids": [
+        "ncbi-5324"
+      ],
+      "claim_sha256": "e0a60abe908c99deadd9c44e47c789617614bba271ca2f45991fc8be6caafd49",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-5324",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5324",
+          "location": "NCBI Gene 5324 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "21db113ab04ddec18228b31af55747afb56e5d88797dd9bd3fa1853c767689ac"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "TRPS1::PLAG1 was identified in a soft tissue myoepithelial tumor with TRPS1 exon 1 joined to PLAG1 exon 2. The primary observation is separated from reports of cutaneous mixed tumors.",
+      "source_ids": [
+        "report140-pmc6486453"
+      ],
+      "tumor_contexts": [
+        "Myoepithelial tumor of soft tissue"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "e9d1d2e218def17e386ffd5cd29414f42e5761ec0c893edcd68fc011442306a3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6486453",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486453/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair TRPS1::PLAG1. Inspected body location: Summary of recurrent and novel gene fusions:.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "74c684b17540c378739c798310bdcd1105057da1999b85ca485c5d9f3ab73c68"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "TRPS1 encodes transcriptional repressor GATA binding 1. PLAG1 encodes a developmentally regulated zinc-finger protein. TRPS1::PLAG1 was identified in a soft tissue myoepithelial tumor with TRPS1 exon 1 joined to PLAG1 exon 2. The primary observation is separated from reports of cutaneous mixed tumors.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-5324",
+      "report140-pmc6486453"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d89ea07fcd858f7b5d33504b1a8d679600fbede9de22fa20b0d925eabd0ed37b",
+  "clinical_assessment": {
+    "label": "TRPS1::PLAG1",
+    "record_text_sha256": "d89ea07fcd858f7b5d33504b1a8d679600fbede9de22fa20b0d925eabd0ed37b",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6486453"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

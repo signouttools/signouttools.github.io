@@ -1,0 +1,133 @@
+{
+  "id": "fusion-itk-syk",
+  "label": "ITK::SYK",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ITK",
+      "hgnc_id": "HGNC:6171",
+      "ncbi_gene_id": "3702"
+    },
+    {
+      "symbol": "SYK",
+      "hgnc_id": "HGNC:11491",
+      "ncbi_gene_id": "6850"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "ITK::SYK-associated T-cell lymphoma and experimental models"
+  ],
+  "disease_ids": [
+    "fusion-context-774f5e4c170f"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ITK",
+      "text": "ITK encodes IL2 inducible T cell kinase.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "9e70a228aa429ce18b290629cd909e845772b1843ff7cefd2a909ee35ccbed69",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6171",
+          "location": "Frozen HGNC TSV: HGNC:6171, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "SYK",
+      "text": "SYK encodes spleen associated tyrosine kinase.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "3d4a850356365cacd102b5877f9ddb137fb09dddb8c862d99b332eef5241abb9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11491",
+          "location": "Frozen HGNC TSV: HGNC:11491, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "A patient-derived ITK::SYK fusion was studied in conditional mouse models and induced T-cell lymphomas with constitutive receptor-pathway signaling. This is functional evidence, not an established exact-pair treatment indication.",
+      "source_ids": [
+        "report140-pmc2867290"
+      ],
+      "tumor_contexts": [
+        "ITK::SYK-associated T-cell lymphoma and experimental models"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "0553f98deeeb0fa1876ffee917df1d5a79396e0ce064f929c5726255aef6009c",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc2867290",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867290/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ITK::SYK. Inspected body location: Body.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "6da3e3127116cd8f737d37f2befc49289809cf42caa00dc731003f1323a4cec2"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ITK encodes IL2 inducible T cell kinase. SYK encodes spleen associated tyrosine kinase. A patient-derived ITK::SYK fusion was studied in conditional mouse models and induced T-cell lymphomas with constitutive receptor-pathway signaling. This is functional evidence, not an established exact-pair treatment indication.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc2867290"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "3680022147b669cffdd4efcac9b5551f93e33fc81b2bb855276cefa2d405bbfe",
+  "clinical_assessment": {
+    "label": "ITK::SYK",
+    "record_text_sha256": "3680022147b669cffdd4efcac9b5551f93e33fc81b2bb855276cefa2d405bbfe",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc2867290"
+    ],
+    "retained_evidence_types": [
+      "experimental_function"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

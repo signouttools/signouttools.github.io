@@ -1,0 +1,135 @@
+{
+  "id": "fusion-ewsr1-nfatc1",
+  "label": "EWSR1::NFATC1",
+  "event_class": "gene_rearrangement",
+  "partners": [
+    {
+      "symbol": "EWSR1",
+      "hgnc_id": "HGNC:3508",
+      "ncbi_gene_id": "2130"
+    },
+    {
+      "symbol": "NFATC1",
+      "hgnc_id": "HGNC:7775",
+      "ncbi_gene_id": "4772"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Intraosseous venous malformation"
+  ],
+  "disease_ids": [
+    "fusion-context-8d7e78efeda2"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "EWSR1",
+      "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription.",
+      "source_ids": [
+        "ncbi-2130"
+      ],
+      "claim_sha256": "cd9e977579b9dc450c4d0572ddc09b89201e08c146dc2392801ca7483bd0aecd",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2130",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2130",
+          "location": "NCBI Gene 2130 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "3c6860439824412256f34210cfd2daffc399baed2970a38c2f1e5c5136188780"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NFATC1",
+      "text": "NFATC1 encodes nuclear factor of activated T cells 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "da6a675903a24a31ff4ec9a532bb11ffb5588b2cc8a22cf879d57f466b2b8b22",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7775",
+          "location": "Frozen HGNC TSV: HGNC:7775, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "EWSR1::NFATC1 was detected in a rib lesion interpreted as an intraosseous venous malformation. This benign vascular association cautions against interpreting all EWSR1/NFAT-family rearrangements as sarcoma.",
+      "source_ids": [
+        "report140-pmc13095055"
+      ],
+      "tumor_contexts": [
+        "Intraosseous venous malformation"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "86a01f3f6b28637d99e23ffb759199bf659177d70e16e7f6506d3585fbdd607e",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc13095055",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13095055/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair EWSR1::NFATC1. Inspected body location: Body.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "cba22cd8aeec1c1bea505eb728ea104d773c2181b892aea05419c95dae6eb904"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. NFATC1 encodes nuclear factor of activated T cells 1. EWSR1::NFATC1 was detected in a rib lesion interpreted as an intraosseous venous malformation. This benign vascular association cautions against interpreting all EWSR1/NFAT-family rearrangements as sarcoma.",
+    "source_ids": [
+      "ncbi-2130",
+      "hgnc",
+      "report140-pmc13095055"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications.",
+    "The primary case used DNA profiling. RNA expression and a functional chimeric protein are not independently established by that assay."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "8db22801fc87bd455358d1620bf2da37f132a013ab09b82cae3a22d51c104f0d",
+  "clinical_assessment": {
+    "label": "EWSR1::NFATC1",
+    "record_text_sha256": "8db22801fc87bd455358d1620bf2da37f132a013ab09b82cae3a22d51c104f0d",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc13095055"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

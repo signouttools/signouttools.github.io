@@ -1,0 +1,133 @@
+{
+  "id": "fusion-ptch1-gli1",
+  "label": "PTCH1::GLI1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PTCH1",
+      "hgnc_id": "HGNC:9585",
+      "ncbi_gene_id": "5727"
+    },
+    {
+      "symbol": "GLI1",
+      "hgnc_id": "HGNC:4317",
+      "ncbi_gene_id": "2735"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "GLI1-rearranged mesenchymal neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-ac26aa17cb44"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PTCH1",
+      "text": "PTCH1 encodes patched 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "556c1a29ef779d22edd2d26a6a03196a93da8a0d5a783365d471753d71747572",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9585",
+          "location": "Frozen HGNC TSV: HGNC:9585, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "GLI1",
+      "text": "GLI1 encodes GLI family zinc finger 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "651308fac3391d43b4e29eabdaacb9cc89081e4e1f2319d48077b7b2b1f2b49e",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4317",
+          "location": "Frozen HGNC TSV: HGNC:4317, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PTCH1::GLI1 was identified by targeted RNA sequencing and corroborated by FISH in a mesenchymal tumor. This is a rearrangement and is distinct from an isolated PTCH1 loss-of-function mutation.",
+      "source_ids": [
+        "report140-pmc5844813"
+      ],
+      "tumor_contexts": [
+        "GLI1-rearranged mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "47a4de8bdd9d2e3219a1ad9a2486139fb2f09a68a921b6d58b6ae50c2c71f368",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc5844813",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5844813/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair PTCH1::GLI1. Inspected body location: HTML paragraph 17.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "cceeb2afad5dbfec2fce0ba47da28ebe072f7f466f761e2fc68a2152d3f61c29"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PTCH1 encodes patched 1. GLI1 encodes GLI family zinc finger 1. PTCH1::GLI1 was identified by targeted RNA sequencing and corroborated by FISH in a mesenchymal tumor. This is a rearrangement and is distinct from an isolated PTCH1 loss-of-function mutation.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc5844813"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "bd1f257fbb4bdb99a3eb51bce835f650e471a8951e259fd1a6800a993890b456",
+  "clinical_assessment": {
+    "label": "PTCH1::GLI1",
+    "record_text_sha256": "bd1f257fbb4bdb99a3eb51bce835f650e471a8951e259fd1a6800a993890b456",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc5844813"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

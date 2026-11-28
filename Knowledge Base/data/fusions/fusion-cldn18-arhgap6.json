@@ -1,0 +1,133 @@
+{
+  "id": "fusion-cldn18-arhgap6",
+  "label": "CLDN18::ARHGAP6",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CLDN18",
+      "hgnc_id": "HGNC:2039",
+      "ncbi_gene_id": "51208"
+    },
+    {
+      "symbol": "ARHGAP6",
+      "hgnc_id": "HGNC:676",
+      "ncbi_gene_id": "395"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Gastric carcinoma with signet-ring differentiation"
+  ],
+  "disease_ids": [
+    "fusion-context-89550ec0a729"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CLDN18",
+      "text": "CLDN18 encodes claudin 18.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "e0a7fd795aff6f1fa1a6ab8860ac433f3aea50a01ed8ffeb793d50834fcf5eb7",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2039",
+          "location": "Frozen HGNC TSV: HGNC:2039, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ARHGAP6",
+      "text": "ARHGAP6 encodes Rho GTPase activating protein 6.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "320aa19297842f62afe5835636d6921d8b9bcae0eca0ac38573c452ee4253b4a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:676",
+          "location": "Frozen HGNC TSV: HGNC:676, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CLDN18::ARHGAP6 was molecularly identified in gastric carcinomas, including seven exon-5/exon-2 cases in the expanded fusion-positive set. This association does not equate fusion detection with eligibility for a CLDN18.2-directed drug.",
+      "source_ids": [
+        "report140-pmc6026495"
+      ],
+      "tumor_contexts": [
+        "Gastric carcinoma with signet-ring differentiation"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "4d57bbf5027f04d16920ddd9f3410f058050d7fa852a63d907d6235072bdd561",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6026495",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6026495/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CLDN18::ARHGAP6. Inspected body location: Validation of the common gene fusion.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "5ddce2ada601b425b9caac67b2c60e4b2e4345b5bba47c5b2e84d534c7008721"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CLDN18 encodes claudin 18. ARHGAP6 encodes Rho GTPase activating protein 6. CLDN18::ARHGAP6 was molecularly identified in gastric carcinomas, including seven exon-5/exon-2 cases in the expanded fusion-positive set. This association does not equate fusion detection with eligibility for a CLDN18.2-directed drug.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6026495"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "8317f978849893a805690c83d93a8aef78fc017aaa59918abdc29afafebb2ac1",
+  "clinical_assessment": {
+    "label": "CLDN18::ARHGAP6",
+    "record_text_sha256": "8317f978849893a805690c83d93a8aef78fc017aaa59918abdc29afafebb2ac1",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6026495"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

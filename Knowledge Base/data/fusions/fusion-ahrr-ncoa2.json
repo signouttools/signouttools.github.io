@@ -1,0 +1,134 @@
+{
+  "id": "fusion-ahrr-ncoa2",
+  "label": "AHRR::NCOA2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "AHRR",
+      "hgnc_id": "HGNC:346",
+      "ncbi_gene_id": "57491"
+    },
+    {
+      "symbol": "NCOA2",
+      "hgnc_id": "HGNC:7669",
+      "ncbi_gene_id": "10499"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Angiofibroma of soft tissue"
+  ],
+  "disease_ids": [
+    "fusion-context-f2b23ea162fa"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "AHRR",
+      "text": "AHRR encodes aryl hydrocarbon receptor repressor.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "46899f95868b04f464a19de5ace37058a2637c7a14b881fd91527e6e8ad3e0d0",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:346",
+          "location": "Frozen HGNC TSV: HGNC:346, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NCOA2",
+      "text": "NCOA2 encodes a nuclear-receptor transcriptional coactivator.",
+      "source_ids": [
+        "ncbi-10499"
+      ],
+      "claim_sha256": "ffe285d3866ef36d8e8edaab61e7944117b10c44b8a7c09c35790ea5efb9c241",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10499",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10499",
+          "location": "NCBI Gene 10499 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "ada4ba34be6da07d64e4607e6c566083fcda408536b6b5dc28690cd0814a7a05"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation.",
+      "source_ids": [
+        "report140-pmc5055197"
+      ],
+      "tumor_contexts": [
+        "Angiofibroma of soft tissue"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f6db20f4b36eb6bdd22a097d4825f8cde4c499977d3aa5bf6fb9f9b368f14eed",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc5055197",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5055197/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair AHRR::NCOA2. Inspected body location: Introduction.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "f734e820f943ff0b0f75c4fb8cd0f0f65d5814fd9d4f1ef386f6ad6ca70d31e9"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "AHRR encodes aryl hydrocarbon receptor repressor. NCOA2 encodes a nuclear-receptor transcriptional coactivator. AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-10499",
+      "report140-pmc5055197"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "b4910f36d65c16cb6a08b200b5172683a91bc367e74a05a14a3db01befd2331b",
+  "clinical_assessment": {
+    "label": "AHRR::NCOA2",
+    "record_text_sha256": "b4910f36d65c16cb6a08b200b5172683a91bc367e74a05a14a3db01befd2331b",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc5055197"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

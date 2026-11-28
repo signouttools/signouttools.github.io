@@ -1,0 +1,134 @@
+{
+  "id": "fusion-ss18-zbtb7a",
+  "label": "SS18::ZBTB7A",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "SS18",
+      "hgnc_id": "HGNC:11340",
+      "ncbi_gene_id": "6760"
+    },
+    {
+      "symbol": "ZBTB7A",
+      "hgnc_id": "HGNC:18078",
+      "ncbi_gene_id": "51341"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Salivary gland low-grade adenocarcinoma with SS18::ZBTB7A fusion"
+  ],
+  "disease_ids": [
+    "fusion-context-a274a83e5ad8"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "SS18",
+      "text": "SS18 encodes a component of the BAF chromatin-remodeling complex.",
+      "source_ids": [
+        "ncbi-6760"
+      ],
+      "claim_sha256": "da50d3b744ead82a417b3acbf350620c999b896c74a57d05e46e6fd4301dd076",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-6760",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/6760",
+          "location": "NCBI Gene 6760 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "2d3e60c61b45c9396b7fa9e29b7d4f981789c5f7eade29cf8ef8528028544a3f"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ZBTB7A",
+      "text": "ZBTB7A encodes zinc finger and BTB domain containing 7A.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "45d68133646e1afc897fc09b0793a4d996cd4f35788d36228070b9a7f83f7a05",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18078",
+          "location": "Frozen HGNC TSV: HGNC:18078, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "SS18::ZBTB7A was detected in a low-grade salivary gland adenocarcinoma with supportive SS18 FISH. SS18 rearrangement alone does not establish synovial sarcoma.",
+      "source_ids": [
+        "report140-pmc8081865"
+      ],
+      "tumor_contexts": [
+        "Salivary gland low-grade adenocarcinoma with SS18::ZBTB7A fusion"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "1405c2b18038fe5a3b634504bfb7af8b3c52066cd050fb0ed5cddb2e202429bd",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8081865",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8081865/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair SS18::ZBTB7A. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e25a2a68aab0488fb5a97ad63666024ec108d720bc0c0a5052e238b4dc43ba62"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "SS18 encodes a component of the BAF chromatin-remodeling complex. ZBTB7A encodes zinc finger and BTB domain containing 7A. SS18::ZBTB7A was detected in a low-grade salivary gland adenocarcinoma with supportive SS18 FISH. SS18 rearrangement alone does not establish synovial sarcoma.",
+    "source_ids": [
+      "ncbi-6760",
+      "hgnc",
+      "report140-pmc8081865"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "bb6efc59b61c057092e63e8de6afa1317018e4e12673b799425ea15c79001bdd",
+  "clinical_assessment": {
+    "label": "SS18::ZBTB7A",
+    "record_text_sha256": "bb6efc59b61c057092e63e8de6afa1317018e4e12673b799425ea15c79001bdd",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8081865"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

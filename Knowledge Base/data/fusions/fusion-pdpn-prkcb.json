@@ -1,0 +1,133 @@
+{
+  "id": "fusion-pdpn-prkcb",
+  "label": "PDPN::PRKCB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PDPN",
+      "hgnc_id": "HGNC:29602",
+      "ncbi_gene_id": "10630"
+    },
+    {
+      "symbol": "PRKCB",
+      "hgnc_id": "HGNC:9395",
+      "ncbi_gene_id": "5579"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Fibrous histiocytoma"
+  ],
+  "disease_ids": [
+    "fusion-context-704896883b06"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PDPN",
+      "text": "PDPN encodes podoplanin.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "1f2155268a6989233eff6c66d559d0426ec4445bd720f97143b77d8917eb1b7c",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29602",
+          "location": "Frozen HGNC TSV: HGNC:29602, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRKCB",
+      "text": "PRKCB encodes protein kinase C beta.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b55884a7eecfb23fd9315b58c2ae6886cd041fdf531edd608f1209f0212cda1c",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9395",
+          "location": "Frozen HGNC TSV: HGNC:9395, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PDPN::PRKCB transcripts were confirmed by RT-PCR in two fibrous histiocytomas, joining PDPN exon 5 to PRKCB exon 8. Increased PRKCB expression supports the molecular finding; the study does not establish fusion-selected treatment efficacy.",
+      "source_ids": [
+        "report140-pkc-2014"
+      ],
+      "tumor_contexts": [
+        "Fibrous histiocytoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "19b55ae4cc727438d037f99dd41b4b035a63da0014d88522fd3f5ddfd5369458",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pkc-2014",
+          "url": "https://doi.org/10.1016/j.biocel.2014.03.027",
+          "location": "Table 1; sections 3.2 RNA-Seq and 3.3 RT-PCR and qPCR, cases 2, 5 and 6.",
+          "scope": "Exact pair and named diagnostic setting only; no established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary article body/table inspected through indexed author/repository PDF; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PDPN encodes podoplanin. PRKCB encodes protein kinase C beta. PDPN::PRKCB transcripts were confirmed by RT-PCR in two fibrous histiocytomas, joining PDPN exon 5 to PRKCB exon 8. Increased PRKCB expression supports the molecular finding; the study does not establish fusion-selected treatment efficacy.",
+    "source_ids": [
+      "hgnc",
+      "report140-pkc-2014"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied a lead only; primary exact-pair evidence retained separately from treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d9d603337d59195a74eeaef2e1ed4bb640c715c2f02b9b8f1dde619bd847838e",
+  "clinical_assessment": {
+    "label": "PDPN::PRKCB",
+    "record_text_sha256": "d9d603337d59195a74eeaef2e1ed4bb640c715c2f02b9b8f1dde619bd847838e",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pkc-2014"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

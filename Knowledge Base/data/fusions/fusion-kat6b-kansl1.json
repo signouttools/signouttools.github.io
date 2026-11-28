@@ -1,0 +1,133 @@
+{
+  "id": "fusion-kat6b-kansl1",
+  "label": "KAT6B::KANSL1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "KAT6B",
+      "hgnc_id": "HGNC:17582",
+      "ncbi_gene_id": "23522"
+    },
+    {
+      "symbol": "KANSL1",
+      "hgnc_id": "HGNC:24565",
+      "ncbi_gene_id": "284058"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Retroperitoneal leiomyoma"
+  ],
+  "disease_ids": [
+    "fusion-context-a8920d46ad14"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "KAT6B",
+      "text": "KAT6B encodes lysine acetyltransferase 6B.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "2fda2014467377f159858aacfb9872ca20eee959870c68341669195b02f6af8b",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17582",
+          "location": "Frozen HGNC TSV: HGNC:17582, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "KANSL1",
+      "text": "KANSL1 encodes KAT8 regulatory NSL complex subunit 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "0c96912d8a9d55c5fb01cc898ee688ce0c00d0ace25713c0d18f2c908d8d54e6",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24565",
+          "location": "Frozen HGNC TSV: HGNC:24565, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "KAT6B::KANSL1 was identified by RNA sequencing and confirmed in a retroperitoneal leiomyoma with t(10;17). This primary observation does not by itself establish a leiomyosarcoma diagnosis or uniform malignant behavior.",
+      "source_ids": [
+        "report140-pmc4306483"
+      ],
+      "tumor_contexts": [
+        "Retroperitoneal leiomyoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "805033b70063a72148489053345f3295cc0b250f12fc4384d5b0824188806d17",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4306483",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4306483/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair KAT6B::KANSL1. Inspected body location: Molecular Genetic Analyses.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "428d298bdc26db7f3c85b3a9b8e49c7789991e118db324041f698255810d42a0"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "KAT6B encodes lysine acetyltransferase 6B. KANSL1 encodes KAT8 regulatory NSL complex subunit 1. KAT6B::KANSL1 was identified by RNA sequencing and confirmed in a retroperitoneal leiomyoma with t(10;17). This primary observation does not by itself establish a leiomyosarcoma diagnosis or uniform malignant behavior.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc4306483"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "91c780b47298053c8a374ae050784d0fcf839871458bc6d23159f61e88fed983",
+  "clinical_assessment": {
+    "label": "KAT6B::KANSL1",
+    "record_text_sha256": "91c780b47298053c8a374ae050784d0fcf839871458bc6d23159f61e88fed983",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4306483"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

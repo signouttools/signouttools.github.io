@@ -1,0 +1,133 @@
+{
+  "id": "fusion-fyn-traf3ip2",
+  "label": "FYN::TRAF3IP2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FYN",
+      "hgnc_id": "HGNC:4037",
+      "ncbi_gene_id": "2534"
+    },
+    {
+      "symbol": "TRAF3IP2",
+      "hgnc_id": "HGNC:1343",
+      "ncbi_gene_id": "10758"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Peripheral T-cell lymphoma"
+  ],
+  "disease_ids": [
+    "fusion-context-f6e724f21d32"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FYN",
+      "text": "FYN encodes FYN proto-oncogene, Src family tyrosine kinase.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "9adcd938a72f55fef519a1a143a74fd3d1efa899f13068eb923a987434faf3a9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4037",
+          "location": "Frozen HGNC TSV: HGNC:4037, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "TRAF3IP2",
+      "text": "TRAF3IP2 encodes TRAF3 interacting protein 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a1731e60aeb068e92c10c5cc0edf7dbdcc306b54e6447b1a4aa9923a61e67559",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1343",
+          "location": "Frozen HGNC TSV: HGNC:1343, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FYN::TRAF3IP2 was identified in peripheral T-cell lymphoma specimens and confirmed at genomic and transcript levels. Experimental signaling and drug-vulnerability findings do not establish an approved fusion-specific therapy.",
+      "source_ids": [
+        "report140-pmc8211700"
+      ],
+      "tumor_contexts": [
+        "Peripheral T-cell lymphoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "a8bc980eb7af0ebdfbfc5b569d6d488bc34b434174463779fc36cf2d314f4487",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8211700",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8211700/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair FYN::TRAF3IP2. Inspected body location: Introduction.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "b778d09603b387370853992fee9142e8432f67eb67167c168f2446d8b8ef25ae"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FYN encodes FYN proto-oncogene, Src family tyrosine kinase. TRAF3IP2 encodes TRAF3 interacting protein 2. FYN::TRAF3IP2 was identified in peripheral T-cell lymphoma specimens and confirmed at genomic and transcript levels. Experimental signaling and drug-vulnerability findings do not establish an approved fusion-specific therapy.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc8211700"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "ab77fc9b583f18c49a79cee80596dd95fcf3d9d7261f0c6ea9495b6c0cab6cd1",
+  "clinical_assessment": {
+    "label": "FYN::TRAF3IP2",
+    "record_text_sha256": "ab77fc9b583f18c49a79cee80596dd95fcf3d9d7261f0c6ea9495b6c0cab6cd1",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8211700"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

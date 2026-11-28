@@ -1,0 +1,134 @@
+{
+  "id": "fusion-cic-leutx",
+  "label": "CIC::LEUTX",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CIC",
+      "hgnc_id": "HGNC:14214",
+      "ncbi_gene_id": "23152"
+    },
+    {
+      "symbol": "LEUTX",
+      "hgnc_id": "HGNC:31953",
+      "ncbi_gene_id": "342900"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "CIC::LEUTX-rearranged CNS tumor"
+  ],
+  "disease_ids": [
+    "fusion-context-555e00d58685"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CIC",
+      "text": "CIC encodes capicua, an HMG-box transcriptional repressor.",
+      "source_ids": [
+        "ncbi-23152"
+      ],
+      "claim_sha256": "719c9ce079aa3d268bee7dc4ad29579ffabe20ffd3d90dfd582bd439ab76add3",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-23152",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/23152",
+          "location": "NCBI Gene 23152 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "b7a55c6473bff056c8466c3b9c22bb678f95ff523893b6a8e57b7b36fd51a336"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "LEUTX",
+      "text": "LEUTX encodes leucine twenty homeobox.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "5743bc477df115f9e01a72bf266533c983ec2849216cff7cca6342eec545f429",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31953",
+          "location": "Frozen HGNC TSV: HGNC:31953, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CIC::LEUTX was detected in a recurrent pediatric CNS tumor in the targeted-fusion cohort. The finding supports a molecularly defined CNS tumor association without establishing the same prognosis or treatment as every CIC-rearranged sarcoma.",
+      "source_ids": [
+        "report140-pmc7560962"
+      ],
+      "tumor_contexts": [
+        "CIC::LEUTX-rearranged CNS tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "d2c54ae0b0de0d55492cbf20c304574ca4bad7e4f35cf20fb9314cdf4a8b22e6",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc7560962",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560962/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CIC::LEUTX. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "be1793a9744f563479149fe9a4ee543cc39fe0be0672b914283f8064d4c04edb"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CIC encodes capicua, an HMG-box transcriptional repressor. LEUTX encodes leucine twenty homeobox. CIC::LEUTX was detected in a recurrent pediatric CNS tumor in the targeted-fusion cohort. The finding supports a molecularly defined CNS tumor association without establishing the same prognosis or treatment as every CIC-rearranged sarcoma.",
+    "source_ids": [
+      "ncbi-23152",
+      "hgnc",
+      "report140-pmc7560962"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "2a163ead05b7db51f80162d28a14e64a3b05cf6168804b04f27a904a71b945c5",
+  "clinical_assessment": {
+    "label": "CIC::LEUTX",
+    "record_text_sha256": "2a163ead05b7db51f80162d28a14e64a3b05cf6168804b04f27a904a71b945c5",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc7560962"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

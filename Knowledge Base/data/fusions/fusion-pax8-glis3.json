@@ -1,0 +1,133 @@
+{
+  "id": "fusion-pax8-glis3",
+  "label": "PAX8::GLIS3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PAX8",
+      "hgnc_id": "HGNC:8622",
+      "ncbi_gene_id": "7849"
+    },
+    {
+      "symbol": "GLIS3",
+      "hgnc_id": "HGNC:28510",
+      "ncbi_gene_id": "169792"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Hyalinizing trabecular tumor of the thyroid"
+  ],
+  "disease_ids": [
+    "fusion-context-0efad794c110"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PAX8",
+      "text": "PAX8 encodes paired box 8.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a4e58ddb29f6b371abb77c1bb9d1723cc16b69ed4a68386e2f6d6c86d1b088f5",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8622",
+          "location": "Frozen HGNC TSV: HGNC:8622, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "GLIS3",
+      "text": "GLIS3 encodes GLIS family zinc finger 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "0d86ed82493675bccdd4f63ffb4273a1cdd1b185d214f86d3ca95371ef5414f9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28510",
+          "location": "Frozen HGNC TSV: HGNC:28510, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication.",
+      "source_ids": [
+        "report140-pmc7442035"
+      ],
+      "tumor_contexts": [
+        "Hyalinizing trabecular tumor of the thyroid"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "3745c792e8a6f9909f35939787155d0cfbd0bdfa7863e12caff73f76a7663964",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc7442035",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7442035/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair PAX8::GLIS3. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2e03c5dab7cdc3dc149da056050d0d1fc4349761d3c67e1fe7e5b62ba8767303"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PAX8 encodes paired box 8. GLIS3 encodes GLIS family zinc finger 3. PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc7442035"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "bf85204542186c807c3c350969b96507f1050f86f383b28e53d9cb8231fc8d7b",
+  "clinical_assessment": {
+    "label": "PAX8::GLIS3",
+    "record_text_sha256": "bf85204542186c807c3c350969b96507f1050f86f383b28e53d9cb8231fc8d7b",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc7442035"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

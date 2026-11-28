@@ -1,0 +1,134 @@
+{
+  "id": "fusion-tead1-ncoa2",
+  "label": "TEAD1::NCOA2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "TEAD1",
+      "hgnc_id": "HGNC:11714",
+      "ncbi_gene_id": "7003"
+    },
+    {
+      "symbol": "NCOA2",
+      "hgnc_id": "HGNC:7669",
+      "ncbi_gene_id": "10499"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Infantile spindle cell rhabdomyosarcoma"
+  ],
+  "disease_ids": [
+    "fusion-context-5923d7cb8c3d"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "TEAD1",
+      "text": "TEAD1 encodes TEA domain transcription factor 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "78c8f0a78406fffbb76f8f2063c8196a095a5fdd781cc6c677005870d8083f58",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11714",
+          "location": "Frozen HGNC TSV: HGNC:11714, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NCOA2",
+      "text": "NCOA2 encodes a nuclear-receptor transcriptional coactivator.",
+      "source_ids": [
+        "ncbi-10499"
+      ],
+      "claim_sha256": "ffe285d3866ef36d8e8edaab61e7944117b10c44b8a7c09c35790ea5efb9c241",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10499",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10499",
+          "location": "NCBI Gene 10499 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "ada4ba34be6da07d64e4607e6c566083fcda408536b6b5dc28690cd0814a7a05"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "TEAD1::NCOA2 was documented in two infantile spindle cell rhabdomyosarcomas. Clinical findings pooled with other congenital fusion subgroups are not assigned as an exact-pair prognosis or drug-response estimate.",
+      "source_ids": [
+        "report140-pmc4712098"
+      ],
+      "tumor_contexts": [
+        "Infantile spindle cell rhabdomyosarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "291173b07c0af57029b30aef7c2679cc1331734ef0da8bcd9603aecd031b2ebf",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4712098",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712098/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair TEAD1::NCOA2. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "8d3fc1f14e39fb3e31c1c88f4d0e74f2bb8b3dea12b05c8ddd5916aa45678a0f"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "TEAD1 encodes TEA domain transcription factor 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. TEAD1::NCOA2 was documented in two infantile spindle cell rhabdomyosarcomas. Clinical findings pooled with other congenital fusion subgroups are not assigned as an exact-pair prognosis or drug-response estimate.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-10499",
+      "report140-pmc4712098"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "137d1687889ad527f22fefed04a4c24116319f820fe41bc60b24fc4e8d8ed270",
+  "clinical_assessment": {
+    "label": "TEAD1::NCOA2",
+    "record_text_sha256": "137d1687889ad527f22fefed04a4c24116319f820fe41bc60b24fc4e8d8ed270",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4712098"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

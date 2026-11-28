@@ -1,0 +1,134 @@
+{
+  "id": "fusion-fn1-acvr2a",
+  "label": "FN1::ACVR2A",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FN1",
+      "hgnc_id": "HGNC:3778",
+      "ncbi_gene_id": "2335"
+    },
+    {
+      "symbol": "ACVR2A",
+      "hgnc_id": "HGNC:173",
+      "ncbi_gene_id": "92"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Synovial chondromatosis"
+  ],
+  "disease_ids": [
+    "fusion-context-453acc225f1f"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FN1",
+      "text": "FN1 encodes fibronectin, an extracellular-matrix adhesion protein.",
+      "source_ids": [
+        "ncbi-2335"
+      ],
+      "claim_sha256": "f586c4584ed417ed07687be8fa666478d698eb4e1022ebf18e3d09e464b12ac2",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2335",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2335",
+          "location": "NCBI Gene 2335 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "bc0bf0385e8acc4871d57058ae923f987eb9c9b1b7f309251f0fc136bda5ee5f"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ACVR2A",
+      "text": "ACVR2A encodes activin A receptor type 2A.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6053dc6e6d722c04d3b619af808add4bf59e1ac43af69fa4a7ec0821ab032cb1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:173",
+          "location": "Frozen HGNC TSV: HGNC:173, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FN1::ACVR2A was detected by RNA sequencing in synovial cartilaginous tumors. Some RNA-positive tumors lacked informative paired break-apart FISH findings, limiting reliance on a negative FISH result.",
+      "source_ids": [
+        "report140-pmc6882679"
+      ],
+      "tumor_contexts": [
+        "Synovial chondromatosis"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "2fa2b3f04486bbb850de582258ed9d321d33d2df3f74d275f494040b81b59675",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6882679",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6882679/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair FN1::ACVR2A. Inspected body location: Introduction.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "5520e8af9e2cab3676df02206892560096112b4bc53acc3de4583627230b23cc"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FN1 encodes fibronectin, an extracellular-matrix adhesion protein. ACVR2A encodes activin A receptor type 2A. FN1::ACVR2A was detected by RNA sequencing in synovial cartilaginous tumors. Some RNA-positive tumors lacked informative paired break-apart FISH findings, limiting reliance on a negative FISH result.",
+    "source_ids": [
+      "ncbi-2335",
+      "hgnc",
+      "report140-pmc6882679"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "1b44e59c7fc49f7e8110986f51a643dec7475293da06b399c745052369abe09f",
+  "clinical_assessment": {
+    "label": "FN1::ACVR2A",
+    "record_text_sha256": "1b44e59c7fc49f7e8110986f51a643dec7475293da06b399c745052369abe09f",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6882679"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

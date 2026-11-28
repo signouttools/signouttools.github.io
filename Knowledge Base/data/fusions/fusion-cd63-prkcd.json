@@ -1,0 +1,133 @@
+{
+  "id": "fusion-cd63-prkcd",
+  "label": "CD63::PRKCD",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CD63",
+      "hgnc_id": "HGNC:1692",
+      "ncbi_gene_id": "967"
+    },
+    {
+      "symbol": "PRKCD",
+      "hgnc_id": "HGNC:9399",
+      "ncbi_gene_id": "5580"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Fibrous histiocytoma"
+  ],
+  "disease_ids": [
+    "fusion-context-704896883b06"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CD63",
+      "text": "CD63 encodes CD63 molecule.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6da2d68be3b6fd5e6b1b83481d7de4895ecdd767fb92a462e66af94de6b1174d",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1692",
+          "location": "Frozen HGNC TSV: HGNC:1692, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRKCD",
+      "text": "PRKCD encodes protein kinase C delta.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "f4dfc6829281ec20b0e5c82b13c58e726ba44600cb75af0a8611f12955627fba",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9399",
+          "location": "Frozen HGNC TSV: HGNC:9399, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CD63::PRKCD was confirmed by RT-PCR in a fibrous histiocytoma, resolving an initial RNA-sequencing call involving the overlapping RDH5 locus. The validated junction and increased PRKCD expression support the exact pair without establishing a treatment indication.",
+      "source_ids": [
+        "report140-pkc-2014"
+      ],
+      "tumor_contexts": [
+        "Fibrous histiocytoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "af8b0353d5b3defafae524ea7b7691b569fecc3018797702e0123f10cea07aba",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pkc-2014",
+          "url": "https://doi.org/10.1016/j.biocel.2014.03.027",
+          "location": "Table 1; sections 3.2 RNA-Seq and 3.3 RT-PCR and qPCR, cases 2, 5 and 6.",
+          "scope": "Exact pair and named diagnostic setting only; no established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary article body/table inspected through indexed author/repository PDF; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CD63 encodes CD63 molecule. PRKCD encodes protein kinase C delta. CD63::PRKCD was confirmed by RT-PCR in a fibrous histiocytoma, resolving an initial RNA-sequencing call involving the overlapping RDH5 locus. The validated junction and increased PRKCD expression support the exact pair without establishing a treatment indication.",
+    "source_ids": [
+      "hgnc",
+      "report140-pkc-2014"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied a lead only; primary exact-pair evidence retained separately from treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "36f37d51bc24dd797c3cc6ed808bae4138e03729eae7ffbd8fe3375350db7589",
+  "clinical_assessment": {
+    "label": "CD63::PRKCD",
+    "record_text_sha256": "36f37d51bc24dd797c3cc6ed808bae4138e03729eae7ffbd8fe3375350db7589",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pkc-2014"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

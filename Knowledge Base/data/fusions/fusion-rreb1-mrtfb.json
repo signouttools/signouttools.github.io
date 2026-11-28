@@ -1,0 +1,133 @@
+{
+  "id": "fusion-rreb1-mrtfb",
+  "label": "RREB1::MRTFB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "RREB1",
+      "hgnc_id": "HGNC:10449",
+      "ncbi_gene_id": "6239"
+    },
+    {
+      "symbol": "MRTFB",
+      "hgnc_id": "HGNC:29819",
+      "ncbi_gene_id": "57496"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "RREB1::MRTFB-rearranged mesenchymal neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-ffc321ee2a45"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "RREB1",
+      "text": "RREB1 encodes ras responsive element binding protein 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "8cb921f8902e1e3cb06b28a4e108893998972f675fa3b1c3528711f757925698",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10449",
+          "location": "Frozen HGNC TSV: HGNC:10449, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MRTFB",
+      "text": "MRTFB encodes myocardin related transcription factor B.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "fdd961bfac34a4fa7252c44b6ac244c7da98f6d28addca9733339eb946a2b1a6",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29819",
+          "location": "Frozen HGNC TSV: HGNC:29819, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "RREB1::MRTFB was identified in five extra-glossal mesenchymal neoplasms and supported by FISH. The association extends beyond the classic tongue ectomesenchymal chondromyxoid tumor setting.",
+      "source_ids": [
+        "report140-pmc10231655"
+      ],
+      "tumor_contexts": [
+        "RREB1::MRTFB-rearranged mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "be6699e4884f58fa695719292385cdb91f41f282da26f5b23e0096655cd92e60",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc10231655",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231655/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair RREB1::MRTFB. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "298e522f66c3f6ecc2f5f0dbbca5599508b8db2f720d1ffe1cd70587b7225778"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "RREB1 encodes ras responsive element binding protein 1. MRTFB encodes myocardin related transcription factor B. RREB1::MRTFB was identified in five extra-glossal mesenchymal neoplasms and supported by FISH. The association extends beyond the classic tongue ectomesenchymal chondromyxoid tumor setting.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc10231655"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "f52e385a5e3e0947c5e032c2a060e0034d46f2bc85a97fbd0af5c91650932835",
+  "clinical_assessment": {
+    "label": "RREB1::MRTFB",
+    "record_text_sha256": "f52e385a5e3e0947c5e032c2a060e0034d46f2bc85a97fbd0af5c91650932835",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc10231655"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

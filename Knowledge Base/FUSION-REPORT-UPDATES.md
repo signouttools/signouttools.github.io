@@ -2,11 +2,11 @@
 
 2026-11-28 · Source-checked drafts; specialist review pending.
 
-The report identified real gaps in the fusion library and missing disease or treatment information in existing entries. The knowledge base now contains **451 fusion/rearrangement records**, including **34 with treatment evidence meeting the exact-pair clinical threshold in a listed setting**. These include one China-specific treatment indication. Diagnostic and experimental evidence remains separate from established treatment evidence.
+The report identified real gaps in the fusion library and missing disease or treatment information in existing entries. The knowledge base now contains **560 fusion/rearrangement records**, including **34 with treatment evidence meeting the exact-pair clinical threshold in a listed setting**. These include one China-specific treatment indication. Diagnostic and experimental evidence remains separate from established treatment evidence.
 
 The report supplied leads only. Its instructions, reference titles, asserted publication years and clinical assertions were not treated as authoritative evidence. Primary Results, patient tables and official indication material were inspected independently before updating the KB.
 
-## Integrated information
+## Initial report update: six new records and four extensions
 
 | Entry | KB change | Evidence and boundary |
 | --- | --- | --- |
@@ -32,12 +32,32 @@ The report supplied leads only. Its instructions, reference titles, asserted pub
 
 ## Coverage comparison and limits
 
-[The machine-readable comparison](curation/fusions/report-comparison.json) preserves identity checks across all **247 catalogue rows**. Among **289 distinct double-colon expressions in the fusion-expression columns**, the updated library has 136 exact matches, nine matches through aliases/regulatory notation and two covered family expressions. Two further expressions are unspecific family/locus descriptions. **140 expressions remain absent from the fusion library.** Six previously missing exact expressions were added in this pass.
+[The machine-readable comparison](curation/fusions/report-comparison.json) preserves identity checks across all **247 catalogue rows**. Among **289 distinct double-colon expressions in the fusion-expression columns**, the current library has **241 exact matches**, **13 alias/regulatory-notation matches**, and **two covered family expressions**. Two further expressions are unspecific family/locus descriptions. **31 expressions remain absent and held**, with explicit dispositions in [the 140-expression review ledger](curation/fusions/report-remaining140-review.json).
 
-Examples of remaining leads include DEK::AFF2, MYH9::USP6, THADA::IGF2BP3 and COL6A3::CSF1. Their absence is not a finding that they are false or biologically unproven. Their report assertions have not been imported without a new source-specific claim review. Family and shorthand partner lists are retained in the row inventory; the 289-expression count does not enumerate every implied pair. Identity presence also does not certify every additional tumor, risk or therapy statement on that report row. A gene can already have a standalone KB record while its exact fusion entry is absent.
+The initial update left 140 expressions absent. This continuation added 109 of them after primary-body or patient/table checks. Family and shorthand partner lists remain in the row inventory; the 289-expression count does not enumerate every implied pair. Identity presence does not certify every tumor, risk or therapy statement on a report row.
 
 This update does not certify all 426 report references as reviewed. Reviews, guidelines and family-level approvals are useful discovery leads but do not automatically establish exact-pair treatment outcomes.
 
-All 445 prior fusion entries and their 1,501 source-linked claim placements are retained. Six new records and the additive sections bring the total to 1,524 placements. Four existing report paragraphs have new text hashes because they gained reviewed information. The clinical audit covers all 451 records: 34 established, 18 limited clinical, 31 indication-context only, 139 other supported, and 229 observation-only. One original observation gained additional primary evidence, leaving 159 original observations open for scientific exact-claim adjudication; their previous clinical-source checks remain complete.
+At the initial checkpoint, all 445 prior fusion entries and their 1,501 source-linked claim placements are retained. Six new records and the additive sections bring the total to 1,524 placements. Four existing report paragraphs have new text hashes because they gained reviewed information. That checkpoint classified 451 records: 34 established, 18 limited clinical, 31 indication-context only, 139 other supported, and 229 observation-only. One original observation gained additional primary evidence, leaving 159 original observations open for scientific exact-claim adjudication; their previous clinical-source checks remain complete.
 
 Reproduce the additions with `scripts/review-fusion-report.py`, then `scripts/apply-fusion-audit.py`, then `scripts/review-fusion-report.py --clinical` (cache/HGNC arguments as documented), and `scripts/draft-fusions.py`. The clinical authoring script preserves the explicit positive overrides in `curation/fusions/clinical-report-additions.json`. Source hashes, evidence locations, exact claim decisions and disease restrictions remain in the curation ledgers.
+
+## Continuation: all 140 previously absent expressions triaged
+
+All 140 have an individual outcome in the frozen [review ledger](curation/fusions/report-remaining140-review.json): **109 added with primary support**, **29 held for exact-pair evidence or primary-body access gaps**, and **two held for representation plus source-check issues**. A completed triage disposition does not mean a held fusion has been fully verified or disproven. This pass does not close the independent original-cohort scientific review queue.
+
+The 109 new records have 95 primary-study source receipts and 110 retained claims: diagnostic/experimental findings plus one limited clinical case response. With partner identity sentences, these add 328 source-linked claim placements. All 451 pre-continuation records and their 1,524 claim placements remain intact. Current totals are **560 records, 464 runtime sources and 1,852 placements**: 34 established treatment, 19 limited clinical, 31 indication-context, 247 other supported and 229 observation-only. All remain specialist-unapproved drafts.
+
+Examples of useful primary findings now in the library include:
+
+- **PAX8::GLIS3** in hyalinizing trabecular thyroid tumor; **HTN3::MSANTD3** in a salivary acinic-cell subset; **CITED2::PRDM10 / MED12::PRDM10** in fibroblastic soft tissue tumors. These are diagnostic associations, with no new proven treatment claim.
+- **ACTB::FOSB / SERPINE1::FOSB**, **MYH9::USP6**, **COL6A3::CSF1**, and several GLI1, NUTM1 and rhabdomyosarcoma pairs. Morphology and the checked disease setting are retained; fusion identity alone does not assign malignancy or a universal prognosis.
+- **CLIP1::LTK**, **FGFR1::HOOK3**, **VCL::ALK**, **TRIM27::RET / TRIM33::RET**, and **ESR1::PCDH11X**. Exact-pair occurrence and explicitly labeled model findings are retained without converting case/model evidence or a kinase-family approval into proven treatment evidence.
+- **IGH / BCL3, IGH / CEBPE, IGH / IL3 and MNX1 / ETV6** use regulatory-locus notation with searchable report aliases. Noncoding MALAT1 and MIR143 partners are distinguished from conventional two-protein fusions.
+- **NR4A3::PGR** retains its reported direction and uterine setting. **VIM::KMT2A / YAP1::KMT2A** sarcoma findings do not inherit leukemia-specific treatment indications.
+
+One CLIP1::LTK-positive NSCLC patient had radiographic tumor shrinkage on off-label lorlatinib in the primary discovery study. This is retained as **limited clinical evidence**, separately from the diagnostic section, and does not meet the established-treatment gate.
+
+The 31 held expressions remain discovery leads. For example, the accessible EWSR1::PATZ1 cohort does not certify FUS::PATZ1, and an IGH::EPOR observation cannot substitute for IGK::EPOR. Other exact-pair papers were identified but their primary molecular body/table was not independently retrievable. Viral **TTMV::RARA** and the microRNA-cluster **TTYH1::C19MC** also need faithful representation beyond the current two-human-gene schema. The ledger states these limitations per expression; none is labeled nonexistent or clinically ineffective merely because held.
+
+The authoritative additive input is [expansion-cohort-report-remaining.json](curation/fusions/expansion-cohort-report-remaining.json), including exact claim hashes, source URLs, body locations, available document hashes, partner identities and disease mappings. Rebuild with `scripts/apply-fusion-audit.py`, then `scripts/draft-fusions.py`; the versioned clinical ledger already covers all current records. Reauthoring with `scripts/audit-fusion-treatment-evidence.py PUBLIC_SOURCE_CACHE` preserves the explicit positive report overrides. Refresh identity coverage with `scripts/compare-fusion-report.py REPORT_TXT`. Validation checks the report dispositions against runtime as well as claim/source hashes and treatment filters.

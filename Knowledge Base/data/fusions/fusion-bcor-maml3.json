@@ -1,0 +1,134 @@
+{
+  "id": "fusion-bcor-maml3",
+  "label": "BCOR::MAML3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "BCOR",
+      "hgnc_id": "HGNC:20893",
+      "ncbi_gene_id": "54880"
+    },
+    {
+      "symbol": "MAML3",
+      "hgnc_id": "HGNC:16272",
+      "ncbi_gene_id": "55534"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Undifferentiated round cell sarcoma with BCOR alteration"
+  ],
+  "disease_ids": [
+    "fusion-context-b710b804c9bb"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "BCOR",
+      "text": "BCOR encodes a BCL6-interacting transcriptional corepressor.",
+      "source_ids": [
+        "ncbi-54880"
+      ],
+      "claim_sha256": "58f9e6337523f6660522073dae1ad3e7ca781cf8151993d456ef02b7c8e016fa",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-54880",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/54880",
+          "location": "NCBI Gene 54880 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "da085aa0dd08fa844b35e7ef62b80b2572dee3df540b2fb55e43173d601bb123"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MAML3",
+      "text": "MAML3 encodes a transcriptional coactivator in Notch signaling.",
+      "source_ids": [
+        "ncbi-55534"
+      ],
+      "claim_sha256": "c154efc729ba4ea94c75142200c84f863539a5b3868992f82112857b0318a4de",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-55534",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/55534",
+          "location": "NCBI Gene 55534 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "9f24a042f3dbeef53e97f189e04e41031659496f68dc4fd076b053cdf45f0f1e"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "BCOR::MAML3 was identified and validated in an undifferentiated small round cell sarcoma. Its classification belongs to the BCOR-altered sarcoma spectrum rather than the EWSR1::ETS-defined Ewing sarcoma group.",
+      "source_ids": [
+        "report140-pmc4792719"
+      ],
+      "tumor_contexts": [
+        "Undifferentiated round cell sarcoma with BCOR alteration"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "a84925368cbdd557383e4bd819f14b61d135ad86a58db05c43b480179af83315",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc4792719",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792719/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair BCOR::MAML3. Inspected body location: HTML paragraph 17.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e469cdc35be015c3bf4d92cf00ad01df52261b30357e7a5e952c43f2cbf20b5a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "BCOR encodes a BCL6-interacting transcriptional corepressor. MAML3 encodes a transcriptional coactivator in Notch signaling. BCOR::MAML3 was identified and validated in an undifferentiated small round cell sarcoma. Its classification belongs to the BCOR-altered sarcoma spectrum rather than the EWSR1::ETS-defined Ewing sarcoma group.",
+    "source_ids": [
+      "ncbi-54880",
+      "ncbi-55534",
+      "report140-pmc4792719"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "bf2841fb5b2feff4727b64b163954e3335237004b4cf3d6c7a9034420e7f658e",
+  "clinical_assessment": {
+    "label": "BCOR::MAML3",
+    "record_text_sha256": "bf2841fb5b2feff4727b64b163954e3335237004b4cf3d6c7a9034420e7f658e",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc4792719"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

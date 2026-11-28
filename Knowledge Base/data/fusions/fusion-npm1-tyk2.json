@@ -1,0 +1,134 @@
+{
+  "id": "fusion-npm1-tyk2",
+  "label": "NPM1::TYK2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "NPM1",
+      "hgnc_id": "HGNC:7910",
+      "ncbi_gene_id": "4869"
+    },
+    {
+      "symbol": "TYK2",
+      "hgnc_id": "HGNC:12440",
+      "ncbi_gene_id": "7297"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "NPM1::TYK2-associated T-cell lymphoma and experimental models"
+  ],
+  "disease_ids": [
+    "fusion-context-b415bda17968"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "NPM1",
+      "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking.",
+      "source_ids": [
+        "ncbi-4869"
+      ],
+      "claim_sha256": "feb3fce8a79759b1142e7d87bc87b585675f11e5f9bbfc22f207ef739f59e9e2",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4869",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4869",
+          "location": "NCBI Gene 4869 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d014b913495cfc6e68c4d5590a36644de53540eb521550c8b5b4f45c37ba1f8e"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "TYK2",
+      "text": "TYK2 encodes tyrosine kinase 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "3ba6e09e45ad0a67fa7b64c0b77eee7ccc5221a5506b55e738ff07748952c906",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12440",
+          "location": "Frozen HGNC TSV: HGNC:12440, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "NPM1::TYK2 was functionally investigated in engineered cells and a fusion-expressing T-cell lymphoma cell line. Experimental oncogenic signaling and inhibitor effects do not establish an approved exact-pair treatment indication.",
+      "source_ids": [
+        "report140-pmc8766497"
+      ],
+      "tumor_contexts": [
+        "NPM1::TYK2-associated T-cell lymphoma and experimental models"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "96277f505c262734c79c2c09f5225571075b336cda85b97533389853d9912c17",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8766497",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8766497/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair NPM1::TYK2. Inspected body location: RESULTS.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "823eaecf3e5023c90a27cfc30b057778dfbd24e7922be1fcfc1d8cdfe8dabab1"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. TYK2 encodes tyrosine kinase 2. NPM1::TYK2 was functionally investigated in engineered cells and a fusion-expressing T-cell lymphoma cell line. Experimental oncogenic signaling and inhibitor effects do not establish an approved exact-pair treatment indication.",
+    "source_ids": [
+      "ncbi-4869",
+      "hgnc",
+      "report140-pmc8766497"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "87b5cfce2ea80c20579723a4e2f4ca931c3247bfda81f6c737b997bb05cdff67",
+  "clinical_assessment": {
+    "label": "NPM1::TYK2",
+    "record_text_sha256": "87b5cfce2ea80c20579723a4e2f4ca931c3247bfda81f6c737b997bb05cdff67",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8766497"
+    ],
+    "retained_evidence_types": [
+      "experimental_function"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

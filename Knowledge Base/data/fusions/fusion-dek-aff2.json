@@ -1,0 +1,134 @@
+{
+  "id": "fusion-dek-aff2",
+  "label": "DEK::AFF2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "DEK",
+      "hgnc_id": "HGNC:2768",
+      "ncbi_gene_id": "7913"
+    },
+    {
+      "symbol": "AFF2",
+      "hgnc_id": "HGNC:3776",
+      "ncbi_gene_id": "2334"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "DEK::AFF2-rearranged thoracic carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-8794f852fc67"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "DEK",
+      "text": "DEK encodes a chromatin-associated regulator of transcription and DNA topology.",
+      "source_ids": [
+        "ncbi-7913"
+      ],
+      "claim_sha256": "cc556b4ea8d7d10fb6ae088d1347078aa2cfdc949a75dfe8a862871d7f052543",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-7913",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/7913",
+          "location": "NCBI Gene 7913 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "eac620bd20693fc462eaf19ea1989b94b7de7b91444580cd07e684f801dffbd8"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "AFF2",
+      "text": "AFF2 encodes ALF transcription elongation factor 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "cbe4865372fdb601db324fe67a32b0478c2fd208de419149436df7b2b4fe1f99",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3776",
+          "location": "Frozen HGNC TSV: HGNC:3776, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity.",
+      "source_ids": [
+        "report140-pmc9357138"
+      ],
+      "tumor_contexts": [
+        "DEK::AFF2-rearranged thoracic carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "8fcca98f3400da3808b704ab22004cc33f43ceddc98d276875c2f52b971a1099",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc9357138",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357138/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair DEK::AFF2. Inspected body location: CASE.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "1f560a481effdd269f9625f19a7021b08db6822688008304780b273f5439aee3"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "DEK encodes a chromatin-associated regulator of transcription and DNA topology. AFF2 encodes ALF transcription elongation factor 2. DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity.",
+    "source_ids": [
+      "ncbi-7913",
+      "hgnc",
+      "report140-pmc9357138"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "af829f1bbe4065c615c4353b813c30dda71749ed107035a6ea62f1d4b18cdb0b",
+  "clinical_assessment": {
+    "label": "DEK::AFF2",
+    "record_text_sha256": "af829f1bbe4065c615c4353b813c30dda71749ed107035a6ea62f1d4b18cdb0b",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc9357138"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

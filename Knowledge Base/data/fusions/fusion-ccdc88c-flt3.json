@@ -1,0 +1,134 @@
+{
+  "id": "fusion-ccdc88c-flt3",
+  "label": "CCDC88C::FLT3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CCDC88C",
+      "hgnc_id": "HGNC:19967",
+      "ncbi_gene_id": "440193"
+    },
+    {
+      "symbol": "FLT3",
+      "hgnc_id": "HGNC:3765",
+      "ncbi_gene_id": "2322"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement"
+  ],
+  "disease_ids": [
+    "fusion-context-80333903dff0"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CCDC88C",
+      "text": "CCDC88C encodes coiled-coil and HOOK domain protein 88C.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "af4845af567ccb8ba5ac8de835a2cbffd7eeeffca813ed0907a8a3a3761d30c5",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19967",
+          "location": "Frozen HGNC TSV: HGNC:19967, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FLT3",
+      "text": "FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors.",
+      "source_ids": [
+        "ncbi-2322"
+      ],
+      "claim_sha256": "6eb2e5e1e6dee10502c9cbbfb056eae2365d86035658a8c8324f718828dd2ed4",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2322",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2322",
+          "location": "NCBI Gene 2322 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d349ff11507025fdc98e412cfb0ccd142c8de75acf2b8859570edee0b1f0f9fd"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit.",
+      "source_ids": [
+        "report140-pmc8817136"
+      ],
+      "tumor_contexts": [
+        "Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "6946b984369254bde96e31616c7f90d052672c2c60e3d690acc76668da047ad6",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc8817136",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8817136/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CCDC88C::FLT3.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "abf9cef4085743f5221773ee80a0f39831834633e88c7651f46b02e2c74bf4df"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CCDC88C encodes coiled-coil and HOOK domain protein 88C. FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors. CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-2322",
+      "report140-pmc8817136"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d0db493632b708e4cd80618204f39a3cbcae33fbe787eca78c8e4312efa00e45",
+  "clinical_assessment": {
+    "label": "CCDC88C::FLT3",
+    "record_text_sha256": "d0db493632b708e4cd80618204f39a3cbcae33fbe787eca78c8e4312efa00e45",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc8817136"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

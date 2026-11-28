@@ -1,0 +1,133 @@
+{
+  "id": "fusion-esr1-pcdh11x",
+  "label": "ESR1::PCDH11X",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ESR1",
+      "hgnc_id": "HGNC:3467",
+      "ncbi_gene_id": "2099"
+    },
+    {
+      "symbol": "PCDH11X",
+      "hgnc_id": "HGNC:8656",
+      "ncbi_gene_id": "27328"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Endocrine-resistant estrogen-receptor-positive breast cancer"
+  ],
+  "disease_ids": [
+    "fusion-context-aaaea0c4ee35"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ESR1",
+      "text": "ESR1 encodes estrogen receptor 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "861a772d44425cf8e86be917d6912633130ed21341b30a61306d1420a452af2e",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3467",
+          "location": "Frozen HGNC TSV: HGNC:3467, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PCDH11X",
+      "text": "PCDH11X encodes protocadherin 11 X-linked.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "3cfb37ddd2cb7904e2dff8d553e2c4783dd43478eedaae835ec6576e5240b179",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8656",
+          "location": "Frozen HGNC TSV: HGNC:8656, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment.",
+      "source_ids": [
+        "report140-pmc6171747"
+      ],
+      "tumor_contexts": [
+        "Endocrine-resistant estrogen-receptor-positive breast cancer"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "2b92fbc4c960936264de82de5af5e5dfb0e2b3eb981678dda2b00df695b269ba",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6171747",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171747/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair ESR1::PCDH11X.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "580caf6e61d6941ed9a6751f51840fb1dcf9e074ae37a23bf9542fc4862c2fc9"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ESR1 encodes estrogen receptor 1. PCDH11X encodes protocadherin 11 X-linked. ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment.",
+    "source_ids": [
+      "hgnc",
+      "report140-pmc6171747"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "d566c086d77d456abd0c92498c5fbb9b5b4f6a378b328fee5fbd61f6ae486ab0",
+  "clinical_assessment": {
+    "label": "ESR1::PCDH11X",
+    "record_text_sha256": "d566c086d77d456abd0c92498c5fbb9b5b4f6a378b328fee5fbd61f6ae486ab0",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6171747"
+    ],
+    "retained_evidence_types": [
+      "experimental_function"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

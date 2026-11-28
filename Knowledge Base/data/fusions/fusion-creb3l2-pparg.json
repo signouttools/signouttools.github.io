@@ -1,0 +1,134 @@
+{
+  "id": "fusion-creb3l2-pparg",
+  "label": "CREB3L2::PPARG",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "CREB3L2",
+      "hgnc_id": "HGNC:23720",
+      "ncbi_gene_id": "64764"
+    },
+    {
+      "symbol": "PPARG",
+      "hgnc_id": "HGNC:9236",
+      "ncbi_gene_id": "5468"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Radiation-associated pediatric papillary thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-b988b0c19f1f"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "CREB3L2",
+      "text": "CREB3L2 encodes a bZIP transcriptional activator.",
+      "source_ids": [
+        "ncbi-64764"
+      ],
+      "claim_sha256": "e11acdba1c773d686ae4916785a241cc5008b0e348b9564e03e1abfffc703052",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-64764",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/64764",
+          "location": "NCBI Gene 64764 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d3a7ff549962f648887b70a9a8de467cf2fb67d6da81049c50ab0f48b9d82d44"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PPARG",
+      "text": "PPARG encodes peroxisome proliferator activated receptor gamma.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "ce7b3eeb5521a1259d45ad180988c9c017b1e79a48fe3111c4526cc0c5d70442",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9236",
+          "location": "Frozen HGNC TSV: HGNC:9236, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CREB3L2::PPARG was identified in one radiation-associated pediatric thyroid carcinoma, with increased PPARG expression. The RNA-sequencing fusion was validated by RT-PCR and Sanger sequencing; the observation does not establish a PPARG-directed treatment indication.",
+      "source_ids": [
+        "report140-pmc3809792"
+      ],
+      "tumor_contexts": [
+        "Radiation-associated pediatric papillary thyroid carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "7b4f35f67c914d93afd3ef1dae56d44f653da0c64a007fbdd5228df8f2c6308e",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc3809792",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3809792/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair CREB3L2::PPARG.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Primary Results/table body inspected through indexed publisher/PMC web text; no local document hash asserted."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "CREB3L2 encodes a bZIP transcriptional activator. PPARG encodes peroxisome proliferator activated receptor gamma. CREB3L2::PPARG was identified in one radiation-associated pediatric thyroid carcinoma, with increased PPARG expression. The RNA-sequencing fusion was validated by RT-PCR and Sanger sequencing; the observation does not establish a PPARG-directed treatment indication.",
+    "source_ids": [
+      "ncbi-64764",
+      "hgnc",
+      "report140-pmc3809792"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "a0c9e91d392b5342847b4fae3fc9b3aef8f90b5832dc65aa6408d69a5c2db343",
+  "clinical_assessment": {
+    "label": "CREB3L2::PPARG",
+    "record_text_sha256": "a0c9e91d392b5342847b4fae3fc9b3aef8f90b5832dc65aa6408d69a5c2db343",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc3809792"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

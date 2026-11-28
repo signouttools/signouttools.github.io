@@ -1,0 +1,134 @@
+{
+  "id": "fusion-mga-nutm1",
+  "label": "MGA::NUTM1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "MGA",
+      "hgnc_id": "HGNC:14010",
+      "ncbi_gene_id": "23269"
+    },
+    {
+      "symbol": "NUTM1",
+      "hgnc_id": "HGNC:29919",
+      "ncbi_gene_id": "256646"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "High-grade spindle cell sarcoma with MGA::NUTM1 fusion"
+  ],
+  "disease_ids": [
+    "fusion-context-e437d2dde988"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "MGA",
+      "text": "MGA encodes MAX dimerization protein MGA.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b3cd4ab0819bdb7f1c66741ff59ccd61186c95b82fa0460a3e900797551416c0",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14010",
+          "location": "Frozen HGNC TSV: HGNC:14010, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NUTM1",
+      "text": "NUTM1 encodes NUT family member 1.",
+      "source_ids": [
+        "ncbi-256646"
+      ],
+      "claim_sha256": "edc158c79253e143c8da7811b9b6caa650572ce21a07a01ece4bce1479f61c46",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-256646",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/256646",
+          "location": "NCBI Gene 256646 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "625140a91ec612bd0edaea025643709930b5dddf00d28d0775be9f4b8a57d0dc"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma.",
+      "source_ids": [
+        "report140-pmc6318763"
+      ],
+      "tumor_contexts": [
+        "High-grade spindle cell sarcoma with MGA::NUTM1 fusion"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "29c818b2a5eb28b77bb4881b9ef920dfabf3ceccf7bbb220a810b836db56dae4",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report140-pmc6318763",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318763/",
+          "location": "Primary Results/case molecular findings and corresponding fusion table; exact pair MGA::NUTM1. Inspected body location: INTRODUCTION.",
+          "scope": "Named disease or experimental setting only. No exact-pair established treatment claim.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "fe59243b93a48ee1fead512554c140b885d1c8eb6bec4b8f530a13d9fce73fa8"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "MGA encodes MAX dimerization protein MGA. NUTM1 encodes NUT family member 1. MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-256646",
+      "report140-pmc6318763"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "277df6f63bec50561c0540fd1e53a5930b0c6ddbb7b870fea870850a3e5a8e59",
+  "clinical_assessment": {
+    "label": "MGA::NUTM1",
+    "record_text_sha256": "277df6f63bec50561c0540fd1e53a5930b0c6ddbb7b870fea870850a3e5a8e59",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report140-pmc6318763"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}
