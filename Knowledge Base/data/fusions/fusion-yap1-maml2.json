@@ -17,11 +17,13 @@
   "aliases": [],
   "tumor_contexts": [
     "Pediatric ependymoma",
-    "Pediatric meningioma"
+    "Pediatric meningioma",
+    "Poroma and porocarcinoma"
   ],
   "disease_ids": [
     "fusion-context-10a46607941b",
-    "fusion-context-d578282b40b6"
+    "fusion-context-d578282b40b6",
+    "fusion-context-717a71757edf"
   ],
   "sections": [
     {
@@ -88,56 +90,78 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+      "source_ids": [
+        "report-poroma"
+      ],
+      "tumor_contexts": [
+        "Poroma and porocarcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "61ad3c55979858fb741e3a37f24b0854404a909b41fb54f91fc44647c71d1e4a",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-poroma",
+          "url": "https://www.jci.org/articles/view/126185",
+          "location": "Results and Discussion, Figure 1 and Figure 4: exact-pair RT-PCR counts and transforming assays.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e26c0c704b2991729dad6d8ba2405fa053d84610c036998d566d1d0d774fc2a4"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. MAML2 encodes a transcriptional coactivator in Notch signaling. YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. MAML2 encodes a transcriptional coactivator in Notch signaling. YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al. Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
     "source_ids": [
       "ncbi-10413",
       "ncbi-84441",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "report-poroma"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+  "text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
   "clinical_assessment": {
     "label": "YAP1::MAML2",
-    "record_text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+    "record_text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
     "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "report-poroma"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
-    "specialist_approved": false,
-    "focused_check": {
-      "ledger": "clinical-focus-completion.json",
-      "finding": "Metaplastic thymoma/poroid tumor diagnostic series and surgery outcomes do not establish a fusion-selected systemic treatment. Disease-specific treatment or YAP/TEAD experimental activity is not exact-pair efficacy."
-    }
+    "specialist_approved": false
   },
   "clinical_disease_ids": []
 }

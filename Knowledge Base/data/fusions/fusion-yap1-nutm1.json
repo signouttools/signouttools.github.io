@@ -1,0 +1,134 @@
+{
+  "id": "fusion-yap1-nutm1",
+  "label": "YAP1::NUTM1",
+  "event_class": "chimeric_fusion",
+  "partners": [
+    {
+      "symbol": "YAP1",
+      "hgnc_id": "HGNC:16262",
+      "ncbi_gene_id": "10413"
+    },
+    {
+      "symbol": "NUTM1",
+      "hgnc_id": "HGNC:29919",
+      "ncbi_gene_id": "256646"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Poroma and porocarcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-717a71757edf"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "YAP1",
+      "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling.",
+      "source_ids": [
+        "ncbi-10413"
+      ],
+      "claim_sha256": "1a8bd583ad13c35afcf7349c401739f077529104c1fc58ab3a152b7e58f79c01",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10413",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10413",
+          "location": "NCBI Gene 10413 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "e80aa0a2311bfb61df3c96c7f5b5525a70c20667d9236ead51ca5676615a7fa4"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NUTM1",
+      "text": "NUTM1 encodes NUT family member 1.",
+      "source_ids": [
+        "ncbi-256646"
+      ],
+      "claim_sha256": "edc158c79253e143c8da7811b9b6caa650572ce21a07a01ece4bce1479f61c46",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-256646",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/256646",
+          "location": "NCBI Gene 256646 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "625140a91ec612bd0edaea025643709930b5dddf00d28d0775be9f4b8a57d0dc"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma.",
+      "source_ids": [
+        "report-poroma"
+      ],
+      "tumor_contexts": [
+        "Poroma and porocarcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "9355673a64ae4405ad647f4baa575248c996a8dffba221ace429b2d6e34fa45d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-poroma",
+          "url": "https://www.jci.org/articles/view/126185",
+          "location": "Results and Discussion, Figure 1 and Figure 4: exact-pair RT-PCR counts and transforming assays.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e26c0c704b2991729dad6d8ba2405fa053d84610c036998d566d1d0d774fc2a4"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. NUTM1 encodes NUT family member 1. The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma.",
+    "source_ids": [
+      "ncbi-10413",
+      "ncbi-256646",
+      "report-poroma"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+  "clinical_assessment": {
+    "label": "YAP1::NUTM1",
+    "record_text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report-poroma"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

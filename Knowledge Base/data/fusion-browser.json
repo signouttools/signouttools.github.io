@@ -10909,54 +10909,106 @@
               "access_level": "primary_fulltext"
             }
           ]
+        },
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
+          "source_ids": [
+            "report-apperley-pdgfrb"
+          ],
+          "tumor_contexts": [
+            "Myeloid/lymphoid neoplasm with PDGFRB rearrangement"
+          ],
+          "evidence_type": "clinical_cohort_response",
+          "claim_sha256": "c2f85ecd63a6fb902e7fcb37242fde384a7cda4996464e91deb70f0b7ce44b63",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-apperley-pdgfrb",
+              "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa020150?articleTools=true",
+              "location": "Table 1, Patients 1–3; Results: fusion-transcript identification and hematologic response. Three exact ETV6::PDGFRB adults; the fourth patient had an unidentified partner.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "retrieval_note": "Complete indexed primary PDF body, patient table and Results inspected through web; no local hash asserted."
+            }
+          ]
         }
       ],
       "report_comment": {
-        "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ETV6::PDGFRB was identified in 18 patients in a 26-patient cohort of PDGFRB-rearranged myeloid neoplasms, predominantly chronic myeloproliferative or myelomonocytic disease with eosinophilia. A PDGFRB-rearranged myeloid-neoplasm cohort, including 18 ETV6::PDGFRB cases, showed frequent and durable responses to imatinib; outcomes were reported for the pooled fusion cohort.",
+        "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ETV6::PDGFRB was identified in 18 patients in a 26-patient cohort of PDGFRB-rearranged myeloid neoplasms, predominantly chronic myeloproliferative or myelomonocytic disease with eosinophilia. A PDGFRB-rearranged myeloid-neoplasm cohort, including 18 ETV6::PDGFRB cases, showed frequent and durable responses to imatinib; outcomes were reported for the pooled fusion cohort. In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
         "source_ids": [
           "ncbi-2120",
           "ncbi-5159",
-          "pdgfrb"
+          "pdgfrb",
+          "report-apperley-pdgfrb"
         ]
       },
-      "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
+      "evidence_scope": "pair_specific_review",
       "curation_notes": [
         "Fusion sections audited 2026-11-27; primary-body and reference-supported assertions are explicitly distinguished. Partner normal-function review is tracked separately."
       ],
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       },
-      "text_sha256": "7181c6b85afa11d9ffcb07bec7a1d6646989c32b8a5ac54d51f24f03f80de264",
+      "text_sha256": "e63c084dc60572a7ae23d1b5b12f6c3e78f5ebddc97fdc6c0ad54a38f0685466",
       "clinical_assessment": {
         "label": "ETV6::PDGFRB",
-        "record_text_sha256": "7181c6b85afa11d9ffcb07bec7a1d6646989c32b8a5ac54d51f24f03f80de264",
+        "record_text_sha256": "e63c084dc60572a7ae23d1b5b12f6c3e78f5ebddc97fdc6c0ad54a38f0685466",
         "reviewed_on": "2026-11-28",
-        "classification": "limited_clinical",
-        "meets_clinical_threshold": false,
-        "reason": "The retained cohort contains 18 exact-pair patients, but the response outcome is pooled with other PDGFRB fusions. Exact-pair response linkage was not cleared in this audit; imatinib regulatory context remains separate.",
-        "settings": [],
-        "source_ids": [],
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Imatinib",
+            "tumor_scope": "Adult PDGFRB-rearranged myelodysplastic/myeloproliferative disease",
+            "disease_ids": [
+              "fusion-context-94b46d536e8e"
+            ],
+            "scope_type": "disease",
+            "exact_pair_patients_min": 3,
+            "clinical_result": "Three exact-pair adults achieved hematologic and cytogenetic responses; fusion transcripts decreased, with one undetectable by week 36.",
+            "clinical_source_ids": [
+              "report-apperley-pdgfrb"
+            ],
+            "indication": "Adults with myelodysplastic/myeloproliferative disease associated with PDGFR gene rearrangements.",
+            "regulatory_source_ids": [
+              "cta-imatinib-label"
+            ],
+            "clinical_location": "Apperley Table 1, Patients 1–3; Results, fusion transcript and hematologic response",
+            "limitations": "Exclude the fourth patient with an unidentified partner. The later pooled PDGFRB cohort ORR is not an ETV6-only response rate.",
+            "jurisdiction": "US FDA"
+          }
+        ],
+        "source_ids": [
+          "report-apperley-pdgfrb",
+          "cta-imatinib-label"
+        ],
         "retained_claim_source_ids": [
-          "pdgfrb"
+          "pdgfrb",
+          "report-apperley-pdgfrb"
         ],
         "retained_evidence_types": [
+          "clinical_cohort_response",
           "fusion_mechanism",
           "therapeutics"
         ],
         "specialist_approved": false
       },
-      "clinical_disease_ids": []
+      "clinical_disease_ids": [
+        "fusion-context-94b46d536e8e"
+      ]
     },
     {
       "id": "fusion-zmym2-fgfr1",
@@ -22072,10 +22124,12 @@
       ],
       "aliases": [],
       "tumor_contexts": [
-        "Fibrolamellar carcinoma"
+        "Fibrolamellar carcinoma",
+        "Pancreatic intraductal oncocytic papillary neoplasm"
       ],
       "disease_ids": [
-        "atlas-v-fibrolamellar-carcinoma"
+        "atlas-v-fibrolamellar-carcinoma",
+        "fusion-context-8d4ca29027d8"
       ],
       "sections": [
         {
@@ -22136,48 +22190,74 @@
               "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
             }
           ]
+        },
+        {
+          "kind": "independent_observation",
+          "text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+          "source_ids": [
+            "report-iopn"
+          ],
+          "tumor_contexts": [
+            "Pancreatic intraductal oncocytic papillary neoplasm"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "8a06f47f9a1ea10785d43408fa0b1d8d09209f1abd02f362d99a4d792c23eea3",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-iopn",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+              "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+            }
+          ]
         }
       ],
       "report_comment": {
-        "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma.",
+        "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
         "source_ids": [
           "ncbi-3337",
           "ncbi-5566",
-          "prkaca"
+          "prkaca",
+          "report-iopn"
         ]
       },
-      "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+      "evidence_scope": "pair_specific_review",
       "curation_notes": [
         "Also reported in selected pancreatobiliary tumors; a liver origin cannot be assigned from this pair alone."
       ],
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       },
-      "text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+      "text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
       "clinical_assessment": {
         "label": "DNAJB1::PRKACA",
-        "record_text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+        "record_text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
         "reviewed_on": "2026-11-28",
         "classification": "other_supported",
         "meets_clinical_threshold": false,
-        "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "prkaca"
+          "prkaca",
+          "report-iopn"
         ],
         "retained_evidence_types": [
+          "diagnostic_association",
           "fusion_mechanism"
         ],
         "specialist_approved": false
@@ -23592,10 +23672,12 @@
       ],
       "aliases": [],
       "tumor_contexts": [
-        "High-grade glioma"
+        "High-grade glioma",
+        "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
       ],
       "disease_ids": [
-        "fusion-context-b47a7ba074d4"
+        "fusion-context-b47a7ba074d4",
+        "fusion-context-17ac7396e400"
       ],
       "sections": [
         {
@@ -23675,54 +23757,132 @@
               "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
             }
           ]
+        },
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+          "source_ids": [
+            "report-fugen"
+          ],
+          "tumor_contexts": [
+            "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+          ],
+          "evidence_type": "clinical_cohort_response",
+          "claim_sha256": "7ed3c107ec2029e16550cb8de276c503d874e98bba051b6d02e40b0d6ac915e8",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-fugen",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976379/",
+              "location": "Results, Table 1, Figure 2 and IDH subgroup analysis; 42 versus 39 FAS patients, not 43 versus 41 ITT patients.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "dbde51ae714582356228613f2cf8b6f3bfda21b73dbc6c61f2af3e65f8e424ae"
+            }
+          ]
+        },
+        {
+          "kind": "clinical_indication",
+          "text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+          "source_ids": [
+            "report-vebreltinib-indication"
+          ],
+          "tumor_contexts": [
+            "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+          ],
+          "evidence_type": "regulatory_indication",
+          "claim_sha256": "252d6936cf91bec77435a27e69dcef20a29e43c5aae9f91cf00cbc5987d742a5",
+          "fulltext_audit_status": "official_regulatory_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-vebreltinib-indication",
+              "url": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500153/YPSN202500153.pdf",
+              "location": "Page 1: registered indications and existing reimbursement scope. China-specific adult glioma indication, not an FDA indication.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "official_regulatory",
+              "document_sha256": "4bbd7b54f80cba5b17d2f525564ab0586a02e16c885a6e5dd78d156843eb82a9"
+            }
+          ]
         }
       ],
       "report_comment": {
-        "text": "PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis.",
+        "text": "PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis. The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit. In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
         "source_ids": [
           "hgnc",
           "ncbi-4233",
-          "audit-solid-ptprz1-met-discovery"
+          "audit-solid-ptprz1-met-discovery",
+          "report-fugen",
+          "report-vebreltinib-indication"
         ]
       },
-      "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+      "evidence_scope": "pair_specific_review",
       "curation_notes": [
         "No US MET-fusion glioma indication is inferred from MET exon 14-skipping NSCLC approvals."
       ],
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       },
-      "text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+      "text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
       "clinical_assessment": {
         "label": "PTPRZ1::MET",
-        "record_text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+        "record_text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
         "reviewed_on": "2026-11-28",
-        "classification": "other_supported",
-        "meets_clinical_threshold": false,
-        "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
-        "settings": [],
-        "source_ids": [],
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Vebreltinib (China)",
+            "tumor_scope": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+            "disease_ids": [
+              "fusion-context-17ac7396e400"
+            ],
+            "scope_type": "disease",
+            "exact_pair_patients_min": 42,
+            "clinical_result": "FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference.",
+            "clinical_source_ids": [
+              "report-fugen"
+            ],
+            "indication": "China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication.",
+            "regulatory_source_ids": [
+              "report-vebreltinib-indication"
+            ],
+            "clinical_location": "FUGEN Results, Table 1, Figure 2, secondary endpoints and IDH subgroup analysis",
+            "limitations": "Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred.",
+            "jurisdiction": "China NMPA"
+          }
+        ],
+        "source_ids": [
+          "report-fugen",
+          "report-vebreltinib-indication"
+        ],
         "retained_claim_source_ids": [
-          "audit-solid-ptprz1-met-discovery"
+          "audit-solid-ptprz1-met-discovery",
+          "report-fugen",
+          "report-vebreltinib-indication"
         ],
         "retained_evidence_types": [
+          "clinical_cohort_response",
           "fusion_mechanism",
-          "prognosis"
+          "prognosis",
+          "regulatory_indication"
         ],
         "specialist_approved": false
       },
-      "clinical_disease_ids": []
+      "clinical_disease_ids": [
+        "fusion-context-17ac7396e400"
+      ]
     },
     {
       "id": "fusion-bcan-ntrk1",
@@ -36652,6 +36812,836 @@
         "source_ids": [],
         "retained_claim_source_ids": [
           "adult-fgfr2-pphln1"
+        ],
+        "retained_evidence_types": [
+          "experimental_function"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": []
+    },
+    {
+      "id": "fusion-rbpms-ntrk3",
+      "label": "RBPMS::NTRK3",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "RBPMS",
+          "hgnc_id": "HGNC:19097",
+          "ncbi_gene_id": "11030"
+        },
+        {
+          "symbol": "NTRK3",
+          "hgnc_id": "HGNC:8033",
+          "ncbi_gene_id": "4916"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "disease_ids": [
+        "atlas-v-papillary-thyroid-carcinoma"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "RBPMS",
+          "text": "RBPMS encodes RNA binding protein, mRNA processing factor.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "58225ab4d2df189ac02564caa596c748db1a99bea8a3b477d3c44fe0f67e3faf",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19097",
+              "location": "Frozen HGNC TSV: HGNC:19097, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "NTRK3",
+          "text": "NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase.",
+          "source_ids": [
+            "ncbi-4916"
+          ],
+          "claim_sha256": "68a5e4e1fb84e065d6925ecacfd4787dee312a1242504b1e9f4d9051aae4ca01",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-4916",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/4916",
+              "location": "NCBI Gene 4916 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "7fc2c515dbc4dd53b333df89fc2da002ad825714aa01ac4290acd525d1b3c1f0"
+            }
+          ]
+        },
+        {
+          "kind": "tumor_relevance",
+          "text": "RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence.",
+          "source_ids": [
+            "report-rbpms-thyroid"
+          ],
+          "tumor_contexts": [
+            "Papillary thyroid carcinoma"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "4f4ec68b06575d1b94105b8375c6e02e410112f91b682e63492f8570c3eca2c7",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-rbpms-thyroid",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10852057/",
+              "location": "Results, Patients with NTRK gene fusion; Table 1 patient 4. Occurrence and in-frame junctions; this patient did not receive a TRK inhibitor.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "6025f8928cccaf7270f6629ba39ce3f7631b2b37b5f30f9e5fdf1e026976d7ad"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "RBPMS encodes RNA binding protein, mRNA processing factor. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence.",
+        "source_ids": [
+          "hgnc",
+          "ncbi-4916",
+          "report-rbpms-thyroid"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+      "clinical_assessment": {
+        "label": "RBPMS::NTRK3",
+        "record_text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+        "reviewed_on": "2026-11-28",
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Larotrectinib",
+            "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+            "disease_ids": [
+              "atlas-v-papillary-thyroid-carcinoma"
+            ],
+            "scope_type": "solid_tumors",
+            "exact_pair_patients_min": 3,
+            "clinical_result": "Exact-partner subgroup n=3; ORR 67%.",
+            "clinical_source_ids": [
+              "report-laro-label"
+            ],
+            "indication": "Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing.",
+            "regulatory_source_ids": [
+              "report-laro-label"
+            ],
+            "clinical_location": "Table 7; sections 1 and 2.1",
+            "limitations": "Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study.",
+            "jurisdiction": "US FDA"
+          }
+        ],
+        "source_ids": [
+          "report-laro-label"
+        ],
+        "retained_claim_source_ids": [
+          "report-rbpms-thyroid"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": [
+        "atlas-v-papillary-thyroid-carcinoma"
+      ]
+    },
+    {
+      "id": "fusion-atp1b1-prkaca",
+      "label": "ATP1B1::PRKACA",
+      "event_class": "fusion_transcript",
+      "partners": [
+        {
+          "symbol": "ATP1B1",
+          "hgnc_id": "HGNC:804",
+          "ncbi_gene_id": "481"
+        },
+        {
+          "symbol": "PRKACA",
+          "hgnc_id": "HGNC:9380",
+          "ncbi_gene_id": "5566"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm"
+      ],
+      "disease_ids": [
+        "fusion-context-8d4ca29027d8"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "ATP1B1",
+          "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase.",
+          "source_ids": [
+            "ncbi-481"
+          ],
+          "claim_sha256": "83d8c45e45362d98504c76a73c93d7469435052dcf79c32f88fef2d1834c73a1",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-481",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/481",
+              "location": "NCBI Gene 481 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "b4282321f575cac1dcfce79a3e119ca5ca84343bf032519e6be4ff8635716aa2"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "PRKACA",
+          "text": "PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A.",
+          "source_ids": [
+            "ncbi-5566"
+          ],
+          "claim_sha256": "976c70561bbabb65ca885413988cb2545969cb165c4506c1e793ff52b7dbd15b",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-5566",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/5566",
+              "location": "NCBI Gene 5566 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "f6a3463377d2f3a8e4ed8edef32501b4090c7fecf39b2c32c290eedf6d95cf92"
+            }
+          ]
+        },
+        {
+          "kind": "tumor_relevance",
+          "text": "ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment.",
+          "source_ids": [
+            "report-iopn"
+          ],
+          "tumor_contexts": [
+            "Pancreatic intraductal oncocytic papillary neoplasm"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "13011169ba9531ccd7e46ea82c71d41dcca44d4e8ee2b4f335061b63d239201d",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-iopn",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+              "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment.",
+        "source_ids": [
+          "ncbi-481",
+          "ncbi-5566",
+          "report-iopn"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+      "clinical_assessment": {
+        "label": "ATP1B1::PRKACA",
+        "record_text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-iopn"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": []
+    },
+    {
+      "id": "fusion-atp1b1-prkacb",
+      "label": "ATP1B1::PRKACB",
+      "event_class": "fusion_transcript",
+      "partners": [
+        {
+          "symbol": "ATP1B1",
+          "hgnc_id": "HGNC:804",
+          "ncbi_gene_id": "481"
+        },
+        {
+          "symbol": "PRKACB",
+          "hgnc_id": "HGNC:9381",
+          "ncbi_gene_id": "5567"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm",
+        "Biliary intraductal oncocytic papillary neoplasm"
+      ],
+      "disease_ids": [
+        "fusion-context-8d4ca29027d8",
+        "fusion-context-ec51d4ee7eba"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "ATP1B1",
+          "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase.",
+          "source_ids": [
+            "ncbi-481"
+          ],
+          "claim_sha256": "83d8c45e45362d98504c76a73c93d7469435052dcf79c32f88fef2d1834c73a1",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-481",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/481",
+              "location": "NCBI Gene 481 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "b4282321f575cac1dcfce79a3e119ca5ca84343bf032519e6be4ff8635716aa2"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "PRKACB",
+          "text": "PRKACB encodes protein kinase cAMP-activated catalytic subunit beta.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "6952ca7d3b5d77ecc7a5249f8eb42bf8d6d821ff32f34e5fa488bc31cda10589",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9381",
+              "location": "Frozen HGNC TSV: HGNC:9381, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "tumor_relevance",
+          "text": "ATP1B1::PRKACB was detected in ten of 20 pancreatic and all three biliary intraductal oncocytic papillary neoplasms studied. Matched invasive components and preoperative specimens could carry the same fusion; these findings do not establish an approved fusion-selected therapy.",
+          "source_ids": [
+            "report-iopn"
+          ],
+          "tumor_contexts": [
+            "Pancreatic intraductal oncocytic papillary neoplasm",
+            "Biliary intraductal oncocytic papillary neoplasm"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "02a18b790ebcca77afc687ba8f720ecc0da7f2cbc05202bd53ddcc746147f3a1",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-iopn",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+              "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase. PRKACB encodes protein kinase cAMP-activated catalytic subunit beta. ATP1B1::PRKACB was detected in ten of 20 pancreatic and all three biliary intraductal oncocytic papillary neoplasms studied. Matched invasive components and preoperative specimens could carry the same fusion; these findings do not establish an approved fusion-selected therapy.",
+        "source_ids": [
+          "ncbi-481",
+          "hgnc",
+          "report-iopn"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "b91c7bb323ac32ad8cf46106fd3234c9dd9dc79d174e26546beb92476ea17a48",
+      "clinical_assessment": {
+        "label": "ATP1B1::PRKACB",
+        "record_text_sha256": "b91c7bb323ac32ad8cf46106fd3234c9dd9dc79d174e26546beb92476ea17a48",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-iopn"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": []
+    },
+    {
+      "id": "fusion-yap1-nutm1",
+      "label": "YAP1::NUTM1",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "YAP1",
+          "hgnc_id": "HGNC:16262",
+          "ncbi_gene_id": "10413"
+        },
+        {
+          "symbol": "NUTM1",
+          "hgnc_id": "HGNC:29919",
+          "ncbi_gene_id": "256646"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Poroma and porocarcinoma"
+      ],
+      "disease_ids": [
+        "fusion-context-717a71757edf"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "YAP1",
+          "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling.",
+          "source_ids": [
+            "ncbi-10413"
+          ],
+          "claim_sha256": "1a8bd583ad13c35afcf7349c401739f077529104c1fc58ab3a152b7e58f79c01",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-10413",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/10413",
+              "location": "NCBI Gene 10413 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "e80aa0a2311bfb61df3c96c7f5b5525a70c20667d9236ead51ca5676615a7fa4"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "NUTM1",
+          "text": "NUTM1 encodes NUT family member 1.",
+          "source_ids": [
+            "ncbi-256646"
+          ],
+          "claim_sha256": "edc158c79253e143c8da7811b9b6caa650572ce21a07a01ece4bce1479f61c46",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "ncbi-256646",
+              "url": "https://www.ncbi.nlm.nih.gov/gene/256646",
+              "location": "NCBI Gene 256646 RefSeq/Alliance summary, inspected cached esummary record",
+              "scope": "Normal partner description only; not primary fusion evidence.",
+              "access_level": "gene_reference",
+              "document_sha256": "625140a91ec612bd0edaea025643709930b5dddf00d28d0775be9f4b8a57d0dc"
+            }
+          ]
+        },
+        {
+          "kind": "tumor_relevance",
+          "text": "The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma.",
+          "source_ids": [
+            "report-poroma"
+          ],
+          "tumor_contexts": [
+            "Poroma and porocarcinoma"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "9355673a64ae4405ad647f4baa575248c996a8dffba221ace429b2d6e34fa45d",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-poroma",
+              "url": "https://www.jci.org/articles/view/126185",
+              "location": "Results and Discussion, Figure 1 and Figure 4: exact-pair RT-PCR counts and transforming assays.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "e26c0c704b2991729dad6d8ba2405fa053d84610c036998d566d1d0d774fc2a4"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. NUTM1 encodes NUT family member 1. The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma.",
+        "source_ids": [
+          "ncbi-10413",
+          "ncbi-256646",
+          "report-poroma"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+      "clinical_assessment": {
+        "label": "YAP1::NUTM1",
+        "record_text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-poroma"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": []
+    },
+    {
+      "id": "fusion-eif3e-rspo2",
+      "label": "EIF3E::RSPO2",
+      "event_class": "promoter_substitution",
+      "partners": [
+        {
+          "symbol": "EIF3E",
+          "hgnc_id": "HGNC:3277",
+          "ncbi_gene_id": "3646"
+        },
+        {
+          "symbol": "RSPO2",
+          "hgnc_id": "HGNC:28583",
+          "ncbi_gene_id": "340419"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "disease_ids": [
+        "refseq-tumor-9ec030c325ea"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "EIF3E",
+          "text": "EIF3E encodes eukaryotic translation initiation factor 3 subunit E.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "2c7bee75c3aec64740a2a80133b864f77e99f289e5d3f7973ce702bb8ec0d2d4",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3277",
+              "location": "Frozen HGNC TSV: HGNC:3277, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "RSPO2",
+          "text": "RSPO2 encodes R-spondin 2.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "669b8b579d74aa4996a84c6e125facf405f9a1222545228f307b0b2414b7c49c",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28583",
+              "location": "Frozen HGNC TSV: HGNC:28583, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence.",
+          "source_ids": [
+            "report-rspo"
+          ],
+          "tumor_contexts": [
+            "Colorectal carcinoma"
+          ],
+          "evidence_type": "experimental_function",
+          "claim_sha256": "74e758f8414afb14f2c3bcc9a9580e99263451b5b4a292f9a23a4d9931e853c3",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-rspo",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/",
+              "location": "Results and Figure 3: EIF3E::RSPO2 and PTPRK::RSPO3 junction validation, RSPO overexpression and Wnt reporter assays.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "07728cc83ddd33f80e5715a60c190e072187e50ae4d1d894ed7205796cc1736a"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "EIF3E encodes eukaryotic translation initiation factor 3 subunit E. RSPO2 encodes R-spondin 2. EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence.",
+        "source_ids": [
+          "hgnc",
+          "report-rspo"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+      "clinical_assessment": {
+        "label": "EIF3E::RSPO2",
+        "record_text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-rspo"
+        ],
+        "retained_evidence_types": [
+          "experimental_function"
+        ],
+        "specialist_approved": false
+      },
+      "clinical_disease_ids": []
+    },
+    {
+      "id": "fusion-ptprk-rspo3",
+      "label": "PTPRK::RSPO3",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "PTPRK",
+          "hgnc_id": "HGNC:9674",
+          "ncbi_gene_id": "5796"
+        },
+        {
+          "symbol": "RSPO3",
+          "hgnc_id": "HGNC:20866",
+          "ncbi_gene_id": "84870"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "disease_ids": [
+        "refseq-tumor-9ec030c325ea"
+      ],
+      "sections": [
+        {
+          "kind": "partner_function",
+          "partner": "PTPRK",
+          "text": "PTPRK encodes protein tyrosine phosphatase receptor type K.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "b4a0a6d1c6549961caec2c3ad5889284b59e6a9b791ed9863f22d14b5c47baff",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9674",
+              "location": "Frozen HGNC TSV: HGNC:9674, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "partner_function",
+          "partner": "RSPO3",
+          "text": "RSPO3 encodes R-spondin 3.",
+          "source_ids": [
+            "hgnc"
+          ],
+          "claim_sha256": "9e2deb90b0edbc1b02eb4e87c67e470411d5ac1718036b5f484f744aa410ac03",
+          "fulltext_audit_status": "reference_supported",
+          "audit_evidence": [
+            {
+              "source_id": "hgnc",
+              "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20866",
+              "location": "Frozen HGNC TSV: HGNC:20866, symbol, name and locus_type",
+              "scope": "Approved identity/name only; no fusion function inferred.",
+              "access_level": "identity_reference",
+              "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+            }
+          ]
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+          "source_ids": [
+            "report-rspo"
+          ],
+          "tumor_contexts": [
+            "Colorectal carcinoma"
+          ],
+          "evidence_type": "experimental_function",
+          "claim_sha256": "ca1ec9734e8cdfb450cb43a571a3200718e7dbf0750d9bb0fe4669f6d01a1bd9",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-rspo",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/",
+              "location": "Results and Figure 3: EIF3E::RSPO2 and PTPRK::RSPO3 junction validation, RSPO overexpression and Wnt reporter assays.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "07728cc83ddd33f80e5715a60c190e072187e50ae4d1d894ed7205796cc1736a"
+            }
+          ]
+        }
+      ],
+      "report_comment": {
+        "text": "PTPRK encodes protein tyrosine phosphatase receptor type K. RSPO3 encodes R-spondin 3. PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+        "source_ids": [
+          "hgnc",
+          "report-rspo"
+        ]
+      },
+      "evidence_scope": "pair_specific_review",
+      "curation_notes": [
+        "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+      ],
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      },
+      "text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+      "clinical_assessment": {
+        "label": "PTPRK::RSPO3",
+        "record_text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-rspo"
         ],
         "retained_evidence_types": [
           "experimental_function"
@@ -65236,11 +66226,13 @@
       "aliases": [],
       "tumor_contexts": [
         "Pediatric ependymoma",
-        "Pediatric meningioma"
+        "Pediatric meningioma",
+        "Poroma and porocarcinoma"
       ],
       "disease_ids": [
         "fusion-context-10a46607941b",
-        "fusion-context-d578282b40b6"
+        "fusion-context-d578282b40b6",
+        "fusion-context-717a71757edf"
       ],
       "sections": [
         {
@@ -65307,56 +66299,78 @@
               "access_level": "primary_fulltext"
             }
           ]
+        },
+        {
+          "kind": "independent_observation",
+          "text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+          "source_ids": [
+            "report-poroma"
+          ],
+          "tumor_contexts": [
+            "Poroma and porocarcinoma"
+          ],
+          "evidence_type": "diagnostic_association",
+          "claim_sha256": "61ad3c55979858fb741e3a37f24b0854404a909b41fb54f91fc44647c71d1e4a",
+          "fulltext_audit_status": "primary_fulltext_supported",
+          "audit_evidence": [
+            {
+              "source_id": "report-poroma",
+              "url": "https://www.jci.org/articles/view/126185",
+              "location": "Results and Discussion, Figure 1 and Figure 4: exact-pair RT-PCR counts and transforming assays.",
+              "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+              "access_level": "primary_fulltext",
+              "document_sha256": "e26c0c704b2991729dad6d8ba2405fa053d84610c036998d566d1d0d774fc2a4"
+            }
+          ]
         }
       ],
       "report_comment": {
-        "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. MAML2 encodes a transcriptional coactivator in Notch signaling. YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al.",
+        "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. MAML2 encodes a transcriptional coactivator in Notch signaling. YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al. Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
         "source_ids": [
           "ncbi-10413",
           "ncbi-84441",
-          "liu-2023-pediatric-cohort"
+          "liu-2023-pediatric-cohort",
+          "report-poroma"
         ]
       },
-      "evidence_scope": "cohort_observation",
+      "evidence_scope": "pair_specific_review",
       "curation_notes": [
         "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
         "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
       ],
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       },
-      "text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+      "text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
       "clinical_assessment": {
         "label": "YAP1::MAML2",
-        "record_text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+        "record_text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
         "reviewed_on": "2026-11-28",
-        "classification": "observation_only",
+        "classification": "other_supported",
         "meets_clinical_threshold": false,
-        "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "liu-2023-pediatric-cohort"
+          "liu-2023-pediatric-cohort",
+          "report-poroma"
         ],
         "retained_evidence_types": [
+          "diagnostic_association",
           "tumor_relevance"
         ],
-        "specialist_approved": false,
-        "focused_check": {
-          "ledger": "clinical-focus-completion.json",
-          "finding": "Metaplastic thymoma/poroid tumor diagnostic series and surgery outcomes do not establish a fusion-selected systemic treatment. Disease-specific treatment or YAP/TEAD experimental activity is not exact-pair efficacy."
-        }
+        "specialist_approved": false
       },
       "clinical_disease_ids": []
     },

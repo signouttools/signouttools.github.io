@@ -2,10 +2,10 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-Evidence audit 2026-11-28. **445 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
-**Clinical treatment audit:** 31 entries have exact-pair multi-patient clinical evidence and an established indication in a listed setting; 414 do not meet that evidence threshold in this audit. Diagnostic validity, biological evidence and editorial approval are separate. See [clinical classification audit](FUSION-CLINICAL-AUDIT.md).
+Evidence audit 2026-11-28. **451 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
+**Clinical treatment audit:** 34 entries have exact-pair multi-patient clinical evidence and an established indication in a listed setting; 417 do not meet that evidence threshold in this audit. Diagnostic validity, biological evidence and editorial approval are separate. See [clinical classification audit](FUSION-CLINICAL-AUDIT.md).
 
-The library contains **215 interpretive drafts** and **230 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
+The library contains **222 interpretive drafts** and **229 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
 
 
 [Evidence audit and coverage](FUSION-REVIEW.md) · [Browse fusions](index.html?mode=fusions)
@@ -726,9 +726,11 @@ FIP1L1 encodes a component of the messenger RNA cleavage and polyadenylation mac
 
 **Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** limited clinical. The retained cohort contains 18 exact-pair patients, but the response outcome is pooled with other PDGFRB fusions. Exact-pair response linkage was not cleared in this audit; imatinib regulatory context remains separate.
+**Clinical treatment classification:** clinically established. Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.
 
-ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). ETV6::PDGFRB was identified in 18 patients in a 26-patient cohort of PDGFRB-rearranged myeloid neoplasms, predominantly chronic myeloproliferative or myelomonocytic disease with eosinophilia. ([PDGFRB fusion long-term imatinib outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC4047496/)). A PDGFRB-rearranged myeloid-neoplasm cohort, including 18 ETV6::PDGFRB cases, showed frequent and durable responses to imatinib; outcomes were reported for the pooled fusion cohort. ([PDGFRB fusion long-term imatinib outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC4047496/)).
+- **Imatinib — Adult PDGFRB-rearranged myelodysplastic/myeloproliferative disease:** Three exact-pair adults achieved hematologic and cytogenetic responses; fusion transcripts decreased, with one undetectable by week 36. Adults with myelodysplastic/myeloproliferative disease associated with PDGFR gene rearrangements. Exclude the fourth patient with an unidentified partner. The later pooled PDGFRB cohort ORR is not an ETV6-only response rate. Sources: [Apperley et al. (2002), imatinib in PDGFRB-rearranged myeloid disease](https://www.nejm.org/doi/pdf/10.1056/NEJMoa020150?articleTools=true), [Imatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e409f7-20b4-4c80-8a6a-f95995ffad78).
+
+ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). ETV6::PDGFRB was identified in 18 patients in a 26-patient cohort of PDGFRB-rearranged myeloid neoplasms, predominantly chronic myeloproliferative or myelomonocytic disease with eosinophilia. ([PDGFRB fusion long-term imatinib outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC4047496/)). A PDGFRB-rearranged myeloid-neoplasm cohort, including 18 ETV6::PDGFRB cases, showed frequent and durable responses to imatinib; outcomes were reported for the pooled fusion cohort. ([PDGFRB fusion long-term imatinib outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC4047496/)). In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence. ([Apperley et al. (2002), imatinib in PDGFRB-rearranged myeloid disease](https://www.nejm.org/doi/pdf/10.1056/NEJMoa020150?articleTools=true)).
 
 ## ZMYM2::FGFR1
 
@@ -1506,13 +1508,13 @@ NSD3 encodes a chromatin regulator with isoforms that interact with transcriptio
 
 ## DNAJB1::PRKACA
 
-**Tumor scope:** Fibrolamellar carcinoma.
+**Tumor scope:** Fibrolamellar carcinoma; Pancreatic intraductal oncocytic papillary neoplasm.
 
 **Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
 
-DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. ([DNAJB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3337)). PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ([PRKACA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5566)). The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. ([DNAJB1::PRKACA liver tumor model](https://pubmed.ncbi.nlm.nih.gov/28923495/)).
+DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. ([DNAJB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3337)). PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ([PRKACA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5566)). The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. ([DNAJB1::PRKACA liver tumor model](https://pubmed.ncbi.nlm.nih.gov/28923495/)). DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology. ([Singhi et al. (2020), PRKACA/PRKACB fusions in pancreatobiliary IOPN](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/)).
 
 ## TMPRSS2::ERG
 
@@ -1616,13 +1618,15 @@ NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly an
 
 ## PTPRZ1::MET
 
-**Tumor scope:** High-grade glioma.
+**Tumor scope:** High-grade glioma; Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication).
 
 **Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
+**Clinical treatment classification:** clinically established. Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.
 
-PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. ([RNA sequencing of272 gliomas: PTPRZ1-MET discovery](https://genome.cshlp.org/content/early/2014/10/08/gr.165126.113.full.pdf)). In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis. ([RNA sequencing of272 gliomas: PTPRZ1-MET discovery](https://genome.cshlp.org/content/early/2014/10/08/gr.165126.113.full.pdf)).
+- **Vebreltinib (China) — Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication):** FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference. China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication. Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred. Sources: [Bao et al. (2026), randomized FUGEN vebreltinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12976379/), [NHSA-hosted manufacturer filing: registered vebreltinib indications](https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500153/YPSN202500153.pdf).
+
+PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. ([RNA sequencing of272 gliomas: PTPRZ1-MET discovery](https://genome.cshlp.org/content/early/2014/10/08/gr.165126.113.full.pdf)). In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis. ([RNA sequencing of272 gliomas: PTPRZ1-MET discovery](https://genome.cshlp.org/content/early/2014/10/08/gr.165126.113.full.pdf)). The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit. ([Bao et al. (2026), randomized FUGEN vebreltinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12976379/)). In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication. ([NHSA-hosted manufacturer filing: registered vebreltinib indications](https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500153/YPSN202500153.pdf)).
 
 ## BCAN::NTRK1
 
@@ -2555,6 +2559,68 @@ PAX8 encodes paired box 8. ([HGNC identity snapshot](https://www.genenames.org/d
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
 FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). PPHLN1 encodes periphilin 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). In cell models of the cholangiocarcinoma-associated FGFR2::PPHLN1 fusion, transformation required an active FGFR2 kinase and the PPHLN1 dimerization region. The fusion activated ERK, STAT3 and AKT signaling, and its biological activity depended on membrane localization. ([Li et al. (2020), FGFR2-PPHLN1 biological activation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7451725/)).
+
+## RBPMS::NTRK3
+
+**Tumor scope:** Papillary thyroid carcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** clinically established. Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.
+
+- **Larotrectinib — Qualifying NTRK-fusion-positive solid tumors:** Exact-partner subgroup n=3; ORR 67%. Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing. Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study. Sources: [Larotrectinib label: exact RBPMS::NTRK3 outcomes](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display).
+
+RBPMS encodes RNA binding protein, mRNA processing factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. ([NTRK3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4916)). RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence. ([Zhang et al. (2024), Finnish NTRK-positive papillary thyroid cancer cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC10852057/)).
+
+## ATP1B1::PRKACA
+
+**Tumor scope:** Pancreatic intraductal oncocytic papillary neoplasm.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
+
+ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase. ([ATP1B1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/481)). PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ([PRKACA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5566)). ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment. ([Singhi et al. (2020), PRKACA/PRKACB fusions in pancreatobiliary IOPN](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/)).
+
+## ATP1B1::PRKACB
+
+**Tumor scope:** Pancreatic intraductal oncocytic papillary neoplasm; Biliary intraductal oncocytic papillary neoplasm.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
+
+ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase. ([ATP1B1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/481)). PRKACB encodes protein kinase cAMP-activated catalytic subunit beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ATP1B1::PRKACB was detected in ten of 20 pancreatic and all three biliary intraductal oncocytic papillary neoplasms studied. Matched invasive components and preoperative specimens could carry the same fusion; these findings do not establish an approved fusion-selected therapy. ([Singhi et al. (2020), PRKACA/PRKACB fusions in pancreatobiliary IOPN](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/)).
+
+## YAP1::NUTM1
+
+**Tumor scope:** Poroma and porocarcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
+
+YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10413)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma. ([Sekine et al. (2019), YAP1 fusions in poroma and porocarcinoma](https://www.jci.org/articles/view/126185)).
+
+## EIF3E::RSPO2
+
+**Tumor scope:** Colorectal carcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
+
+EIF3E encodes eukaryotic translation initiation factor 3 subunit E. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RSPO2 encodes R-spondin 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence. ([Seshagiri et al. (2012), recurrent R-spondin fusions in colon cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/)).
+
+## PTPRK::RSPO3
+
+**Tumor scope:** Colorectal carcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
+
+PTPRK encodes protein tyrosine phosphatase receptor type K. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RSPO3 encodes R-spondin 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study. ([Seshagiri et al. (2012), recurrent R-spondin fusions in colon cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/)).
 
 ## ACIN1::NUTM1
 
@@ -4494,13 +4560,13 @@ YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 
 
 ## YAP1::MAML2
 
-**Tumor scope:** Pediatric ependymoma; Pediatric meningioma.
+**Tumor scope:** Pediatric ependymoma; Pediatric meningioma; Poroma and porocarcinoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.
 
-YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10413)). MAML2 encodes a transcriptional coactivator in Notch signaling. ([MAML2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84441)). YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10413)). MAML2 encodes a transcriptional coactivator in Notch signaling. ([MAML2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84441)). YAP1::MAML2 was reported in specimens labeled as Pediatric ependymoma; Pediatric meningioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma. ([Sekine et al. (2019), YAP1 fusions in poroma and porocarcinoma](https://www.jci.org/articles/view/126185)).
 
 ## ZC3HAV1::ABL2
 

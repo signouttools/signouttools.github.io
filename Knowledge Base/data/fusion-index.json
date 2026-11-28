@@ -4712,39 +4712,67 @@
       "disease_ids": [
         "fusion-context-94b46d536e8e"
       ],
-      "clinical_disease_ids": [],
+      "clinical_disease_ids": [
+        "fusion-context-94b46d536e8e"
+      ],
       "clinical_assessment": {
         "label": "ETV6::PDGFRB",
-        "record_text_sha256": "7181c6b85afa11d9ffcb07bec7a1d6646989c32b8a5ac54d51f24f03f80de264",
+        "record_text_sha256": "e63c084dc60572a7ae23d1b5b12f6c3e78f5ebddc97fdc6c0ad54a38f0685466",
         "reviewed_on": "2026-11-28",
-        "classification": "limited_clinical",
-        "meets_clinical_threshold": false,
-        "reason": "The retained cohort contains 18 exact-pair patients, but the response outcome is pooled with other PDGFRB fusions. Exact-pair response linkage was not cleared in this audit; imatinib regulatory context remains separate.",
-        "settings": [],
-        "source_ids": [],
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Imatinib",
+            "tumor_scope": "Adult PDGFRB-rearranged myelodysplastic/myeloproliferative disease",
+            "disease_ids": [
+              "fusion-context-94b46d536e8e"
+            ],
+            "scope_type": "disease",
+            "exact_pair_patients_min": 3,
+            "clinical_result": "Three exact-pair adults achieved hematologic and cytogenetic responses; fusion transcripts decreased, with one undetectable by week 36.",
+            "clinical_source_ids": [
+              "report-apperley-pdgfrb"
+            ],
+            "indication": "Adults with myelodysplastic/myeloproliferative disease associated with PDGFR gene rearrangements.",
+            "regulatory_source_ids": [
+              "cta-imatinib-label"
+            ],
+            "clinical_location": "Apperley Table 1, Patients 1–3; Results, fusion transcript and hematologic response",
+            "limitations": "Exclude the fourth patient with an unidentified partner. The later pooled PDGFRB cohort ORR is not an ETV6-only response rate.",
+            "jurisdiction": "US FDA"
+          }
+        ],
+        "source_ids": [
+          "report-apperley-pdgfrb",
+          "cta-imatinib-label"
+        ],
         "retained_claim_source_ids": [
-          "pdgfrb"
+          "pdgfrb",
+          "report-apperley-pdgfrb"
         ],
         "retained_evidence_types": [
+          "clinical_cohort_response",
           "fusion_mechanism",
           "therapeutics"
         ],
         "specialist_approved": false
       },
-      "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
+      "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {
@@ -9323,43 +9351,47 @@
       ],
       "aliases": [],
       "tumor_contexts": [
-        "Fibrolamellar carcinoma"
+        "Fibrolamellar carcinoma",
+        "Pancreatic intraductal oncocytic papillary neoplasm"
       ],
       "disease_ids": [
-        "atlas-v-fibrolamellar-carcinoma"
+        "atlas-v-fibrolamellar-carcinoma",
+        "fusion-context-8d4ca29027d8"
       ],
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "DNAJB1::PRKACA",
-        "record_text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+        "record_text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
         "reviewed_on": "2026-11-28",
         "classification": "other_supported",
         "meets_clinical_threshold": false,
-        "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "prkaca"
+          "prkaca",
+          "report-iopn"
         ],
         "retained_evidence_types": [
+          "diagnostic_association",
           "fusion_mechanism"
         ],
         "specialist_approved": false
       },
-      "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+      "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {
@@ -9969,44 +10001,76 @@
       ],
       "aliases": [],
       "tumor_contexts": [
-        "High-grade glioma"
+        "High-grade glioma",
+        "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
       ],
       "disease_ids": [
-        "fusion-context-b47a7ba074d4"
+        "fusion-context-b47a7ba074d4",
+        "fusion-context-17ac7396e400"
       ],
-      "clinical_disease_ids": [],
+      "clinical_disease_ids": [
+        "fusion-context-17ac7396e400"
+      ],
       "clinical_assessment": {
         "label": "PTPRZ1::MET",
-        "record_text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+        "record_text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
         "reviewed_on": "2026-11-28",
-        "classification": "other_supported",
-        "meets_clinical_threshold": false,
-        "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
-        "settings": [],
-        "source_ids": [],
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Vebreltinib (China)",
+            "tumor_scope": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+            "disease_ids": [
+              "fusion-context-17ac7396e400"
+            ],
+            "scope_type": "disease",
+            "exact_pair_patients_min": 42,
+            "clinical_result": "FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference.",
+            "clinical_source_ids": [
+              "report-fugen"
+            ],
+            "indication": "China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication.",
+            "regulatory_source_ids": [
+              "report-vebreltinib-indication"
+            ],
+            "clinical_location": "FUGEN Results, Table 1, Figure 2, secondary endpoints and IDH subgroup analysis",
+            "limitations": "Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred.",
+            "jurisdiction": "China NMPA"
+          }
+        ],
+        "source_ids": [
+          "report-fugen",
+          "report-vebreltinib-indication"
+        ],
         "retained_claim_source_ids": [
-          "audit-solid-ptprz1-met-discovery"
+          "audit-solid-ptprz1-met-discovery",
+          "report-fugen",
+          "report-vebreltinib-indication"
         ],
         "retained_evidence_types": [
+          "clinical_cohort_response",
           "fusion_mechanism",
-          "prognosis"
+          "prognosis",
+          "regulatory_indication"
         ],
         "specialist_approved": false
       },
-      "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+      "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {
@@ -15486,6 +15550,375 @@
         "source_ids": [],
         "retained_claim_source_ids": [
           "adult-fgfr2-pphln1"
+        ],
+        "retained_evidence_types": [
+          "experimental_function"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-rbpms-ntrk3",
+      "label": "RBPMS::NTRK3",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "RBPMS",
+          "hgnc_id": "HGNC:19097",
+          "ncbi_gene_id": "11030"
+        },
+        {
+          "symbol": "NTRK3",
+          "hgnc_id": "HGNC:8033",
+          "ncbi_gene_id": "4916"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "disease_ids": [
+        "atlas-v-papillary-thyroid-carcinoma"
+      ],
+      "clinical_disease_ids": [
+        "atlas-v-papillary-thyroid-carcinoma"
+      ],
+      "clinical_assessment": {
+        "label": "RBPMS::NTRK3",
+        "record_text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+        "reviewed_on": "2026-11-28",
+        "classification": "clinically_established",
+        "meets_clinical_threshold": true,
+        "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+        "settings": [
+          {
+            "therapy": "Larotrectinib",
+            "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+            "disease_ids": [
+              "atlas-v-papillary-thyroid-carcinoma"
+            ],
+            "scope_type": "solid_tumors",
+            "exact_pair_patients_min": 3,
+            "clinical_result": "Exact-partner subgroup n=3; ORR 67%.",
+            "clinical_source_ids": [
+              "report-laro-label"
+            ],
+            "indication": "Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing.",
+            "regulatory_source_ids": [
+              "report-laro-label"
+            ],
+            "clinical_location": "Table 7; sections 1 and 2.1",
+            "limitations": "Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study.",
+            "jurisdiction": "US FDA"
+          }
+        ],
+        "source_ids": [
+          "report-laro-label"
+        ],
+        "retained_claim_source_ids": [
+          "report-rbpms-thyroid"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-atp1b1-prkaca",
+      "label": "ATP1B1::PRKACA",
+      "event_class": "fusion_transcript",
+      "partners": [
+        {
+          "symbol": "ATP1B1",
+          "hgnc_id": "HGNC:804",
+          "ncbi_gene_id": "481"
+        },
+        {
+          "symbol": "PRKACA",
+          "hgnc_id": "HGNC:9380",
+          "ncbi_gene_id": "5566"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm"
+      ],
+      "disease_ids": [
+        "fusion-context-8d4ca29027d8"
+      ],
+      "clinical_disease_ids": [],
+      "clinical_assessment": {
+        "label": "ATP1B1::PRKACA",
+        "record_text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-iopn"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-atp1b1-prkacb",
+      "label": "ATP1B1::PRKACB",
+      "event_class": "fusion_transcript",
+      "partners": [
+        {
+          "symbol": "ATP1B1",
+          "hgnc_id": "HGNC:804",
+          "ncbi_gene_id": "481"
+        },
+        {
+          "symbol": "PRKACB",
+          "hgnc_id": "HGNC:9381",
+          "ncbi_gene_id": "5567"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm",
+        "Biliary intraductal oncocytic papillary neoplasm"
+      ],
+      "disease_ids": [
+        "fusion-context-8d4ca29027d8",
+        "fusion-context-ec51d4ee7eba"
+      ],
+      "clinical_disease_ids": [],
+      "clinical_assessment": {
+        "label": "ATP1B1::PRKACB",
+        "record_text_sha256": "b91c7bb323ac32ad8cf46106fd3234c9dd9dc79d174e26546beb92476ea17a48",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-iopn"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-yap1-nutm1",
+      "label": "YAP1::NUTM1",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "YAP1",
+          "hgnc_id": "HGNC:16262",
+          "ncbi_gene_id": "10413"
+        },
+        {
+          "symbol": "NUTM1",
+          "hgnc_id": "HGNC:29919",
+          "ncbi_gene_id": "256646"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Poroma and porocarcinoma"
+      ],
+      "disease_ids": [
+        "fusion-context-717a71757edf"
+      ],
+      "clinical_disease_ids": [],
+      "clinical_assessment": {
+        "label": "YAP1::NUTM1",
+        "record_text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-poroma"
+        ],
+        "retained_evidence_types": [
+          "diagnostic_association"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-eif3e-rspo2",
+      "label": "EIF3E::RSPO2",
+      "event_class": "promoter_substitution",
+      "partners": [
+        {
+          "symbol": "EIF3E",
+          "hgnc_id": "HGNC:3277",
+          "ncbi_gene_id": "3646"
+        },
+        {
+          "symbol": "RSPO2",
+          "hgnc_id": "HGNC:28583",
+          "ncbi_gene_id": "340419"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "disease_ids": [
+        "refseq-tumor-9ec030c325ea"
+      ],
+      "clinical_disease_ids": [],
+      "clinical_assessment": {
+        "label": "EIF3E::RSPO2",
+        "record_text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-rspo"
+        ],
+        "retained_evidence_types": [
+          "experimental_function"
+        ],
+        "specialist_approved": false
+      },
+      "evidence_scope": "pair_specific_review",
+      "editorial": {
+        "status": "draft",
+        "revision": 2,
+        "drafted_on": "2026-11-28",
+        "source_checked_on": "2026-11-28",
+        "reviewer": null,
+        "pathologist_review": "pending",
+        "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+      },
+      "audit": {
+        "status": "primary_fulltext_supported",
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+      }
+    },
+    {
+      "id": "fusion-ptprk-rspo3",
+      "label": "PTPRK::RSPO3",
+      "event_class": "chimeric_fusion",
+      "partners": [
+        {
+          "symbol": "PTPRK",
+          "hgnc_id": "HGNC:9674",
+          "ncbi_gene_id": "5796"
+        },
+        {
+          "symbol": "RSPO3",
+          "hgnc_id": "HGNC:20866",
+          "ncbi_gene_id": "84870"
+        }
+      ],
+      "aliases": [],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "disease_ids": [
+        "refseq-tumor-9ec030c325ea"
+      ],
+      "clinical_disease_ids": [],
+      "clinical_assessment": {
+        "label": "PTPRK::RSPO3",
+        "record_text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+        "reviewed_on": "2026-11-28",
+        "classification": "other_supported",
+        "meets_clinical_threshold": false,
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+        "settings": [],
+        "source_ids": [],
+        "retained_claim_source_ids": [
+          "report-rspo"
         ],
         "retained_evidence_types": [
           "experimental_function"
@@ -27811,48 +28244,48 @@
       "aliases": [],
       "tumor_contexts": [
         "Pediatric ependymoma",
-        "Pediatric meningioma"
+        "Pediatric meningioma",
+        "Poroma and porocarcinoma"
       ],
       "disease_ids": [
         "fusion-context-10a46607941b",
-        "fusion-context-d578282b40b6"
+        "fusion-context-d578282b40b6",
+        "fusion-context-717a71757edf"
       ],
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "YAP1::MAML2",
-        "record_text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+        "record_text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
         "reviewed_on": "2026-11-28",
-        "classification": "observation_only",
+        "classification": "other_supported",
         "meets_clinical_threshold": false,
-        "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+        "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "liu-2023-pediatric-cohort"
+          "liu-2023-pediatric-cohort",
+          "report-poroma"
         ],
         "retained_evidence_types": [
+          "diagnostic_association",
           "tumor_relevance"
         ],
-        "specialist_approved": false,
-        "focused_check": {
-          "ledger": "clinical-focus-completion.json",
-          "finding": "Metaplastic thymoma/poroid tumor diagnostic series and surgery outcomes do not establish a fusion-selected systemic treatment. Disease-specific treatment or YAP/TEAD experimental activity is not exact-pair efficacy."
-        }
+        "specialist_approved": false
       },
-      "evidence_scope": "cohort_observation",
+      "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-28",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+        "audited_on": "2026-11-28",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {
@@ -28230,6 +28663,12 @@
     "fusions/fusion-fgfr3-baiap2l1.json",
     "fusions/fusion-pax8-pparg.json",
     "fusions/fusion-fgfr2-pphln1.json",
+    "fusions/fusion-rbpms-ntrk3.json",
+    "fusions/fusion-atp1b1-prkaca.json",
+    "fusions/fusion-atp1b1-prkacb.json",
+    "fusions/fusion-yap1-nutm1.json",
+    "fusions/fusion-eif3e-rspo2.json",
+    "fusions/fusion-ptprk-rspo3.json",
     "fusions/fusion-acin1-nutm1.json",
     "fusions/fusion-afap1-ntrk2.json",
     "fusions/fusion-agk-braf.json",

@@ -1,0 +1,159 @@
+{
+  "id": "fusion-rbpms-ntrk3",
+  "label": "RBPMS::NTRK3",
+  "event_class": "chimeric_fusion",
+  "partners": [
+    {
+      "symbol": "RBPMS",
+      "hgnc_id": "HGNC:19097",
+      "ncbi_gene_id": "11030"
+    },
+    {
+      "symbol": "NTRK3",
+      "hgnc_id": "HGNC:8033",
+      "ncbi_gene_id": "4916"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Papillary thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "atlas-v-papillary-thyroid-carcinoma"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "RBPMS",
+      "text": "RBPMS encodes RNA binding protein, mRNA processing factor.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "58225ab4d2df189ac02564caa596c748db1a99bea8a3b477d3c44fe0f67e3faf",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19097",
+          "location": "Frozen HGNC TSV: HGNC:19097, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NTRK3",
+      "text": "NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-4916"
+      ],
+      "claim_sha256": "68a5e4e1fb84e065d6925ecacfd4787dee312a1242504b1e9f4d9051aae4ca01",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4916",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4916",
+          "location": "NCBI Gene 4916 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "7fc2c515dbc4dd53b333df89fc2da002ad825714aa01ac4290acd525d1b3c1f0"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence.",
+      "source_ids": [
+        "report-rbpms-thyroid"
+      ],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "4f4ec68b06575d1b94105b8375c6e02e410112f91b682e63492f8570c3eca2c7",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-rbpms-thyroid",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10852057/",
+          "location": "Results, Patients with NTRK gene fusion; Table 1 patient 4. Occurrence and in-frame junctions; this patient did not receive a TRK inhibitor.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "6025f8928cccaf7270f6629ba39ce3f7631b2b37b5f30f9e5fdf1e026976d7ad"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "RBPMS encodes RNA binding protein, mRNA processing factor. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-4916",
+      "report-rbpms-thyroid"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+  "clinical_assessment": {
+    "label": "RBPMS::NTRK3",
+    "record_text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+    "reviewed_on": "2026-11-28",
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+    "settings": [
+      {
+        "therapy": "Larotrectinib",
+        "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+        "disease_ids": [
+          "atlas-v-papillary-thyroid-carcinoma"
+        ],
+        "scope_type": "solid_tumors",
+        "exact_pair_patients_min": 3,
+        "clinical_result": "Exact-partner subgroup n=3; ORR 67%.",
+        "clinical_source_ids": [
+          "report-laro-label"
+        ],
+        "indication": "Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing.",
+        "regulatory_source_ids": [
+          "report-laro-label"
+        ],
+        "clinical_location": "Table 7; sections 1 and 2.1",
+        "limitations": "Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study.",
+        "jurisdiction": "US FDA"
+      }
+    ],
+    "source_ids": [
+      "report-laro-label"
+    ],
+    "retained_claim_source_ids": [
+      "report-rbpms-thyroid"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": [
+    "atlas-v-papillary-thyroid-carcinoma"
+  ]
+}

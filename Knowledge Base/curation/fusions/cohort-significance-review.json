@@ -1,16 +1,16 @@
 {
   "reviewed_on": "2026-11-28",
   "screened_entries": 196,
-  "primary_occurrence_or_function_reviewed": 36,
+  "primary_occurrence_or_function_reviewed": 37,
   "experimental_function_supported": 12,
   "status_counts": {
-    "additional_primary_occurrence_reviewed": 13,
+    "additional_primary_occurrence_reviewed": 14,
     "clinical_outcome_reviewed": 11,
     "experimental_function_reviewed": 12,
     "lead_not_supportive_exact_pair_open": 15,
     "non_pubmed_or_missing_literature_lead": 17,
     "primary_candidate_exact_claim_review_pending": 98,
-    "review_reference_discovery_only": 30
+    "review_reference_discovery_only": 29
   },
   "entries": [
     {
@@ -5341,10 +5341,10 @@
         "Journal Article",
         "Research Support, N.I.H., Extramural"
       ],
-      "review_status": "review_reference_discovery_only",
-      "biological_significance": "not_upgraded_to_functional_claim",
-      "clinical_significance": "no_new_patient_treatment_or_prognostic_claim",
-      "limits": "Metadata screening is not full-text verification. A candidate article may cover a different pair or summarize earlier reports.",
+      "review_status": "additional_primary_occurrence_reviewed",
+      "biological_significance": "primary_poroid_tumor_diagnostic_association",
+      "clinical_significance": "no_established_exact_pair_treatment_claim",
+      "limits": "Primary poroma/porocarcinoma counts verified; no treatment or benign-versus-malignant prediction inferred. Prior focused clinical checks remain historical receipts.",
       "review_priority": "other_biological_or_diagnostic",
       "clinical_focus_disposition": "focused_check_complete_not_cleared",
       "clinical_focus_followup": {
@@ -5357,7 +5357,11 @@
         ],
         "review_ledger": "clinical-focus-completion.json",
         "runtime_claim_added": false
-      }
+      },
+      "reviewed_source_ids": [
+        "report-poroma"
+      ],
+      "latest_review_pass": "report-information-gaps-2026-11-28"
     },
     {
       "label": "ZC3HAV1::ABL2",
@@ -5416,14 +5420,13 @@
     "Clinical outcome review includes treatment documented without a confirmed objective response; this is separately typed as clinical_treatment_observation.",
     "Fifteen non-supportive named leads remain open for alternative exact-pair primary evidence and are included in the remaining-review count."
   ],
-  "remaining_exact_claim_review": 160,
+  "remaining_exact_claim_review": 159,
   "latest_pass": {
-    "id": "clinical-focus-completion-2026-11-28",
-    "targeted_clinical_source_checks": 110,
-    "newly_qualifying_entries": 0,
-    "new_runtime_claims": 0,
-    "unpromoted_observations": 160,
-    "awaiting_first_focused_check": 0
+    "id": "report-information-gaps-2026-11-28",
+    "newly_adjudicated_observations": 1,
+    "new_entry_count": 6,
+    "existing_records_updated": 4,
+    "scope": "Primary-source diagnostic and clinical additions; original focused-check receipts preserved."
   },
   "open_review_queue": [
     "ALK::BIRC6",
@@ -5581,7 +5584,6 @@
     "XPO1::MLLT10",
     "XPO1::TNRC18",
     "YAP1::KDM2B",
-    "YAP1::MAML2",
     "YAP1::SIRAL1",
     "ZFTA::MAML2",
     "ZFTA::NCOA2",
@@ -5620,13 +5622,21 @@
       "newly_qualifying_entries": 0,
       "new_runtime_claims": 0,
       "unpromoted_observations": 160
+    },
+    {
+      "id": "clinical-focus-completion-2026-11-28",
+      "targeted_clinical_source_checks": 110,
+      "newly_qualifying_entries": 0,
+      "new_runtime_claims": 0,
+      "unpromoted_observations": 160,
+      "awaiting_first_focused_check": 0
     }
   ],
   "clinical_source_screen": {
     "reviewed_on": "2026-11-28",
     "status": "focused_screen_complete",
-    "open_observations": 160,
-    "with_recorded_source_checks": 160,
+    "open_observations": 159,
+    "with_recorded_source_checks": 159,
     "awaiting_targeted_source_check": 0,
     "qualified_this_pass": 0,
     "source_check_ledger": "clinical-focus-completion.json",

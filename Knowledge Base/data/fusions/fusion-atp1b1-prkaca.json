@@ -1,0 +1,134 @@
+{
+  "id": "fusion-atp1b1-prkaca",
+  "label": "ATP1B1::PRKACA",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ATP1B1",
+      "hgnc_id": "HGNC:804",
+      "ncbi_gene_id": "481"
+    },
+    {
+      "symbol": "PRKACA",
+      "hgnc_id": "HGNC:9380",
+      "ncbi_gene_id": "5566"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Pancreatic intraductal oncocytic papillary neoplasm"
+  ],
+  "disease_ids": [
+    "fusion-context-8d4ca29027d8"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ATP1B1",
+      "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase.",
+      "source_ids": [
+        "ncbi-481"
+      ],
+      "claim_sha256": "83d8c45e45362d98504c76a73c93d7469435052dcf79c32f88fef2d1834c73a1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-481",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/481",
+          "location": "NCBI Gene 481 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "b4282321f575cac1dcfce79a3e119ca5ca84343bf032519e6be4ff8635716aa2"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRKACA",
+      "text": "PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A.",
+      "source_ids": [
+        "ncbi-5566"
+      ],
+      "claim_sha256": "976c70561bbabb65ca885413988cb2545969cb165c4506c1e793ff52b7dbd15b",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-5566",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5566",
+          "location": "NCBI Gene 5566 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "f6a3463377d2f3a8e4ed8edef32501b4090c7fecf39b2c32c290eedf6d95cf92"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment.",
+      "source_ids": [
+        "report-iopn"
+      ],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "13011169ba9531ccd7e46ea82c71d41dcca44d4e8ee2b4f335061b63d239201d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-iopn",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+          "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment.",
+    "source_ids": [
+      "ncbi-481",
+      "ncbi-5566",
+      "report-iopn"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+  "clinical_assessment": {
+    "label": "ATP1B1::PRKACA",
+    "record_text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report-iopn"
+    ],
+    "retained_evidence_types": [
+      "diagnostic_association"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

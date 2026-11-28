@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Fibrolamellar carcinoma"
+    "Fibrolamellar carcinoma",
+    "Pancreatic intraductal oncocytic papillary neoplasm"
   ],
   "disease_ids": [
-    "atlas-v-fibrolamellar-carcinoma"
+    "atlas-v-fibrolamellar-carcinoma",
+    "fusion-context-8d4ca29027d8"
   ],
   "sections": [
     {
@@ -80,48 +82,74 @@
           "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+      "source_ids": [
+        "report-iopn"
+      ],
+      "tumor_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "8a06f47f9a1ea10785d43408fa0b1d8d09209f1abd02f362d99a4d792c23eea3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-iopn",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+          "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma.",
+    "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
     "source_ids": [
       "ncbi-3337",
       "ncbi-5566",
-      "prkaca"
+      "prkaca",
+      "report-iopn"
     ]
   },
-  "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Also reported in selected pancreatobiliary tumors; a liver origin cannot be assigned from this pair alone."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+  "text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
   "clinical_assessment": {
     "label": "DNAJB1::PRKACA",
-    "record_text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+    "record_text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
     "reviewed_on": "2026-11-28",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "prkaca"
+      "prkaca",
+      "report-iopn"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism"
     ],
     "specialist_approved": false

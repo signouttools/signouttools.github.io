@@ -14,13 +14,13 @@
     "meaning": "Clinical classification applies only to the listed settings. Failure to meet the evidence gate is not proof of nonactionability, lack of diagnostic validity or ineligibility under a broader biomarker label. All editorial records remain specialist-unapproved drafts."
   },
   "classification_counts": {
-    "clinically_established": 31,
-    "other_supported": 134,
+    "clinically_established": 34,
+    "other_supported": 139,
     "indication_only": 31,
-    "limited_clinical": 19,
-    "observation_only": 230
+    "limited_clinical": 18,
+    "observation_only": 229
   },
-  "entry_count": 445,
+  "entry_count": 451,
   "added_sources": [
     {
       "id": "cta-laro-label",
@@ -2095,17 +2095,43 @@
     },
     {
       "label": "ETV6::PDGFRB",
-      "record_text_sha256": "7181c6b85afa11d9ffcb07bec7a1d6646989c32b8a5ac54d51f24f03f80de264",
+      "record_text_sha256": "e63c084dc60572a7ae23d1b5b12f6c3e78f5ebddc97fdc6c0ad54a38f0685466",
       "reviewed_on": "2026-11-28",
-      "classification": "limited_clinical",
-      "meets_clinical_threshold": false,
-      "reason": "The retained cohort contains 18 exact-pair patients, but the response outcome is pooled with other PDGFRB fusions. Exact-pair response linkage was not cleared in this audit; imatinib regulatory context remains separate.",
-      "settings": [],
-      "source_ids": [],
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Imatinib",
+          "tumor_scope": "Adult PDGFRB-rearranged myelodysplastic/myeloproliferative disease",
+          "disease_ids": [
+            "fusion-context-94b46d536e8e"
+          ],
+          "scope_type": "disease",
+          "exact_pair_patients_min": 3,
+          "clinical_result": "Three exact-pair adults achieved hematologic and cytogenetic responses; fusion transcripts decreased, with one undetectable by week 36.",
+          "clinical_source_ids": [
+            "report-apperley-pdgfrb"
+          ],
+          "indication": "Adults with myelodysplastic/myeloproliferative disease associated with PDGFR gene rearrangements.",
+          "regulatory_source_ids": [
+            "cta-imatinib-label"
+          ],
+          "clinical_location": "Apperley Table 1, Patients 1–3; Results, fusion transcript and hematologic response",
+          "limitations": "Exclude the fourth patient with an unidentified partner. The later pooled PDGFRB cohort ORR is not an ETV6-only response rate.",
+          "jurisdiction": "US FDA"
+        }
+      ],
+      "source_ids": [
+        "report-apperley-pdgfrb",
+        "cta-imatinib-label"
+      ],
       "retained_claim_source_ids": [
-        "pdgfrb"
+        "pdgfrb",
+        "report-apperley-pdgfrb"
       ],
       "retained_evidence_types": [
+        "clinical_cohort_response",
         "fusion_mechanism",
         "therapeutics"
       ],
@@ -3547,17 +3573,19 @@
     },
     {
       "label": "DNAJB1::PRKACA",
-      "record_text_sha256": "b1b18fc0e15c8a273aefff668b4bb707055596ed0b9db9611d65d3664fad960a",
+      "record_text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
       "reviewed_on": "2026-11-28",
       "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "prkaca"
+        "prkaca",
+        "report-iopn"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "fusion_mechanism"
       ],
       "specialist_approved": false
@@ -3742,19 +3770,47 @@
     },
     {
       "label": "PTPRZ1::MET",
-      "record_text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+      "record_text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
       "reviewed_on": "2026-11-28",
-      "classification": "other_supported",
-      "meets_clinical_threshold": false,
-      "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
-      "settings": [],
-      "source_ids": [],
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Vebreltinib (China)",
+          "tumor_scope": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+          "disease_ids": [
+            "fusion-context-17ac7396e400"
+          ],
+          "scope_type": "disease",
+          "exact_pair_patients_min": 42,
+          "clinical_result": "FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference.",
+          "clinical_source_ids": [
+            "report-fugen"
+          ],
+          "indication": "China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication.",
+          "regulatory_source_ids": [
+            "report-vebreltinib-indication"
+          ],
+          "clinical_location": "FUGEN Results, Table 1, Figure 2, secondary endpoints and IDH subgroup analysis",
+          "limitations": "Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred.",
+          "jurisdiction": "China NMPA"
+        }
+      ],
+      "source_ids": [
+        "report-fugen",
+        "report-vebreltinib-indication"
+      ],
       "retained_claim_source_ids": [
-        "audit-solid-ptprz1-met-discovery"
+        "audit-solid-ptprz1-met-discovery",
+        "report-fugen",
+        "report-vebreltinib-indication"
       ],
       "retained_evidence_types": [
+        "clinical_cohort_response",
         "fusion_mechanism",
-        "prognosis"
+        "prognosis",
+        "regulatory_indication"
       ],
       "specialist_approved": false
     },
@@ -5377,6 +5433,131 @@
       "source_ids": [],
       "retained_claim_source_ids": [
         "adult-fgfr2-pphln1"
+      ],
+      "retained_evidence_types": [
+        "experimental_function"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "RBPMS::NTRK3",
+      "record_text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+      "reviewed_on": "2026-11-28",
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Larotrectinib",
+          "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+          "disease_ids": [
+            "atlas-v-papillary-thyroid-carcinoma"
+          ],
+          "scope_type": "solid_tumors",
+          "exact_pair_patients_min": 3,
+          "clinical_result": "Exact-partner subgroup n=3; ORR 67%.",
+          "clinical_source_ids": [
+            "report-laro-label"
+          ],
+          "indication": "Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing.",
+          "regulatory_source_ids": [
+            "report-laro-label"
+          ],
+          "clinical_location": "Table 7; sections 1 and 2.1",
+          "limitations": "Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study.",
+          "jurisdiction": "US FDA"
+        }
+      ],
+      "source_ids": [
+        "report-laro-label"
+      ],
+      "retained_claim_source_ids": [
+        "report-rbpms-thyroid"
+      ],
+      "retained_evidence_types": [
+        "diagnostic_association"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "ATP1B1::PRKACA",
+      "record_text_sha256": "582a7e8fe10a0f78a87d9c30b30189e5c296f94b3c2ed77adf29c29800c68c19",
+      "reviewed_on": "2026-11-28",
+      "classification": "other_supported",
+      "meets_clinical_threshold": false,
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+      "settings": [],
+      "source_ids": [],
+      "retained_claim_source_ids": [
+        "report-iopn"
+      ],
+      "retained_evidence_types": [
+        "diagnostic_association"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "ATP1B1::PRKACB",
+      "record_text_sha256": "b91c7bb323ac32ad8cf46106fd3234c9dd9dc79d174e26546beb92476ea17a48",
+      "reviewed_on": "2026-11-28",
+      "classification": "other_supported",
+      "meets_clinical_threshold": false,
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+      "settings": [],
+      "source_ids": [],
+      "retained_claim_source_ids": [
+        "report-iopn"
+      ],
+      "retained_evidence_types": [
+        "diagnostic_association"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "YAP1::NUTM1",
+      "record_text_sha256": "aca835643b71a6a3c95a53fc59c829ecfb3cba14c42215d70ae7baff27d679df",
+      "reviewed_on": "2026-11-28",
+      "classification": "other_supported",
+      "meets_clinical_threshold": false,
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+      "settings": [],
+      "source_ids": [],
+      "retained_claim_source_ids": [
+        "report-poroma"
+      ],
+      "retained_evidence_types": [
+        "diagnostic_association"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "EIF3E::RSPO2",
+      "record_text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+      "reviewed_on": "2026-11-28",
+      "classification": "other_supported",
+      "meets_clinical_threshold": false,
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+      "settings": [],
+      "source_ids": [],
+      "retained_claim_source_ids": [
+        "report-rspo"
+      ],
+      "retained_evidence_types": [
+        "experimental_function"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "PTPRK::RSPO3",
+      "record_text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+      "reviewed_on": "2026-11-28",
+      "classification": "other_supported",
+      "meets_clinical_threshold": false,
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+      "settings": [],
+      "source_ids": [],
+      "retained_claim_source_ids": [
+        "report-rspo"
       ],
       "retained_evidence_types": [
         "experimental_function"
@@ -9520,24 +9701,22 @@
     },
     {
       "label": "YAP1::MAML2",
-      "record_text_sha256": "1a69495be6b605bb30eeddbe7dec207afb761423548f66daca1783c99565e457",
+      "record_text_sha256": "3d6a53c2ba4472495651cd42dc1688b5431b3ba0fc6b2a9e6165ad20a30e3489",
       "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "report-poroma"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
-      "specialist_approved": false,
-      "focused_check": {
-        "ledger": "clinical-focus-completion.json",
-        "finding": "Metaplastic thymoma/poroid tumor diagnostic series and surgery outcomes do not establish a fusion-selected systemic treatment. Disease-specific treatment or YAP/TEAD experimental activity is not exact-pair efficacy."
-      }
+      "specialist_approved": false
     },
     {
       "label": "ZC3HAV1::ABL2",
@@ -9579,10 +9758,11 @@
     }
   ],
   "limits": [
-    "All 445 retained records were classified against their retained claims and explicit positive evidence receipts. This is not a new exhaustive literature search for every non-established record.",
+    "All 451 retained records were classified against their retained claims and explicit positive evidence receipts. This is not a new exhaustive literature search for every non-established record.",
     "A primary FDA trial-results table is clinical evidence; its patient outcome receipt is distinct from its indication paragraph.",
     "The verified list is conservative. Entries whose exact-pair outcome linkage is not verified are labeled accordingly, rather than declared clinically ineffective.",
     "FDA PDF downloads for several reviews failed although the extracted primary tables were accessible via web; no local hash is asserted for those reviews.",
-    "NCOA4::RET treatment evidence is explicitly restricted to the non-lung/non-thyroid cohort; ATP1B1::NRG1 proof here is pancreatic, not lung."
+    "NCOA4::RET treatment evidence is explicitly restricted to the non-lung/non-thyroid cohort; ATP1B1::NRG1 proof here is pancreatic, not lung.",
+    "PTPRZ1::MET is established only in the stated China treatment setting; it is not an FDA glioma indication. Report-prompted primary-source updates are recorded separately."
   ]
 }

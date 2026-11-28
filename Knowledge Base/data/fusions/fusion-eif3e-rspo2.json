@@ -1,0 +1,133 @@
+{
+  "id": "fusion-eif3e-rspo2",
+  "label": "EIF3E::RSPO2",
+  "event_class": "promoter_substitution",
+  "partners": [
+    {
+      "symbol": "EIF3E",
+      "hgnc_id": "HGNC:3277",
+      "ncbi_gene_id": "3646"
+    },
+    {
+      "symbol": "RSPO2",
+      "hgnc_id": "HGNC:28583",
+      "ncbi_gene_id": "340419"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Colorectal carcinoma"
+  ],
+  "disease_ids": [
+    "refseq-tumor-9ec030c325ea"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "EIF3E",
+      "text": "EIF3E encodes eukaryotic translation initiation factor 3 subunit E.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "2c7bee75c3aec64740a2a80133b864f77e99f289e5d3f7973ce702bb8ec0d2d4",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3277",
+          "location": "Frozen HGNC TSV: HGNC:3277, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "RSPO2",
+      "text": "RSPO2 encodes R-spondin 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "669b8b579d74aa4996a84c6e125facf405f9a1222545228f307b0b2414b7c49c",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28583",
+          "location": "Frozen HGNC TSV: HGNC:28583, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence.",
+      "source_ids": [
+        "report-rspo"
+      ],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "74e758f8414afb14f2c3bcc9a9580e99263451b5b4a292f9a23a4d9931e853c3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-rspo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/",
+          "location": "Results and Figure 3: EIF3E::RSPO2 and PTPRK::RSPO3 junction validation, RSPO overexpression and Wnt reporter assays.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "07728cc83ddd33f80e5715a60c190e072187e50ae4d1d894ed7205796cc1736a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "EIF3E encodes eukaryotic translation initiation factor 3 subunit E. RSPO2 encodes R-spondin 2. EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence.",
+    "source_ids": [
+      "hgnc",
+      "report-rspo"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+  "clinical_assessment": {
+    "label": "EIF3E::RSPO2",
+    "record_text_sha256": "2d8e7987254ce52722becae9a0b0c9d30093ac27cf1c763fafa10f4ed0ed5c02",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report-rspo"
+    ],
+    "retained_evidence_types": [
+      "experimental_function"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}

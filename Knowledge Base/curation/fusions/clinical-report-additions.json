@@ -1,0 +1,136 @@
+{
+  "reviewed_on": "2026-11-28",
+  "scope": "Source-checked clinical updates prompted by report; diagnosis and treatment remain separate.",
+  "entries": [
+    {
+      "label": "RBPMS::NTRK3",
+      "record_text_sha256": "4e4e1e221a3e97b273d75d550a776a93d09a5bd2025f4ac671f0f80d8a5b70d7",
+      "reviewed_on": "2026-11-28",
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Larotrectinib",
+          "tumor_scope": "Qualifying NTRK-fusion-positive solid tumors",
+          "disease_ids": [
+            "atlas-v-papillary-thyroid-carcinoma"
+          ],
+          "scope_type": "solid_tumors",
+          "exact_pair_patients_min": 3,
+          "clinical_result": "Exact-partner subgroup n=3; ORR 67%.",
+          "clinical_source_ids": [
+            "report-laro-label"
+          ],
+          "indication": "Adult/pediatric solid tumors with an NTRK fusion without known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression following treatment; FDA-approved testing.",
+          "regulatory_source_ids": [
+            "report-laro-label"
+          ],
+          "clinical_location": "Table 7; sections 1 and 2.1",
+          "limitations": "Small subgroup pooled across histologies; no thyroid-specific response rate inferred from the separate Finnish occurrence study.",
+          "jurisdiction": "US FDA"
+        }
+      ],
+      "source_ids": [
+        "report-laro-label"
+      ],
+      "retained_claim_source_ids": [
+        "report-rbpms-thyroid"
+      ],
+      "retained_evidence_types": [
+        "diagnostic_association"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "ETV6::PDGFRB",
+      "record_text_sha256": "e63c084dc60572a7ae23d1b5b12f6c3e78f5ebddc97fdc6c0ad54a38f0685466",
+      "reviewed_on": "2026-11-28",
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Imatinib",
+          "tumor_scope": "Adult PDGFRB-rearranged myelodysplastic/myeloproliferative disease",
+          "disease_ids": [
+            "fusion-context-94b46d536e8e"
+          ],
+          "scope_type": "disease",
+          "exact_pair_patients_min": 3,
+          "clinical_result": "Three exact-pair adults achieved hematologic and cytogenetic responses; fusion transcripts decreased, with one undetectable by week 36.",
+          "clinical_source_ids": [
+            "report-apperley-pdgfrb"
+          ],
+          "indication": "Adults with myelodysplastic/myeloproliferative disease associated with PDGFR gene rearrangements.",
+          "regulatory_source_ids": [
+            "cta-imatinib-label"
+          ],
+          "clinical_location": "Apperley Table 1, Patients 1–3; Results, fusion transcript and hematologic response",
+          "limitations": "Exclude the fourth patient with an unidentified partner. The later pooled PDGFRB cohort ORR is not an ETV6-only response rate.",
+          "jurisdiction": "US FDA"
+        }
+      ],
+      "source_ids": [
+        "report-apperley-pdgfrb",
+        "cta-imatinib-label"
+      ],
+      "retained_claim_source_ids": [
+        "pdgfrb",
+        "report-apperley-pdgfrb"
+      ],
+      "retained_evidence_types": [
+        "clinical_cohort_response",
+        "fusion_mechanism",
+        "therapeutics"
+      ],
+      "specialist_approved": false
+    },
+    {
+      "label": "PTPRZ1::MET",
+      "record_text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
+      "reviewed_on": "2026-11-28",
+      "classification": "clinically_established",
+      "meets_clinical_threshold": true,
+      "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+      "settings": [
+        {
+          "therapy": "Vebreltinib (China)",
+          "tumor_scope": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+          "disease_ids": [
+            "fusion-context-17ac7396e400"
+          ],
+          "scope_type": "disease",
+          "exact_pair_patients_min": 42,
+          "clinical_result": "FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference.",
+          "clinical_source_ids": [
+            "report-fugen"
+          ],
+          "indication": "China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication.",
+          "regulatory_source_ids": [
+            "report-vebreltinib-indication"
+          ],
+          "clinical_location": "FUGEN Results, Table 1, Figure 2, secondary endpoints and IDH subgroup analysis",
+          "limitations": "Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred.",
+          "jurisdiction": "China NMPA"
+        }
+      ],
+      "source_ids": [
+        "report-fugen",
+        "report-vebreltinib-indication"
+      ],
+      "retained_claim_source_ids": [
+        "audit-solid-ptprz1-met-discovery",
+        "report-fugen",
+        "report-vebreltinib-indication"
+      ],
+      "retained_evidence_types": [
+        "clinical_cohort_response",
+        "fusion_mechanism",
+        "prognosis",
+        "regulatory_indication"
+      ],
+      "specialist_approved": false
+    }
+  ]
+}

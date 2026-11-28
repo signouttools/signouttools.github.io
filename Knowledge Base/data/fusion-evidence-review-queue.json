@@ -1,7 +1,7 @@
 {
   "built_on": "2026-11-28",
   "status": "source_audit_applied_specialist_review_pending",
-  "claim_count": 1501,
+  "claim_count": 1524,
   "claims": [
     {
       "fusion_id": "fusion-eml4-alk",
@@ -3189,6 +3189,18 @@
       "claim_sha256": "1b9b4320c64196bb0f1518c66f9ee4d8511c6ee317f9804c27e63bdb431bb142",
       "source_ids": [
         "pdgfrb"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-etv6-pdgfrb",
+      "label": "ETV6::PDGFRB",
+      "section_kind": "clinical_cohort_evidence",
+      "text": "In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
+      "claim_sha256": "c2f85ecd63a6fb902e7fcb37242fde384a7cda4996464e91deb70f0b7ce44b63",
+      "source_ids": [
+        "report-apperley-pdgfrb"
       ],
       "review_status": "primary_fulltext_supported",
       "reviewer": "LLM source audit; specialist review pending"
@@ -6501,6 +6513,18 @@
       "reviewer": "LLM source audit; specialist review pending"
     },
     {
+      "fusion_id": "fusion-dnajb1-prkaca",
+      "label": "DNAJB1::PRKACA",
+      "section_kind": "independent_observation",
+      "text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+      "claim_sha256": "8a06f47f9a1ea10785d43408fa0b1d8d09209f1abd02f362d99a4d792c23eea3",
+      "source_ids": [
+        "report-iopn"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
       "fusion_id": "fusion-tmprss2-erg",
       "label": "TMPRSS2::ERG",
       "section_kind": "partner_function",
@@ -6944,6 +6968,30 @@
         "audit-solid-ptprz1-met-discovery"
       ],
       "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-ptprz1-met",
+      "label": "PTPRZ1::MET",
+      "section_kind": "clinical_cohort_evidence",
+      "text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+      "claim_sha256": "7ed3c107ec2029e16550cb8de276c503d874e98bba051b6d02e40b0d6ac915e8",
+      "source_ids": [
+        "report-fugen"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-ptprz1-met",
+      "label": "PTPRZ1::MET",
+      "section_kind": "clinical_indication",
+      "text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+      "claim_sha256": "252d6936cf91bec77435a27e69dcef20a29e43c5aae9f91cf00cbc5987d742a5",
+      "source_ids": [
+        "report-vebreltinib-indication"
+      ],
+      "review_status": "official_regulatory_supported",
       "reviewer": "LLM source audit; specialist review pending"
     },
     {
@@ -10416,6 +10464,222 @@
       "claim_sha256": "b346259170435d4d99c17d63f2407d8ece958c0071ef180091f9337088d24fc3",
       "source_ids": [
         "adult-fgfr2-pphln1"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-rbpms-ntrk3",
+      "label": "RBPMS::NTRK3",
+      "section_kind": "partner_function",
+      "text": "RBPMS encodes RNA binding protein, mRNA processing factor.",
+      "claim_sha256": "58225ab4d2df189ac02564caa596c748db1a99bea8a3b477d3c44fe0f67e3faf",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-rbpms-ntrk3",
+      "label": "RBPMS::NTRK3",
+      "section_kind": "partner_function",
+      "text": "NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase.",
+      "claim_sha256": "68a5e4e1fb84e065d6925ecacfd4787dee312a1242504b1e9f4d9051aae4ca01",
+      "source_ids": [
+        "ncbi-4916"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-rbpms-ntrk3",
+      "label": "RBPMS::NTRK3",
+      "section_kind": "tumor_relevance",
+      "text": "RBPMS::NTRK3 was confirmed in a papillary thyroid carcinoma in the Finnish biobank cohort. RNA analysis identified an in-frame junction with the NTRK kinase domain preserved; this occurrence study does not supply TRK-inhibitor response evidence.",
+      "claim_sha256": "4f4ec68b06575d1b94105b8375c6e02e410112f91b682e63492f8570c3eca2c7",
+      "source_ids": [
+        "report-rbpms-thyroid"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkaca",
+      "label": "ATP1B1::PRKACA",
+      "section_kind": "partner_function",
+      "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase.",
+      "claim_sha256": "83d8c45e45362d98504c76a73c93d7469435052dcf79c32f88fef2d1834c73a1",
+      "source_ids": [
+        "ncbi-481"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkaca",
+      "label": "ATP1B1::PRKACA",
+      "section_kind": "partner_function",
+      "text": "PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A.",
+      "claim_sha256": "976c70561bbabb65ca885413988cb2545969cb165c4506c1e793ff52b7dbd15b",
+      "source_ids": [
+        "ncbi-5566"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkaca",
+      "label": "ATP1B1::PRKACA",
+      "section_kind": "tumor_relevance",
+      "text": "ATP1B1::PRKACA was identified in four of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi cohort. The study supports a diagnostic association; it did not establish a fusion-selected treatment.",
+      "claim_sha256": "13011169ba9531ccd7e46ea82c71d41dcca44d4e8ee2b4f335061b63d239201d",
+      "source_ids": [
+        "report-iopn"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkacb",
+      "label": "ATP1B1::PRKACB",
+      "section_kind": "partner_function",
+      "text": "ATP1B1 encodes the beta-1 subunit of the sodium/potassium ATPase.",
+      "claim_sha256": "83d8c45e45362d98504c76a73c93d7469435052dcf79c32f88fef2d1834c73a1",
+      "source_ids": [
+        "ncbi-481"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkacb",
+      "label": "ATP1B1::PRKACB",
+      "section_kind": "partner_function",
+      "text": "PRKACB encodes protein kinase cAMP-activated catalytic subunit beta.",
+      "claim_sha256": "6952ca7d3b5d77ecc7a5249f8eb42bf8d6d821ff32f34e5fa488bc31cda10589",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-atp1b1-prkacb",
+      "label": "ATP1B1::PRKACB",
+      "section_kind": "tumor_relevance",
+      "text": "ATP1B1::PRKACB was detected in ten of 20 pancreatic and all three biliary intraductal oncocytic papillary neoplasms studied. Matched invasive components and preoperative specimens could carry the same fusion; these findings do not establish an approved fusion-selected therapy.",
+      "claim_sha256": "02a18b790ebcca77afc687ba8f720ecc0da7f2cbc05202bd53ddcc746147f3a1",
+      "source_ids": [
+        "report-iopn"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-yap1-nutm1",
+      "label": "YAP1::NUTM1",
+      "section_kind": "partner_function",
+      "text": "YAP1 encodes a transcriptional coactivator regulated by Hippo signaling.",
+      "claim_sha256": "1a8bd583ad13c35afcf7349c401739f077529104c1fc58ab3a152b7e58f79c01",
+      "source_ids": [
+        "ncbi-10413"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-yap1-nutm1",
+      "label": "YAP1::NUTM1",
+      "section_kind": "partner_function",
+      "text": "NUTM1 encodes NUT family member 1.",
+      "claim_sha256": "edc158c79253e143c8da7811b9b6caa650572ce21a07a01ece4bce1479f61c46",
+      "source_ids": [
+        "ncbi-256646"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-yap1-nutm1",
+      "label": "YAP1::NUTM1",
+      "section_kind": "tumor_relevance",
+      "text": "The Sekine study detected YAP1::NUTM1 by RT-PCR and sequencing in 21 of 104 poromas and six of 11 porocarcinomas. The fusion occurs in benign and malignant poroid tumors and does not by itself establish NUT carcinoma.",
+      "claim_sha256": "9355673a64ae4405ad647f4baa575248c996a8dffba221ace429b2d6e34fa45d",
+      "source_ids": [
+        "report-poroma"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-eif3e-rspo2",
+      "label": "EIF3E::RSPO2",
+      "section_kind": "partner_function",
+      "text": "EIF3E encodes eukaryotic translation initiation factor 3 subunit E.",
+      "claim_sha256": "2c7bee75c3aec64740a2a80133b864f77e99f289e5d3f7973ce702bb8ec0d2d4",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-eif3e-rspo2",
+      "label": "EIF3E::RSPO2",
+      "section_kind": "partner_function",
+      "text": "RSPO2 encodes R-spondin 2.",
+      "claim_sha256": "669b8b579d74aa4996a84c6e125facf405f9a1222545228f307b0b2414b7c49c",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-eif3e-rspo2",
+      "label": "EIF3E::RSPO2",
+      "section_kind": "fusion_mechanism",
+      "text": "EIF3E::RSPO2 was identified and junction-validated in colon tumors. The rearrangement increases RSPO2 expression, and the tested fusion construct potentiated Wnt-reporter signaling; these are biological findings, not established treatment-response evidence.",
+      "claim_sha256": "74e758f8414afb14f2c3bcc9a9580e99263451b5b4a292f9a23a4d9931e853c3",
+      "source_ids": [
+        "report-rspo"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-ptprk-rspo3",
+      "label": "PTPRK::RSPO3",
+      "section_kind": "partner_function",
+      "text": "PTPRK encodes protein tyrosine phosphatase receptor type K.",
+      "claim_sha256": "b4a0a6d1c6549961caec2c3ad5889284b59e6a9b791ed9863f22d14b5c47baff",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-ptprk-rspo3",
+      "label": "PTPRK::RSPO3",
+      "section_kind": "partner_function",
+      "text": "RSPO3 encodes R-spondin 3.",
+      "claim_sha256": "9e2deb90b0edbc1b02eb4e87c67e470411d5ac1718036b5f484f744aa410ac03",
+      "source_ids": [
+        "hgnc"
+      ],
+      "review_status": "reference_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-ptprk-rspo3",
+      "label": "PTPRK::RSPO3",
+      "section_kind": "fusion_mechanism",
+      "text": "PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+      "claim_sha256": "ca1ec9734e8cdfb450cb43a571a3200718e7dbf0750d9bb0fe4669f6d01a1bd9",
+      "source_ids": [
+        "report-rspo"
       ],
       "review_status": "primary_fulltext_supported",
       "reviewer": "LLM source audit; specialist review pending"
@@ -17952,6 +18216,18 @@
       "claim_sha256": "49e4f718331a4afe7b34a8d49345aecd29fdcfb2c1426fdc3e178cdb7fd0b922",
       "source_ids": [
         "liu-2023-pediatric-cohort"
+      ],
+      "review_status": "primary_fulltext_supported",
+      "reviewer": "LLM source audit; specialist review pending"
+    },
+    {
+      "fusion_id": "fusion-yap1-maml2",
+      "label": "YAP1::MAML2",
+      "section_kind": "independent_observation",
+      "text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+      "claim_sha256": "61ad3c55979858fb741e3a37f24b0854404a909b41fb54f91fc44647c71d1e4a",
+      "source_ids": [
+        "report-poroma"
       ],
       "review_status": "primary_fulltext_supported",
       "reviewer": "LLM source audit; specialist review pending"

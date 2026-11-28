@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "High-grade glioma"
+    "High-grade glioma",
+    "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
   ],
   "disease_ids": [
-    "fusion-context-b47a7ba074d4"
+    "fusion-context-b47a7ba074d4",
+    "fusion-context-17ac7396e400"
   ],
   "sections": [
     {
@@ -99,52 +101,130 @@
           "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
         }
       ]
+    },
+    {
+      "kind": "clinical_cohort_evidence",
+      "text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+      "source_ids": [
+        "report-fugen"
+      ],
+      "tumor_contexts": [
+        "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+      ],
+      "evidence_type": "clinical_cohort_response",
+      "claim_sha256": "7ed3c107ec2029e16550cb8de276c503d874e98bba051b6d02e40b0d6ac915e8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-fugen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976379/",
+          "location": "Results, Table 1, Figure 2 and IDH subgroup analysis; 42 versus 39 FAS patients, not 43 versus 41 ITT patients.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "dbde51ae714582356228613f2cf8b6f3bfda21b73dbc6c61f2af3e65f8e424ae"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_indication",
+      "text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+      "source_ids": [
+        "report-vebreltinib-indication"
+      ],
+      "tumor_contexts": [
+        "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+      ],
+      "evidence_type": "regulatory_indication",
+      "claim_sha256": "252d6936cf91bec77435a27e69dcef20a29e43c5aae9f91cf00cbc5987d742a5",
+      "fulltext_audit_status": "official_regulatory_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-vebreltinib-indication",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500153/YPSN202500153.pdf",
+          "location": "Page 1: registered indications and existing reimbursement scope. China-specific adult glioma indication, not an FDA indication.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "official_regulatory",
+          "document_sha256": "4bbd7b54f80cba5b17d2f525564ab0586a02e16c885a6e5dd78d156843eb82a9"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis.",
+    "text": "PTPRZ1 encodes receptor-type protein tyrosine phosphatase zeta. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. The fusion retains the MET intracellular region and occurs in high-grade gliomas. Primary tumor and cell-line analyses showed increased MET expression; engineered fusion expression enhanced MET phosphorylation and glioma-cell migration/invasion. In the historical secondary-glioblastoma discovery cohort, fusion-positive tumors had shorter overall survival than fusion-negative tumors. This was a cohort association rather than a validated prognosis estimate for every current integrated glioma diagnosis. The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit. In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
     "source_ids": [
       "hgnc",
       "ncbi-4233",
-      "audit-solid-ptprz1-met-discovery"
+      "audit-solid-ptprz1-met-discovery",
+      "report-fugen",
+      "report-vebreltinib-indication"
     ]
   },
-  "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "No US MET-fusion glioma indication is inferred from MET exon 14-skipping NSCLC approvals."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+  "text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
   "clinical_assessment": {
     "label": "PTPRZ1::MET",
-    "record_text_sha256": "785a656be1b240e2cb8a0a2ae6f780255b6697a255fa5f84676e7489f05a03e0",
+    "record_text_sha256": "0d78a01fb34c7167fa6abd0a82c01938af6faac3ee7d35b2336ff6d7c1059f2f",
     "reviewed_on": "2026-11-28",
-    "classification": "other_supported",
-    "meets_clinical_threshold": false,
-    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
-    "settings": [],
-    "source_ids": [],
+    "classification": "clinically_established",
+    "meets_clinical_threshold": true,
+    "reason": "Exact-pair clinical outcomes and the matching established indication are verified in the listed setting.",
+    "settings": [
+      {
+        "therapy": "Vebreltinib (China)",
+        "tumor_scope": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+        "disease_ids": [
+          "fusion-context-17ac7396e400"
+        ],
+        "scope_type": "disease",
+        "exact_pair_patients_min": 42,
+        "clinical_result": "FAS: 42 versus 39 patients; median OS 6.3 versus 3.4 months (HR 0.52); ORR 9.5% versus 2.6%, without a significant ORR difference.",
+        "clinical_source_ids": [
+          "report-fugen"
+        ],
+        "indication": "China: adults after prior treatment failure with PTPRZ1::MET-positive IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. Not a US FDA glioma indication.",
+        "regulatory_source_ids": [
+          "report-vebreltinib-indication"
+        ],
+        "clinical_location": "FUGEN Results, Table 1, Figure 2, secondary endpoints and IDH subgroup analysis",
+        "limitations": "Open-label trial; only eight IDH-wildtype patients, without demonstrated survival benefit in that subgroup. Trial enrollment is broader than the registered China indication; no pediatric or all-glioma indication inferred.",
+        "jurisdiction": "China NMPA"
+      }
+    ],
+    "source_ids": [
+      "report-fugen",
+      "report-vebreltinib-indication"
+    ],
     "retained_claim_source_ids": [
-      "audit-solid-ptprz1-met-discovery"
+      "audit-solid-ptprz1-met-discovery",
+      "report-fugen",
+      "report-vebreltinib-indication"
     ],
     "retained_evidence_types": [
+      "clinical_cohort_response",
       "fusion_mechanism",
-      "prognosis"
+      "prognosis",
+      "regulatory_indication"
     ],
     "specialist_approved": false
   },
-  "clinical_disease_ids": []
+  "clinical_disease_ids": [
+    "fusion-context-17ac7396e400"
+  ]
 }

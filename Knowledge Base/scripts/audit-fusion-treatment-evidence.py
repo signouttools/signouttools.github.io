@@ -103,6 +103,18 @@ for r in records:
     e={'label':label,'record_text_sha256':r['text_sha256'],'reviewed_on':DATE,'classification':category,'meets_clinical_threshold':bool(sets),'reason':reason,'settings':sets,'source_ids':ids,'retained_claim_source_ids':list(dict.fromkeys(i for s in ss for i in s['source_ids'])),'retained_evidence_types':sorted({s.get('evidence_type',s['kind']) for s in ss}),'specialist_approved':False}
     if label in prior:e['focused_check']={'ledger':prior[label]['file'],'finding':prior[label]['finding']}
     entries.append(e)
+# Subsequent source-checked report updates carry explicit, exact-hash decisions.
+# Keep them when reauthoring the initial clinical screen.
+overlay_path=CUR/'clinical-report-additions.json'
+if overlay_path.exists():
+    overlay=load(overlay_path)
+    overrides={e['label']:e for e in overlay['entries']}
+    for label,e in overrides.items():
+        if label in bylabel and bylabel[label]['text_sha256']!=e['record_text_sha256']:
+            raise ValueError('Stale report clinical decision '+label)
+    entries=[overrides.pop(e['label'],e) for e in entries]+list(overrides.values())
 result={'schema_version':'1.0.0','audited_on':DATE,'policy':{'name':'Exact-pair established treatment evidence','requirements':['Correct directed fusion identity.','A multi-patient exact-pair trial/cohort or primary regulatory trial-results subgroup demonstrating objective, hematologic or molecular treatment response.','An established treatment indication in the matching disease, age and prior-treatment setting.'],'exclusions':['Gene/class approval alone; single-patient trial subsets or case reports alone; pooled family responses without partner linkage; diagnostic membership; preclinical assays.'],'meaning':'Clinical classification applies only to the listed settings. Failure to meet the evidence gate is not proof of nonactionability, lack of diagnostic validity or ineligibility under a broader biomarker label. All editorial records remain specialist-unapproved drafts.'},'classification_counts':dict(collections.Counter(e['classification'] for e in entries)),'entry_count':len(entries),'added_sources':list(sources.values()),'additional_diseases':[{'id':'fusion-clinical-other-ret-solid','name':'Other RET fusion-positive solid tumors (non-lung/non-thyroid trial cohort)','synonyms':[],'category':'solid','parent_id':None}],'entries':entries,'limits':['All 445 retained records were classified against their retained claims and explicit positive evidence receipts. This is not a new exhaustive literature search for every non-established record.','A primary FDA trial-results table is clinical evidence; its patient outcome receipt is distinct from its indication paragraph.','The verified list is conservative. Entries whose exact-pair outcome linkage is not verified are labeled accordingly, rather than declared clinically ineffective.','FDA PDF downloads for several reviews failed although the extracted primary tables were accessible via web; no local hash is asserted for those reviews.','NCOA4::RET treatment evidence is explicitly restricted to the non-lung/non-thyroid cohort; ATP1B1::NRG1 proof here is pancreatic, not lung.']}
+result['limits'][0]=result['limits'][0].replace('445',str(len(entries)))
+if overlay_path.exists():result['limits'].append('PTPRZ1::MET is established only in the stated China treatment setting; it is not an FDA glioma indication. Report-prompted primary-source updates are recorded separately.')
 (CUR/'clinical-treatment-audit.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
-print(json.dumps({'entries':len(entries),'classifications':result['classification_counts'],'verified_pairs':sorted(positive)},indent=2))
+print(json.dumps({'entries':len(entries),'classifications':result['classification_counts'],'verified_pairs':sorted(e['label'] for e in entries if e['meets_clinical_threshold'])},indent=2))

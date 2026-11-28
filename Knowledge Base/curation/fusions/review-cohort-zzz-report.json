@@ -1,0 +1,254 @@
+{
+  "reviewed_on": "2026-11-28",
+  "scope": "source_checked_report_information_gaps",
+  "added_sources": [],
+  "disease_mapping": {
+    "Papillary thyroid carcinoma": "atlas-v-papillary-thyroid-carcinoma",
+    "Colorectal carcinoma": "refseq-tumor-9ec030c325ea",
+    "Pancreatic intraductal oncocytic papillary neoplasm": "fusion-context-8d4ca29027d8",
+    "Biliary intraductal oncocytic papillary neoplasm": "fusion-context-ec51d4ee7eba",
+    "Poroma and porocarcinoma": "fusion-context-717a71757edf",
+    "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)": "fusion-context-17ac7396e400"
+  },
+  "new_diseases": [
+    {
+      "id": "fusion-context-8d4ca29027d8",
+      "name": "Pancreatic intraductal oncocytic papillary neoplasm",
+      "category": "solid",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    },
+    {
+      "id": "fusion-context-ec51d4ee7eba",
+      "name": "Biliary intraductal oncocytic papillary neoplasm",
+      "category": "solid",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    },
+    {
+      "id": "fusion-context-717a71757edf",
+      "name": "Poroma and porocarcinoma",
+      "category": "solid",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    },
+    {
+      "id": "fusion-context-17ac7396e400",
+      "name": "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)",
+      "category": "cns",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    }
+  ],
+  "patches": [
+    {
+      "label": "PTPRZ1::MET",
+      "before_sections_sha256": "fae9cc20f073cdb0884656af24e5e3975c913e96688167daf1da10dfe8f71bff",
+      "added_sections": [
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+          "source_ids": [
+            "report-fugen"
+          ],
+          "tumor_contexts": [
+            "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+          ],
+          "evidence_type": "clinical_cohort_response"
+        },
+        {
+          "kind": "clinical_indication",
+          "text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+          "source_ids": [
+            "report-vebreltinib-indication"
+          ],
+          "tumor_contexts": [
+            "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+          ],
+          "evidence_type": "regulatory_indication"
+        }
+      ],
+      "added_contexts": [
+        "Previously treated adult PTPRZ1::MET-positive grade 4 glioma (China indication)"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "ETV6::PDGFRB",
+      "before_sections_sha256": "e74654dfa80774ca9013ad31a505d16a977bea0c927ce79a6007ec642679f4e1",
+      "added_sections": [
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
+          "source_ids": [
+            "report-apperley-pdgfrb"
+          ],
+          "tumor_contexts": [
+            "Myeloid/lymphoid neoplasm with PDGFRB rearrangement"
+          ],
+          "evidence_type": "clinical_cohort_response"
+        }
+      ],
+      "added_contexts": [
+        "Myeloid/lymphoid neoplasm with PDGFRB rearrangement"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "DNAJB1::PRKACA",
+      "before_sections_sha256": "e1ed28f7b49c11c0c2e56b5b845bd82354a0fa11afd7d3c8a96c656d0595cd8a",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+          "source_ids": [
+            "report-iopn"
+          ],
+          "tumor_contexts": [
+            "Pancreatic intraductal oncocytic papillary neoplasm"
+          ],
+          "evidence_type": "diagnostic_association"
+        }
+      ],
+      "added_contexts": [
+        "Pancreatic intraductal oncocytic papillary neoplasm"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "YAP1::MAML2",
+      "before_sections_sha256": "b022474c314e4ae145879063eab135de7a9f2ed4e1d3e471d00d0a5351b70a43",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+          "source_ids": [
+            "report-poroma"
+          ],
+          "tumor_contexts": [
+            "Poroma and porocarcinoma"
+          ],
+          "evidence_type": "diagnostic_association"
+        }
+      ],
+      "added_contexts": [
+        "Poroma and porocarcinoma"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    }
+  ],
+  "decisions": [
+    {
+      "section_kind": "clinical_cohort_evidence",
+      "original_text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+      "original_text_sha256": "7ed3c107ec2029e16550cb8de276c503d874e98bba051b6d02e40b0d6ac915e8",
+      "replacement_text": "The randomized FUGEN trial evaluated vebreltinib in previously treated PTPRZ1::MET-positive high-grade glioma. In the full analysis set, 42 treated patients had median overall survival of 6.3 months versus 3.4 months in 39 controls (HR 0.52); objective responses were 9.5% versus 2.6%, without a significant ORR difference. Benefit was concentrated in the IDH-mutant subgroup; the eight-patient IDH-wildtype subgroup did not demonstrate a survival benefit.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "report-fugen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976379/",
+          "location": "Results, Table 1, Figure 2 and IDH subgroup analysis; 42 versus 39 FAS patients, not 43 versus 41 ITT patients.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "dbde51ae714582356228613f2cf8b6f3bfda21b73dbc6c61f2af3e65f8e424ae"
+        }
+      ],
+      "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
+      "label": "PTPRZ1::MET"
+    },
+    {
+      "section_kind": "clinical_indication",
+      "original_text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+      "original_text_sha256": "252d6936cf91bec77435a27e69dcef20a29e43c5aae9f91cf00cbc5987d742a5",
+      "replacement_text": "In China, vebreltinib has an established indication for adults with prior treatment failure and a PTPRZ1::MET fusion in IDH-mutant astrocytoma, WHO grade 4, or glioblastoma with a history of lower-grade disease. The NHSA-hosted registered-indication statement supports this restricted setting; it is not a US FDA glioma indication.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "report-vebreltinib-indication",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500153/YPSN202500153.pdf",
+          "location": "Page 1: registered indications and existing reimbursement scope. China-specific adult glioma indication, not an FDA indication.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "official_regulatory",
+          "document_sha256": "4bbd7b54f80cba5b17d2f525564ab0586a02e16c885a6e5dd78d156843eb82a9"
+        }
+      ],
+      "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
+      "label": "PTPRZ1::MET"
+    },
+    {
+      "section_kind": "clinical_cohort_evidence",
+      "original_text": "In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
+      "original_text_sha256": "c2f85ecd63a6fb902e7fcb37242fde384a7cda4996464e91deb70f0b7ce44b63",
+      "replacement_text": "In the Apperley imatinib study, three adult patients had RT-PCR-confirmed ETV6::PDGFRB myeloproliferative disease. All three achieved normalized blood counts and cytogenetic responses, with declining fusion transcripts; one became transcript-undetectable by week 36. The fourth study patient had an unidentified PDGFRB partner and is excluded from this exact-pair evidence.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "report-apperley-pdgfrb",
+          "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa020150?articleTools=true",
+          "location": "Table 1, Patients 1–3; Results: fusion-transcript identification and hematologic response. Three exact ETV6::PDGFRB adults; the fourth patient had an unidentified partner.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Complete indexed primary PDF body, patient table and Results inspected through web; no local hash asserted."
+        }
+      ],
+      "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
+      "label": "ETV6::PDGFRB"
+    },
+    {
+      "section_kind": "independent_observation",
+      "original_text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+      "original_text_sha256": "8a06f47f9a1ea10785d43408fa0b1d8d09209f1abd02f362d99a4d792c23eea3",
+      "replacement_text": "DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "report-iopn",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/",
+          "location": "Results, RNA-based targeted sequencing and Figure 2: pancreatic ATP1B1::PRKACB 10, DNAJB1::PRKACA 6, ATP1B1::PRKACA 4; biliary ATP1B1::PRKACB 3.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
+        }
+      ],
+      "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
+      "label": "DNAJB1::PRKACA"
+    },
+    {
+      "section_kind": "independent_observation",
+      "original_text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+      "original_text_sha256": "61ad3c55979858fb741e3a37f24b0854404a909b41fb54f91fc44647c71d1e4a",
+      "replacement_text": "Sekine and colleagues confirmed YAP1::MAML2 in 71 of 104 poromas and one of 11 porocarcinomas. This adds a poroid skin-tumor association to the existing CNS observations; fusion positivity alone does not distinguish a benign poroma from carcinoma.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "report-poroma",
+          "url": "https://www.jci.org/articles/view/126185",
+          "location": "Results and Discussion, Figure 1 and Figure 4: exact-pair RT-PCR counts and transforming assays.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "e26c0c704b2991729dad6d8ba2405fa053d84610c036998d566d1d0d774fc2a4"
+        }
+      ],
+      "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
+      "label": "YAP1::MAML2"
+    }
+  ]
+}

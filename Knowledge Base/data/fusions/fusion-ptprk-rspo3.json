@@ -1,0 +1,133 @@
+{
+  "id": "fusion-ptprk-rspo3",
+  "label": "PTPRK::RSPO3",
+  "event_class": "chimeric_fusion",
+  "partners": [
+    {
+      "symbol": "PTPRK",
+      "hgnc_id": "HGNC:9674",
+      "ncbi_gene_id": "5796"
+    },
+    {
+      "symbol": "RSPO3",
+      "hgnc_id": "HGNC:20866",
+      "ncbi_gene_id": "84870"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Colorectal carcinoma"
+  ],
+  "disease_ids": [
+    "refseq-tumor-9ec030c325ea"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PTPRK",
+      "text": "PTPRK encodes protein tyrosine phosphatase receptor type K.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b4a0a6d1c6549961caec2c3ad5889284b59e6a9b791ed9863f22d14b5c47baff",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9674",
+          "location": "Frozen HGNC TSV: HGNC:9674, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "RSPO3",
+      "text": "RSPO3 encodes R-spondin 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "9e2deb90b0edbc1b02eb4e87c67e470411d5ac1718036b5f484f744aa410ac03",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20866",
+          "location": "Frozen HGNC TSV: HGNC:20866, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion function inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+      "source_ids": [
+        "report-rspo"
+      ],
+      "tumor_contexts": [
+        "Colorectal carcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "ca1ec9734e8cdfb450cb43a571a3200718e7dbf0750d9bb0fe4669f6d01a1bd9",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "report-rspo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/",
+          "location": "Results and Figure 3: EIF3E::RSPO2 and PTPRK::RSPO3 junction validation, RSPO overexpression and Wnt reporter assays.",
+          "scope": "Exact pair and named disease/experimental setting only; no class-wide clinical extrapolation.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "07728cc83ddd33f80e5715a60c190e072187e50ae4d1d894ed7205796cc1736a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PTPRK encodes protein tyrosine phosphatase receptor type K. RSPO3 encodes R-spondin 3. PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+    "source_ids": [
+      "hgnc",
+      "report-rspo"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "External report supplied leads only. Diagnostic/biological support and established treatment evidence are classified separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+  "clinical_assessment": {
+    "label": "PTPRK::RSPO3",
+    "record_text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+    "reviewed_on": "2026-11-28",
+    "classification": "other_supported",
+    "meets_clinical_threshold": false,
+    "reason": "Primary diagnostic or biological evidence is retained; no established exact-pair treatment claim is assigned.",
+    "settings": [],
+    "source_ids": [],
+    "retained_claim_source_ids": [
+      "report-rspo"
+    ],
+    "retained_evidence_types": [
+      "experimental_function"
+    ],
+    "specialist_approved": false
+  },
+  "clinical_disease_ids": []
+}
