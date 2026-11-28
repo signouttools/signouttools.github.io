@@ -3006,14 +3006,29 @@
       "symbol": "BRCA1",
       "part": "somatic",
       "record_id": "gene:HGNC:1100:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The full text states eight basal-like tumors had somatic BRCA1 or BRCA2 variants, but that pooled statement does not separate the genes; examine the mutation supplement before restoring a gene-specific somatic-mutation citation.",
-      "location": "Basal-like Results and Figure 4C; paragraph reporting germline n=12 and/or somatic n=8 BRCA1/2 variants.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the invasive breast carcinoma subclaim only: the TCGA breast cohort supplement gives a gene-specific BRCA1 somatic row (7 somatic mutations in 7 patients: 5 Basal-like, 1 HER2-enriched, 1 LumA), separate from 13 germline BRCA1 carriers. Gene-level counts only (no per-variant list in the supplement); high-grade serous and pancreatic subclaims are not addressed by this paper.",
+      "location": "Supplementary Table 6 (publisher Supplementary Tables zip, nature11412-s2/Supplementary Table 6.xls, sheet \"Sheet 1\", row 53 \"BRCA1 Somatic\"); context: Results, Basal-like paragraph (germline n=12 and/or somatic n=8 BRCA1/2). PMC NIHMS supplement files were unobtainable (empty zip entry / bot-challenge page), so the identical-content Nature ESM zip was used.",
       "pmcid": "PMC3465532",
       "fulltext_sha256": "a90fa3da8fe0f6c0bdfee6ef86f0c78e76e38a2e0f164c6a91356ca2e837a363",
       "report_text_sha256": "ddebc2833db67e49afc555e36f3da9d3cdefaac9a9cff4cc4a3d12c9919fdbff",
-      "reviewed_on": "2026-11-26",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "nature_MOESM355/nature11412-s2/Supplementary Table 6.xls",
+          "sha256": "7df8417a98bfc5d060c04432ddb06561bc34eee1ce3115e0d1b7ce2a7763868d"
+        },
+        {
+          "name": "nature_MOESM355/nature11412-s2/Supplementary Tables 1-4.xls",
+          "sha256": "28339171e3cbd8430dceb2567da65c862a73d48172a4e725496ae1ac9419d211"
+        },
+        {
+          "name": "nature_MOESM355/MOESM355_ESM.zip",
+          "sha256": "b7c22828ae59931591a400bbfdc0344043f728b2b33d322d639e09d35ee06e42"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "23000897",
@@ -3021,14 +3036,29 @@
       "symbol": "BRCA2",
       "part": "somatic",
       "record_id": "gene:HGNC:1101:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The full text states eight basal-like tumors had somatic BRCA1 or BRCA2 variants, but that pooled statement does not separate the genes; examine the mutation supplement before restoring a gene-specific somatic-mutation citation.",
-      "location": "Basal-like Results and Figure 4C; paragraph reporting germline n=12 and/or somatic n=8 BRCA1/2 variants.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the invasive breast carcinoma subclaim only: the supplement gives a gene-specific BRCA2 somatic row (10 somatic mutations in 10 patients: 3 Basal-like, 4 HER2-enriched, 1 LumA, 2 LumB), distinct from 14 germline BRCA2 carriers. Gene-level counts only; high-grade serous and prostate subclaims are not addressed.",
+      "location": "Supplementary Table 6 (nature11412-s2/Supplementary Table 6.xls, sheet \"Sheet 1\", row 55 \"BRCA2 Somatic\"); context: Results, Basal-like paragraph. PMC NIHMS supplements unobtainable; Nature ESM zip used.",
       "pmcid": "PMC3465532",
       "fulltext_sha256": "a90fa3da8fe0f6c0bdfee6ef86f0c78e76e38a2e0f164c6a91356ca2e837a363",
       "report_text_sha256": "e926bb86706b44ac9a888884447ff4ce47dafbede4fe269acb8cadaabc73abd2",
-      "reviewed_on": "2026-11-26",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "nature_MOESM355/nature11412-s2/Supplementary Table 6.xls",
+          "sha256": "7df8417a98bfc5d060c04432ddb06561bc34eee1ce3115e0d1b7ce2a7763868d"
+        },
+        {
+          "name": "nature_MOESM355/nature11412-s2/Supplementary Tables 1-4.xls",
+          "sha256": "28339171e3cbd8430dceb2567da65c862a73d48172a4e725496ae1ac9419d211"
+        },
+        {
+          "name": "nature_MOESM355/MOESM355_ESM.zip",
+          "sha256": "b7c22828ae59931591a400bbfdc0344043f728b2b33d322d639e09d35ee06e42"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "25472942",
@@ -3546,14 +3576,21 @@
       "symbol": "CHD3",
       "part": "germline",
       "record_id": "gene:HGNC:1918:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The primary case has childhood apraxia of speech and a de novo CHD3 variant; the report asserts Snijders Blok-Campeau syndrome, requiring syndrome-specific phenotype/source confirmation.",
-      "location": "Results: de novo variants, Table 1/2 and Figure 1; syndrome-specific correspondence pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Single de novo CHD3 missense (p.R1228W) in one child with childhood apraxia of speech; the paper does not describe or establish Snijders Blok-Campeau syndrome, so it does not support the named-syndrome claim.",
+      "location": "Results 'De novo variants disrupt CHD3, SETD1A and WDR5 in probands with CAS'; Table 1 (proband 01 row); Fig. 1a,c; Supplementary 41380_2018_20_MOESM1_ESM.pdf Table S1 (phenotype, proband 01) and Table S3 (proband 01 row).",
       "pmcid": "PMC6756287",
       "fulltext_sha256": "2c037ce04af49600cd53881f32c6e936c52af6da49adada12a6dc3b6acb7c3ab",
       "report_text_sha256": "6cd5f8f0b374057ec2d9f3ad8b5b5f52a5a8eb3d2518a21a7976a0231af38518",
-      "reviewed_on": "2026-11-26",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41380_2018_20_MOESM1_ESM.pdf",
+          "sha256": "d32b87982f19fb95caaa81869472e7a967e9c39d0be2f6dbd5bbed8a2e395b95"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "29463886",
@@ -3561,14 +3598,21 @@
       "symbol": "SETD1A",
       "part": "germline",
       "record_id": "gene:HGNC:29010:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "De novo SETD1A frameshift in a childhood-apraxia case; correspondence to the full speech-impairment/dysmorphic-facies syndrome must still be checked in the patient phenotyping.",
-      "location": "Results: proband 04 and phenotype tables; Figure 1.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Single de novo SETD1A frameshift in one child with childhood apraxia of speech; dysmorphic facies were not assessed, so the named neurodevelopmental syndrome is not established by this paper.",
+      "location": "Results 'De novo variants disrupt CHD3, SETD1A and WDR5 in probands with CAS'; Table 1 (proband 04 row); Fig. 1a,d; Supplementary 41380_2018_20_MOESM1_ESM.pdf Table S1 (proband 04) and Table S3 (proband 04 row).",
       "pmcid": "PMC6756287",
       "fulltext_sha256": "2c037ce04af49600cd53881f32c6e936c52af6da49adada12a6dc3b6acb7c3ab",
       "report_text_sha256": "243c0a2a495057e0a3ca2100a7ac3e9294b799fc6977c2debf914406a6c53d44",
-      "reviewed_on": "2026-11-26",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41380_2018_20_MOESM1_ESM.pdf",
+          "sha256": "d32b87982f19fb95caaa81869472e7a967e9c39d0be2f6dbd5bbed8a2e395b95"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "18602572",
@@ -3892,14 +3936,21 @@
       "symbol": "FLT4",
       "part": "somatic",
       "record_id": "gene:HGNC:3767:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The text inspected does not document a gene-specific primary mutation observation for these genes. The mutation and proteogenomic supplements require examination; gene membership in an analyzed dataset is insufficient.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the lung adenocarcinoma subclaim only: the somatic (tumor vs matched normal) mutation table of this CPTAC LUAD cohort lists FLT4 somatic mutations, including a frameshift (p.P30Rfs*3, C3N-02582) and missense variants (p.L615P, p.E566K, p.A622P). Angiosarcoma and neuroblastoma are not addressed.",
+      "location": "Table S2B (Somatic Mutation Table, MAF), sheet 'Table S2B' in Cell mmc2.xlsx (= NIHMS1603117-supplement-9.xlsx), rows 32113, 17412, 17866, 3849 (plus silent rows 25962, 9016). Not mentioned in main text.",
       "pmcid": "PMC7373300",
       "fulltext_sha256": "210165291372f8ffb64da97141533d2a09106c5d000310dcfd2bcc625e7a552f",
       "report_text_sha256": "4c1665c618346de67422057343dfe36e740c5172ee2d167cd22ff352b28c898d",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0092867420307443-mmc2.xlsx (Cell Table S2; publisher copy of NIHMS1603117-supplement-9.xlsx)",
+          "sha256": "9f0405f246523613e26bb1e805f5cf8b7ea26c8ef5b3505668f83fd295d470ac"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "32649874",
@@ -3907,14 +3958,21 @@
       "symbol": "PPM1D",
       "part": "somatic",
       "record_id": "gene:HGNC:9277:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The text inspected does not document a gene-specific primary mutation observation for these genes. The mutation and proteogenomic supplements require examination; gene membership in an analyzed dataset is insufficient.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the lung adenocarcinoma subclaim only: the LUAD somatic mutation table lists PPM1D somatic mutations, a truncating p.E472* (C3L-00893) and missense p.G17W (C3N-01842). Diffuse midline glioma and basal cell carcinoma are not addressed.",
+      "location": "Table S2B (Somatic Mutation Table, MAF), sheet 'Table S2B' in Cell mmc2.xlsx (= NIHMS1603117-supplement-9.xlsx), rows 3897 and 15913. Not mentioned in main text.",
       "pmcid": "PMC7373300",
       "fulltext_sha256": "210165291372f8ffb64da97141533d2a09106c5d000310dcfd2bcc625e7a552f",
       "report_text_sha256": "47bce763e880ef4e7a280daac3b9a7383a104af2b5f235f52526226d26ef0db3",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0092867420307443-mmc2.xlsx (Cell Table S2; publisher copy of NIHMS1603117-supplement-9.xlsx)",
+          "sha256": "9f0405f246523613e26bb1e805f5cf8b7ea26c8ef5b3505668f83fd295d470ac"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "32649874",
@@ -3922,14 +3980,21 @@
       "symbol": "SETD1B",
       "part": "somatic",
       "record_id": "gene:HGNC:29187:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The text inspected does not document a gene-specific primary mutation observation for these genes. The mutation and proteogenomic supplements require examination; gene membership in an analyzed dataset is insufficient.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the lung adenocarcinoma subclaim only: the LUAD somatic mutation table lists SETD1B somatic mutations in multiple tumors, including nonsense p.Y321* (C3N-00293) and missense variants such as p.E1051Q, p.T1766I and p.R1754L. Esophageal and pancreatic adenocarcinoma are not addressed.",
+      "location": "Table S2B (Somatic Mutation Table, MAF), sheet 'Table S2B' in Cell mmc2.xlsx (= NIHMS1603117-supplement-9.xlsx), rows 24319, 2610, 10811, 9388 and others (13 SETD1B rows). Not mentioned in main text.",
       "pmcid": "PMC7373300",
       "fulltext_sha256": "210165291372f8ffb64da97141533d2a09106c5d000310dcfd2bcc625e7a552f",
       "report_text_sha256": "06cd2da1d31813c83cfe7f2d31d5f52b422a95563692bdc036f555cda15bf543",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0092867420307443-mmc2.xlsx (Cell Table S2; publisher copy of NIHMS1603117-supplement-9.xlsx)",
+          "sha256": "9f0405f246523613e26bb1e805f5cf8b7ea26c8ef5b3505668f83fd295d470ac"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30275490",
@@ -3937,14 +4002,37 @@
       "symbol": "GNA13",
       "part": "somatic",
       "record_id": "gene:HGNC:4381:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Introduction, assay-panel membership and cell-of-origin expression lists do not establish these gene-specific somatic findings. Inspect primary mutation/supplementary results before restoring.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports only the diffuse large B-cell lymphoma subclaim: the tumour/normal-paired whole-genome somatic mutation MAF lists GNA13 coding somatic mutations in multiple DLBCL genomes (e.g., nonsense p.Q27*, p.Q28*, p.Q67*; frameshift p.R69Afs*33; splice-site; many missense), and a recurrent GNA13 somatic mutation peak is reported. No data for malignant lymphoma as a separate entity beyond DLBCL or for bladder urothelial carcinoma.",
+      "location": "Supplementary Data 2 (41467_2018_6354_MOESM4_ESM.gz, all_153_genomes MAF of simple somatic mutations; Hugo_Symbol=GNA13 rows, 21 coding rows across ~17 tumours); Supplementary Data 5 (MOESM7_ESM.txt, peak chr17:63010482-63010845, 8 patients); Supplementary Data 7 (MOESM9_ESM.txt, GNA13 row: 51 mutated tumours in targeted validation cohort). Main text mentions GNA13 only in Introduction.",
       "pmcid": "PMC6167379",
       "fulltext_sha256": "2e6f75cfdcaecfb0a748889fe4012d43a2a4fc690fe609486e99fe8a4de57957",
       "report_text_sha256": "afc51f37c1b18bfc6ecdae91f42f6bc429b3088329bf479061866c0fc4719ad9",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41467_2018_6354_MOESM2_ESM.docx",
+          "sha256": "3a320815245737a95be3d5954916b1ea7ac59ac0dd4ea66c18523214bfd30aa7"
+        },
+        {
+          "name": "41467_2018_6354_MOESM4_ESM.gz",
+          "sha256": "406b19a09006407282c0eb9355c6d46ef2cff2fd39b8e3cc36e121751f3eef37"
+        },
+        {
+          "name": "41467_2018_6354_MOESM6_ESM.txt",
+          "sha256": "acf589848dce8ad5b388d3013490f4126b2edeaeafe5f9e4297661e0060d9950"
+        },
+        {
+          "name": "41467_2018_6354_MOESM7_ESM.txt",
+          "sha256": "83f8530b11aa750e6ab8214208015ab68834c2476e6d63ac5181ca7145e9712b"
+        },
+        {
+          "name": "41467_2018_6354_MOESM9_ESM.txt",
+          "sha256": "bf43127262e6264a5ef0fc414fc47663b7e5bbe0846655cf6442e1d9a2aecd5f"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30275490",
@@ -3952,14 +4040,37 @@
       "symbol": "IKZF3",
       "part": "somatic",
       "record_id": "gene:HGNC:13178:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Introduction, assay-panel membership and cell-of-origin expression lists do not establish these gene-specific somatic findings. Inspect primary mutation/supplementary results before restoring.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports only the diffuse large B-cell lymphoma subclaim: the somatic SSM MAF from 153 DLBCL genomes lists IKZF3 coding somatic variants (missense e.g. p.D235V, p.S268R, p.L162R, p.K273R; splice-site p.X276_splice) and the paper's mutation-peak analysis identifies a recurrently mutated IKZF3 intronic region (18-19 patients). No CLL/SLL data.",
+      "location": "Supplementary Data 2 (41467_2018_6354_MOESM4_ESM.gz, Hugo_Symbol=IKZF3 rows); Supplementary Data 4 (MOESM6_ESM.txt, noncoding peak chr17:37931133-37933869, 19 patients, AnnotatedGene IKZF3); Supplementary Data 5 (MOESM7_ESM.txt, chr17:37931975-37933912, 18 patients).",
       "pmcid": "PMC6167379",
       "fulltext_sha256": "2e6f75cfdcaecfb0a748889fe4012d43a2a4fc690fe609486e99fe8a4de57957",
       "report_text_sha256": "0dd47a036e77a4de0dba16cbcbffdfd7e1bd7b0a8c276635c1039d306dedbcb3",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41467_2018_6354_MOESM2_ESM.docx",
+          "sha256": "3a320815245737a95be3d5954916b1ea7ac59ac0dd4ea66c18523214bfd30aa7"
+        },
+        {
+          "name": "41467_2018_6354_MOESM4_ESM.gz",
+          "sha256": "406b19a09006407282c0eb9355c6d46ef2cff2fd39b8e3cc36e121751f3eef37"
+        },
+        {
+          "name": "41467_2018_6354_MOESM6_ESM.txt",
+          "sha256": "acf589848dce8ad5b388d3013490f4126b2edeaeafe5f9e4297661e0060d9950"
+        },
+        {
+          "name": "41467_2018_6354_MOESM7_ESM.txt",
+          "sha256": "83f8530b11aa750e6ab8214208015ab68834c2476e6d63ac5181ca7145e9712b"
+        },
+        {
+          "name": "41467_2018_6354_MOESM9_ESM.txt",
+          "sha256": "bf43127262e6264a5ef0fc414fc47663b7e5bbe0846655cf6442e1d9a2aecd5f"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30275490",
@@ -3967,14 +4078,37 @@
       "symbol": "MALT1",
       "part": "somatic",
       "record_id": "gene:HGNC:6819:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Introduction, assay-panel membership and cell-of-origin expression lists do not establish these gene-specific somatic findings. Inspect primary mutation/supplementary results before restoring.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports only the diffuse large B-cell lymphoma subclaim: the tumour/normal-paired somatic SSM MAF from DLBCL genomes lists MALT1 somatic missense mutations in four tumours (p.V381F in two, p.Y750S, p.P125T). Data are supplement-only, not discussed in the text, and there are no marginal zone lymphoma data.",
+      "location": "Supplementary Data 2 (41467_2018_6354_MOESM4_ESM.gz, Hugo_Symbol=MALT1, Variant_Classification=Missense_Mutation rows: tumours 81-52884, 06-14634, 95-32814, DO221129). Main text mentions MALT1 nowhere in Results.",
       "pmcid": "PMC6167379",
       "fulltext_sha256": "2e6f75cfdcaecfb0a748889fe4012d43a2a4fc690fe609486e99fe8a4de57957",
       "report_text_sha256": "98f4fcb99670f3602345ad38956a0d1fd0f02bab1f801a8a97e30b96b3d03eaa",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41467_2018_6354_MOESM2_ESM.docx",
+          "sha256": "3a320815245737a95be3d5954916b1ea7ac59ac0dd4ea66c18523214bfd30aa7"
+        },
+        {
+          "name": "41467_2018_6354_MOESM4_ESM.gz",
+          "sha256": "406b19a09006407282c0eb9355c6d46ef2cff2fd39b8e3cc36e121751f3eef37"
+        },
+        {
+          "name": "41467_2018_6354_MOESM6_ESM.txt",
+          "sha256": "acf589848dce8ad5b388d3013490f4126b2edeaeafe5f9e4297661e0060d9950"
+        },
+        {
+          "name": "41467_2018_6354_MOESM7_ESM.txt",
+          "sha256": "83f8530b11aa750e6ab8214208015ab68834c2476e6d63ac5181ca7145e9712b"
+        },
+        {
+          "name": "41467_2018_6354_MOESM9_ESM.txt",
+          "sha256": "bf43127262e6264a5ef0fc414fc47663b7e5bbe0846655cf6442e1d9a2aecd5f"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30275490",
@@ -3982,14 +4116,37 @@
       "symbol": "PRKCB",
       "part": "somatic",
       "record_id": "gene:HGNC:9395:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Introduction, assay-panel membership and cell-of-origin expression lists do not establish these gene-specific somatic findings. Inspect primary mutation/supplementary results before restoring.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports only the diffuse large B-cell lymphoma subclaim: the tumour/normal-paired somatic SSM MAF from DLBCL genomes lists PRKCB somatic missense mutations in six tumours (recurrent p.S352G and p.R22H, plus p.P188L, p.D427N). Data are supplement-only; no adult T-cell leukemia/lymphoma data.",
+      "location": "Supplementary Data 2 (41467_2018_6354_MOESM4_ESM.gz, Hugo_Symbol=PRKCB, Missense_Mutation rows: tumours 05-32947, 13-22818, 16-11636, 15-13383, 14-37722, 09-21480).",
       "pmcid": "PMC6167379",
       "fulltext_sha256": "2e6f75cfdcaecfb0a748889fe4012d43a2a4fc690fe609486e99fe8a4de57957",
       "report_text_sha256": "899143a627dfece1aee465e0e7d2172d396166b3b154f738c63b2c0af50895f9",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41467_2018_6354_MOESM2_ESM.docx",
+          "sha256": "3a320815245737a95be3d5954916b1ea7ac59ac0dd4ea66c18523214bfd30aa7"
+        },
+        {
+          "name": "41467_2018_6354_MOESM4_ESM.gz",
+          "sha256": "406b19a09006407282c0eb9355c6d46ef2cff2fd39b8e3cc36e121751f3eef37"
+        },
+        {
+          "name": "41467_2018_6354_MOESM6_ESM.txt",
+          "sha256": "acf589848dce8ad5b388d3013490f4126b2edeaeafe5f9e4297661e0060d9950"
+        },
+        {
+          "name": "41467_2018_6354_MOESM7_ESM.txt",
+          "sha256": "83f8530b11aa750e6ab8214208015ab68834c2476e6d63ac5181ca7145e9712b"
+        },
+        {
+          "name": "41467_2018_6354_MOESM9_ESM.txt",
+          "sha256": "bf43127262e6264a5ef0fc414fc47663b7e5bbe0846655cf6442e1d9a2aecd5f"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30523111",
@@ -3998,13 +4155,15 @@
       "part": "somatic",
       "record_id": "gene:HGNC:25657:somatic",
       "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "No gene-specific result was found in the inspected primary article body. Variant-level supplementary data are still required.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "support_scope": "Main text (Ackermann et al., 416 neuroblastomas, WES/WGS) never mentions BCORL1; figures cover only RAS/p53 pathway, MYCN, TERT, ATRX. Any BCORL1 somatic call would be only in the variant-level tables S1-S13, which could not be retrieved; no evidence for the CNS BCOR/BCORL1-fusion tumor or high-grade glioma subclaims is possible from this neuroblastoma-only study.",
+      "location": "Full-text JATS body and Fig. 1-4 legends searched (no BCORL1). Supplement NIHMS1662490-supplement-Tables_1-13.zip and Supplementary_Materials.pdf: Europe PMC supplementaryFiles returned 'not open access'; PMC /articles/instance/7875194/bin/ returns a proof-of-work bot-challenge page (not bypassed); science.org supplement returns HTTP 403 (Cloudflare challenge).",
       "pmcid": "PMC7875194",
       "fulltext_sha256": "07bc5ac16274b6ec1cf163d6f6c10f06ffbe56dd6209391f688ca5487ea507e9",
       "report_text_sha256": "28323418fa21a473eb94109560e6f60a6102369c5a1f9e70ecab6743b19f1444",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30523111",
@@ -4013,13 +4172,15 @@
       "part": "somatic",
       "record_id": "gene:HGNC:24948:somatic",
       "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "No gene-specific result was found in the inspected primary article body. Variant-level supplementary data are still required.",
-      "location": "Primary full-text body inspected; gene-specific variant supplement not yet checked.",
+      "support_scope": "Main text (Ackermann et al., neuroblastoma WES/WGS) never mentions DOT1L; any DOT1L somatic call would be only in supplementary tables S1-S13, which could not be retrieved. The paper cannot support the diffuse large B-cell lymphoma subclaim (neuroblastoma-only cohort).",
+      "location": "Full-text JATS body and Fig. 1-4 legends searched (no DOT1L). Supplement NIHMS1662490-supplement-Tables_1-13.zip: Europe PMC supplementaryFiles 'not open access'; PMC bin download blocked by proof-of-work bot challenge (not bypassed); science.org supplement HTTP 403 (Cloudflare).",
       "pmcid": "PMC7875194",
       "fulltext_sha256": "07bc5ac16274b6ec1cf163d6f6c10f06ffbe56dd6209391f688ca5487ea507e9",
       "report_text_sha256": "1ef6d9c3405b07dabf48a5dc82641200b7d080c03f5d0f6a6523bfc03aca646e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "32747824",
@@ -4222,14 +4383,37 @@
       "symbol": "SND1",
       "part": "somatic",
       "record_id": "gene:HGNC:30646:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "No SND1-specific somatic result was found in the inspected article body; Supplementary mutation data must be checked.",
-      "location": "Main primary article body inspected; gene-specific supplementary variant data pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Ugandan cervical cancer cohort; SND1 appears only as one of thousands of genes inside broad arm-level GISTIC deletion regions (whole chr7/7q), and in differential methylation/expression lists between HPV clades. No SND1 somatic mutation, focal alteration, fusion, or HPV integration event is reported; pancreatic acinar cell carcinoma is not studied.",
+      "location": "Checked Nature Genetics ESM Supplementary Tables (MOESM3_ESM.xlsx): Tables 3a/3b (SMG mutations), 4a/4b (epigenetic modifier mutations), 14-16 (HPV integration) have no SND1 entry; SND1 only in Table 5b row 34 and 5f row 22 (arm-level 7q deletions), Table 7 (DMPs) and Table 8 row 2026 (DE, not significant). Source data Fig.1 (MOESM4) has no SND1.",
       "pmcid": "PMC7498180",
       "fulltext_sha256": "451c07078b137fa3bfa31a78ce2c88ebf36c46f84b27b46dfe1b99496903dde6",
       "report_text_sha256": "94b34f021fb872f17a918a22768f9fe7426ab9ed37bea68cb32db2a6710b4dd3",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "nature_esm/MOESM3_ESM.xlsx",
+          "sha256": "1c85a7de795a1804d0d34016f38bf3a1aee5b71671ad1b5bfdd40aaad16c83df"
+        },
+        {
+          "name": "nature_esm/MOESM4_ESM.xlsx",
+          "sha256": "de2aa08ae1e16f70c245219e2e456b970b2ca13605c8903db9960e0f74595d4d"
+        },
+        {
+          "name": "nature_esm/MOESM8_ESM.xlsx",
+          "sha256": "6d61f18efdbb250782b49333dbef27f31ed6ed9615046babfaccad61ad5840a1"
+        },
+        {
+          "name": "nature_esm/MOESM9_ESM.xlsx",
+          "sha256": "8aa3a327fed52b01cdc96337ee34343d246192ac4adffbf81546b69f81ca1504"
+        },
+        {
+          "name": "nature_esm/MOESM12_ESM.xlsx",
+          "sha256": "9a4480b90b73a0424ab07ea0a0a22aee1ca9dcbe8957b45d10993d83c4d9794a"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "34534465",
@@ -4237,14 +4421,45 @@
       "symbol": "ALPK1",
       "part": "somatic",
       "record_id": "gene:HGNC:20917:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "These genes were not found in the inspected primary article body. The gene-specific PDAC mutation supplement remains to be examined.",
-      "location": "Main primary article body inspected; gene-specific supplementary variant data pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "ALPK1 is absent from the article body. In supplementary Tables S1-S7 it appears only in cohort-level CNV-to-expression correlation lists (Table S2 RNA_CNV_corr/Protein_CNV_corr) and RNA/protein/phospho differential-expression and survival lists (Tables S3, S5); there is no per-tumor somatic mutation, fusion or focal copy-number call for ALPK1 in PDAC. Spiradenocarcinoma is not addressed.",
+      "location": "Full text (no ALPK1 mention); Elsevier supplements mmc1 (Table S1, all sheets: no hit), mmc2 (Table S2: RNA_CNV_corr_1/2 and Protein_CNV_corr only; Gistic_scores/Focal_amplifications: no hit), mmc3 (Table S3 Diff_exp_RNA row 648, Diff_exp_phospho, Survival_association), mmc5 (mRNA_comparison row 72); mmc4/6/7 no hit. PMC-hosted NIHMS copies were blocked by a proof-of-work page; same tables obtained from ars.els-cdn.com.",
       "pmcid": "PMC8654574",
       "fulltext_sha256": "745b4939e38924144fc702a6e9ed7afcc5f80661efaa164d11404aaf713ae1a1",
       "report_text_sha256": "4db0b2a83445cf6ca361e65d090de1ef79a1bd04d21830adadb9cfa9a8c3148a",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0092867421009971-mmc1.xlsx",
+          "sha256": "ceb984e2c29cf197bfff3514e3d4267be69d8b8402afdb4c53739daaf453d9d7"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc2.xlsx",
+          "sha256": "90d053137ebed09e1af0a0cac967ea76330f1540e525c97aa2ddc81027d64397"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc3.xlsx",
+          "sha256": "90372f70c593abec99fbc84a0bfadfa5f32cb43d526c13f8aa053d690d5fab48"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc4.xlsx",
+          "sha256": "c4841c0490553c73ad78aebebe48ce46e15850ce0604cba4884fc850c6454691"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc5.xlsx",
+          "sha256": "8e437c0cfa147b457cf37f8553563d71065db7de00cd049f9adcde506af037cc"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc6.xlsx",
+          "sha256": "c5109efee25599f82e1c45fcd62fe042898498bc8b19424fd290f3f4ed260294"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc7.xlsx",
+          "sha256": "89a1a9f0947decb36896356be112a36c3b712525bdc670205d385b2fde04e18a"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "34534465",
@@ -4252,14 +4467,45 @@
       "symbol": "NCOA1",
       "part": "somatic",
       "record_id": "gene:HGNC:7668:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "These genes were not found in the inspected primary article body. The gene-specific PDAC mutation supplement remains to be examined.",
-      "location": "Main primary article body inspected; gene-specific supplementary variant data pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "NCOA1 is absent from the article body. In supplementary Tables S1-S7 it appears only as a CNV-correlation partner (Table S2) and in RNA/protein/phospho differential-expression, survival and NMF-feature lists (Tables S3, S5, S7); there is no per-tumor somatic mutation, fusion or focal copy-number alteration of NCOA1 in PDAC. The sarcoma/UTROSCT subclaims are not addressed.",
+      "location": "Full text (no NCOA1 mention); Elsevier supplements mmc2 (Table S2 RNA_CNV_corr_1 row 83476 etc.), mmc3 (Table S3 Diff_exp_RNA row 13483, Diff_exp_prot row 1860, Diff_exp_phospho rows 7871-7874), mmc5 (Phospho_comparison rows 399-400), mmc7 (Table S7 'C) NMF features C1' row 2412); mmc1/mmc4/mmc6 no hit.",
       "pmcid": "PMC8654574",
       "fulltext_sha256": "745b4939e38924144fc702a6e9ed7afcc5f80661efaa164d11404aaf713ae1a1",
       "report_text_sha256": "979ae50d4ceb248269676db4d4000a1cdbc6edea99f6be65d7fc987fc2cb2453",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0092867421009971-mmc1.xlsx",
+          "sha256": "ceb984e2c29cf197bfff3514e3d4267be69d8b8402afdb4c53739daaf453d9d7"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc2.xlsx",
+          "sha256": "90d053137ebed09e1af0a0cac967ea76330f1540e525c97aa2ddc81027d64397"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc3.xlsx",
+          "sha256": "90372f70c593abec99fbc84a0bfadfa5f32cb43d526c13f8aa053d690d5fab48"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc4.xlsx",
+          "sha256": "c4841c0490553c73ad78aebebe48ce46e15850ce0604cba4884fc850c6454691"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc5.xlsx",
+          "sha256": "8e437c0cfa147b457cf37f8553563d71065db7de00cd049f9adcde506af037cc"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc6.xlsx",
+          "sha256": "c5109efee25599f82e1c45fcd62fe042898498bc8b19424fd290f3f4ed260294"
+        },
+        {
+          "name": "1-s2.0-S0092867421009971-mmc7.xlsx",
+          "sha256": "89a1a9f0947decb36896356be112a36c3b712525bdc670205d385b2fde04e18a"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "18973276",
@@ -4597,14 +4843,25 @@
       "symbol": "POLD1",
       "part": "somatic",
       "record_id": "gene:HGNC:9175:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The trial documents genomic sequencing of gastroesophageal tumors but the inspected primary body contains no POLD1-specific finding. Supplementary Table 1 or variant-level data are required before claiming observed esophageal POLD1 alterations.",
-      "location": "Body paragraphs 17 and 24-27, Figure 4 and Supplementary Table 1 references; gene-specific supplement not reviewed.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "POLD1 is not mentioned anywhere in the main text, Supplementary Table 1 (patient/sample genomic characteristics) or the appendix oncoprint (Supplementary Figure 3, 27 co-mutated genes). The paper has no POLD1-specific somatic finding in esophageal adenocarcinoma, and breast carcinoma is not studied.",
+      "location": "Main text (no POLD1); Supplementary Table 1 = Lancet Oncol mmc2.xlsx Sheet1 (no POLD1); Appendix mmc1.pdf p.4 Supplementary Figure 3 oncoprint (gene rows ERBB2 to NOTCH1, no POLD1).",
       "pmcid": "PMC8229851",
       "fulltext_sha256": "c8b9c26f433ebd3d0558e5f87b1cae3fcd19b03ff5887e25ce159149a85e4412",
       "report_text_sha256": "18d03633c0d10726a3c06a862eed88bb1a8cb032e33f1f841a7693037636f777",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S1470204520301698-mmc1.pdf (Appendix materials)",
+          "sha256": "0af38fa8dac186d967d4904c24b93998a8b68632d3772d0bed84548b09c9cdd2"
+        },
+        {
+          "name": "1-s2.0-S1470204520301698-mmc2.xlsx (Supplementary Table 1)",
+          "sha256": "48545b930df6f3068845f423d642698bd1f778217c1d6934870e9864146c68b7"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "20960466",
@@ -4957,14 +5214,16 @@
       "symbol": "TUBGCP6",
       "part": "germline",
       "record_id": "gene:HGNC:18127:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "A TUBGCP6 read-through variant is nominated in one mapped microcephaly/chorioretinopathy case, but the authors explicitly provide no further pathogenicity evidence. Patient segregation and independent disease confirmation require additional review before restoring it for the established syndrome assertion.",
-      "location": "Primary exome result body paragraph 30, Table 4; Discussion body paragraph 50 explicitly states no further evidence for pathogenicity.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Homozygous TUBGCP6 c.5458T>G (p.Ter1820Gly, read-through) is the only novel variant within a 1.8 Mb 22q autozygous block shared by six affected individuals (including McKusick's original microcephaly-with-chorioretinopathy family, OMIM 251270), found by exome in the single living patient; carrier frequency 2% in Mennonite controls. The authors attribute the phenotype to this variant (Figure 2 title, Abstract) but explicitly add no functional evidence and did not report genotyping of the other affected relatives, so support rests on autozygosity mapping plus exome.",
+      "location": "Results 'Microcephaly with chorioretinopathy' clinical section and Figure 2; Results mapping paragraph (p26) and Table 2 (sample size 6, chr22 1.8 Mb); Results exome paragraph (p31) and Table 4 (TUBGCP6 c.5458T>G); Discussion p51 ('no further evidence for pathogenicity'). Supplement zip contained only figure/table images.",
       "pmcid": "PMC3260153",
       "fulltext_sha256": "2c0dabe709fbe961a9fb88978d0b1d60ef4dc8c2dd1f533c8f788e118882c237",
       "report_text_sha256": "9b87606071f02a256370bc029128abe29aa299f708c38c8691d9e1971692f128",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "22479329",
@@ -5227,14 +5486,29 @@
       "symbol": "KIAA1549",
       "part": "germline",
       "record_id": "gene:HGNC:22219:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "A truncating KIAA1549 variant is nominated in one multiplex retinal-dystrophy family as a candidate gene; independent confirmation of the established RP86 association requires further review. Do not equate candidate status with proven disease causality.",
-      "location": "Results passage 22; family sRP-004 and replication-cohort discussion; Tables 3-4.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "A homozygous truncating KIAA1549 variant (NM_001164665:c.2399_2400insAA, p.Glu801Metfs*9) is reported only as a 'novel candidate' in a single multiplex nonsyndromic RP family (sRP-004); no additional alleles were found in 27 replication-cohort patients, and the authors state these genes 'remain interesting candidates pending independent verification'. This unconfirmed single-family candidate does not establish the RP86 association.",
+      "location": "Results, second-group exome paragraph (Family sRP-004); Table 4 (Summary of novel candidate RD genes, row sRP-004; image 236tbl4.jpg); Discussion paragraph on candidates pending independent verification.",
       "pmcid": "PMC3561865",
       "fulltext_sha256": "20599adf6485342a4f5a6f3678f1dff227b1630cb7537e49c925d7a175ecccff",
       "report_text_sha256": "59d538a3e157ae136d74f1fc420357fcb61c5334280e347a34f2590134412f7a",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC3561865-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "6dda47a563b9f9d150baf8e71dae1508a2848d9f014442f6d52df0b59ba61b99"
+        },
+        {
+          "name": "236tbl3.jpg",
+          "sha256": "6b619f35f62d1b35c586a2a0721fad969bd06f2e0aa9f58d07a6e254a8e7304a"
+        },
+        {
+          "name": "236tbl4.jpg",
+          "sha256": "4fcefab3e418e320dbf5a2b711398d2e72176c267abe27b19c96b758ae3d7719"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "23525077",
@@ -5242,14 +5516,29 @@
       "symbol": "IL7R",
       "part": "somatic",
       "record_id": "gene:HGNC:6024:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "The primary body describes the esophageal adenocarcinoma cohort but contains no IL7R-specific result. Mutation supplementary data must be checked before restoring an esophageal IL7R occurrence citation.",
-      "location": "Primary sequencing body passages 6-7 and variant supplement references; IL7R not documented in inspected body.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the esophageal adenocarcinoma subclaim only: the WES somatic mutation list documents IL7R somatic mutations in EAC tumors, including p.S223G missense (ESO-0459), a canonical splice-site variant at c.e2+2 (p.C74_splice; ESO-683), p.K395R/K395T (ESO-0079, ESO-105, ESO-838) and p.S13T in an MSI tumor (ESO-859). T-lymphoblastic leukemia and stomach adenocarcinoma subclaims are not addressed.",
+      "location": "Nature Genetics ESM MOESM30_ESM.xlsx (sheet \"S. Table 16\"; titled \"Supplementary Table 15. Somatic mutations in non-MSI positive samples detected by WES (n=145)\"), rows 11200-11205; MOESM29_ESM.xlsx (sheet \"S. Table 15\", MSI samples), row 943. PMC NIHMS supplements unobtainable; publisher copies used.",
       "pmcid": "PMC3678719",
       "fulltext_sha256": "0a3bbf440c8e387f024aecbdb8ffdbc6470df18aaec234cdcaf38c444a275a2d",
       "report_text_sha256": "f99246ee832125ccbb3adaaa2995163bcdac9635769f0683de563da43e89b9ac",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "nature_esm/MOESM30_ESM.xlsx",
+          "sha256": "5c3643b1993b59d6a3692e0d65f167617920def16d1157288ae6207ae5e145b4"
+        },
+        {
+          "name": "nature_esm/MOESM29_ESM.xlsx",
+          "sha256": "b35e6d78f9242d19b8081861c58ac731f6001e36c2499c9cf1d85a44be10ff2e"
+        },
+        {
+          "name": "nature_esm/MOESM25_ESM.pdf",
+          "sha256": "23e7c62100a3a2fe3fcca9f26cccd16bd77762f474092efdfe81392dc8e02453"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "23647072",
@@ -5257,14 +5546,16 @@
       "symbol": "KCNH5",
       "part": "germline",
       "record_id": "gene:HGNC:6254:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "A de novo KCNH5 R327H variant is nominated in one epileptic encephalopathy proband. The inspected primary evidence lacks independent recurrent cases or direct channel-function validation; established syndrome-specific support needs further review.",
-      "location": "Results passage 36 and Discussion 49; Table 2, de novo candidate and in-silico/biological plausibility evidence.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Single de novo KCNH5 p.Arg327His variant in one proband (Proband F) with early-onset epileptic encephalopathy, supported only by in-silico/conservation arguments; the authors explicitly state that more confirmatory information is required for KCNH5 before it can be accepted as truly pathogenic. Under the single-case unconfirmed-candidate rule this does not support the syndrome-association statement.",
+      "location": "Results 'New epilepsy candidate genes with relevant neurobiological functions' (KCNH5 paragraph); Discussion paragraph beginning 'Four candidate mutations are found in genes not currently screened...'; Table 2. No supplementary material listed in JATS; Europe PMC supplementaryFiles: not open access.",
       "pmcid": "PMC3700577",
       "fulltext_sha256": "213619f171926831a66d2bd27caaf0a9df913133ced33e2d3b6277bbe2e08695",
       "report_text_sha256": "c727fc150a48c41399fefa38dd0d542f889b6e56e4ea21cb18e9879ec433e952",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "23727036",
@@ -5422,14 +5713,21 @@
       "symbol": "CHD2",
       "part": "germline",
       "record_id": "gene:HGNC:1917:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "CHD2 is named in the abstract but gene-specific patient variant details require supplementary examination before restoring.",
-      "location": "Inspected primary text has no gene-specific result; review variant supplement.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the developmental and epileptic encephalopathy subclaim: trio exome sequencing found a de novo CHD2 splice-donor variant (chr15:93492307 G>A) in proband 'ih' with Lennox-Gastaut syndrome and developmental delay/language regression. The authors list it among likely disease-causing de novo mutations. It is a single case, and the separate 'complex neurodevelopmental disorder' phenotype is not addressed beyond this patient.",
+      "location": "Abstract; Supplementary Table 2 (trio ih row), Supplementary Table 12 (CHD2 row) and Supplementary Table 13 (clinical features of trio ih) in NIHMS504058-supplement-1.docx.",
       "pmcid": "PMC3773011",
       "fulltext_sha256": "851392812391449dfec413d0a57fa744f49b6ecceb38c4cddeb47c52bcf09fcf",
       "report_text_sha256": "3dac88aff94b9f3d88f5a81bfb3212b3f544c3b35c894a6d46d28e24c7f92670",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "NIHMS504058-supplement-1.docx",
+          "sha256": "16bda3cf26531e2f72ba0b1a29dcdf8cd57fc3ab6cf5c4b464db9206a3e42613"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "24176758",
@@ -5437,14 +5735,16 @@
       "symbol": "KCNJ8",
       "part": "germline",
       "record_id": "gene:HGNC:6269:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "One de novo KCNJ8 V65M Cantú candidate is reported; additional independent genetic or functional evidence is needed to assess variant-level causality.",
-      "location": "Trio sequencing Table and discussion passage 19; no direct variant functional assay reviewed.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Trio exome sequencing with Sanger confirmation identified a de novo heterozygous KCNJ8 c.193G>A (p.V65M) in a boy with clinically diagnosed Cantu syndrome (hypertrichosis, macrosomia, coarse facies, cardiomegaly) who was ABCC9-negative; the authors propose it as a new cause of Cantu syndrome. Single case with in-silico/conservation support only (no functional assay), so this is primary but limited evidence.",
+      "location": "Clinical Description p1-p6; 'Variations of interest' table (KCNJ8 NM_004982 c.193G>A, absent in both parents, Sanger verified); Figure 2A (de novo Sanger traces); Discussion p12-p19. Supplementary .xls files (NIHMS535679-supplement-01..03) not retrievable: Europe PMC reports article not open access and PMC /bin/ URLs returned an HTML bot-check page; not needed for the claim.",
       "pmcid": "PMC3902017",
       "fulltext_sha256": "d87761589852cbd708fb1041054d9db8c011a61201175f351af9f1b27b82d752",
       "report_text_sha256": "f105d360f4f8cac96806866610af22737e4c4dced2a196e4f02a9e0838267994",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "24259288",
@@ -5677,14 +5977,25 @@
       "symbol": "CUL3",
       "part": "germline",
       "record_id": "gene:HGNC:2553:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "FHHt cohort contains CUL3 and KLHL3 variants but the specific CUL3 family results and variant table need detailed adjudication.",
-      "location": "Results paragraphs 0-2; Table 1 and supplementary Figure S3 pending gene-specific review.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the pseudohypoaldosteronism type 2E subclaim only: heterozygous germline CUL3 intronic splice variants (c.1377+1G>T, c.1377+1G>C, c.1207-12T>A, c.1207-1G>A) segregate with FHHt/Gordon syndrome in pedigrees 1-4, and RT-PCR of patient blood RNA shows exon 9 skipping for the pedigree 1 and 2 variants. No evidence for complex neurodevelopmental disorder.",
+      "location": "Results paragraphs 1-3; Table 1 (CUL3 rows, pedigrees 1-4); Figure 1 (RT-PCR/Sanger showing exon 9 skipping, Ped1 and Ped2).",
       "pmcid": "PMC3963521",
       "fulltext_sha256": "ec2263a34121fb1a2e093e40a8f0ff79c5571df2bd64446376434d4817b6f496",
       "report_text_sha256": "8b89c78c3de3bfbb161093122827cf59403a703dd880696498c1d825c8f4343f",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC3963521-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "bac4104f0b3731e0580b6086033532d2dd5d75256e002dd7c5dc2fe8bc80b16a"
+        },
+        {
+          "name": "cs2013-0326i001.jpg",
+          "sha256": "900c64f61a137986321d6e85f99aa12a283d68a0ff42ca83a9836f11f3d6851a"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "25512081",
@@ -5902,14 +6213,21 @@
       "symbol": "TAF1",
       "part": "germline",
       "record_id": "gene:HGNC:11535:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Two segregating missense variants are candidate XLID findings; paper explicitly calls for additional evidence. Review syndrome-specific patient detail and independent validation.",
-      "location": "Results passage 36 and Figure 2h; authors note additional evidence missing.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "TAF1 is presented only as a \"novel candidate XLID gene\": two segregating missense variants (p.N493D, p.R1190C) in two families, with the authors stating that additional evidence for TAF1 in XLID is currently missing. No syndrome-specific phenotype is defined, and X-linked dystonia-parkinsonism is mentioned only via a cited expression study, not primary data.",
+      "location": "Results paragraph on TAF1 (Figure 2h); Abstract (\"potentially deleterious variants in 2 novel candidate XLID genes\"); supplementary PDF mp2014193x1.pdf variant table lines listing TAF1 p.N493D and p.R1190C.",
       "pmcid": "PMC5414091",
       "fulltext_sha256": "637e3d00a27e3c908082c54bdf14e47d5aa5d802d41df7998825481ef4331a05",
       "report_text_sha256": "66e50b9503cfa6075ae4e447160a4a2c79630fecd4f4bfdd0560096dc7dc5737",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "mp2014193x1.pdf",
+          "sha256": "cfae92dd4f3ec2e14b91942b6180457e9b31259d76c81b1b25210066bd6f414a"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "26520804",
@@ -6157,14 +6475,29 @@
       "symbol": "SMARCA1",
       "part": "germline",
       "record_id": "gene:HGNC:11097:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "One hemizygous null variant in a neurodevelopmental case is nominated; independent syndrome-specific confirmation requires further review.",
-      "location": "Results passages 24 and 26, Figure 6 and Table S1.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "A single hemizygous SMARCA1 nonsense variant (NM_003069 c.C7T, p.Q3X) in one male (BAB4453) with ID, microcephaly, spasticity and Coffin-Siris-like features is presented as a 'novel candidate gene' finding; family history negative, inheritance not stated (Inh '-'), one affected, no functional data. This is a single-case candidate report and does not establish the X-linked neurodevelopmental disorder association.",
+      "location": "Results 'Patients with homozygous LOF variants in novel candidates' (patient BAB4453 paragraph); Discussion; Figure 6C; supplement 1-s2.0-S0896627315008375-mmc2.xlsx sheet 'Supp. Table 1A' row 101; mmc1.pdf pedigree HOU1833.",
       "pmcid": "PMC4824012",
       "fulltext_sha256": "5a3dad7ea484ef50671c5a27334ef66718d64d1425549f6f7321defebca99942",
       "report_text_sha256": "9189ceb9c71ad45550e7c9d0a6c89ec116142790bc5b3d469dad989f9e38bbc5",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0896627315008375-mmc1.pdf",
+          "sha256": "986b3b55958528b7b738dffaf9d03c2a6e0617d4e86e367a9484ef3145e0452e"
+        },
+        {
+          "name": "1-s2.0-S0896627315008375-mmc2.xlsx",
+          "sha256": "ea107d29cb5a8ba11ceb6b3004bdc71da20bfb1b7d0a2d90a743a929b756fa7a"
+        },
+        {
+          "name": "1-s2.0-S0896627315008375-mmc3.xlsx",
+          "sha256": "877535b0e31e6af752df6ef49c85c4f53030c778f0c0048f390289d1e4dda5f5"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "26905694",
@@ -6172,14 +6505,16 @@
       "symbol": "FAT1",
       "part": "germline",
       "record_id": "gene:HGNC:3595:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Recessive FAT1 variants are identified in glomerulotubular nephropathy; confirm patient-specific focal segmental glomerulosclerosis histology before citation to this precise statement.",
-      "location": "Primary case Results body paragraph 14 and Table 1; histology requires detailed review.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "The four families with recessive FAT1 variants had a glomerulotubular nephropathy/SRNS, but patient biopsies showed TIN/mesangial sclerosis, minimal change NS, DMS, or were not done. No patient had FSGS. FSGS was shown only in podocyte-specific Fat1 knockout mice, so the paper does not give human evidence for FAT1-associated FSGS.",
+      "location": "Results case paragraphs (A4623, A3027, A789, A3507); Table 1 'Biopsy (at age)' column; FSGS only in mouse section 'Podocyte-specific Fat1 loss-of-function leads to FSGS' and Fig. 3.",
       "pmcid": "PMC4770090",
       "fulltext_sha256": "98b9bd21d2ab5ca83efc596c174a086a9f0bdc0f1f4effd142504516aaf5213e",
       "report_text_sha256": "e58b6d4f4854022323f464250b71808cb61eacd4aa0ecd8216a41875c444ed61",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "26974950",
@@ -6187,14 +6522,16 @@
       "symbol": "SETD1A",
       "part": "germline",
       "record_id": "gene:HGNC:29010:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "SETD1A loss-of-function variants occur in developmental disorder patients, but the exact speech and dysmorphic-facies phenotype needs patient-level Table 4 review.",
-      "location": "Results passages 14-15; Table 4 pending exact phenotype matching.",
+      "decision": "supports_specific_claim",
+      "support_scope": "In the DDD cohort, four probands carried SETD1A loss-of-function variants (two de novo exon 16 splice-acceptor indels, two maternally inherited), Sanger validated; Table 4 records delayed speech and language development and facial dysmorphisms (e.g., hypertelorism, wide nasal bridge; wide flat nose, mandibular prognathia) with global developmental delay in the de novo carriers, plus a Finnish stop-gain carrier with ID and mild facial dysmorphology. This is primary evidence for an autosomal dominant neurodevelopmental disorder with speech impairment and dysmorphic features, alongside the paper's main schizophrenia association.",
+      "location": "Results 'SETD1A is associated with severe developmental disorders' (p10-p11); Table 4 (rows 16:30992057_CAG/C de novo x2, 16:30977316_G/GC, 16:30977411_C/T); Discussion p18. Supplementary PDF (EMS83903-supplement-Supplementary_material.pdf) not retrievable (Europe PMC: not open access); not needed.",
       "pmcid": "PMC6689268",
       "fulltext_sha256": "1e3c4c936ec6a75f1a6889d877b00de2db95b3e48e53d825a6b4767d99730a65",
       "report_text_sha256": "243c0a2a495057e0a3ca2100a7ac3e9294b799fc6977c2debf914406a6c53d44",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "27320912",
@@ -6202,14 +6539,16 @@
       "symbol": "CAPN1",
       "part": "germline",
       "record_id": "gene:HGNC:1476:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Human biallelic CAPN1 cases show cerebellar ataxia with spasticity; confirm the precise spastic paraplegia 76 diagnosis before attaching to that specific statement.",
-      "location": "Results passages 10-12 and family phenotyping; syndrome-specific classification pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Homozygous or compound-heterozygous CAPN1 loss-of-function variants (c.337+1G>A with absent calpain-1 protein/activity in fibroblasts; c.183dupC; c.1534C>T p.R512C; Q155X in trans with A381V) segregate in four autosomal recessive pedigrees with progressive spastic ataxia (cerebellar ataxia plus limb spasticity). The authors label the phenotype 'spastic ataxia', not 'SPG76'; it matches the CAPN1 recessive spastic paraplegia/ataxia entity, but the SPG76 label itself is not used in the paper.",
+      "location": "Results section 'Four human pedigrees of spastic ataxia with calpain-1 null mutations' (paragraphs on family R, SAL-584-005, Tun66273/Tun66275, SAL-399-073); Figure 1A-G; Discussion 'CAPN1 is an additional gene for spastic ataxia'. Supplementary Figs S1-S3 (NIHMS788050-supplement-1.docx/2.pdf) not retrievable (Europe PMC not OA; PMC proof-of-work challenge) and not needed.",
       "pmcid": "PMC4927383",
       "fulltext_sha256": "a75c8631101e29ec38c822bd9de882fda6317651d3a92a9a6be0b9ff3217e501",
       "report_text_sha256": "7b213209c694f0ec7be906a837401748d651157e47ba2de93c34506fb7322058",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28288114",
@@ -6382,14 +6721,21 @@
       "symbol": "GNB1",
       "part": "germline",
       "record_id": "gene:HGNC:4396:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "A single GNB1 case is reported; verify primary patient variant and phenotype before restoring.",
-      "location": "Case results and sequencing detail require further review.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Trio exome sequencing in a girl with intellectual disability, hypotonia and generalized dystonia found a heterozygous de novo GNB1 c.353A>G p.D118G variant, Sanger-confirmed absent in both parents and absent from ExAC; the authors present this as independent confirmation of GNB1 in developmental delay/ID (MRD42). Single-case report, but de novo and explicitly framed as confirmatory, not as an unconfirmed candidate.",
+      "location": "Main text case description and Figure 1B (pedigree and Sanger validation); supplementary tables e-1/e-2 (filtering and candidate variants) in supp_2.5.e106_Supplementary_material.docx.",
       "pmcid": "PMC5022844",
       "fulltext_sha256": "706e520bc54b1bde46ca7c19f1773e062d056a52e43075e6bae79964ec87b29d",
       "report_text_sha256": "70ff56f3436eaf3007b4f0b457e97ad9ba0223eeec4e50ec446b8d510bbb0560",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "supp_2.5.e106_Supplementary_material.docx",
+          "sha256": "513efdf9682ebf83e1b5825bd77299474f77a15b32d25160b0ea5ff3732a68a9"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "27824329",
@@ -6397,14 +6743,41 @@
       "symbol": "ZNF292",
       "part": "germline",
       "record_id": "gene:HGNC:18410:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "De novo ZNF292 variant in autism cohort is reported but exact neurodevelopmental patient phenotype and independent disease-specific evidence require review.",
-      "location": "Results passage 17 and Table 2; case phenotype pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "One de novo ZNF292 frameshift in an autism proband with no gene-level significance (q=0.19) and no ID data; insufficient as primary support for the stated syndrome associations.",
+      "location": "Abstract; Results 'DN mutation recurrence among Chinese ASD probands'; Table 2 (ZNF292 row, image ncomms13316-t2.jpg); Supplementary Data 4 (ncomms13316-s5.xlsx) row 15; Supplementary Data 6 (s7.xlsx) row 4 for the prior ASC LGD. ZNF292 proband is not in Table 3 phenotype follow-up.",
       "pmcid": "PMC5105161",
       "fulltext_sha256": "1abdd6ee4a617f9bf8baffaa5a6c6e00a5323ca2094af61acf057648aa31291d",
       "report_text_sha256": "56bac2f7d3324754d41b95d30e0a7dc35d7cc497d1cb836144d18be6d0efcb44",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "ncomms13316-s5.xlsx",
+          "sha256": "f8fef05b5c0d9b8091da69468f4097f476a7999629cf29c36defc54d953dc56f"
+        },
+        {
+          "name": "ncomms13316-s6.xlsx",
+          "sha256": "0442cfc737d0abcf4e01e0c6809557f85511e758f0c2b061faa6df6aec85c8ea"
+        },
+        {
+          "name": "ncomms13316-s12.xlsx",
+          "sha256": "4df10ef807a7798f279e6c0369cf9080a0501c669929a38f77c028b1fdf70061"
+        },
+        {
+          "name": "ncomms13316-s1.pdf",
+          "sha256": "a938e368ba01c23733d9890fbd2880965c1eb9c79c1e066c312626e8814000dc"
+        },
+        {
+          "name": "ncomms13316-t2.jpg",
+          "sha256": "d795a06a25910c1065d949d76ab9a19c424a1bd99bef13f72fe6a86862af7263"
+        },
+        {
+          "name": "ncomms13316-t3.jpg",
+          "sha256": "43d359776fa010d9c79f8be02133ca762dcab64d9d87818e85774d29c3d75215"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28327087",
@@ -6412,14 +6785,16 @@
       "symbol": "NT5C2",
       "part": "germline",
       "record_id": "gene:HGNC:8022:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "A homozygous NT5C2 splice variant is reported in a spastic paraplegia family; verify segregation and functional splice evidence in primary case results.",
-      "location": "Case Results and family segregation details pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Two siblings in a consanguineous Qatari family with complex HSP (SPG45, thin corpus callosum) are homozygous for NT5C2 c.1159+1G>T. It segregates recessively, with an unaffected heterozygous carrier brother. RT-PCR shows exon 14 skipping and in vitro expression of the mutant protein is reduced.",
+      "location": "Abstract; Results (WGS variant identification and segregation paragraph); Fig. 2a (pedigree/Sanger) and Fig. 2c (RT-PCR); Table 1 (phenotype).",
       "pmcid": "PMC5359868",
       "fulltext_sha256": "f1eb44d4615f225c37d56092c3f2ddf1a0b02dc7db0b495c6abfa452d82aad25",
       "report_text_sha256": "51fe2036944abb9b8ceea62de998ebd1e02d60f486ab63380aab3b597aebbd2d",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28475857",
@@ -6427,14 +6802,21 @@
       "symbol": "H1-4",
       "part": "germline",
       "record_id": "gene:HGNC:4718:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "HIST1H1E frameshift mutations in an overgrowth cohort require the gene-specific Results and phenotype table review before restoring.",
-      "location": "Gene-specific Results and phenotype tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Exome sequencing of 710 OGID individuals identified five unrelated probands with heterozygous HIST1H1E (H1-4) C-terminal frameshift variants (c.430dupG, c.441dupC, c.436_458del23), four de novo (p = 5.17e-15 vs chance), with overgrowth, intellectual disability (mild to severe) and shared facial gestalt; this is the founding report of the disorder now named Rahman syndrome, supporting both the syndromic ID and Rahman syndrome entries.",
+      "location": "Results 'HIST1H1E' paragraphs p23-p25 and 'HIST1H1E Clinical Phenotype' case descriptions p26-p30; Figure 2; Table S1 (mmc2.xlsx, sheet 'Supplementary Table 1', rows 345-349: COG0405, COG0412, COG1739, COG1832 de novo; COG0552 inheritance unknown).",
       "pmcid": "PMC5420355",
       "fulltext_sha256": "99b8971edd32249d3c0b7de3cc839fd4ec0ef76b8b07b0b1c76909adab563a77",
       "report_text_sha256": "e16b7fb4ed0457422cf91f545d3cfd9a4379afa9af9e8f839be8cb5123d229f8",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "mmc2.xlsx",
+          "sha256": "45eaf436313d22fe0cdecd01d2cc02ceacce091c1eff8e5dc39c67970bcd65ac"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28859103",
@@ -6607,14 +6989,25 @@
       "symbol": "NSD2",
       "part": "germline",
       "record_id": "gene:HGNC:12766:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Single WHSC1 splice variant is proposed as a candidate; syndrome-specific disease evidence needs further review.",
-      "location": "Results passage 34 and candidate Table 4.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Only one heterozygous WHSC1 (NSD2) splice variant (NM_001042424:c.2518+1G>A) in patient 16W-0295 with failure to thrive and facial dysmorphism, inheritance unknown, classified by the authors as 'Ambiguous (novel candidate)' and listed among 75 proposed candidate genes. This unconfirmed single-case candidate does not support syndromic ID/Rauch-Steindl syndrome.",
+      "location": "Results paragraph on Table 3/Table 4 candidates (16W-0295); Table 4 (Novel candidate genes, row 16W-0295); supplement 439_2017_1821_MOESM1_ESM.xlsx, Sheet1 row R989.",
       "pmcid": "PMC5502059",
       "fulltext_sha256": "5eb711195c6420a30a1409b05a27496dbd28baf60fd719d09ac344d3be8e11af",
       "report_text_sha256": "b92b855e7cc81115e60405de70778f533ed8359dc769d8a634cd828418bfb7bc",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC5502059-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "fce5153ae12ddcf8ed01c912550cf9821a6478a2316919404c36fafb5a4ee0fd"
+        },
+        {
+          "name": "439_2017_1821_MOESM1_ESM.xlsx",
+          "sha256": "b8e27611e3db9a537f308c2a16e2c92e11cad16ec937a7391f9104baa99e832e"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28747427",
@@ -6637,14 +7030,21 @@
       "symbol": "PLAG1",
       "part": "germline",
       "record_id": "gene:HGNC:9045:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "PLAG1 growth restriction cohort requires checking family variants and Silver-Russell diagnostic phenotypes.",
-      "location": "Primary family Results and phenotype tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Reports a heterozygous PLAG1 frameshift (c.439del, p.Ser147Valfs*82) segregating with clinically diagnosed SRS in an affected mother and two daughters (absent in unaffected father), and a de novo PLAG1 frameshift (c.1363del, p.Gln455Serfs*16) in a sporadic SRS patient, with fibroblast IGF2 reduction; autosomal dominant transmission is stated.",
+      "location": "Results sections \"Heterozygous PLAG1 frameshift mutation\" and \"Identification of new genetic defects affecting the HMGA2-PLAG1-IGF2 pathway\"; Figure 1 (pedigrees); Table 1 (clinical/molecular features, NH-CSS); Figure 2d.",
       "pmcid": "PMC5846811",
       "fulltext_sha256": "fcb38e92cb4a005c4d40e1469a4c59b6bb16ac0a07ebdfd4231dfed81580ef09",
       "report_text_sha256": "81da113e441b0c24d5ef5dfe225c1d5940d9b561f91337ce27a19bbd35186246",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "gim2017105x1.pdf",
+          "sha256": "dccf5997a40cc62d604fbfc1c0fe3e85cb49bea12d3fb4b99b441de45ed5df6d"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28852709",
@@ -6652,14 +7052,21 @@
       "symbol": "SAMD9L",
       "part": "germline",
       "record_id": "gene:HGNC:1349:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Neurologic follow-up includes previously described families; verify which new primary genotypes/phenotypes support the report.",
-      "location": "Primary family results and genotyping pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the ataxia-pancytopenia syndrome subclaim: two families (Swedish F1 with SAMD9L c.2956C>T p.Arg986Cys; Finnish F2 with c.2672T>C p.Ile891Thr) with autosomal dominant ATXPC, with F1 newly expanded and genotyped by ddPCR; all examined carriers had neurologic signs and 13 tested non-carriers had none. Two carrier children had myelodysplastic syndrome treated with HSCT (hematologic data previously published), giving only secondary support for the myeloid-neoplasm subclaim.",
+      "location": "Abstract; Methods (F1 expansion, ddPCR genotyping); Results paragraphs on F1:III-4 and F2:II-4 and hematologic disorders; Figure 1 pedigrees A/B; Table (neurologic phenotype by genotype); Figure 2.",
       "pmcid": "PMC5570676",
       "fulltext_sha256": "a5ece42b9ef4a76b2cb930218a74fcf662e50180b8de8d5d2288e68b70db631b",
       "report_text_sha256": "91c6a1e52ce3e3b5aac500348453596e0c8d3ffc5f4454ece5df327e7b67961e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "supp_3.5.e183_Video_legends_rev1.docx",
+          "sha256": "82c13c78fe6cb6ec6eeeefe1086677a371d6e21e73b661f8b2198522cfae67a0"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "28886343",
@@ -6667,14 +7074,16 @@
       "symbol": "GRM1",
       "part": "germline",
       "record_id": "gene:HGNC:4593:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Dominant ataxia families require variant segregation and specific phenotype review.",
-      "location": "Primary family sequencing tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the spinocerebellar ataxia 44 (autosomal dominant) subclaim: heterozygous gain-of-function GRM1 missense variants (p.Tyr792Cys, p.Tyr262Cys) occur in two families with adult-onset cerebellar ataxia, and a de novo truncating variant (p.Gly1056Argfs*49) in a child with ataxia and ID. Functional assays are included. The recessive SCAR13 subclaim is mentioned only as prior literature.",
+      "location": "Abstract; Results paragraphs on families 1-3; Figure 1A-B (pedigrees); Table 1; Figure 2 (functional studies); concluding SCA44 statement.",
       "pmcid": "PMC5591020",
       "fulltext_sha256": "6b825b4c92a04dc94d8ccd391979b9d65672ef316ec01f41bee7a09dc15cbfbd",
       "report_text_sha256": "b50d4daffcc3639749bcef4669913ab9252d87591e6b58675bf61286b9e2e24e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "29152073",
@@ -6697,14 +7106,16 @@
       "symbol": "SHQ1",
       "part": "germline",
       "record_id": "gene:HGNC:25543:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Two inherited SHQ1 variants segregate in a family; verify dystonia and seizures in patient description.",
-      "location": "Primary family phenotyping and functional analysis pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Single patient with compound heterozygous SHQ1 p.R335C/p.A426V (segregating, with reduced NAP57 binding in vitro) and IUGR, severe epilepsy, cerebellar hypoplasia, spastic quadriplegia; dystonia is not described. The authors state they cannot be certain the variants are causal and may be rare polymorphisms, framing it as a possible Hoyeraal-Hreidarsson/DC-like case, so it does not establish the neurodevelopmental disorder with dystonia and seizures association.",
+      "location": "Case description p2; exome/segregation p3 and Figure 1A; pulldown assay p6 and Figure 2; Discussion p9-p10 (explicit uncertainty about causality). Supplement zip contained only figure images.",
       "pmcid": "PMC5702568",
       "fulltext_sha256": "2433c15c38d88d93e9a641ca77c9afb770f9fb9324ff06934255500b2c3eca1e",
       "report_text_sha256": "ca4f7ab6571e09304760612ff8105335025aca756b3e77104d39fad649b7472a",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "29422544",
@@ -6712,14 +7123,41 @@
       "symbol": "KMT2B",
       "part": "somatic",
       "record_id": "gene:HGNC:15840:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "KMT2B-specific tumor mutation is absent from inspected body; variant supplement needs review.",
-      "location": "Primary vulvar cancer sequencing supplement pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the vulva/vagina subclaim only: somatic KMT2B mutations (tumor vs matched normal WES) in vulvar squamous cell carcinomas VSCC11 (c.C424T p.R142X nonsense), VSCC12 (c.C2434T p.Q812X nonsense; c.A5273G p.Y1758C) and VSCC15 (c.A5209T p.I1737F). No hepatocellular carcinoma data.",
+      "location": "Supplementary Table S2 (emm2017265x2.pdf, 'Somatic point mutations and indels identified across 15 vulvar SCC genomes'): VSCC12 rows on pp. 15-16, VSCC15 row p. 61, VSCC11 row p. 160 (PDFKit page numbering); Methods 'WES and somatic mutations' (matched normal tissue).",
       "pmcid": "PMC5903820",
       "fulltext_sha256": "367a0e0a37ee354d450f6703a47f3e3b08e983bfd852467e84e26c2dbb8cd2c6",
       "report_text_sha256": "b11be96ea82f443d4edca9d706d4db1134bff889b873d9e7926cdd99fac58b8a",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC5903820-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "1e56ea25d9ab41c49706856d441df9f3384aab8d78fef828600b23e0317bca0b"
+        },
+        {
+          "name": "emm2017265x2.pdf",
+          "sha256": "fa29ccd6a61d766259d681e0c8b8c113d2dc4e70bf63ccd7e10cc4f5cffbf27a"
+        },
+        {
+          "name": "emm2017265x1.pdf",
+          "sha256": "8a377bc4e8596f9ecc7c5f749e4f4fe577c0457279e1657dd8328c1eab25fb32"
+        },
+        {
+          "name": "emm2017265x3.pdf",
+          "sha256": "5480245f0bd96f098c88d49ae874f40b51003f9600729cc526a32bb2d86789d2"
+        },
+        {
+          "name": "emm2017265x4.pdf",
+          "sha256": "0d553a2dbed17b1c019f05864d98e723dd3cc9b839dc78b5b1c9a50838ba5ad3"
+        },
+        {
+          "name": "emm2017265x5.docx",
+          "sha256": "a6816c933abd4938613b2c90fa7d4a6a86765b02593376f24ac7d9f41c5e3408"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "29650961",
@@ -6727,14 +7165,25 @@
       "symbol": "SOX17",
       "part": "germline",
       "record_id": "gene:HGNC:18122:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "PAH cohort mentions SOX17 but the missense association did not survive multiple-testing correction; inspect truncating variant evidence and segregation.",
-      "location": "Primary body paragraph 12 and variant tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the pulmonary arterial hypertension subclaim only: SOX17 rare variants were significantly associated with PAH by SKAT-O (Padj = 6.7e-5), and a de novo SOX17 c.411C>G p.Y137* truncating variant segregated with PAH in an independent UK family (affected father and son; unaffected relatives wild-type); individual case variants are listed in Supplementary Data 3. Vesicoureteral reflux 3 is not addressed.",
+      "location": "Results (SKAT-O paragraph; familial segregation paragraph) and Figure 4a; Figure 8 (SOX17 variant structural map); Supplementary Data 3 (41467_2018_3672_MOESM3_ESM.xlsx, sheet \"Suppl. Dataset 3\", rows 28-36 SOX17).",
       "pmcid": "PMC5897357",
       "fulltext_sha256": "6dcd5324bc92762043c85db076e5d7546f7476de2823c4db209aec05105a4186",
       "report_text_sha256": "1ce6bdbabc02c5d89bb4a3acb162b3845db5d079b9971bffc42feb8cd3b59e2a",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "41467_2018_3672_MOESM3_ESM.xlsx",
+          "sha256": "78465bd9c5e403029bd80dad9024970ab893853b6c7a9e5c7741fcdddb1bd2fd"
+        },
+        {
+          "name": "41467_2018_3672_MOESM4_ESM.xlsx",
+          "sha256": "9bcdc05290f0ec2d1a2daeaa91ef9c2d4951442edd1feb75039a71973e951bdb"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "29900417",
@@ -6877,14 +7326,16 @@
       "symbol": "IRS4",
       "part": "germline",
       "record_id": "gene:HGNC:6128:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "IRS4 variants in central hypothyroidism families require detailed segregation and phenotype review.",
-      "location": "Primary family Results and Table pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Five families with X-linked IRS4 truncating variants (p.Gly215*, p.Lys592Glnfs*12 in two families, p.Cys1054Tyrfs*12, p.Arg530Serfs*18); all 8 hemizygous male carriers had isolated congenital central hypothyroidism (low FT4, blunted TRH test, reduced 24-h TSH secretion), with heterozygous females unaffected, consistent with X-linked congenital nongoitrous hypothyroidism 9.",
+      "location": "Abstract; Results (WES and Sanger screening; Endocrine and anthropometric findings); Table 1 (all carriers); Figure 1 pedigrees A-E; Figure 2; Figure 3.",
       "pmcid": "PMC6161650",
       "fulltext_sha256": "2aac654ce046ee9b177e1eae819b2ac6a2effd4076edc0690110c258c34b725f",
       "report_text_sha256": "f8ed3f5771e43ee10fdb0ed93c09b3b812935a42c58fdf53ea5e609cf8e040a0",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30158690",
@@ -6892,14 +7343,16 @@
       "symbol": "STAG1",
       "part": "germline",
       "record_id": "gene:HGNC:11354:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Clinical exome cohort identifies STAG1 candidate disease variants; inspect gene-specific patient results.",
-      "location": "Primary STAG1 Results and patient table pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Patients 1 and 2 had DD/ID, hypotonia and seizures and carry de novo heterozygous STAG1 variants: frameshift c.2009_2012del p.N670Ifs*25 and missense c.1129C>T p.R377C. A third de novo missense variant (p.V85I) occurred with a concurrent ASXL1 variant, and two de novo STAG1 deletions were found in patients with developmental disorders. This supports autosomal dominant STAG1-related intellectual developmental disorder.",
+      "location": "Results paragraph on STAG1 SNVs/indels (Patients 1-3); Figure 2A and 2C; Table 2; Tables S4 and S6 (cited, not opened).",
       "pmcid": "PMC6395558",
       "fulltext_sha256": "e6ac70908e3a62ca5c84a0c82052dff6ecd958ebdd13ea0c4b683f8aade64dc6",
       "report_text_sha256": "030e78c99f84ef9a84548a29a3148ac43b4076c3f250ec290b05012f4abc8820",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30471718",
@@ -6907,14 +7360,16 @@
       "symbol": "DNAH9",
       "part": "germline",
       "record_id": "gene:HGNC:2953:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "DNAH9 recessive variants are reported in a heterogeneous laterality/ciliary cohort; confirm primary patient genotype and ciliary findings.",
-      "location": "Primary DNAH9 variant Results pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Biallelic DNAH9 loss-of-function variants (homozygous p.Gln2751*, homozygous c.10127dupT, compound-heterozygous splice variants, etc.) in five individuals from five families, Sanger confirmed with segregation where parents available, with situs inversus/heterotaxy and subtle respiratory ciliary dysfunction: reduced distal ciliary bending on high-speed video microscopy, distal loss of DNAH9/DNAH5/DNAI1/DNAI2 by immunofluorescence and distal ODA absence on TEM. Note none met ERS clinical PCD criteria; this is the defining primary report for the CILD40 entry.",
+      "location": "Results p8, p14-p17 and Table 1 (OP-2905 II1, OP-1226 II1, MS-SI46 II1, AM II1, MD II1); HVSM p26 and Figure 3A; IF p39-p44 and Figure 4; TEM p46 and Figure 5.",
       "pmcid": "PMC6288205",
       "fulltext_sha256": "5c6c326a2c0aeda4a8ed41ecc05adeeb1f2dff0b17f6d11905e108c426579d32",
       "report_text_sha256": "ec1e527997c4e67e6eada33a97c941096c2bf3c1ee42fe68a181b3d8ad7440e9",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30514647",
@@ -6922,14 +7377,16 @@
       "symbol": "UROD",
       "part": "germline",
       "record_id": "gene:HGNC:12591:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "UROD mutation cohort includes familial PCT and HEP; inspect patient genotypes and enzyme findings.",
-      "location": "Primary Results and genotype table pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports both conditions: 79 of 387 unrelated PCT patients (20%) carried heterozygous germline UROD mutations (familial/type 2 PCT; 52 distinct mutations, 19 novel, with family testing), and all 4 unrelated hepatoerythropoietic porphyria patients were homozygous or compound heterozygous for UROD mutations (e.g., novel homozygous c.766G>A p.V256M with heterozygous asymptomatic parents), consistent with the semidominant UROD-related porphyria spectrum.",
+      "location": "Abstract; Results paragraphs 1-2 (387 PCT probands, 79 heterozygous; 4 HEP patients; list of 19 novel mutations); Discussion paragraphs 1-3; Figure 1 and Tables 1-4. No supplementary files exist for this NIHMS manuscript.",
       "pmcid": "PMC8132452",
       "fulltext_sha256": "66aafc422e50db5af55a7cfaebe5c5b4b25fff717b54f270f529fb922c6b720b",
       "report_text_sha256": "954f01efe411ccf4d8ff4e70fbefd20b9c9d97a1d0bee7b5fa6e3ff27afcc0c2",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30619256",
@@ -6937,14 +7394,21 @@
       "symbol": "PLCG2",
       "part": "germline",
       "record_id": "gene:HGNC:9066:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "APLAID patient carries PLCG2 variant; check primary clinical and functional results.",
-      "location": "Patient variant and functional Results pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the APLAID subclaim only: a patient with early-onset vesiculopustular rash, IBD, posterior uveitis, recurrent chest infections and humoral defect carries a de novo heterozygous PLCG2 L848P variant (Sanger-confirmed absent in parents and sibling), shown to increase basal and EGF-stimulated PLCgamma2 activity in vitro. Familial cold autoinflammatory syndrome 3 (PLAID) is only summarized from prior literature, not primary data here.",
+      "location": "Results (whole exome sequencing paragraph), Figure 3A-E (de novo L848P, conservation, structure, PLC activity assay); Table 2 (comparison of PLAID/APLAID phenotypes).",
       "pmcid": "PMC6302768",
       "fulltext_sha256": "4ba9f2d69eb357cc497ad50a8d51fb19bbc21c27c6510bd76844fc2f1d3e599a",
       "report_text_sha256": "87ee928bb1aaac45492e1d0a66b0771602ec34363a491df63aad16822371259e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "Table_1.docx",
+          "sha256": "20081936cd9303e8bb191e588e7c00a988959002b5ed3a5b3567324a2246d343"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "30905399",
@@ -6952,14 +7416,16 @@
       "symbol": "CDK8",
       "part": "germline",
       "record_id": "gene:HGNC:1779:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "De novo CDK8 mutations in developmental disorder need primary patient/genotype Results review.",
-      "location": "Primary family and functional tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Twelve unrelated individuals with heterozygous CDK8 missense variants (10 confirmed de novo; recurrent p.Ser62Leu in five) in the ATP-binding pocket, with hypotonia, mild-moderate intellectual disability and behavioral disorders; functional assays show reduced STAT1-Ser727 phosphorylation by all mutants.",
+      "location": "Abstract; Main Text; Table 1 (clinical features); Figure 2 (variants); Figure 3 (clinical photos); Figure 6 (STAT1 phosphorylation assay).",
       "pmcid": "PMC6451695",
       "fulltext_sha256": "86f266fc52da6efa4a0b6e4982e230139eaf53d9ccb937ec9d520faa65bef7a3",
       "report_text_sha256": "064f32603b51c013cd061c0454019cea3ac6bc06a84517139ec997fcb1b91c04",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "31051115",
@@ -6967,14 +7433,16 @@
       "symbol": "BNC2",
       "part": "germline",
       "record_id": "gene:HGNC:30988:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "BNC2 variants in urinary tract obstruction require family segregation review.",
-      "location": "Primary family Results and variant tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "A heterozygous BNC2 nonsense variant c.2557C>T p.Arg853* segregates with anatomical congenital LUTO across three generations of family 1. Further rare missense variants were found in unrelated LUTO families, and zebrafish bnc2 knockdown phenocopies outlet obstruction.",
+      "location": "Abstract; Results 'Exome Sequencing and Targeted Re-sequencing ...' paragraphs; Figure 1C (pedigree); Table 1 (Heterozygous Variants of BNC2 in Families With LUTO); zebrafish knockdown figures.",
       "pmcid": "PMC6506863",
       "fulltext_sha256": "939894c7b71447a6ae46af9049f3549b5fc78e137210355f97776ac4c3388324",
       "report_text_sha256": "d8e40dfe080c032101159ceb5a27018cf454ebca1c019e09e6ba3c5292a138cf",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "31646703",
@@ -6982,14 +7450,16 @@
       "symbol": "TAF1",
       "part": "germline",
       "record_id": "gene:HGNC:11535:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Phenotypic series includes missense variants with uncertain pathogenicity; assess individual cases before citation.",
-      "location": "Case-level genotyping and functional assessment pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports only the X-linked syndromic intellectual developmental disorder 33 (MRXS33) subclaim: among 22 families with TAF1 missense variants and DD/ID, de novo variants (e.g., p.Asp527Gly, p.Arg890Cys, p.Ser985Phe, p.Arg1190Cys, p.Asn1481Ile, p.Ala1527Val) were classified likely pathogenic by ACMG/AMP, while many maternally inherited variants remained uncertain. X-linked dystonia-parkinsonism is mentioned only in the Discussion citing other work (SVA insertion), with no primary data here.",
+      "location": "Results p13-p15; Table 1 (Classification column: Individuals 5, 6, 9, 11, 12, 13, 14(1-2), 15, 18, 20, 21 likely pathogenic); Introduction p3; Discussion p33 (XDP, cited background only). Supplementary tables (NIHMS1577639) not retrievable (Europe PMC: not open access); not needed for the MRXS33 subclaim.",
       "pmcid": "PMC7187541",
       "fulltext_sha256": "0c1415df479d23656ee8613f5d71d92897718b871ef88ddac84ed2ffe916bf45",
       "report_text_sha256": "66e50b9503cfa6075ae4e447160a4a2c79630fecd4f4bfdd0560096dc7dc5737",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "31685013",
@@ -6997,14 +7467,25 @@
       "symbol": "SETD1B",
       "part": "germline",
       "record_id": "gene:HGNC:29187:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Methylation cohort includes de novo SETD1B variants; verify patient-specific phenotype matching to speech delay/seizures.",
-      "location": "Patient phenotype and mutation table pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Five patients with pathogenic SETD1B point variants (p.Arg1301*, p.Arg1902Cys x2, p.Arg1885Trp x2; four de novo) share a SETD1B-specific DNA hypermethylation episignature and have intellectual disability, language delay and (in four) seizures, plus autism in several, supporting both the complex neurodevelopmental disorder and the intellectual developmental disorder with seizures and language delay statements.",
+      "location": "Table 1 (Cohort molecular characteristics, patients 1_mut-5_mut); Table 4 (clinical features, columns mut_1-5_mut: ID, language delay, epilepsy rows); Results paragraph on group-based differential methylation; Discussion phenotype paragraph.",
       "pmcid": "PMC6830011",
       "fulltext_sha256": "1044d5ca8ec0373a7ccc105dc1b8cbb250dd1d136ad962fc7cc2f72a605fd132",
       "report_text_sha256": "6f0c2270128db0cf88400dbf24aae38a5462fc08bc2ea86be6311411528ecb6e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC6830011-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "60243b9596708375a7e8aca41fbd4d2864cf42257fb599c82e20f87bd90bcb09"
+        },
+        {
+          "name": "13148_2019_749_MOESM1_ESM.xlsx",
+          "sha256": "15a080924a13132d482d8427e96d34f5eee9fb2b30de07a4e522840b6282db75"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "31723249",
@@ -7132,14 +7613,33 @@
       "symbol": "ERBB3",
       "part": "germline",
       "record_id": "gene:HGNC:3431:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Biallelic ERBB3 variants occur in a multisystem syndrome without congenital contractures; verify overlap with listed visceral neuropathy before restoring.",
-      "location": "Primary case phenotypes and variant table pending.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Compound heterozygous ERBB3 variants (p.I418T; p.N1061Kfs*16) are reported in a single patient whose phenotype the authors define as a novel multisystem syndrome explicitly without congenital contracture; no joint contractures, enlarged bladder or intestinal dysmotility/visceral neuropathy are described. Neither lethal congenital contracture syndrome 2 nor familial visceral neuropathy is supported by primary data in this paper.",
+      "location": "Title and Abstract; Table 1 (clinical features comparison: multiple joint contracture \"-\", enlarged urinary bladder \"-\"); Discussion paragraph comparing to Landau et al. Bedouin kindred.",
       "pmcid": "PMC6868814",
       "fulltext_sha256": "1a43e913b68411c10e89dc4b4877612916a758b3896e7daf976aceef39a1c389",
       "report_text_sha256": "1f03ae014cd8038dc8cba3616836f1b336165cc16a10ab7068887826d74a66ed",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "13023_2019_1241_MOESM2_ESM.docx",
+          "sha256": "dba18d8675a55aa991765c3c6ab4364e041703cac00ccc8a7108245d184863aa"
+        },
+        {
+          "name": "13023_2019_1241_MOESM3_ESM.docx",
+          "sha256": "7908233cce891672912e53340cf70707f4738e67532775c92c7f641792b6a070"
+        },
+        {
+          "name": "13023_2019_1241_MOESM4_ESM.docx",
+          "sha256": "e6b4eebd2ca0373e833bfb9a6d22b9d396c9e8dd7c8514936eb042844586b1fa"
+        },
+        {
+          "name": "13023_2019_1241_MOESM5_ESM.docx",
+          "sha256": "1837d1680d071bc4848aa949735bd1946e7b60d74053f2311d34724140311a53"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "31949313",
@@ -7147,14 +7647,16 @@
       "symbol": "KMT2D",
       "part": "germline",
       "record_id": "gene:HGNC:7133:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "KMT2D missense variants in seven families cause a distinct multisystem disorder; confirm correspondence to the named choanal-atresia syndrome.",
-      "location": "Primary clinical cohort and Figure pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the choanal atresia-athelia-hypothyroidism-delayed puberty-short stature syndrome subclaim: individuals from seven unrelated families with KMT2D exon 38/39 missense variants (Val3527-Lys3583 region) share choanal atresia, athelia/hypoplastic nipples, thyroid abnormalities and other malformations, with distinct DNA methylation and structural (circular dichroism) evidence. The paper explicitly distinguishes this from Kabuki syndrome 1 and does not support the KS1 subclaim.",
+      "location": "Abstract; Results; Table 1 (clinical features per individual); Table 2 (comparison with KS1 and CHARGE); Fig. 1 (pedigrees/variants); Fig. 2; Fig. 3.",
       "pmcid": "PMC7200597",
       "fulltext_sha256": "61a990466f572d4e8f642385a236505164b78c954fd5e952be12221a091c9193",
       "report_text_sha256": "adbf738d01812b9d1d69344967a6f033b9cd9d37711ff9c6a805a4f4d5999218",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "32083401",
@@ -7162,14 +7664,16 @@
       "symbol": "KMT2D",
       "part": "germline",
       "record_id": "gene:HGNC:7133:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "KMT2D case series expands phenotype; confirm each primary case matches a named syndrome.",
-      "location": "Clinical case and molecular tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supports the choanal atresia-athelia-hypothyroidism-delayed puberty-short stature syndrome subclaim: three new patients carry de novo KMT2D missense variants (p.Leu3525Pro, p.Leu3528Val, p.Ala3541Pro) clustered in a 40-aa region, with choanal atresia, athelia, hypothyroidism/hypoparathyroidism, delayed or absent puberty and short stature. The authors argue against typical Kabuki syndrome, so the Kabuki subclaim is not supported by these cases.",
+      "location": "Abstract; Clinical Reports for Patients 1-3 (variant paragraphs); Table 1 (clinical features); Figure 1 and Figure 5 (variant clustering); Discussion.",
       "pmcid": "PMC7295006",
       "fulltext_sha256": "9fbbed2e27b854bd43ce0bc0f3ffd5f76f5bfd5c8739812a0ac4b93ee5bc244d",
       "report_text_sha256": "adbf738d01812b9d1d69344967a6f033b9cd9d37711ff9c6a805a4f4d5999218",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "32207811",
@@ -7192,14 +7696,16 @@
       "symbol": "RAD50",
       "part": "germline",
       "record_id": "gene:HGNC:9816:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Homozygous RAD50 variant in a second patient requires primary phenotype and functional Results review.",
-      "location": "Primary patient and functional Results pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "A 15-year-old girl of consanguineous parents with IUGR, congenital/progressive microcephaly, short stature and NBS-like facial dysmorphism is homozygous for RAD50 c.2524G>A (parents heterozygous carriers), which causes exon 15 skipping (p.Met800Phefs*7); patient fibroblasts show near-absent RAD50 protein, radioresistant DNA synthesis and reduced ATM signaling. Together with the previously reported case, the authors confirm a distinct RAD50-deficiency NBS-like disorder.",
+      "location": "Results clinical report p9 and Figure 1; genetic analysis p11 and Figure 2a (RT-PCR); functional assays p13-p14 and Figure 2b-c; Table 1 (comparison with prior RAD50 patient and NBS); Figure S1 (AJMG-182-1378-s001.tif, MRN protein levels; not separately read).",
       "pmcid": "PMC7318339",
       "fulltext_sha256": "20f876221c8d47c4d04f23e888ee7eb843593ae95bdac9000d6ff5aac114bcec",
       "report_text_sha256": "ce4527340c8c66e8e4be13605426985beb91fe2388dbb4d3933cbca60f762b49",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "33199684",
@@ -7207,14 +7713,25 @@
       "symbol": "AGO2",
       "part": "germline",
       "record_id": "gene:HGNC:3263:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Germline AGO2 neurodevelopmental cohort needs genotype and syndrome-specific Results review.",
-      "location": "Primary mutation cohort and phenotype tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Primary description of the AGO2 neurodevelopmental disorder (Lessel-Kreienkamp syndrome): 13 heterozygous AGO2 variants (12 de novo, p.T357M also maternally inherited from an affected mother; plus a de novo 235-kb deletion) in 21 patients with ID, speech/motor delay, with functional shRNA-silencing and RISC/target-binding defects.",
+      "location": "Results paragraphs 1-3 (index p.L192P, cohort of 21); Table 1; Fig. 1a-b; Supplementary Data 1 (41467_2020_19572_MOESM5_ESM.xlsx, sheet 'Table S1', rows R3-R4 per-case variants); Figs. 2-6 functional data.",
       "pmcid": "PMC7670403",
       "fulltext_sha256": "2dc12114b8d9fe0394aa92d53b9fe1c784458f6cacd364544497b88595322641",
       "report_text_sha256": "d7396df7ed7d9ffb9a567442d67a1807ec0d592f8d204708bc1f3d68d1e49155",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC7670403-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "51f849310c3f3b5ff390fbbc2d4375ca826292404fc09546d479acd4be37d10c"
+        },
+        {
+          "name": "41467_2020_19572_MOESM5_ESM.xlsx",
+          "sha256": "0605f08ffaee4c068078cdff424bb9711868e49cf80ce812e28ffd59079a14a5"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "33537682",
@@ -7222,14 +7739,25 @@
       "symbol": "HDAC4",
       "part": "germline",
       "record_id": "gene:HGNC:14063:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "HDAC4 missense neurodevelopmental cohort needs exact phenotype and inheritance Results review.",
-      "location": "Primary patient and molecular results pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Seven unrelated individuals with developmental delay/ID, central hypotonia (7/7) and shared facial dysmorphism carry heterozygous de novo HDAC4 missense variants at the 14-3-3 binding site (Thr244, Glu247, Pro248), with reduced 14-3-3 binding shown for two variants; the phenotype is distinguished from BDMR.",
+      "location": "Table 1 (clinical and molecular features: parental origin de novo x7; central hypotonia + x7); Results paragraph summarizing clinical features; Figure 1A and immunoprecipitation results.",
       "pmcid": "PMC7841527",
       "fulltext_sha256": "360aea413dd5c6ae057663412060f3d746fd41905e589346708739d915498831",
       "report_text_sha256": "f8a497ed5deb4340ba3b08db0f01e1f3d4d1d1884f1694ec664565b9d2428b1e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "mmc1.pdf",
+          "sha256": "d53be63731b586ad8287f82fbdac50a5878924ec6210d40cff521c777b481d37"
+        },
+        {
+          "name": "mmc2.pdf",
+          "sha256": "61ae7ac71463ffb1857ae0ba29e21d5c314c9a000135c09f15f6aa5a6896989d"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "33577785",
@@ -7237,14 +7765,29 @@
       "symbol": "RAD50",
       "part": "somatic",
       "record_id": "gene:HGNC:9816:somatic",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "RAD50 is not identified in the inspected glioblastoma body; somatic variant supplement needs review.",
-      "location": "Primary gene-specific mutation supplement pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Supplementary somatic mutation table (WES, SomaticWrapper, tumor vs matched normal) lists a somatic RAD50 missense mutation c.3605G>A p.Ser1202Asn (t_alt 121/361 reads; 0/478 in normal; called by strelka, varscan and mutect) in CPTAC GBM tumor C3L-02707. RAD50 is not discussed in the main text and the variant's functional significance is not evaluated, so support is only for occurrence of a somatic RAD50 alteration in glioblastoma.",
+      "location": "Supplement 1-s2.0-S1535610821000507-mmc3.xlsx (Table S2), sheet 'somatic_mutation' row 2690; sheet 'somatic_cnv_gene_gistic' row 7650 (shallow +/-1 calls only); case C3L-02707 in mmc2.xlsx (Table S1) clinical_data row 30. PMC NIHMS copies blocked by proof-of-work page; tables from ars.els-cdn.com.",
       "pmcid": "PMC8044053",
       "fulltext_sha256": "6b4b6ebf03d46db98a08687c16c52eeebe18a85a5f95ac7fbd59868b20fbfb88",
       "report_text_sha256": "48bf85acb40f687aaa3ec461f57ee41407011f3f789bc7d596d7fe4da239189e",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S1535610821000507-mmc3.xlsx",
+          "sha256": "59c33b6140c88c394da50fd7461774233074dda12361df7989fe51b8b8e28a13"
+        },
+        {
+          "name": "1-s2.0-S1535610821000507-mmc2.xlsx",
+          "sha256": "c1fa2a7c67136dde22700dcbf648f659a3e7630e47b0524b3644731d3617de65"
+        },
+        {
+          "name": "1-s2.0-S1535610821000507-mmc1.pdf",
+          "sha256": "7272198bd5fb965cea154c80f5f001e937421975f9c76fc726264c2b3d69d28e"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "33782605",
@@ -7418,13 +7961,15 @@
       "part": "germline",
       "record_id": "gene:HGNC:14078:germline",
       "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Patient with BACH2 immune dysregulation is listed; gene-specific variant and pathogenicity need review.",
-      "location": "Patient S093 Table and variant supplement pending.",
+      "support_scope": "Single heterozygous BACH2 p.A529V in one patient with IPEX-like immune dysregulation, classified likely pathogenic by the authors; the functional supplement (NIHMS1693789-supplement-1.pdf) could not be retrieved, so support remains unverified.",
+      "location": "Table II (S093, BACH2, AD) and Table III (S093 BACH2 c.C1586T p.A529V, LP, het, gnomAD 5); Discussion on pulmonary screening for BACH2.",
       "pmcid": "PMC8526646",
       "fulltext_sha256": "65c378498b6c8a612e9a907cc13944ebc2953debcad70360ba58d784de4ae778",
       "report_text_sha256": "8319233958cdbaae85d9c2c192dbc10e4d90b551489f3ea520062642f75e9e31",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "35868845",
@@ -7447,14 +7992,16 @@
       "symbol": "TMEM147",
       "part": "germline",
       "record_id": "gene:HGNC:30414:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Biallelic cases are reported; confirm genotype segregation and exact pseudo-Pelger phenotype.",
-      "location": "Patient genetic Results and tables pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Twenty-three individuals from 15 unrelated families carry bi-allelic TMEM147 loss-of-function variants (homozygous or compound heterozygous; segregation shown in pedigrees, heterozygous carriers healthy) with global DD/ID, severe language impairment (8 with no speech, 12 babbling/few words), consistent coarse facial dysmorphism, and pseudo-Pelger-Huet anomaly (~20% hyposegmented neutrophils on blood smears), with functional fibroblast/cellular studies.",
+      "location": "Results p6-p8 and Figure 1A-B (variants, pedigrees/segregation); Table 1 and p16-p17 (clinical features, speech, dysmorphism); p37 and Figure 5D (Pelger-Huet-like neutrophils); Document S1 Table S1 (mmc1.pdf, not text-parsed).",
       "pmcid": "PMC9606387",
       "fulltext_sha256": "b422b867f7e0bb0890fd99bc57be79113f287f9781589287839cce61129ac79f",
       "report_text_sha256": "7ab22abf53301690836a557fbcdb813d5d3427f978523590b3322c7349ec1683",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [],
+      "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
       "pmid": "37206266",
@@ -7462,15 +8009,26 @@
       "symbol": "SH2B3",
       "part": "germline",
       "record_id": "gene:HGNC:29605:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Biallelic SH2B3 immune disease is reported; assess whether the current semidominant statement is directly supported.",
-      "location": "Primary family genotype and inheritance Results pending.",
+      "decision": "supports_specific_claim",
+      "support_scope": "Two unrelated probands with homozygous germline SH2B3 variants (c.441_468del p.Arg148Profs*40; c.1204G>A p.Val402Met, the latter with increased pJAK2/pSTAT5 in fibroblasts) have myeloproliferation and multi-organ autoimmunity, with zebrafish sh2b3 crispant support. Evidence supports only the biallelic (recessive) arm; heterozygous carrier parents were unaffected, so the 'semidominant' qualifier is not directly supported by this paper.",
+      "location": "Results and Discussion paragraphs 1-3 (Patient 1 and Patient 2 genotypes, parental carrier status); Figure 1A pedigrees and 1D-G fibroblast signalling; Figure 2 zebrafish model; supporting file JHA2-4-463-s001.pdf (methods).",
       "pmcid": "PMC10188477",
       "fulltext_sha256": "7db3aa015f37316ff45c93ea9863ecd3d3b0f6e7af64edef3e9839d2a0fedcf0",
       "report_text_sha256": "c9a3503dffc0497c90097e9ca399bec7bf58e81d627292ce2ab1b78c4b816ae7",
-      "reviewed_on": "2026-11-27",
-      "method": "LLM review of primary full-text Results/figure/table passages; specialist review pending."
+      "reviewed_on": "2026-11-28",
+      "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
+      "supplement_files": [
+        {
+          "name": "PMC10188477-supp/supp.zip (Europe PMC supplementaryFiles)",
+          "sha256": "0c78e5d69bf7b80552155341990d891ff2e7d09e5cc76fabe43c9d7677c28d16"
+        },
+        {
+          "name": "JHA2-4-463-s001.pdf",
+          "sha256": "42316597ad18622ecfc25aa8d856a9b13f8e71a96e73b0889951073359417100"
+        }
+      ],
+      "previous_decision": "needs_supplementary_or_additional_review"
     }
   ],
-  "updated_on": "2026-11-27"
+  "updated_on": "2026-11-28"
 }

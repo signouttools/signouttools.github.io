@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-**145 previously missing somatic contexts have been assigned. 528 remain pending targeted literature review.** Stage two stays on hold. All 1,133 gene records remain unreviewed drafts.
+**145 previously missing somatic contexts have been assigned. 528 remain pending targeted literature review.** Stage two was held at the time of this review; stage-two drafting was subsequently authorized on 2026-11-26 (see README.md). All 1,133 gene records remain unreviewed drafts.
 
 ## What changed
 

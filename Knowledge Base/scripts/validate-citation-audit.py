@@ -18,7 +18,9 @@ for id,s in records.items():
 for g in genes:
  for part,s in g['report_summary'].items():
   pmids={S[i].get('pmid') for i in s['source_ids']}
-  if g['symbol'] in ['BRCA1','BRCA2'] and part=='somatic':assert '23000897' not in pmids
+  # 23000897 may return only with the gene-specific supplementary full-text decision (2026-11-28).
+  if g['symbol'] in ['BRCA1','BRCA2'] and part=='somatic' and '23000897' in pmids:
+   assert any(d['pmid']=='23000897' and d['symbol']==g['symbol'] and d['decision']=='supports_specific_claim' for d in load(root/'curation/fulltext-review-decisions.json')['decisions'])
   if g['symbol']=='BRCA2' and part=='somatic':assert '25719666' not in pmids
 assert load(root/'data/primary-citation-review.json')['status']=='superseded_by_claim_specific_citation_audit'
 print(f'Validated claim-specific PMID support bindings for {len(records)} report sections across {len(genes)} genes; changed prose or unreviewed PMID insertion fails validation.')

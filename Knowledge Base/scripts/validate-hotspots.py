@@ -64,7 +64,9 @@ for x in sites+alleles+disruptions:
   assert refid in refs and x['gene_id'] in refs[refid]['gene_ids']
 for ref in fda:
  assert not ref['eligibility_asserted']
- assert ref['review_status']=='current_label_and_allele_review_needed'
+ assert ref['review_status'] in {'current_label_biomarker_present','current_label_biomarker_in_other_section','current_label_drug_confirmed','biomarker_not_found_in_current_label','no_current_nda_bla_label_found','group_label_not_drug_specific'}
+ lc=ref['label_check'];assert lc['checked_on'] and lc['method'] in ('automated','manual')
+ if ref['review_status'] not in ('no_current_nda_bla_label_found','group_label_not_drug_specific'):assert lc['setid'] and len(lc['spl_sha256'])==64 and lc['label_url'].startswith('https://dailymed.nlm.nih.gov/')
  assert all(g in geneids for g in ref['gene_ids']) and all(s in sources for s in ref['source_ids'])
  assert all(link['url'].startswith('https://') for link in ref['links'])
 for a in alleles:
