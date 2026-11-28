@@ -1,5 +1,5 @@
 """Check FDA reference rows against current DailyMed SPL labels (NDA/BLA only).
-Usage: python3 scripts/check-fda-dailymed-labels.py "Knowledge Base" CACHE_DIR
+Usage: python3 scripts/check-fda-dailymed-labels.py knowledge-base CACHE_DIR
 Automated first pass; manual decisions are recorded in curation/fda-label-check.json.
 """
 import json, re, sys, time, hashlib, subprocess, urllib.parse, collections

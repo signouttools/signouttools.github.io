@@ -22,7 +22,7 @@ Open `index.html` through an HTTP server. From the repository root:
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Then visit <http://127.0.0.1:8765/Knowledge%20Base/>. This is a static GitHub Pages-compatible prototype. It reads bundled JSON; it has no database service, analytics, patient entry, or external runtime lookup. Source links open only when selected. Direct `file://` opening is unsupported because browsers restrict local JSON fetching.
+Then visit <http://127.0.0.1:8765/knowledge-base/>. This is a static GitHub Pages-compatible prototype. It reads bundled JSON; it has no database service, analytics, patient entry, or external runtime lookup. Source links open only when selected. Direct `file://` opening is unsupported because browsers restrict local JSON fetching.
 
 ## Report-language standard
 
@@ -146,11 +146,11 @@ Per-claim pilot sources are in `data/sources.json` and linked in the preview.
 ## Validation
 
 ```sh
-node 'Knowledge Base/scripts/validate.mjs'
-node --check 'Knowledge Base/app.js'
-python3 'Knowledge Base/scripts/validate-curation.py'
-python3 'Knowledge Base/scripts/validate-hotspots.py'
-python3 'Knowledge Base/scripts/validate-report-comments.py'
+node 'knowledge-base/scripts/validate.mjs'
+node --check 'knowledge-base/app.js'
+python3 'knowledge-base/scripts/validate-curation.py'
+python3 'knowledge-base/scripts/validate-hotspots.py'
+python3 'knowledge-base/scripts/validate-report-comments.py'
 ```
 
 The dependency-free validator covers the executable subset of this schema used by the pilot, plus cross-record rules. It is not a general JSON Schema engine. Use a full Draft 2020-12 validator in production CI before accepting external submissions.
@@ -167,7 +167,7 @@ To extend the pass, retrieve PubMed XML for candidate references and run `script
 
 ## Claim-specific citation audit (supersedes automatic supplementation)
 
-The automatic supplementation pass is superseded by the [report citation audit](CITATION-AUDIT.md). Unconfirmed PMID placements have been removed from report comments, while historical candidates remain archived. Retained PMIDs require an explicit reviewed support scope and exact statement binding, or original study-release observation evidence. `prepare-report-comments.py` reapplies the citation gate automatically. Run `python3 "Knowledge Base/scripts/validate-citation-audit.py"` after regeneration. The legacy automatic PMID importer is disabled; gene-name/abstract matching is insufficient to reinsert a citation.
+The automatic supplementation pass is superseded by the [report citation audit](CITATION-AUDIT.md). Unconfirmed PMID placements have been removed from report comments, while historical candidates remain archived. Retained PMIDs require an explicit reviewed support scope and exact statement binding, or original study-release observation evidence. `prepare-report-comments.py` reapplies the citation gate automatically. Run `python3 "knowledge-base/scripts/validate-citation-audit.py"` after regeneration. The legacy automatic PMID importer is disabled; gene-name/abstract matching is insufficient to reinsert a citation.
 
 ## Continuing full-text reviews
 

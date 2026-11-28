@@ -18,7 +18,7 @@ Targeted editorial checks distinguish AIP from AHR; the CTLH substrate-recogniti
 
 Includes selected, adapted UniProtKB functional descriptions. Attribution: UniProt Consortium, [CC BY 4.0](https://www.uniprot.org/help/license). Changes include selection, condensation, and harmonization with the existing paragraph. Individual UniProt entry links accompany each relevant report section.
 
-Run `python3 "Knowledge Base/scripts/expand-gene-paragraphs.py"`, then `python3 "Knowledge Base/scripts/write-hotspot-review.py"`. The expansion step is also invoked after the citation audit by `prepare-report-comments.py`. It does not require the temporary source-download cache.
+Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 "knowledge-base/scripts/write-hotspot-review.py"`. The expansion step is also invoked after the citation audit by `prepare-report-comments.py`. It does not require the temporary source-download cache.
 
 ## Per-gene decisions
 

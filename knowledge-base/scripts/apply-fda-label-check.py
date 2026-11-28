@@ -1,5 +1,5 @@
 """Apply the DailyMed label check (curation/fda-label-check.json) to the FDA reference index.
-Usage: python3 "Knowledge Base/scripts/apply-fda-label-check.py"
+Usage: python3 "knowledge-base/scripts/apply-fda-label-check.py"
 A label-text check is not an eligibility determination; eligibility_asserted stays false.
 """
 import json,collections

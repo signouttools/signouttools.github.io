@@ -382,12 +382,12 @@ The two resource-paper rejections cover many gene-specific placements; every aff
 ## Reproduction
 
 ```sh
-python3 "Knowledge Base/scripts/fetch-fulltext-reviews.py" PUBMED_CACHE FULLTEXT_CACHE
-python3 "Knowledge Base/scripts/fetch-fulltext-jats.py" FULLTEXT_CACHE
+python3 "knowledge-base/scripts/fetch-fulltext-reviews.py" PUBMED_CACHE FULLTEXT_CACHE
+python3 "knowledge-base/scripts/fetch-fulltext-jats.py" FULLTEXT_CACHE
 # Record statement-specific decisions after reading the relevant primary results.
-python3 "Knowledge Base/scripts/audit-report-citations.py"
-python3 "Knowledge Base/scripts/build-hotspot-browser.py"
-python3 "Knowledge Base/scripts/write-hotspot-review.py"
-python3 "Knowledge Base/scripts/write-fulltext-review.py"
-python3 "Knowledge Base/scripts/validate-citation-audit.py"
+python3 "knowledge-base/scripts/audit-report-citations.py"
+python3 "knowledge-base/scripts/build-hotspot-browser.py"
+python3 "knowledge-base/scripts/write-hotspot-review.py"
+python3 "knowledge-base/scripts/write-fulltext-review.py"
+python3 "knowledge-base/scripts/validate-citation-audit.py"
 ```

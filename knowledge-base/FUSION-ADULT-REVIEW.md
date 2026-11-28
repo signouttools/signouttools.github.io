@@ -167,12 +167,12 @@ No new prognostic claim or regulatory indication was added in this pass. Existin
 The [adult expansion fragment](curation/fusions/expansion-cohort-adult.json) and [additive review decisions](curation/fusions/review-cohort-significance.json) feed the normal audit and runtime builders. Source selections, exclusions and hashes are in [adult-source-observations.json](curation/fusions/adult-source-observations.json). The read-only workbook/XML authoring script is `scripts/expand-adult-fusions.py`; it takes a downloaded source-cache directory and the frozen HGNC TSV. Ordinary rebuilds use the checked-in fragments without network access.
 
 ```sh
-python3 "Knowledge Base/scripts/apply-fusion-audit.py"
-python3 "Knowledge Base/scripts/draft-fusions.py"
-python3 "Knowledge Base/scripts/validate-fusions.py"
-node "Knowledge Base/scripts/test-fusion-browser.mjs"
-node "Knowledge Base/scripts/validate.mjs"
-node --check "Knowledge Base/app.js"
+python3 "knowledge-base/scripts/apply-fusion-audit.py"
+python3 "knowledge-base/scripts/draft-fusions.py"
+python3 "knowledge-base/scripts/validate-fusions.py"
+node "knowledge-base/scripts/test-fusion-browser.mjs"
+node "knowledge-base/scripts/validate.mjs"
+node --check "knowledge-base/app.js"
 ```
 
 Checks cover exact claims, original-observation preservation, explicit scope, partner identity/aliases, data/index/export consistency, disease categories and clinical evidence boundaries. In particular, tests prevent RAD51 experiments from becoming PURB evidence, in vitro TRK suppression from becoming patient-response evidence, and a conference volume from becoming a PMID. All entries remain drafts pending specialist review. No Git push or hosted deployment was performed.

@@ -91,11 +91,11 @@ New disease labels use explicitly local unmapped IDs, with no invented OncoTree/
 - `data/fusions/`, `fusion-index.json`, `fusion-browser.json`, `fusion-sources.json`, `fusion-diseases.json`: runtime corpus.
 
 ```sh
-python3 "Knowledge Base/scripts/apply-fusion-audit.py"
-python3 "Knowledge Base/scripts/draft-fusions.py"
-python3 "Knowledge Base/scripts/validate-fusions.py"
-node "Knowledge Base/scripts/test-fusion-browser.mjs"
-node "Knowledge Base/scripts/validate.mjs"
+python3 "knowledge-base/scripts/apply-fusion-audit.py"
+python3 "knowledge-base/scripts/draft-fusions.py"
+python3 "knowledge-base/scripts/validate-fusions.py"
+node "knowledge-base/scripts/test-fusion-browser.mjs"
+node "knowledge-base/scripts/validate.mjs"
 ```
 
 Changing reviewed text invalidates its exact audit hash. The builder and validator require a matching retained decision and inspected-evidence location; retrieval or gene-name matching cannot clear a claim.

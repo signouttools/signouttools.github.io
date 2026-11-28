@@ -248,18 +248,18 @@ AMER1, APC, ARID1A, ARID1B, ARID2, ASXL2, ATM, ATRX, AXIN1, AXIN2, BAP1, BARD1, 
 - `data/fda-references.json` / `data/fda-review.json`: complete source-row index and unresolved label-review status.
 
 ```sh
-python3 "Knowledge Base/scripts/fetch-hotspot-sources.py" /path/to/hotspot-cache
+python3 "knowledge-base/scripts/fetch-hotspot-sources.py" /path/to/hotspot-cache
 # Read-only spreadsheet import requires xlrd and openpyxl; FDA parsing requires lxml.
-python3 "Knowledge Base/scripts/import-hotspots.py" /path/to/hotspot-cache /path/to/draft-cache /path/to/hgnc-cache
-python3 "Knowledge Base/scripts/import-fda-references.py" /path/to/hotspot-cache
-python3 "Knowledge Base/scripts/draft-disruptions.py"
-python3 "Knowledge Base/scripts/link-hotspot-fda.py"
-python3 "Knowledge Base/scripts/prepare-report-comments.py"
-python3 "Knowledge Base/scripts/build-hotspot-browser.py"
-python3 "Knowledge Base/scripts/write-hotspot-review.py"
-node "Knowledge Base/scripts/validate.mjs"
-python3 "Knowledge Base/scripts/validate-curation.py"
-python3 "Knowledge Base/scripts/validate-hotspots.py" /path/to/hotspot-cache
+python3 "knowledge-base/scripts/import-hotspots.py" /path/to/hotspot-cache /path/to/draft-cache /path/to/hgnc-cache
+python3 "knowledge-base/scripts/import-fda-references.py" /path/to/hotspot-cache
+python3 "knowledge-base/scripts/draft-disruptions.py"
+python3 "knowledge-base/scripts/link-hotspot-fda.py"
+python3 "knowledge-base/scripts/prepare-report-comments.py"
+python3 "knowledge-base/scripts/build-hotspot-browser.py"
+python3 "knowledge-base/scripts/write-hotspot-review.py"
+node "knowledge-base/scripts/validate.mjs"
+python3 "knowledge-base/scripts/validate-curation.py"
+python3 "knowledge-base/scripts/validate-hotspots.py" /path/to/hotspot-cache
 ```
 
 Initial new-gene drafting additionally requires NCBI Gene ESummary JSON batches named `ncbi-extra-*.json` in the hotspot cache, the HGNC complete TSV, and the existing GenCC/UniProt source snapshots. Source-specific artifacts are not substitutes for clinical review.

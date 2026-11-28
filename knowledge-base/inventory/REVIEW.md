@@ -35,7 +35,7 @@ No bulk source prose or PDFs are committed. Source links, symbol facts, context 
 
 ## Reproduction and review gate
 
-Run `python3 'Knowledge Base/scripts/fetch-roster-sources.py' /private/tmp/kb-roster-new`, then `python3 'Knowledge Base/scripts/compile-roster.py' /private/tmp/kb-roster-new`. The fetcher verifies the frozen SHA256 receipts, resolves the public panel payloads rather than Git LFS pointer files, and extracts AMP text with Poppler `pdftotext -layout`. Source updates require deliberate receipt refresh and count review. The compiler writes the JSON and compact browser data; regenerate the alphabetical list and review counts if selection rules change.
+Run `python3 'knowledge-base/scripts/fetch-roster-sources.py' /private/tmp/kb-roster-new`, then `python3 'knowledge-base/scripts/compile-roster.py' /private/tmp/kb-roster-new`. The fetcher verifies the frozen SHA256 receipts, resolves the public panel payloads rather than Git LFS pointer files, and extracts AMP text with Poppler `pdftotext -layout`. Source updates require deliberate receipt refresh and count review. The compiler writes the JSON and compact browser data; regenerate the alphabetical list and review counts if selection rules change.
 
 Before approving bulk writing: review the 848 proposed symbols, promote any desired reserve genes, resolve meaningful ambiguous terms, confirm the source-version discrepancies, and obtain an independent specialty coverage review. Existing gene blurbs remain the three draft examples.
 

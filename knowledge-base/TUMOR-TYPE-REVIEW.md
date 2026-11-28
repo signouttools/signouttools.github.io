@@ -82,6 +82,6 @@ Unknown or ambiguous source abbreviations (including `acyc`, `lusm`, `lymbc`, `p
 
 ## Validation
 
-`node "Knowledge Base/scripts/test-tumor-types.mjs"` checks the full selectable corpus for remaining normalized-name duplicates, all registry IDs, merged filter membership across genes/hotspots/fusions/variants, canonical parent cycles, category assignment, and legacy IDs.
+`node "knowledge-base/scripts/test-tumor-types.mjs"` checks the full selectable corpus for remaining normalized-name duplicates, all registry IDs, merged filter membership across genes/hotspots/fusions/variants, canonical parent cycles, category assignment, and legacy IDs.
 
 Terminology references: [NCBI cervical adenocarcinoma](https://www.ncbi.nlm.nih.gov/medgen/79024), [NCBI small cell lung carcinoma](https://www.ncbi.nlm.nih.gov/medgen/57450), [SEER plasma cell myeloma](https://seer.cancer.gov/seertools/hemelymph/51f6cf5ae3e27c3994bd54aa/), and [NCBI uterine carcinosarcoma](https://ncbi.nlm.nih.gov/medgen/83678).

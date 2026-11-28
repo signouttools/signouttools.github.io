@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const fields=Object.fromEntries(['search','category','tumor','fusion-evidence'].map(id=>[id,{value:''}]));
-const location={pathname:'/Knowledge%20Base/',href:'http://127.0.0.1:8766/Knowledge%20Base/'};
+const location={pathname:'/knowledge-base/',href:'http://127.0.0.1:8766/knowledge-base/'};
 let replacedURL;
 const context=vm.createContext({document:{getElementById:id=>fields[id]},location,URL,URLSearchParams,history:{replaceState:(_a,_b,url)=>{replacedURL=url;}}});
 const code=fs.readFileSync(path.join(root,'app.js'),'utf8').replace(/\ninit\(\);\s*$/,'\n');

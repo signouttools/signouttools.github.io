@@ -58,11 +58,11 @@ The two extracted study supplements are under [CC BY 4.0](https://creativecommon
 The checked-in [cohort expansion fragment](curation/fusions/expansion-cohort.json) is consumed by the existing audit pipeline without changing the frozen original corpus. Rebuild the runtime data with:
 
 ```sh
-python3 "Knowledge Base/scripts/apply-fusion-audit.py"
-python3 "Knowledge Base/scripts/draft-fusions.py"
-python3 "Knowledge Base/scripts/validate-fusions.py"
-node "Knowledge Base/scripts/test-fusion-browser.mjs"
-node "Knowledge Base/scripts/validate.mjs"
+python3 "knowledge-base/scripts/apply-fusion-audit.py"
+python3 "knowledge-base/scripts/draft-fusions.py"
+python3 "knowledge-base/scripts/validate-fusions.py"
+node "knowledge-base/scripts/test-fusion-browser.mjs"
+node "knowledge-base/scripts/validate.mjs"
 ```
 
 To reproduce the source extraction, obtain the original Liu MOESM4 workbook, van Belzen MOESM4 CSV and the frozen HGNC TSV, then run `scripts/import-fusion-observations.py` with `--pediatric-xlsx`, `--wgs-csv` and `--hgnc-tsv`. Use the bundled Python environment with read-only `openpyxl`. Input checksums, table locations, source URLs, licenses, alias decisions and literature follow-up candidates are retained in the curation JSON. Ordinary rebuilds do not require network access or the original workbooks.
