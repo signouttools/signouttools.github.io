@@ -12,7 +12,7 @@ Build a searchable molecular pathology reference that helps a sign-out professio
 
 The dictionary has **1,305 source-linked gene drafts**: the original 848 proposed + 285 reserve genes, plus **172 additional genes** from the Cancer Hotspots workbooks. All **432 distinct hotspot genes** are represented. The three releases yield **1,633 site drafts and 4,468 observed-allele drafts**, with **112 conditional disruption comments**. The original two disease-specific pilot files remain unchanged. See [HOTSPOT-REVIEW.md](HOTSPOT-REVIEW.md) for provenance, added genes, licensing, and the incomplete FDA label-adjudication queue. See [EVIDENCE-REVIEW.md](EVIDENCE-REVIEW.md) for the original 528 unresolved somatic-association gaps. All entries remain unreviewed drafts.
 
-The user authorized stage-two drafting and US FDA evidence indexing on 2026-11-26 while stage-one review remains open. This supersedes the original proposed sequencing below. The FDA index contains 788 official-source reference rows; it is **not yet an exhaustive, current-label-verified targeted-therapy database**.
+The user authorized stage-two drafting and US FDA evidence indexing on 2026-11-26 while stage-one review remains open. This supersedes the original proposed sequencing below. The FDA index contains 788 official-source reference rows. On 2026-11-28 each row was checked against the current DailyMed NDA/BLA label (see [HOTSPOT-REVIEW.md](HOTSPOT-REVIEW.md)); row-level eligibility is **not yet adjudicated**, so it is not an indication database.
 
 Open `index.html` through an HTTP server. From the repository root:
 
@@ -128,7 +128,7 @@ The validator checks required structure, duplicate IDs, source and disease refer
 2. Should germline coverage include **all established Mendelian diseases**, or focus on cancer predisposition with brief mention of other major syndromes? The pilot uses the broader option.
 3. Is a single paragraph targeting **80–300 words**, with optional structured details and citations below it, the desired report-writing format?
 4. Who will provide specialist approval before entries can be marked approved? Until a reviewer is designated and reviews content, all entries remain drafts.
-5. US FDA regulatory indexing is now authorized. Exact allele/disease eligibility, current labels, and withdrawals still need adjudication before therapeutic report language can be approved.
+5. US FDA regulatory indexing is now authorized. Current labels were checked on 2026-11-28; exact allele/disease eligibility still needs adjudication before therapeutic report language can be approved.
 
 ## Source anchors consulted for this plan
 

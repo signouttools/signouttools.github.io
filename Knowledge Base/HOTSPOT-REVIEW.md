@@ -37,19 +37,23 @@ New gene drafts use HGNC identity, NCBI/RefSeq references, reviewed UniProt/GO f
 
 Conditional disruption comments require a relevant transcript, credible loss of function, gene/disease mechanism, and allelic-state review. Exceptions are stated for genes such as DICER1, EZH2, NOTCH1/2, RUNX1, DNMT3A, MUTYH, and TP53. Terminal neomorphic truncation mechanisms such as ASXL1 and PPM1D are excluded from this generic set. The set is an editorial selection, not an exhaustive tumor-suppressor catalog.
 
-## FDA evidence: source index complete; label adjudication incomplete
+## FDA evidence: source index complete; current labels checked; eligibility not adjudicated
 
-The index contains **788 FDA reference rows**, with gene-level links for **81 genes**: all 235 rows from the specific companion-diagnostic table, 9 group-label rows, 333 Oncology rows from the pharmacogenomic-labeling table, and 211 approval notifications present at retrieval. **48 allele annotations** match exact allele text in FDA criteria/notification descriptions.
+The index contains **788 FDA reference rows**, with gene-level links for **80 genes**: all 235 rows from the specific companion-diagnostic table, 9 group-label rows, 333 Oncology rows from the pharmacogenomic-labeling table, and 211 approval notifications present at retrieval. **48 allele annotations** match exact allele text in FDA criteria/notification descriptions.
 
 The browser displays therapy names, source biomarker criteria, tumor context, FDA source links, and available label/approval-record links. Exact allele text matches are shown alongside the allele and copied with their criteria. This is a reference match, not an eligibility determination. Negative/exclusion contexts are separated from candidate positive criteria. Expression and rearrangement criteria are not treated as point-mutation approval.
 
 - FDA notifications are not a complete list of approvals or label updates.
 - The companion-diagnostic list does not replace a therapeutic label and may retain historic diagnostics.
 - Pharmacogenomic-labeling biomarkers include resistance, exclusions, metabolism, expression, and study observations; not every entry is a positive treatment-selection biomarker.
-- Current marketing/withdrawal status, full indication, combinations, line of therapy, age, germline/somatic restrictions, and exact variant eligibility have not been adjudicated for every row.
 - Drug targets without an explicitly named molecular biomarker may not map to a gene. This is not a claim of exhaustive FDA targeted-therapy coverage.
+- A biomarker present in the current label is not an eligibility determination; tumor type, line of therapy, combinations, age and exact allele criteria are not adjudicated.
+- "No current NDA/BLA label found" means none was located in DailyMed on the check date; it is not a determination of withdrawal.
+- Approval notifications are historical events; a current label confirms the drug remains labeled, not that the notification text is current.
 
-**The request for exhaustive, current FDA targeted-therapy adjudication is not yet complete.** This release provides a broad official-source index and explicit review queue; it must not be described as an exhaustive, label-verified indication database. The next evidence pass must verify current therapeutic labels and withdrawals, resolve row-level biomarker semantics, and link disease/allele-specific approvals without broadening their criteria.
+**Current-label check (2026-11-28).** Every row was matched to the current NDA/BLA label in DailyMed and its biomarker text was searched in Indications and Usage, the FDA-listed labeling sections, or the full label; unconfirmed rows were reviewed manually ([curation/fda-label-check.json](curation/fda-label-check.json)). Results: 640 current label biomarker present, 18 no current nda bla label found, 10 group label not drug specific, 7 current label biomarker in other section, 1 biomarker not found in current label, 112 current label drug confirmed. Two false gene links were removed (BCR = biochemical recurrence; KIT = HEPZATO KIT product name).
+
+**Still not adjudicated:** row-level eligibility (tumor type, line of therapy, combinations, age, germline/somatic restriction and exact allele). A biomarker present in a label may be an exclusion or study-population descriptor. This remains a reference index, not an indication database.
 
 FDA sources: [companion diagnostics](https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools), [labeling biomarkers](https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling), [oncology notifications](https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications), and [current labels at Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/).
 

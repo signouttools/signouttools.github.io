@@ -6,6 +6,9 @@ def load(p):return json.loads(p.read_text())
 def sha(s):return hashlib.sha256(s.encode()).hexdigest()
 review=load(root/'curation/gene-paragraph-source-review.json');report=load(root/'data/gene-paragraph-review.json');curated=load(root/'curation/gene-paragraph-expansions.json')
 genes=load(root/'data/gene-index.json');by={g['id']:g for g in genes};symbols={g['symbol']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')}
+restored={}
+for d in load(root/'curation/fulltext-review-decisions.json')['decisions']:
+ if d['decision']=='supports_specific_claim':restored.setdefault(d['record_id'],set()).add(d['pmid'])
 assert review['review_complete'] and review['target_gene_count']==1251
 assert len(review['records'])==len({r['gene_id'] for r in review['records']})==1251
 for r in review['records']:
@@ -18,7 +21,13 @@ for r in review['records']:
   assert sha(json.dumps(u,sort_keys=True))==r['uniprot_row_sha256']
  g=by[r['gene_id']]
  for k,h in r['unchanged_disease_section_hashes'].items():
-  assert sha(json.dumps(g['report_summary'][k],sort_keys=True))==h,(r['symbol'],k,'Disease section changed during function-only expansion')
+  sec=g['report_summary'][k]
+  if sha(json.dumps(sec,sort_keys=True))!=h:
+   # Later full-text review may only append citations it explicitly supports; text must be unchanged.
+   added={i for i in sec['source_ids'] if str(sources.get(i,{}).get('pmid','')) in restored.get('gene:'+g['id']+':'+k,set())}
+   import itertools
+   ok=any(sha(json.dumps(dict(sec,source_ids=[i for i in sec['source_ids'] if i not in drop]),sort_keys=True))==h for n in range(1,len(added)+1) for drop in itertools.combinations(sorted(added),n))
+   assert ok,(r['symbol'],k,'Disease section changed during function-only expansion')
  if r['decision'].startswith('expanded_'):
   sec=g['report_summary']['function']
   assert sec['text']==curated['function_by_symbol'][r['symbol']]==r['new_function']
