@@ -18,10 +18,12 @@
     "PAG1::ABLL"
   ],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Ph-like B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-db1c59b8f11b"
   ],
   "sections": [
     {
@@ -86,32 +88,57 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "source_ids": [
+        "cohort-phlike-function"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "f3d152b072ae15ddb388228fea3ae32f77056b10902918e99792f9a89f648d25",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAG1 encodes phosphoprotein membrane anchor with glycosphingolipid microdomains 1. ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. PAG1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAG1 encodes phosphoprotein membrane anchor with glycosphingolipid microdomains 1. ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. PAG1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
     "source_ids": [
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-phlike-function"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "9bccdba855d37f3f1bb7db49ffcbbd19a3b0e0ca8a68e5beb428f238485336a9"
+  "text_sha256": "bd7e75a5695ff7e809d942be779ff3cfbaa8157924fa4fb10d41606f9bdbcd40"
 }

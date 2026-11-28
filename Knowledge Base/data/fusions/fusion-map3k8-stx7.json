@@ -19,10 +19,12 @@
     "ESTF::STX7"
   ],
   "tumor_contexts": [
-    "Pediatric solid tumor, subtype unspecified"
+    "Pediatric solid tumor, subtype unspecified",
+    "MAP3K8-rearranged melanocytic tumor"
   ],
   "disease_ids": [
-    "fusion-context-180bf8abba7a"
+    "fusion-context-180bf8abba7a",
+    "fusion-context-92207a4e5c3a"
   ],
   "sections": [
     {
@@ -87,13 +89,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "MAP3K8::STX7 was identified in the primary melanocytic-tumor series. This supports occurrence in that setting; pooled partner frequencies across studies and generic MAP3K8 truncation experiments do not establish an independent exact-partner drug response.",
+      "source_ids": [
+        "actionable-map3k8-series"
+      ],
+      "tumor_contexts": [
+        "MAP3K8-rearranged melanocytic tumor"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "1044e70c2c5f29eab6e6435862ff33e71ddfb61f0f770a13481affa46e4d1f52",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-map3k8-series",
+          "url": "https://www.nature.com/articles/s41379-019-0384-8",
+          "location": "Results/discussion: 3′ partners identified in current series versus previous studies",
+          "scope": "cohort_detection; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/figure text inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. STX7 encodes syntaxin 7. MAP3K8::STX7 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. STX7 encodes syntaxin 7. MAP3K8::STX7 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. MAP3K8::STX7 was identified in the primary melanocytic-tumor series. This supports occurrence in that setting; pooled partner frequencies across studies and generic MAP3K8 truncation experiments do not establish an independent exact-partner drug response.",
     "source_ids": [
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-map3k8-series"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,16 +129,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "3c986f42e979e3671078834d0070ad391424e624b4af93b1a600c1ec36bc6e0c"
+  "text_sha256": "7a4b23f55e39be3b71c4dffe824c434476b4f98e843a2696586c88e1d0cb5f52"
 }

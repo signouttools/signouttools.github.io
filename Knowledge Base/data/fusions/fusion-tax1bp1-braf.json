@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Cutaneous melanoma"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "atlas-e-melanoma"
   ],
   "sections": [
     {
@@ -85,14 +87,41 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Cutaneous melanoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "e99a094eb9a50ee6637ce4ce35fcc9a8124692a76dd0fc20046be9028e9c19cd",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 33; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            33
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "TAX1BP1 encodes Tax1 binding protein 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. TAX1BP1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "TAX1BP1 encodes Tax1 binding protein 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. TAX1BP1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-stransky-2014"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -102,16 +131,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "33a387a010f8da1f303fc538834efb87c208bbf95c4ad2ffb402bca2db6d4b1f"
+  "text_sha256": "95aadba639a9ab097a8d5ef9373a2e94ae06a1fd410186aba5ffa786fa0b4f89"
 }

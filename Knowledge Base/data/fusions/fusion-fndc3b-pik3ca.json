@@ -1,0 +1,118 @@
+{
+  "id": "fusion-fndc3b-pik3ca",
+  "label": "FNDC3B::PIK3CA",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FNDC3B",
+      "hgnc_id": "HGNC:24670",
+      "ncbi_gene_id": "64778"
+    },
+    {
+      "symbol": "PIK3CA",
+      "hgnc_id": "HGNC:8975",
+      "ncbi_gene_id": "5290"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Uterine Corpus Endometrial Carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-61c3cffb3f4b"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FNDC3B",
+      "text": "FNDC3B encodes fibronectin type III domain containing 3B.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "95c1a158bb2efeb4c94bbcb061faf9b6eded5681b8b991bb178728c7d6421807",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24670",
+          "location": "Frozen HGNC TSV: HGNC:24670, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PIK3CA",
+      "text": "PIK3CA encodes phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "9b60ca76c3c59160826ac7dc1a4efc19ea8b880c1fb1e522649b14af2e70d6a6",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8975",
+          "location": "Frozen HGNC TSV: HGNC:8975, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FNDC3B::PIK3CA was reported in Uterine Corpus Endometrial Carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Uterine Corpus Endometrial Carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "e5db531d731fce25004615c6ece0a3ac24a3db5da8a53f09c4517b3779114b5f",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 88; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            88
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FNDC3B encodes fibronectin type III domain containing 3B. PIK3CA encodes phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha. FNDC3B::PIK3CA was reported in Uterine Corpus Endometrial Carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "e8e525cd4f92064062ce89e2d6e904fe5e9ca7d836148011ce317c71bbcf2a3c"
+}

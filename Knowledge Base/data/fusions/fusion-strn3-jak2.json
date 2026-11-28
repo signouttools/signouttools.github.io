@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Ph-like B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-db1c59b8f11b"
   ],
   "sections": [
     {
@@ -84,14 +86,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "STRN3::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay.",
+      "source_ids": [
+        "actionable-phlike-2014"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "a28b95e4bf4bdb3c5ea017430c20bfd16e8cdf2030b77a9f3296c5a2594ba24b",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-phlike-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/",
+          "location": "Table 1; Results and Figure 3 distinguish functionally tested constructs",
+          "scope": "cohort_detection; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "7e88eae9f384ba06193605670bbe54f6c81f9e290edc0f369ddf68034139e10e"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "STRN3 encodes striatin 3. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. STRN3::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "STRN3 encodes striatin 3. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. STRN3::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. STRN3::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay.",
     "source_ids": [
       "hgnc",
       "ncbi-3717",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-phlike-2014"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,16 +127,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "bd8c6c7be65be973c57f11d65df5fa5d0de72d23bb5386b1c6b2e0ad7b97dbd7"
+  "text_sha256": "d77220e7d37c506f7a82a487491e3071e2c1407fd2c3086a98047241b2fce4db"
 }

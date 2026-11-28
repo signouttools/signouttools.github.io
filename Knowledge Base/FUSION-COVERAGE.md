@@ -1,12 +1,14 @@
 # Fusion coverage and source intake
 
-2026-11-27 · Pathologist review needed — LLM-generated summary/review.
+2026-11-28 · Pathologist review needed — LLM-generated summary/review.
 
-The searchable library contains **382 drafts: 186 interpretive entries and 196 new cohort observations**. The expansion adds reported directed fusion transcripts, preserving the original interpretive entries and audit follow-ups. It does not claim exhaustive coverage of all published fusions or clinical validation of every detected transcript.
+The searchable library now contains **445 drafts: 215 interpretive entries and 230 cohort observations**. The [November 28 adult expansion and significance review](FUSION-ADULT-REVIEW.md) adds 63 pairs and primary findings to 13 original cohort observations; nine of those now have pair-specific experimental support. All 196 original observations received literature-lead screening, while 160 remain open after the kinase-priority and narrower clinical-only follow-ups. New additions now require an established treatment indication plus exact-pair multi-patient clinical evidence; six clinical/indication claims were added across HIP1::ALK, CLIP1::ALK and the existing DCTN1::ALK record. The final continuation completed focused checks for all remaining 110 observations and added no clinical claims. All 160 open observations have recorded clinical-source checks, with 0 awaiting a first check; all remain unpromoted for scientific exact-claim adjudication. The library does not claim exhaustive coverage of published fusions or clinical validation of every detected transcript.
 
 [Browse fusions](index.html?mode=fusions) · [Draft library](FUSION-DRAFTS.md) · [Original evidence audit](FUSION-REVIEW.md) · [Resource-by-resource intake](curation/fusions/resource-review.json)
 
-## What was added
+## First cohort expansion (November 27)
+
+The following counts describe the first expansion, before the adult additions and additive significance review above.
 
 | Measure | Result |
 | --- | ---: |
@@ -22,7 +24,7 @@ The main expansion uses Liu et al., *Nature Communications* 14, 1739 (2023), [do
 
 New examples include KMT2A::ABI1, KMT2A::AFF3, KMT2A::MLLT11, NUP98::PHF23, PAX5::AUTS2, PAX5::FOXP1, AFAP1::NTRK2, MYO5A::NTRK3, AGK::BRAF, AKAP9::BRAF, RNF130::BRAF, BCAS1::RAF1, ATF7IP::JAK2, BICD2::JAK2, ZFTA::MAML2 and EWSR1::CREM.
 
-Each new paragraph states only the directed fusion and specimen diagnoses reported in the table. It carries the source worksheet, exact row numbers, workbook SHA-256 and exact-text audit hash. The browser labels these entries **Cohort observation · Draft**, uses **Fusion observation** as the paragraph heading, and includes the observation limitation in copied text. Source occurrence is not promoted to a transforming mechanism, diagnostic assignment, prognostic conclusion or treatment indication.
+The initial paragraphs state only the directed fusion and specimen diagnoses reported in the table. They carry the source worksheet, exact row numbers, workbook SHA-256 and exact-text audit hash. Subsequent reviewed findings are additive and preserve that original provenance. Entries still limited to observations are labeled **Cohort observation · Draft**, use **Fusion observation** as the paragraph heading, and include the observation limitation in copied text. Entries with the newly adjudicated experimental or clinical findings show **Pair-specific evidence · Draft**. Detection alone does not clear a functional or clinical claim.
 
 Historical symbols remain searchable: C11orf95 maps to ZFTA, FAM118B to SIRAL1, FAM169B to FAM169BP, and MLL aliases remain available for new KMT2A pairs. HGNC currently annotates FAM169BP as a pseudogene; the entry does not describe it as a protein. New partner descriptions use approved HGNC names and locus types only. Existing audited descriptions retain their existing sources.
 

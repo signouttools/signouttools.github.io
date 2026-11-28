@@ -1,0 +1,118 @@
+{
+  "id": "fusion-pax8-pparg",
+  "label": "PAX8::PPARG",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PAX8",
+      "hgnc_id": "HGNC:8622",
+      "ncbi_gene_id": "7849"
+    },
+    {
+      "symbol": "PPARG",
+      "hgnc_id": "HGNC:9236",
+      "ncbi_gene_id": "5468"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Follicular thyroid adenoma",
+    "Follicular thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-faa4eae3767f",
+    "atlas-v-follicular-thyroid-carcinoma"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PAX8",
+      "text": "PAX8 encodes paired box 8.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "a4e58ddb29f6b371abb77c1bb9d1723cc16b69ed4a68386e2f6d6c86d1b088f5",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8622",
+          "location": "Frozen HGNC TSV: HGNC:8622, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PPARG",
+      "text": "PPARG encodes peroxisome proliferator activated receptor gamma.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "ce7b3eeb5521a1259d45ad180988c9c017b1e79a48fe3111c4526cc0c5d70442",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9236",
+          "location": "Frozen HGNC TSV: HGNC:9236, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PAX8::PPARG was confirmed by RT-PCR and sequencing in follicular thyroid carcinomas and in a follicular adenoma in the reported series. Its occurrence in an adenoma means that fusion detection alone does not establish carcinoma.",
+      "source_ids": [
+        "adult-pax8-pparg"
+      ],
+      "tumor_contexts": [
+        "Follicular thyroid carcinoma",
+        "Follicular thyroid adenoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "4d5229589f60f5b6897d762bde30082363049301dd6ebf9ed07c006e9297f10c",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-pax8-pparg",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1603430/",
+          "location": "Results: Detection of the PAX8-PPARgamma1 Translocation",
+          "scope": "diagnostic_association; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PAX8 encodes paired box 8. PPARG encodes peroxisome proliferator activated receptor gamma. PAX8::PPARG was confirmed by RT-PCR and sequencing in follicular thyroid carcinomas and in a follicular adenoma in the reported series. Its occurrence in an adenoma means that fusion detection alone does not establish carcinoma.",
+    "source_ids": [
+      "hgnc",
+      "adult-pax8-pparg"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "bbef286f7e9a5ebfc30f35500547e4e7f3c1e1f76eeb96e6f19990d3c221fa09"
+}

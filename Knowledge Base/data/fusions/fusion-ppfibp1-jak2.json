@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Ph-like B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-db1c59b8f11b"
   ],
   "sections": [
     {
@@ -84,14 +86,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "PPFIBP1::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay.",
+      "source_ids": [
+        "actionable-phlike-2014"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "baf8cbee41cd3fdd0dc6fa2ea3607136b1ff5d6d3ff1d4b8a5e1b57f04bfb266",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-phlike-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/",
+          "location": "Table 1; Results and Figure 3 distinguish functionally tested constructs",
+          "scope": "cohort_detection; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "7e88eae9f384ba06193605670bbe54f6c81f9e290edc0f369ddf68034139e10e"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PPFIBP1 encodes PPFIB scaffold protein 1. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. PPFIBP1::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PPFIBP1 encodes PPFIB scaffold protein 1. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. PPFIBP1::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. PPFIBP1::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay.",
     "source_ids": [
       "hgnc",
       "ncbi-3717",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-phlike-2014"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,16 +127,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "51f94f899c2c62b510675c15ef1fe1c07926d06ccab1edd65da54081fb45a7f1"
+  "text_sha256": "e7a8377a35b5ba313f81c599697dee5e3debdf36f9de4ac2f1329b3da615c9a9"
 }

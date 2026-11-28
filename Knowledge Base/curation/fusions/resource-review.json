@@ -41,7 +41,8 @@
       "review_scope": "Primary pan-cancer article body retrieved. Europe PMC supplementary endpoint returned an error payload and direct PMC supplement request returned 404. Complete source table not imported; prioritize retrieval of the exact driver and fusion-event supplements.",
       "access": "Europe PMC fullTextXML; source body available",
       "document_sha256": "888d3687c3e6a67e53eaf81c9491932e04cf27ef9e75165254e10fc7a574cb19",
-      "license_statement": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/)."
+      "license_statement": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+      "followup_access": "2026-11-28: Europe PMC supplement endpoint again returned 150-byte error; publisher content host returned HTTP 403 for the attempted supplementary workbooks. No source table imported."
     },
     {
       "id": "PMC11972630",
@@ -155,7 +156,8 @@
       "canonical_url": "https://www.tumorfusions.org/",
       "title": "TumorFusions",
       "disposition": "access_gap",
-      "review_scope": "Website request failed (502). No release downloaded. Use the Cell Reports study to identify original observations when supplements become accessible."
+      "review_scope": "Website request failed (502). No release downloaded. Use the Cell Reports study to identify original observations when supplements become accessible.",
+      "followup_access": "2026-11-28: website still returned 502. No export obtained."
     },
     {
       "id": "fusiongdb3",
@@ -222,5 +224,7 @@
     "Resource triage is distinct from claim-specific review. Retrieved article bodies are not automatically verified clinical evidence.",
     "No complete TumorFusions, Mitelman, FusionGDB, FusionPub, FusionHub, ChimerDB or Quiver database release has been imported.",
     "Database membership, computational scores and drug co-mentions are not promoted to driver, diagnostic, prognostic or predictive claims."
-  ]
+  ],
+  "followup_reviewed_on": "2026-11-28",
+  "followup_source_strategy": "Accessible primary studies cited by the supplied reviews were used for exact-pair solid-tumor additions and scoped significance review. Full compendium releases remain unimported."
 }

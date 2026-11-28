@@ -1,0 +1,119 @@
+{
+  "id": "fusion-pan3-ntrk2",
+  "label": "PAN3::NTRK2",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "PAN3",
+      "hgnc_id": "HGNC:29991",
+      "ncbi_gene_id": "255967"
+    },
+    {
+      "symbol": "NTRK2",
+      "hgnc_id": "HGNC:8032",
+      "ncbi_gene_id": "4915"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Head and neck squamous cell carcinoma"
+  ],
+  "disease_ids": [
+    "curation-intogen-HNSC"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "PAN3",
+      "text": "PAN3 encodes poly(A) specific ribonuclease subunit PAN3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "ed3d4cc904093c7441e6e829838d4d43527db7f268fd1a51a0ed3af1bbceaaaa",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29991",
+          "location": "Frozen HGNC TSV: HGNC:29991, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "NTRK2",
+      "text": "NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-4915"
+      ],
+      "claim_sha256": "e7db4418936cfae6649b79765db681135e5792068ec5f22ec5b180c06ee77284",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4915",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4915",
+          "location": "NCBI Gene 4915 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "2b3a2bbed41a12b2889042a4f5a806af2e9b5a75712b2702a6f0702b8c35f9e1"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PAN3::NTRK2 was reported in Head and neck squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Head and neck squamous cell carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "c21a2e4e48e323cf5e98889d477751529bc740d37b6ae1e2145ee9530cd87cb2",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 66; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            66
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "PAN3 encodes poly(A) specific ribonuclease subunit PAN3. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. PAN3::NTRK2 was reported in Head and neck squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-4915",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "726dd007f955af94b17b0558ea382675e917a7bd15765d9462a1438eb2e4f3e0"
+}

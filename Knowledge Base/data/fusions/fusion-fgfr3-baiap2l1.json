@@ -1,0 +1,118 @@
+{
+  "id": "fusion-fgfr3-baiap2l1",
+  "label": "FGFR3::BAIAP2L1",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FGFR3",
+      "hgnc_id": "HGNC:3690",
+      "ncbi_gene_id": "2261"
+    },
+    {
+      "symbol": "BAIAP2L1",
+      "hgnc_id": "HGNC:21649",
+      "ncbi_gene_id": "55971"
+    }
+  ],
+  "aliases": [
+    "ACH::BAIAP2L1"
+  ],
+  "tumor_contexts": [
+    "Bladder urothelial carcinoma"
+  ],
+  "disease_ids": [
+    "curation-intogen-BLCA"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FGFR3",
+      "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-2261"
+      ],
+      "claim_sha256": "d97637fd595657389c1ab1aef07610471f16d14ca53931ee931195ef0003f1b9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2261",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2261",
+          "location": "NCBI Gene 2261 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "008c7aca4f3f14aa7aea2ecb788eb9a1f66566ee3261d62f2e697c131ccbdc48"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BAIAP2L1",
+      "text": "BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "48cc36e4104ffb49b9467bd4a1e3027bf5e177dcd318b3caa1fd266b00842062",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21649",
+          "location": "Frozen HGNC TSV: HGNC:21649, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1.",
+      "source_ids": [
+        "adult-fgfr3-bai"
+      ],
+      "tumor_contexts": [
+        "Bladder urothelial carcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "3f1f0f160e2d84c949d166351784405cc14f8af567776232e119ed10ead189e1",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-fgfr3-bai",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3554204/",
+          "location": "Results: FGFR3-BAIAP2L1 fusion; Figures 2, 6 and 7",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "337c2cc80cb77ffa08c933633d39f48ee7a2ce6cd381328d13f62d33e920656a"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1.",
+    "source_ids": [
+      "ncbi-2261",
+      "hgnc",
+      "adult-fgfr3-bai"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "e1d436ee855194d4845aa7b0345c7cf0a3abbd421c5a2d64eb575181e309c343"
+}

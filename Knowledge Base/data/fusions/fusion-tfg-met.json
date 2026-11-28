@@ -1,0 +1,119 @@
+{
+  "id": "fusion-tfg-met",
+  "label": "TFG::MET",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "TFG",
+      "hgnc_id": "HGNC:11758",
+      "ncbi_gene_id": "10342"
+    },
+    {
+      "symbol": "MET",
+      "hgnc_id": "HGNC:7029",
+      "ncbi_gene_id": "4233"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "thyroid"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "TFG",
+      "text": "TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements.",
+      "source_ids": [
+        "ncbi-10342"
+      ],
+      "claim_sha256": "fac3dd55234785b24c2917c703d8cec7e6e04682dcb12a720edf91c72986a280",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-10342",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10342",
+          "location": "NCBI Gene 10342 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "78b8536ce84e0ac3dad8ffb0ee05fe84e56a1e61d4446c0bfb0daaf213afdd32"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "MET",
+      "text": "MET encodes the hepatocyte-growth-factor receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-4233"
+      ],
+      "claim_sha256": "79c99a4f2e4dd152687fabddef26634b6e30083aed25fdeba5e500c81ae79399",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-4233",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4233",
+          "location": "NCBI Gene 4233 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "b99409cd2e98e6eb279f27a430ff0ffcdb9699adc54635f62c37089c592534e9"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "TFG::MET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "f451e6b8df7eb695a250a94da994f5884879039003284c8d4ef4bf202b3385df",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 55; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            55
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. TFG::MET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "ncbi-10342",
+      "ncbi-4233",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "af255097a9dade6d82cd94f24205aa58a3a37f2f3ccfef2366ad3d46766b9d0d"
+}

@@ -18,10 +18,12 @@
     "KIAA0754::BRAF"
   ],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Thyroid carcinoma"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "thyroid"
   ],
   "sections": [
     {
@@ -86,14 +88,41 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "fe84bc2adeacb4ae21df77ff6d14403945cefa70e53c207a77d6463448dbd2d0",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 29; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            29
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MACF1 encodes microtubule actin crosslinking factor 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. MACF1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "MACF1 encodes microtubule actin crosslinking factor 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. MACF1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-stransky-2014"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,16 +132,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "20506c1eeb2a5c961f54a66fcc4512f83958d1b7e43a083c446e28a375ce1c0a"
+  "text_sha256": "0e9a3c500d82b0ed5949c28d4c9a5a876d2bb7949846b45068ad7b7d8f15c5cc"
 }

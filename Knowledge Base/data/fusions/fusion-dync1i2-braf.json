@@ -1,0 +1,118 @@
+{
+  "id": "fusion-dync1i2-braf",
+  "label": "DYNC1I2::BRAF",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "DYNC1I2",
+      "hgnc_id": "HGNC:2964",
+      "ncbi_gene_id": "1781"
+    },
+    {
+      "symbol": "BRAF",
+      "hgnc_id": "HGNC:1097",
+      "ncbi_gene_id": "673"
+    }
+  ],
+  "aliases": [
+    "DNCI2::BRAF"
+  ],
+  "tumor_contexts": [
+    "Cutaneous melanoma Spitzoid"
+  ],
+  "disease_ids": [
+    "fusion-context-1ada669ca394"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "DYNC1I2",
+      "text": "DYNC1I2 encodes dynein cytoplasmic 1 intermediate chain 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "7ed429706614408028b8d570af55bd7bffbdfd265631520ebfc3a0f6779588f4",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2964",
+          "location": "Frozen HGNC TSV: HGNC:2964, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BRAF",
+      "text": "BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway.",
+      "source_ids": [
+        "ncbi-673"
+      ],
+      "claim_sha256": "296284c6ac14cd374c43e01f7bd9287f9c3e5dc95e23fea5d313545f2bd42417",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-673",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/673",
+          "location": "NCBI Gene 673 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d3caeddefe5a3e1048b3a11323f59ed4364e5e1f5ca8b6c536bec3e31dd04259"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "DYNC1I2::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Cutaneous melanoma Spitzoid"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "a1f660d46c77f0580fb38e9d855ad4641f94d56c022ace502eda4e869175b2f8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 34; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "DYNC1I2 encodes dynein cytoplasmic 1 intermediate chain 2. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. DYNC1I2::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-673",
+      "adult-ross-2016"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "01e2cf363577cbb88b9124de8675584cad40a15728817990930ef608c774c23b"
+}

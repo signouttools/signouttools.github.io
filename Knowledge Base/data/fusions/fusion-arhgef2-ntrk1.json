@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric neurofibroma/plexiform neurofibroma"
+    "Pediatric neurofibroma/plexiform neurofibroma",
+    "Glioblastoma (trial diagnosis)"
   ],
   "disease_ids": [
-    "fusion-context-c5ce92ff2a2a"
+    "fusion-context-c5ce92ff2a2a",
+    "fusion-context-fe3720fb96ba"
   ],
   "sections": [
     {
@@ -84,33 +86,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "STARTRK-NG documents entrectinib treatment of an ARHGEF2::NTRK1 glioblastoma patient. Its swimmer-plot row lacks the confirmed CR/PR marker; treatment duration alone does not establish an objective response. This glioblastoma observation does not establish benefit in neurofibroma.",
+      "source_ids": [
+        "actionable-startrk-ng"
+      ],
+      "tumor_contexts": [
+        "Glioblastoma (trial diagnosis)"
+      ],
+      "evidence_type": "clinical_treatment_observation",
+      "claim_sha256": "310ee89ecf90e2af0e60f94cf6a810d49e36243cc587a87dc9c170049f06d56b",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-startrk-ng",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/",
+          "location": "Figure 2B, ARHGEF2::NTRK1 row and response-marker legend",
+          "scope": "clinical_treatment_observation; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "938c28a96c6073bf980e75ef33ed648dd9536cca0b29364a783909424da700e4"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ARHGEF2 encodes Rho/Rac guanine nucleotide exchange factor 2. NTRK1 encodes TRKA, a neurotrophin receptor tyrosine kinase. ARHGEF2::NTRK1 was reported in specimens labeled as Pediatric neurofibroma/plexiform neurofibroma in the RNA-sequencing cohort of Liu et al.",
+    "text": "ARHGEF2 encodes Rho/Rac guanine nucleotide exchange factor 2. NTRK1 encodes TRKA, a neurotrophin receptor tyrosine kinase. ARHGEF2::NTRK1 was reported in specimens labeled as Pediatric neurofibroma/plexiform neurofibroma in the RNA-sequencing cohort of Liu et al. STARTRK-NG documents entrectinib treatment of an ARHGEF2::NTRK1 glioblastoma patient. Its swimmer-plot row lacks the confirmed CR/PR marker; treatment duration alone does not establish an objective response. This glioblastoma observation does not establish benefit in neurofibroma.",
     "source_ids": [
       "hgnc",
       "ncbi-4914",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-startrk-ng"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "1e9a99891cfb90af756e2f6d67a30b3281bc4c4e8b208af652fa63539bd34e2a"
+  "text_sha256": "69c64757e2b93be36305cab9678df635b94157b274e6b98e5ae7300930bb944b"
 }

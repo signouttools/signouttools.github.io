@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Ph-like B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-db1c59b8f11b"
   ],
   "sections": [
     {
@@ -85,33 +87,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "source_ids": [
+        "cohort-phlike-function"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "cc3f231e71d6451a1b193c117698eaca7b74ad4c338c8a30140c528c2ccf4e7a",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "SSBP2 encodes single-stranded DNA-binding protein 2. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. SSBP2::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "SSBP2 encodes single-stranded DNA-binding protein 2. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. SSBP2::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
     "source_ids": [
       "hgnc",
       "ncbi-3717",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-phlike-function"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "7cdefb5b7a77e90cd267a4e63f1b1a5a49cf2ce25f4226b2fb8423d3de76894e"
+  "text_sha256": "644573b878ae75f0290c0bc7e081d9ad65a6daebb8fdf5e1efcbff836dee0dbd"
 }

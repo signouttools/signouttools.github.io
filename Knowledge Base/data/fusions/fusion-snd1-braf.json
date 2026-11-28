@@ -1,0 +1,149 @@
+{
+  "id": "fusion-snd1-braf",
+  "label": "SND1::BRAF",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "SND1",
+      "hgnc_id": "HGNC:30646",
+      "ncbi_gene_id": "27044"
+    },
+    {
+      "symbol": "BRAF",
+      "hgnc_id": "HGNC:1097",
+      "ncbi_gene_id": "673"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Pancreas acinar cell carcinoma",
+    "Thyroid carcinoma",
+    "Unknown primary, carcinoma (NOS)"
+  ],
+  "disease_ids": [
+    "fusion-context-5eb364cdec35",
+    "thyroid",
+    "fusion-context-baf5956065fb"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "SND1",
+      "text": "SND1 encodes staphylococcal nuclease and tudor domain containing 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "804c488b13ed48d2cf696caa88e72b1b479686cfe567933d96fd2f6dce44c099",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30646",
+          "location": "Frozen HGNC TSV: HGNC:30646, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BRAF",
+      "text": "BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway.",
+      "source_ids": [
+        "ncbi-673"
+      ],
+      "claim_sha256": "296284c6ac14cd374c43e01f7bd9287f9c3e5dc95e23fea5d313545f2bd42417",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-673",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/673",
+          "location": "NCBI Gene 673 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d3caeddefe5a3e1048b3a11323f59ed4364e5e1f5ca8b6c536bec3e31dd04259"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "SND1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "e69af898b3eeecece7194b21798fa29015231e1258a106b5a7d4715524e957db",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 31, 32; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            31,
+            32
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    },
+    {
+      "kind": "adult_case_observation",
+      "text": "SND1::BRAF was identified by genomic profiling in adult cases labeled Pancreas acinar cell carcinoma; Unknown primary, carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Pancreas acinar cell carcinoma",
+        "Unknown primary, carcinoma (NOS)"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "7ea198c8e5e3102a5d15cb1d84c9f40588ac630108b8bbfdef07b20dca3421fa",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 46, 45, 55; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "SND1 encodes staphylococcal nuclease and tudor domain containing 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. SND1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. SND1::BRAF was identified by genomic profiling in adult cases labeled Pancreas acinar cell carcinoma; Unknown primary, carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-673",
+      "adult-stransky-2014",
+      "adult-ross-2016"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "8ea65830e29b63777197c9a7de96e6e33e70523e3dda4e4159df8124cb22a937"
+}

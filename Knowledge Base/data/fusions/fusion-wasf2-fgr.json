@@ -1,0 +1,128 @@
+{
+  "id": "fusion-wasf2-fgr",
+  "label": "WASF2::FGR",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "WASF2",
+      "hgnc_id": "HGNC:12733",
+      "ncbi_gene_id": "10163"
+    },
+    {
+      "symbol": "FGR",
+      "hgnc_id": "HGNC:3697",
+      "ncbi_gene_id": "2268"
+    }
+  ],
+  "aliases": [
+    "WASF2::SRC2"
+  ],
+  "tumor_contexts": [
+    "Cutaneous melanoma",
+    "Lung squamous cell carcinoma",
+    "Ovarian serous cystadenocarcinoma"
+  ],
+  "disease_ids": [
+    "atlas-e-melanoma",
+    "atlas-v-lung-squamous-cell-carcinoma",
+    "fusion-context-c18d472ab9f0"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "WASF2",
+      "text": "WASF2 encodes WASP family member 2.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "2db446c9bf8f01db9c4b89da613400b5ffe76337c70227c1e0806d454e72388a",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12733",
+          "location": "Frozen HGNC TSV: HGNC:12733, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "FGR",
+      "text": "FGR encodes FGR proto-oncogene, Src family tyrosine kinase.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "b19bc38ce7a2959cc83720e4f5f990a4a9c266a79bd678e16b3d17aac6bd61f1",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3697",
+          "location": "Frozen HGNC TSV: HGNC:3697, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "WASF2::FGR was reported in Lung squamous cell carcinoma; Ovarian serous cystadenocarcinoma; Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Lung squamous cell carcinoma",
+        "Ovarian serous cystadenocarcinoma",
+        "Cutaneous melanoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "21105e25fb01b757272ad50269766c1dfcf0c0543c368fd49d0135b522a18eeb",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 45, 46, 47; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            45,
+            46,
+            47
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "WASF2 encodes WASP family member 2. FGR encodes FGR proto-oncogene, Src family tyrosine kinase. WASF2::FGR was reported in Lung squamous cell carcinoma; Ovarian serous cystadenocarcinoma; Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "ee97ea88473005bd109418d9fe74755d6b78bc4d0db4639c6e0a7854f3ae9d0c"
+}

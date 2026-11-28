@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric brain tumor, subtype unspecified"
+    "Pediatric brain tumor, subtype unspecified",
+    "Infant-type hemispheric glioma"
   ],
   "disease_ids": [
-    "fusion-context-423a9a5a9014"
+    "fusion-context-423a9a5a9014",
+    "fusion-context-3fe2af4f657e"
   ],
   "sections": [
     {
@@ -84,14 +86,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "HIP1::MET was reported in an infant-type hemispheric glioma in the 2024 MET study. The capmatinib and radiotherapy experiments used TFG::MET and TRIM24::MET models; their efficacy is not direct HIP1::MET treatment evidence.",
+      "source_ids": [
+        "actionable-met-2024"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "70abbd427eefa22c63eef4eac9b11b47b2d40cf94bbe60ab80375f76a4b59596",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-met-2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11157767/",
+          "location": "Results and Figure 1C; model identities in Results and Discussion",
+          "scope": "cohort_detection; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "8cd5cab68a1acdb3e4e6b2ef173340bc6d31dcfdf8e1423c0f8c37d03c856bef"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "HIP1 encodes huntingtin interacting protein 1. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. HIP1::MET was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "HIP1 encodes huntingtin interacting protein 1. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. HIP1::MET was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. HIP1::MET was reported in an infant-type hemispheric glioma in the 2024 MET study. The capmatinib and radiotherapy experiments used TFG::MET and TRIM24::MET models; their efficacy is not direct HIP1::MET treatment evidence.",
     "source_ids": [
       "hgnc",
       "ncbi-4233",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-met-2024"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,16 +127,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "9715872cb70378bc8e387d77507745a5f35bf7f273d2a869aef568e058c5b8d4"
+  "text_sha256": "9e84b33ba8298a84db853751f50a722099bae1cd81ebb2b1cee4ac4bff8ac4ae"
 }

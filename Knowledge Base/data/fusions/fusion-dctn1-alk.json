@@ -16,10 +16,16 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Inflammatory myofibroblastic tumor",
+    "Adult advanced non-small cell lung cancer",
+    "Adult ALK-positive metastatic non-small cell lung cancer"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-9f98d303a12b",
+    "fusion-context-e9f19e5ea462",
+    "fusion-context-1c00840790f2"
   ],
   "sections": [
     {
@@ -84,33 +90,108 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "In STARTRK-NG, the patient with DCTN1::ALK and Inflammatory myofibroblastic tumor had a confirmed complete response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion.",
+      "source_ids": [
+        "actionable-startrk-ng"
+      ],
+      "tumor_contexts": [
+        "Inflammatory myofibroblastic tumor"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "32d0fcf64c0f6cc2970c212b0f6883c70dc3c73712d127dfc49e5a6f35e87f19",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-startrk-ng",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/",
+          "location": "Figure 2A, exact fusion/histology label and confirmed response legend; Figure 2B",
+          "scope": "case_response; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "938c28a96c6073bf980e75ef33ed648dd9536cca0b29364a783909424da700e4"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_cohort_evidence",
+      "text": "The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate.",
+      "source_ids": [
+        "clinical-rare-alk-2026"
+      ],
+      "tumor_contexts": [
+        "Adult advanced non-small cell lung cancer"
+      ],
+      "evidence_type": "clinical_cohort_response",
+      "claim_sha256": "a1a1a5a005d76345b43514ef788213ca711dfea64bd26b1fa7a140ee11f2a482",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "clinical-rare-alk-2026",
+          "url": "https://www.nature.com/articles/s41698-026-01486-y",
+          "location": "Results: treatment outcome; patient-level supplementary table, exact fusion/drug/best-response rows",
+          "access_level": "primary_fulltext",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "document_sha256": "73c4f1ee402882f332f708b89c0b8a8dde3ac9b9ab573110e305a72143d18e77",
+          "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-026-01486-y/MediaObjects/41698_2026_1486_MOESM1_ESM.docx",
+          "supplement_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_indication",
+      "text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors.",
+      "source_ids": [
+        "clinical-alectinib-fda-2026"
+      ],
+      "tumor_contexts": [
+        "Adult ALK-positive metastatic non-small cell lung cancer"
+      ],
+      "evidence_type": "regulatory_indication",
+      "claim_sha256": "032abcad8b19395b938a3850b4ac637d1d102244062a818bb221c3d3f2d320f8",
+      "fulltext_audit_status": "official_regulatory_supported",
+      "audit_evidence": [
+        {
+          "source_id": "clinical-alectinib-fda-2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf",
+          "location": "Sections 1.2 and 2.1, adult metastatic NSCLC indication and patient selection",
+          "access_level": "official_regulatory",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "retrieval_note": "Official FDA prescribing-information PDF body inspected through web."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DCTN1 encodes dynactin subunit 1. ALK encodes a receptor tyrosine kinase involved in neural development. DCTN1::ALK was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "DCTN1 encodes dynactin subunit 1. ALK encodes a receptor tyrosine kinase involved in neural development. DCTN1::ALK was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. In STARTRK-NG, the patient with DCTN1::ALK and Inflammatory myofibroblastic tumor had a confirmed complete response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate. Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-startrk-ng",
+      "clinical-rare-alk-2026",
+      "clinical-alectinib-fda-2026"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "92d1da437367f5bdfb7a7d9c33cbf6b6a7df97e97715827c79c76eb813d1914a"
+  "text_sha256": "ae7bf42d08b265cde586e357d21ef3f0ce3d8d8e47a053befdde3dafaa721abb"
 }

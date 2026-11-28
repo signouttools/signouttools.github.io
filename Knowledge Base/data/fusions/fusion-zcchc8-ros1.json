@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric high-grade glioma"
+    "Pediatric high-grade glioma",
+    "Infant-type hemispheric glioma"
   ],
   "disease_ids": [
-    "fusion-context-cca7a6625b3f"
+    "fusion-context-cca7a6625b3f",
+    "fusion-context-3fe2af4f657e"
   ],
   "sections": [
     {
@@ -84,33 +86,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "Two previously reported infant-glioma cases received entrectinib. Updated follow-up describes sustained remission in one child, but tumor reduction followed by progression at eight months and death after repeat surgery in the other. The update concerns the same two patients and does not demonstrate uniformly durable benefit.",
+      "source_ids": [
+        "actionable-ros1-followup"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "1f63c4409c67b2cd32bb8df29b5a1963a0590a5ec47c37038d806b524adecd42",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-ros1-followup",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12536489/",
+          "location": "Results: targeted therapy, two previously described ZCCHC8::ROS1 patients; reference 20",
+          "scope": "case_response; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "fd020e22f0a4212650a028924f2e0c275df47257fa0e1078a6e67377dba10319"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ZCCHC8 encodes zinc finger CCHC-type containing 8. ROS1 encodes a transmembrane receptor tyrosine kinase. ZCCHC8::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "ZCCHC8 encodes zinc finger CCHC-type containing 8. ROS1 encodes a transmembrane receptor tyrosine kinase. ZCCHC8::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. Two previously reported infant-glioma cases received entrectinib. Updated follow-up describes sustained remission in one child, but tumor reduction followed by progression at eight months and death after repeat surgery in the other. The update concerns the same two patients and does not demonstrate uniformly durable benefit.",
     "source_ids": [
       "hgnc",
       "ncbi-6098",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-ros1-followup"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "c91fcc41b0dd6405d0fc713338c8d4de245a62c8935940c1a7fb2a43c4059c66"
+  "text_sha256": "ab2b15995dca1780a72b05f94389f2d6b18e2f7a87f8ab297eac49f7ac2f2411"
 }

@@ -1,0 +1,124 @@
+{
+  "id": "fusion-tbl1xr1-ret",
+  "label": "TBL1XR1::RET",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "TBL1XR1",
+      "hgnc_id": "HGNC:29529",
+      "ncbi_gene_id": "79718"
+    },
+    {
+      "symbol": "RET",
+      "hgnc_id": "HGNC:9967",
+      "ncbi_gene_id": "5979"
+    }
+  ],
+  "aliases": [
+    "TBL1XR1::HSCR1",
+    "TBL1XR1::MEN2A",
+    "TBL1XR1::MEN2B",
+    "TBL1XR1::MTC1"
+  ],
+  "tumor_contexts": [
+    "Thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "thyroid"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "TBL1XR1",
+      "text": "TBL1XR1 encodes TBL1X/Y related 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "19d903f6daefa56df3f1a4dd763c9c5b6e5c513d120838c50ac2f11d825e1def",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29529",
+          "location": "Frozen HGNC TSV: HGNC:29529, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "RET",
+      "text": "RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors.",
+      "source_ids": [
+        "ncbi-5979"
+      ],
+      "claim_sha256": "bff0a244e3a9197f328d10b7c579776e547a11b6ffc49e5b9b553fee8aa3397f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-5979",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5979",
+          "location": "NCBI Gene 5979 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "f6b42810849ebc40626b1a8e42ffd99b3be404a68ce2496dcbaf99c2453cdc8d"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "TBL1XR1::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "db3eb8e8066ad954133efb0c45da280c191206d9568e3f690034de1e8670ff18",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 147; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            147
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "TBL1XR1 encodes TBL1X/Y related 1. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. TBL1XR1::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-5979",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "753e45ba848044c322e4ca97590dfdb7803e9600ba3978eedc5534f053cd3646"
+}

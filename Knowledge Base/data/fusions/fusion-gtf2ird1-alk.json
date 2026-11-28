@@ -1,0 +1,121 @@
+{
+  "id": "fusion-gtf2ird1-alk",
+  "label": "GTF2IRD1::ALK",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "GTF2IRD1",
+      "hgnc_id": "HGNC:4661",
+      "ncbi_gene_id": "9569"
+    },
+    {
+      "symbol": "ALK",
+      "hgnc_id": "HGNC:427",
+      "ncbi_gene_id": "238"
+    }
+  ],
+  "aliases": [
+    "WBSCR11::ALK"
+  ],
+  "tumor_contexts": [
+    "Thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "thyroid"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "GTF2IRD1",
+      "text": "GTF2IRD1 encodes GTF2I repeat domain containing 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "ce36f515d8014fc24c1a11137e2d47c123f5a9091c3166c213ff44daff5157d9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4661",
+          "location": "Frozen HGNC TSV: HGNC:4661, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ALK",
+      "text": "ALK encodes a receptor tyrosine kinase involved in neural development.",
+      "source_ids": [
+        "ncbi-238"
+      ],
+      "claim_sha256": "41cbdd37edb29d790184e64bac15220dd6728be854c79fece291380c529bd941",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-238",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/238",
+          "location": "NCBI Gene 238 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "8557f6d8f0b31614e2fe0862f32ace4c2f1f75a90a0392aff40b46c4e39b721f"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "GTF2IRD1::ALK was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "01fbbd6c1ef3f52f27205d9a974203a4ce69afd6b91ad095d65cfb11fcc5fd91",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 16; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            16
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "GTF2IRD1 encodes GTF2I repeat domain containing 1. ALK encodes a receptor tyrosine kinase involved in neural development. GTF2IRD1::ALK was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-238",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "13e35b36061bc6ba8d299c166ff4c0527169a6e94c90e07dd1e1a74d8a7da75d"
+}

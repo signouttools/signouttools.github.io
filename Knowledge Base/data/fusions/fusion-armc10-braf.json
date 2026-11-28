@@ -1,0 +1,116 @@
+{
+  "id": "fusion-armc10-braf",
+  "label": "ARMC10::BRAF",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ARMC10",
+      "hgnc_id": "HGNC:21706",
+      "ncbi_gene_id": "83787"
+    },
+    {
+      "symbol": "BRAF",
+      "hgnc_id": "HGNC:1097",
+      "ncbi_gene_id": "673"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Lung adenocarcinoma"
+  ],
+  "disease_ids": [
+    "atlas-v-lung-adenocarcinoma"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ARMC10",
+      "text": "ARMC10 encodes armadillo repeat containing 10.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "4d4d3d5d162835c220d02dccb8f8a0591e4caace75570eb948d8fd23e0287a5b",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21706",
+          "location": "Frozen HGNC TSV: HGNC:21706, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BRAF",
+      "text": "BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway.",
+      "source_ids": [
+        "ncbi-673"
+      ],
+      "claim_sha256": "296284c6ac14cd374c43e01f7bd9287f9c3e5dc95e23fea5d313545f2bd42417",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-673",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/673",
+          "location": "NCBI Gene 673 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d3caeddefe5a3e1048b3a11323f59ed4364e5e1f5ca8b6c536bec3e31dd04259"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ARMC10::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Lung adenocarcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "5f7aeabd50719d29142b71523a4aa86fb79f9cc58809b333d67bc34c08aeafb6",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 26; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ARMC10 encodes armadillo repeat containing 10. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ARMC10::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-673",
+      "adult-ross-2016"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "6bc96b5cefbdd7175db5827dce8607bd34c5577711898fa7bf0a9cf1eb8c5fd1"
+}

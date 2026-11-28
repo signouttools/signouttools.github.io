@@ -18,10 +18,12 @@
     "WBSCR6::BRAF"
   ],
   "tumor_contexts": [
-    "Pediatric glioneuronal tumor, NOS"
+    "Pediatric glioneuronal tumor, NOS",
+    "Melanoma of unknown primary"
   ],
   "disease_ids": [
-    "fusion-context-aa43098b0c09"
+    "fusion-context-aa43098b0c09",
+    "fusion-context-6a65a26728eb"
   ],
   "sections": [
     {
@@ -86,14 +88,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "GTF2I::BRAF was detected in a metastatic melanoma of unknown primary in the Ross series. Patient age was unavailable. This adds an occurrence observation but does not establish an adult case, exact-partner transformation or drug response.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Melanoma of unknown primary"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "3d6d3561cf7f0822c10b55c7cfe8ba382bf3f6c409828fbf3901187e6105620f",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, case 51, age N/A",
+          "scope": "cohort_detection; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "GTF2I encodes general transcription factor IIi. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. GTF2I::BRAF was reported in specimens labeled as Pediatric glioneuronal tumor, NOS in the RNA-sequencing cohort of Liu et al.",
+    "text": "GTF2I encodes general transcription factor IIi. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. GTF2I::BRAF was reported in specimens labeled as Pediatric glioneuronal tumor, NOS in the RNA-sequencing cohort of Liu et al. GTF2I::BRAF was detected in a metastatic melanoma of unknown primary in the Ross series. Patient age was unavailable. This adds an occurrence observation but does not establish an adult case, exact-partner transformation or drug response.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-ross-2016"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,16 +129,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "2110e964ad1520cca2dc549af1c2539446b89a02c4c50fb746cb362c59ef9316"
+  "text_sha256": "71e84945cd62cd9ae4a86626fa78005e66f88e996a8c5c0f0dc3a01b9773d254"
 }

@@ -1,0 +1,740 @@
+{
+  "reviewed_on": "2026-11-28",
+  "patches": [
+    {
+      "label": "AGK::BRAF",
+      "before_sections_sha256": "5147312dd5538ac4c9ebb3385ab4ed83ee85aca3ad83b31f8291e6d2e71ed612",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+          "source_ids": [
+            "adult-stransky-2014"
+          ],
+          "tumor_contexts": [
+            "Cutaneous melanoma",
+            "Thyroid carcinoma"
+          ],
+          "evidence_type": "cohort_detection"
+        },
+        {
+          "kind": "adult_case_observation",
+          "text": "AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+          "source_ids": [
+            "adult-ross-2016"
+          ],
+          "tumor_contexts": [
+            "Brain pleomorphic xanthoastrocytoma",
+            "Cutaneous melanoma Spitzoid",
+            "Lung adenocarcinoma",
+            "Not pilocytic. Anaplastic oligodendroglioma"
+          ],
+          "evidence_type": "predicted_architecture"
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells.",
+          "source_ids": [
+            "adult-jci-agk"
+          ],
+          "tumor_contexts": [
+            "Papillary thyroid carcinoma"
+          ],
+          "evidence_type": "experimental_function"
+        },
+        {
+          "kind": "clinical_evidence",
+          "text": "AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study.",
+          "source_ids": [
+            "adult-braf-ar"
+          ],
+          "tumor_contexts": [
+            "EGFR-mutant lung adenocarcinoma after EGFR-inhibitor progression"
+          ],
+          "evidence_type": "clinical_resistance_association"
+        }
+      ],
+      "added_contexts": [
+        "Brain pleomorphic xanthoastrocytoma",
+        "Cutaneous melanoma",
+        "Cutaneous melanoma Spitzoid",
+        "EGFR-mutant lung adenocarcinoma after EGFR-inhibitor progression",
+        "Lung adenocarcinoma",
+        "Not pilocytic. Anaplastic oligodendroglioma",
+        "Papillary thyroid carcinoma",
+        "Thyroid carcinoma"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "MACF1::BRAF",
+      "before_sections_sha256": "26fbe2125c53c01923c1e3ac596595d3381d08a397a616be4737a995c5d4ce54",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+          "source_ids": [
+            "adult-stransky-2014"
+          ],
+          "tumor_contexts": [
+            "Thyroid carcinoma"
+          ],
+          "evidence_type": "cohort_detection"
+        }
+      ],
+      "added_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "reviewed_on": "2026-11-28"
+    },
+    {
+      "label": "TAX1BP1::BRAF",
+      "before_sections_sha256": "9b29bb8e89c54ae72044d9368b215685513927df4d1f4ff75013681347d96346",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+          "source_ids": [
+            "adult-stransky-2014"
+          ],
+          "tumor_contexts": [
+            "Cutaneous melanoma"
+          ],
+          "evidence_type": "cohort_detection"
+        }
+      ],
+      "added_contexts": [
+        "Cutaneous melanoma"
+      ],
+      "reviewed_on": "2026-11-28"
+    },
+    {
+      "label": "TRIM24::BRAF",
+      "before_sections_sha256": "6f89691f87a6bf0d4da2fede933316bafba5ce659e07cd5251fa81d1dc9289a8",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+          "source_ids": [
+            "adult-stransky-2014"
+          ],
+          "tumor_contexts": [
+            "Rectal adenocarcinoma"
+          ],
+          "evidence_type": "cohort_detection"
+        },
+        {
+          "kind": "adult_case_observation",
+          "text": "TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+          "source_ids": [
+            "adult-ross-2016"
+          ],
+          "tumor_contexts": [
+            "Colon adenocarcinoma (CRC)",
+            "Cutaneous melanoma Spitzoid",
+            "Lung nonsmall‐cell lung carcinoma (NOS)"
+          ],
+          "evidence_type": "predicted_architecture"
+        }
+      ],
+      "added_contexts": [
+        "Colon adenocarcinoma (CRC)",
+        "Cutaneous melanoma Spitzoid",
+        "Lung nonsmall‐cell lung carcinoma (NOS)",
+        "Rectal adenocarcinoma"
+      ],
+      "reviewed_on": "2026-11-28"
+    },
+    {
+      "label": "AFAP1::NTRK2",
+      "before_sections_sha256": "70c4b8a7c88c484f8f07d4e08810331dd79565280872dc5c593f26836e07c53c",
+      "added_sections": [
+        {
+          "kind": "independent_observation",
+          "text": "AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+          "source_ids": [
+            "adult-stransky-2014"
+          ],
+          "tumor_contexts": [
+            "Lower-grade glioma (TCGA study category)"
+          ],
+          "evidence_type": "cohort_detection"
+        }
+      ],
+      "added_contexts": [
+        "Lower-grade glioma (TCGA study category)"
+      ],
+      "reviewed_on": "2026-11-28"
+    },
+    {
+      "label": "AKAP9::BRAF",
+      "before_sections_sha256": "ed51e95aff683cdf5a7876c12ab2fa790031b8bde0ae7bb2fce7afcfa9844167",
+      "added_sections": [
+        {
+          "kind": "adult_case_observation",
+          "text": "AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+          "source_ids": [
+            "adult-ross-2016"
+          ],
+          "tumor_contexts": [
+            "Brain pilocytic astrocytoma",
+            "Cutaneous melanoma Spitzoid"
+          ],
+          "evidence_type": "predicted_architecture"
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays.",
+          "source_ids": [
+            "adult-jci-akap9"
+          ],
+          "tumor_contexts": [
+            "Papillary thyroid carcinoma"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Brain pilocytic astrocytoma",
+        "Cutaneous melanoma Spitzoid",
+        "Papillary thyroid carcinoma"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "MYO5A::NTRK3",
+      "before_sections_sha256": "aef727ba8fcf88608c2fcc6c29070ef3b4603e18f5615f5c3c778c1eb85ed7a4",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro.",
+          "source_ids": [
+            "adult-ntrk-spitz"
+          ],
+          "tumor_contexts": [
+            "Atypical Spitz tumor"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Atypical Spitz tumor"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "PAG1::ABL2",
+      "before_sections_sha256": "8a33e021d53d3695c1beb047f69bb3fa9cf42dc7db38a6f4442107945e5c491d",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+          "source_ids": [
+            "cohort-phlike-function"
+          ],
+          "tumor_contexts": [
+            "Ph-like B-lymphoblastic leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "RCSD1::ABL2",
+      "before_sections_sha256": "a064a6a884d31a53bdb73bffe8a3f266a878fe8c39e33b47f60fa278f4987c55",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment.",
+          "source_ids": [
+            "cohort-phlike-function"
+          ],
+          "tumor_contexts": [
+            "Ph-like B-lymphoblastic leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "ATF7IP::JAK2",
+      "before_sections_sha256": "9f0dcee750e3ab33f82da8037d26a903e399086a494d5594aa97c8f478d60e86",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "In the Ph-like ALL functional study, the tested ATF7IP::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Ruxolitinib reduced leukemia burden in the ATF7IP::JAK2 patient-derived xenograft model; this was a mouse experiment.",
+          "source_ids": [
+            "cohort-phlike-function"
+          ],
+          "tumor_contexts": [
+            "Ph-like B-lymphoblastic leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "SSBP2::JAK2",
+      "before_sections_sha256": "a3549820050cb9b84be4ba00221b1b9ccefee271e86d431b7dcdf051f8fdf903",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+          "source_ids": [
+            "cohort-phlike-function"
+          ],
+          "tumor_contexts": [
+            "Ph-like B-lymphoblastic leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "NUP98::PHF23",
+      "before_sections_sha256": "fe8f22c2c756f46c990486c2d2cfae7adfe1b9f3993acb1ef5b37d688ccf25bf",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation.",
+          "source_ids": [
+            "cohort-nup98-phd"
+          ],
+          "tumor_contexts": [
+            "Pediatric acute myeloid leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "NUP98::BPTF",
+      "before_sections_sha256": "eb259d6b29b3d5a12793fe5d29459c608196732208c35764e8a3f6c3e6eba7cf",
+      "added_sections": [
+        {
+          "kind": "fusion_mechanism",
+          "text": "The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay.",
+          "source_ids": [
+            "cohort-nup98-phd"
+          ],
+          "tumor_contexts": [
+            "Pediatric acute myeloid leukemia"
+          ],
+          "evidence_type": "experimental_function"
+        }
+      ],
+      "added_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    }
+  ],
+  "decisions": [
+    {
+      "label": "AGK::BRAF",
+      "section_kind": "independent_observation",
+      "original_text": "AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "original_text_sha256": "5b8ec3c39ea92446334e2b975e7e242375386ca86b293cff18404bca9f327e73",
+      "replacement_text": "AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 21, 22; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            21,
+            22
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "MACF1::BRAF",
+      "section_kind": "independent_observation",
+      "original_text": "MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "original_text_sha256": "fe84bc2adeacb4ae21df77ff6d14403945cefa70e53c207a77d6463448dbd2d0",
+      "replacement_text": "MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 29; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            29
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "TAX1BP1::BRAF",
+      "section_kind": "independent_observation",
+      "original_text": "TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "original_text_sha256": "e99a094eb9a50ee6637ce4ce35fcc9a8124692a76dd0fc20046be9028e9c19cd",
+      "replacement_text": "TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 33; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            33
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "TRIM24::BRAF",
+      "section_kind": "independent_observation",
+      "original_text": "TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "original_text_sha256": "52490c292164beec0804cc6e8dfa872af42002832ff444c04f8869dd19d59026",
+      "replacement_text": "TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 34; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            34
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AFAP1::NTRK2",
+      "section_kind": "independent_observation",
+      "original_text": "AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "original_text_sha256": "53f1f3e7c8edf5e3bc3092a2d19795ffabd89c0acef8f61fe98822ae0f101be0",
+      "replacement_text": "AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 65; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            65
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "TRIM24::BRAF",
+      "section_kind": "adult_case_observation",
+      "original_text": "TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "original_text_sha256": "e59fe9c08e63dde559dc4b7f8deb7d28e4c84ff1da28ec35a3e69d6f7299e106",
+      "replacement_text": "TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 2, 6, 30, 35; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AKAP9::BRAF",
+      "section_kind": "adult_case_observation",
+      "original_text": "AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "original_text_sha256": "96b9da860aa057f9a0ca57c29562a8d247b4d10a3c4ae5e781fa4ebe1ced6582",
+      "replacement_text": "AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 14, 32; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AGK::BRAF",
+      "section_kind": "adult_case_observation",
+      "original_text": "AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "original_text_sha256": "ff3ec7f358ad84f32a20bf688ca13f54194879194aebfa013a9b2f5148bf34cb",
+      "replacement_text": "AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 13, 9, 27, 37, 31; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AGK::BRAF",
+      "section_kind": "fusion_mechanism",
+      "original_text": "The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells.",
+      "original_text_sha256": "e3c74a87cae51dda5c3fdba898b73dc10400d93e9cd9f339f0d65ee8ac57353c",
+      "replacement_text": "The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-jci-agk",
+          "url": "https://www.jci.org/articles/view/69766",
+          "location": "Results: AGK-BRAF localization and signaling; Figure 3A–F",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "39b5625db4d3d49382414bdec806c82b8c92fed06cc9ce1fe0d2d16517c37c97"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AKAP9::BRAF",
+      "section_kind": "fusion_mechanism",
+      "original_text": "AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays.",
+      "original_text_sha256": "d0f44e6841336467909ca52bbcc2ce97f1f80cbe5a758a3ccbe6c9bff4ce6b3d",
+      "replacement_text": "AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-jci-akap9",
+          "url": "https://www.jci.org/articles/view/23237",
+          "location": "Results: kinase activity and transforming activity; Figure 4",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "750fdb9311034d4deb7d5939a6d8ec9738978c816ce283ab9e5bf75e08badcc0"
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "MYO5A::NTRK3",
+      "section_kind": "fusion_mechanism",
+      "original_text": "MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro.",
+      "original_text_sha256": "d93310c014da80778617c59e3a5790a6aaa3f9dcc435c2707253ddcb65057905",
+      "replacement_text": "MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-ntrk-spitz",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5071153/",
+          "location": "Results: Identification and functional validation; Figure 2; Table 1 cases 6–8",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "AGK::BRAF",
+      "section_kind": "clinical_evidence",
+      "original_text": "AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study.",
+      "original_text_sha256": "091ee4965e0fa6a1e182f27fcba88772beb9610e099855233ecb72c31acd887c",
+      "replacement_text": "AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "adult-braf-ar",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486868/",
+          "location": "Results: resistant samples and clinical courses; Figures 1–3",
+          "scope": "clinical_resistance_association; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "PAG1::ABL2",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "original_text_sha256": "f3d152b072ae15ddb388228fea3ae32f77056b10902918e99792f9a89f648d25",
+      "replacement_text": "In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "RCSD1::ABL2",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment.",
+      "original_text_sha256": "4da197a15bc303bd1bc889e9f3d76ee29ac0a6a897a196f815a1a1777e1a4ca5",
+      "replacement_text": "In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B; Table 1, ALL9",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "ATF7IP::JAK2",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In the Ph-like ALL functional study, the tested ATF7IP::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Ruxolitinib reduced leukemia burden in the ATF7IP::JAK2 patient-derived xenograft model; this was a mouse experiment.",
+      "original_text_sha256": "250fc05269f1da0083890b3b94150b375bef9ef56f7f4a9ec832b06361758d2f",
+      "replacement_text": "In the Ph-like ALL functional study, the tested ATF7IP::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Ruxolitinib reduced leukemia burden in the ATF7IP::JAK2 patient-derived xenograft model; this was a mouse experiment.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B; Table 1, ALL21",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "SSBP2::JAK2",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "original_text_sha256": "cc3f231e71d6451a1b193c117698eaca7b74ad4c338c8a30140c528c2ccf4e7a",
+      "replacement_text": "In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "NUP98::PHF23",
+      "section_kind": "fusion_mechanism",
+      "original_text": "NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation.",
+      "original_text_sha256": "ce05e410a6b20de8971c7e31884b68482a5eff52ad93e479ec75e41c9906a677",
+      "replacement_text": "NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-nup98-phd",
+          "url": "https://www.nature.com/articles/s41467-020-17098-4",
+          "location": "Results: PHF23 histone binding and Functional PHD finger is critical in leukemic transformation; Figure 5a–d",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    },
+    {
+      "label": "NUP98::BPTF",
+      "section_kind": "fusion_mechanism",
+      "original_text": "The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay.",
+      "original_text_sha256": "bbe8d661302ead99e95389564f1cbbb10a598792a1c4f22bb097c4fa726be5f2",
+      "replacement_text": "The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "cohort-nup98-phd",
+          "url": "https://www.nature.com/articles/s41467-020-17098-4",
+          "location": "Results: Functional PHD finger is critical in leukemic transformation; Figure 5b, e–f",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ],
+      "rationale": "Original synthesis restricted to the named primary finding and exact pair; no kinase-family transfer."
+    }
+  ],
+  "method": "Exact original-section hash, additive claims, explicit tumor/model and evidence type; no removal of original observation provenance."
+}

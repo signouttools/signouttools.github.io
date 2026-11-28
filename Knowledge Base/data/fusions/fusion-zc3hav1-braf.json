@@ -1,0 +1,148 @@
+{
+  "id": "fusion-zc3hav1-braf",
+  "label": "ZC3HAV1::BRAF",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "ZC3HAV1",
+      "hgnc_id": "HGNC:23721",
+      "ncbi_gene_id": "56829"
+    },
+    {
+      "symbol": "BRAF",
+      "hgnc_id": "HGNC:1097",
+      "ncbi_gene_id": "673"
+    }
+  ],
+  "aliases": [],
+  "tumor_contexts": [
+    "Esophagus adenocarcinoma",
+    "Lung adenocarcinoma",
+    "Thyroid carcinoma"
+  ],
+  "disease_ids": [
+    "fusion-context-87f72b891b6a",
+    "atlas-v-lung-adenocarcinoma",
+    "thyroid"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "ZC3HAV1",
+      "text": "ZC3HAV1 encodes zinc finger CCCH-type containing, antiviral 1.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "6194852a854460e441504764dcaad9704907def6350674fb76d7ab10ffbfd11d",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23721",
+          "location": "Frozen HGNC TSV: HGNC:23721, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "BRAF",
+      "text": "BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway.",
+      "source_ids": [
+        "ncbi-673"
+      ],
+      "claim_sha256": "296284c6ac14cd374c43e01f7bd9287f9c3e5dc95e23fea5d313545f2bd42417",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-673",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/673",
+          "location": "NCBI Gene 673 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "d3caeddefe5a3e1048b3a11323f59ed4364e5e1f5ca8b6c536bec3e31dd04259"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "ZC3HAV1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "6d685ccaa4c52da13170499ea81b23d910a23cbaa759174f51d51e4f89cfda52",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 35; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            35
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    },
+    {
+      "kind": "adult_case_observation",
+      "text": "ZC3HAV1::BRAF was identified by genomic profiling in adult cases labeled Esophagus adenocarcinoma; Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Esophagus adenocarcinoma",
+        "Lung adenocarcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "963e491663a73e33e6a957db327a1f3867e9a7ce8a3af9cb64000bc91e372664",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 7, 25; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "ZC3HAV1 encodes zinc finger CCCH-type containing, antiviral 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ZC3HAV1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ZC3HAV1::BRAF was identified by genomic profiling in adult cases labeled Esophagus adenocarcinoma; Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-673",
+      "adult-stransky-2014",
+      "adult-ross-2016"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "dce048722c2b17002ffdcd43f2a3601339611f7131828245f6392202ba58a068"
+}

@@ -18,12 +18,14 @@
   "tumor_contexts": [
     "Pediatric brain tumor, subtype unspecified",
     "Pediatric ganglioglioma",
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Infant-type hemispheric glioma"
   ],
   "disease_ids": [
     "fusion-context-423a9a5a9014",
     "fusion-context-3fd78e2d4dc0",
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-3fe2af4f657e"
   ],
   "sections": [
     {
@@ -91,33 +93,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model.",
+      "source_ids": [
+        "actionable-alk-ros1-2026"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "5b0ae81e9d1e6eb2bf0b5e27d2b9da10be089a205a94763b09fb0854113c501b",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-alk-ros1-2026",
+          "url": "https://doi.org/10.1016/j.celrep.2026.117046",
+          "location": "Results: Kinase function is indispensable; Figure 2B–C",
+          "scope": "experimental_function; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/figure text inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ALK encodes a receptor tyrosine kinase involved in neural development. PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ALK encodes a receptor tyrosine kinase involved in neural development. PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-alk-ros1-2026"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "7381f414027e4eb67366a59c48d3c8e442a0c57998f910965971fdd76c9c6da7"
+  "text_sha256": "84e03a3e6c13e533492f8596bc79ee3108d5f5b7f443f9240baacfed2c192e32"
 }

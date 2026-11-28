@@ -1,0 +1,140 @@
+{
+  "id": "fusion-egfr-purb",
+  "label": "EGFR::PURB",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "EGFR",
+      "hgnc_id": "HGNC:3236",
+      "ncbi_gene_id": "1956"
+    },
+    {
+      "symbol": "PURB",
+      "hgnc_id": "HGNC:9702",
+      "ncbi_gene_id": "5814"
+    }
+  ],
+  "aliases": [
+    "ERBB::PURB"
+  ],
+  "tumor_contexts": [
+    "Lung adenocarcinoma"
+  ],
+  "disease_ids": [
+    "atlas-v-lung-adenocarcinoma"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "EGFR",
+      "text": "EGFR encodes epidermal growth factor receptor.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "1e722d64b2888cfe3bea11ae05be03f63e56340cfa1aaa4d4967c7d2eadd7b9f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3236",
+          "location": "Frozen HGNC TSV: HGNC:3236, approved symbol, name and locus_type columns",
+          "scope": "Approved gene identity/name only; no additional protein mechanism asserted.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PURB",
+      "text": "PURB encodes purine rich element binding protein B.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "0cd277620b6a1306a88bf9ef6303af2e17c02bb9478054310d747358617f81eb",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9702",
+          "location": "Frozen HGNC TSV: HGNC:9702, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "EGFR::PURB was reported in metastatic lung adenocarcinoma.",
+      "source_ids": [
+        "adult-egfr"
+      ],
+      "tumor_contexts": [
+        "Lung adenocarcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "e4997b66c7cb1e9ace5c5d7fb43b919b6dac1fb8913ee57b4d0d3ef6aeed3bad",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-egfr",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/",
+          "location": "Results: Patient 3; Table 1; Supplementary Figure S3",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "One patient with EGFR::PURB-positive lung adenocarcinoma had a partial response to erlotinib, ongoing at 20 months in the report. This observation is individual-case treatment evidence.",
+      "source_ids": [
+        "adult-egfr"
+      ],
+      "tumor_contexts": [
+        "Lung adenocarcinoma"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "669e7294b4eecf08c11552ed86eb3171f27d9cb72e5fe32007eca70a15c03f91",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-egfr",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/",
+          "location": "Table 1 and Results, patient treatment courses",
+          "scope": "case_response; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "EGFR encodes epidermal growth factor receptor. PURB encodes purine rich element binding protein B. EGFR::PURB was reported in metastatic lung adenocarcinoma. One patient with EGFR::PURB-positive lung adenocarcinoma had a partial response to erlotinib, ongoing at 20 months in the report. This observation is individual-case treatment evidence.",
+    "source_ids": [
+      "hgnc",
+      "adult-egfr"
+    ]
+  },
+  "evidence_scope": "pair_specific_review",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
+  },
+  "text_sha256": "b2bad1ea41f83dd7ebe70e7915b3ea39e8f803cdd7861023a294eed7e075e774"
+}

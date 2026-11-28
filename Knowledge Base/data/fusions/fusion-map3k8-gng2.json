@@ -19,10 +19,12 @@
     "ESTF::GNG2"
   ],
   "tumor_contexts": [
-    "Pediatric solid tumor, subtype unspecified"
+    "Pediatric solid tumor, subtype unspecified",
+    "Spitzoid melanoma"
   ],
   "disease_ids": [
-    "fusion-context-180bf8abba7a"
+    "fusion-context-180bf8abba7a",
+    "fusion-context-639bb2aed1b0"
   ],
   "sections": [
     {
@@ -88,32 +90,80 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "The MAP3K8::GNG2 spitzoid melanoma retained the MAP3K8 kinase region and replaced its terminal regulatory exon. Fusion protein and phosphorylated MEK were detected in tumor tissue. The study’s separate truncated-MAP3K8 transformation assay is not an exact-partner fusion assay.",
+      "source_ids": [
+        "actionable-map3k8"
+      ],
+      "tumor_contexts": [
+        "Spitzoid melanoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "ed5971369e70562e6af2563b1933d29247f7953aaae131c0206d5bef5783a817",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-map3k8",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673241/",
+          "location": "Main text molecular characterization; Figure 2B,D–E; Figure 3D tests truncation",
+          "scope": "predicted_architecture; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "ca091d12314d28c12a8f94a68825e32232312fa02655ac8475fcdb687bef33f1"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "An adolescent with MAP3K8::GNG2 spitzoid melanoma initially improved on trametinib, then had a mixed response and cardiac toxicity; treatment was withdrawn. Disease later progressed despite further therapies. Increased fusion copy number and expression at relapse were associated findings, not a proven resistance mechanism.",
+      "source_ids": [
+        "actionable-map3k8"
+      ],
+      "tumor_contexts": [
+        "Spitzoid melanoma"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "81e66808693b63304ea6ad1a31e1a7561fa877ca06ec80a2d8db4e7111dea6da",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-map3k8",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673241/",
+          "location": "Main text treatment history; Figure 1C–D and Extended Data 3",
+          "scope": "case_response; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "ca091d12314d28c12a8f94a68825e32232312fa02655ac8475fcdb687bef33f1"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. GNG2 encodes G protein subunit gamma 2. MAP3K8::GNG2 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. GNG2 encodes G protein subunit gamma 2. MAP3K8::GNG2 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. The MAP3K8::GNG2 spitzoid melanoma retained the MAP3K8 kinase region and replaced its terminal regulatory exon. Fusion protein and phosphorylated MEK were detected in tumor tissue. The study’s separate truncated-MAP3K8 transformation assay is not an exact-partner fusion assay. An adolescent with MAP3K8::GNG2 spitzoid melanoma initially improved on trametinib, then had a mixed response and cardiac toxicity; treatment was withdrawn. Disease later progressed despite further therapies. Increased fusion copy number and expression at relapse were associated findings, not a proven resistance mechanism.",
     "source_ids": [
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-map3k8"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "2704fffa6ac39b73656733e376a6f8d5af9862feafa7f7faee861c33956c7994"
+  "text_sha256": "fa8f91b859b468270a077efcabf4daf9bc4d1d0607649cf9b3ad2d548e187354"
 }

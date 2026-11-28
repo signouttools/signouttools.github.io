@@ -1,0 +1,121 @@
+{
+  "id": "fusion-fgfr3-elavl3",
+  "label": "FGFR3::ELAVL3",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "FGFR3",
+      "hgnc_id": "HGNC:3690",
+      "ncbi_gene_id": "2261"
+    },
+    {
+      "symbol": "ELAVL3",
+      "hgnc_id": "HGNC:3314",
+      "ncbi_gene_id": "1995"
+    }
+  ],
+  "aliases": [
+    "ACH::ELAVL3"
+  ],
+  "tumor_contexts": [
+    "Lower-grade glioma (TCGA study category)"
+  ],
+  "disease_ids": [
+    "fusion-context-06d87617e81e"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "FGFR3",
+      "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase.",
+      "source_ids": [
+        "ncbi-2261"
+      ],
+      "claim_sha256": "d97637fd595657389c1ab1aef07610471f16d14ca53931ee931195ef0003f1b9",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-2261",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2261",
+          "location": "NCBI Gene 2261 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "008c7aca4f3f14aa7aea2ecb788eb9a1f66566ee3261d62f2e697c131ccbdc48"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "ELAVL3",
+      "text": "ELAVL3 encodes ELAV like RNA binding protein 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "0299cc22ccd9243c8da2a2766c07c9dc70918b44b5abc81e9fa896ad13453c3f",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3314",
+          "location": "Frozen HGNC TSV: HGNC:3314, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "FGFR3::ELAVL3 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Lower-grade glioma (TCGA study category)"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "3841fa10ea2918dfc238467971250fc5909b5eaec2254730509ff919b20ed875",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 180; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            180
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. ELAVL3 encodes ELAV like RNA binding protein 3. FGFR3::ELAVL3 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "ncbi-2261",
+      "hgnc",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "d626696bb34c4b6e21d151b42d35ab4ba25125b33078b9c7610b0fb0f115edb4"
+}

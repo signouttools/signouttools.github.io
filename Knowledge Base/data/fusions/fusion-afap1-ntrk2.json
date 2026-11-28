@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Lower-grade glioma (TCGA study category)"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-06d87617e81e"
   ],
   "sections": [
     {
@@ -85,14 +87,41 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Lower-grade glioma (TCGA study category)"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "53f1f3e7c8edf5e3bc3092a2d19795ffabd89c0acef8f61fe98822ae0f101be0",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 65; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            65
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "AFAP1 encodes actin filament associated protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "AFAP1 encodes actin filament associated protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-stransky-2014"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -102,16 +131,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "4181bced39e1f3c66aafb222c63d418fc023c47105adf7a0ad4b5b02bb10e01a"
+  "text_sha256": "47fd8b405617a240c72768c720ff1a869f2a9a72ce1af3f312afaed8bfd8fee2"
 }

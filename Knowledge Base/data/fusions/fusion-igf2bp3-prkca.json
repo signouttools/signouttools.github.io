@@ -1,0 +1,121 @@
+{
+  "id": "fusion-igf2bp3-prkca",
+  "label": "IGF2BP3::PRKCA",
+  "event_class": "fusion_transcript",
+  "partners": [
+    {
+      "symbol": "IGF2BP3",
+      "hgnc_id": "HGNC:28868",
+      "ncbi_gene_id": "10643"
+    },
+    {
+      "symbol": "PRKCA",
+      "hgnc_id": "HGNC:9393",
+      "ncbi_gene_id": "5578"
+    }
+  ],
+  "aliases": [
+    "IGF2BP3::PKCA"
+  ],
+  "tumor_contexts": [
+    "Lung squamous cell carcinoma"
+  ],
+  "disease_ids": [
+    "atlas-v-lung-squamous-cell-carcinoma"
+  ],
+  "sections": [
+    {
+      "kind": "partner_function",
+      "partner": "IGF2BP3",
+      "text": "IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3.",
+      "source_ids": [
+        "hgnc"
+      ],
+      "claim_sha256": "ef8a7ff6d5bc277d94060c7722cdfce20ed3538f282ac73c05473a79d22e9415",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "hgnc",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28868",
+          "location": "Frozen HGNC TSV: HGNC:28868, symbol, name and locus_type",
+          "scope": "Approved identity/name only; no fusion mechanism inferred.",
+          "access_level": "identity_reference",
+          "document_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651"
+        }
+      ]
+    },
+    {
+      "kind": "partner_function",
+      "partner": "PRKCA",
+      "text": "PRKCA encodes protein kinase C alpha, a calcium- and diacylglycerol-regulated serine/threonine kinase.",
+      "source_ids": [
+        "ncbi-5578"
+      ],
+      "claim_sha256": "8af645ad894fa2231ad6e2abb0f22075b0487b64a2f9147984b955de08c2c352",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ncbi-5578",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5578",
+          "location": "NCBI Gene 5578 RefSeq/Alliance summary, inspected cached esummary record",
+          "scope": "Normal partner description only; not primary fusion evidence.",
+          "access_level": "gene_reference",
+          "document_sha256": "560a7ac96ac0561383db686138a085082783ff25273891a4827c961d44b5d0ca"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "IGF2BP3::PRKCA was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Lung squamous cell carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "4ce3ea66495612f662bf9b6c742e03e4d3cfc664a5cb98509120850f50a7bc23",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 104; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            104
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    }
+  ],
+  "report_comment": {
+    "text": "IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. PRKCA encodes protein kinase C alpha, a calcium- and diacylglycerol-regulated serine/threonine kinase. IGF2BP3::PRKCA was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "source_ids": [
+      "hgnc",
+      "ncbi-5578",
+      "adult-stransky-2014"
+    ]
+  },
+  "evidence_scope": "cohort_observation",
+  "curation_notes": [
+    "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
+  ],
+  "editorial": {
+    "status": "draft",
+    "revision": 2,
+    "drafted_on": "2026-11-28",
+    "source_checked_on": "2026-11-28",
+    "reviewer": null,
+    "pathologist_review": "pending",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "audit": {
+    "status": "primary_fulltext_supported",
+    "audited_on": "2026-11-28",
+    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+  },
+  "text_sha256": "51674223014f500c0a01d3a8472f14a0d2e1675bc0786ad1320a4c75ac7b8151"
+}

@@ -18,10 +18,12 @@
     "MYH12::NTRK3"
   ],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Atypical Spitz tumor"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-b12edab3bec1"
   ],
   "sections": [
     {
@@ -86,33 +88,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro.",
+      "source_ids": [
+        "adult-ntrk-spitz"
+      ],
+      "tumor_contexts": [
+        "Atypical Spitz tumor"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "d93310c014da80778617c59e3a5790a6aaa3f9dcc435c2707253ddcb65057905",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ntrk-spitz",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5071153/",
+          "location": "Results: Identification and functional validation; Figure 2; Table 1 cases 6–8",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MYO5A encodes myosin VA. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. MYO5A::NTRK3 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "MYO5A encodes myosin VA. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. MYO5A::NTRK3 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro.",
     "source_ids": [
       "hgnc",
       "ncbi-4916",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-ntrk-spitz"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "8c166c168ecefdf60b5515cddad1d71e456bb3af1d865c03630d222252f3d671"
+  "text_sha256": "0578ba79f75a9cf77e14dc67696cfe85810deb50e78d1fc6dcc68b938201cfc3"
 }

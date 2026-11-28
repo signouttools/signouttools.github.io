@@ -16,10 +16,16 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "Brain pilocytic astrocytoma",
+    "Cutaneous melanoma Spitzoid",
+    "Papillary thyroid carcinoma"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-a815caf78f18",
+    "fusion-context-1ada669ca394",
+    "atlas-v-papillary-thyroid-carcinoma"
   ],
   "sections": [
     {
@@ -84,33 +90,83 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "adult_case_observation",
+      "text": "AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Brain pilocytic astrocytoma",
+        "Cutaneous melanoma Spitzoid"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "96b9da860aa057f9a0ca57c29562a8d247b4d10a3c4ae5e781fa4ebe1ced6582",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 14, 32; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays.",
+      "source_ids": [
+        "adult-jci-akap9"
+      ],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "d0f44e6841336467909ca52bbcc2ce97f1f80cbe5a758a3ccbe6c9bff4ce6b3d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-jci-akap9",
+          "url": "https://www.jci.org/articles/view/23237",
+          "location": "Results: kinase activity and transforming activity; Figure 4",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "750fdb9311034d4deb7d5939a6d8ec9738978c816ce283ab9e5bf75e08badcc0"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "AKAP9 encodes A-kinase anchoring protein 9. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. AKAP9::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "AKAP9 encodes A-kinase anchoring protein 9. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. AKAP9::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-ross-2016",
+      "adult-jci-akap9"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "024ba9247954f2fae1cab7d5bd5c87f732c3888944b1e5bbb336d33162fb5b92"
+  "text_sha256": "a920c62ae46e6468bf9065beab45fef6d23e3c56a34bf2ee78c3c090aafbd7c5"
 }

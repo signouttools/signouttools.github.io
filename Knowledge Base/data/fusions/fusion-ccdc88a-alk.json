@@ -18,10 +18,12 @@
     "KIAA1212::ALK"
   ],
   "tumor_contexts": [
-    "Pediatric high-grade glioma"
+    "Pediatric high-grade glioma",
+    "Infant-type hemispheric glioma"
   ],
   "disease_ids": [
-    "fusion-context-cca7a6625b3f"
+    "fusion-context-cca7a6625b3f",
+    "fusion-context-3fe2af4f657e"
   ],
   "sections": [
     {
@@ -86,33 +88,81 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "CCDC88A::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model.",
+      "source_ids": [
+        "actionable-alk-ros1-2026"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "21ca18ec173515491f65baf4ab22bac544b7cfd6aa5778a258ada0f68db56719",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-alk-ros1-2026",
+          "url": "https://doi.org/10.1016/j.celrep.2026.117046",
+          "location": "Results: Kinase function is indispensable; Figure 2B–C",
+          "scope": "experimental_function; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/figure text inspected; abstract alone not used."
+        }
+      ]
+    },
+    {
+      "kind": "therapeutic_models",
+      "text": "CCDC88A::ALK astrocyte models were more sensitive to entrectinib than their kinase-dead controls in vitro. These experiments support a therapeutic hypothesis; they do not establish a patient response or a clinical combination regimen.",
+      "source_ids": [
+        "actionable-alk-ros1-2026"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "618b981be3f7596c7fae6ab4f1a3cc37f6ef576e639b1f1a773563577e698799",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-alk-ros1-2026",
+          "url": "https://doi.org/10.1016/j.celrep.2026.117046",
+          "location": "Results: pharmacological inhibition; Figure 5G and S5C",
+          "scope": "experimental_function; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/figure text inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CCDC88A encodes coiled-coil and HOOK domain protein 88A. ALK encodes a receptor tyrosine kinase involved in neural development. CCDC88A::ALK was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "CCDC88A encodes coiled-coil and HOOK domain protein 88A. ALK encodes a receptor tyrosine kinase involved in neural development. CCDC88A::ALK was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. CCDC88A::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. CCDC88A::ALK astrocyte models were more sensitive to entrectinib than their kinase-dead controls in vitro. These experiments support a therapeutic hypothesis; they do not establish a patient response or a clinical combination regimen.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-alk-ros1-2026"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "35957e4d12618107c88a21788fb0f8bba75f0b4d234270763c0aef8ac8c1b1f3"
+  "text_sha256": "9af1b2c8b6d3f04fd41ad74bdb483e987e5906bb2970ab108eda3d08cb818757"
 }

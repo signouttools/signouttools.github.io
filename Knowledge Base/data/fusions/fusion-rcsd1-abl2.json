@@ -18,10 +18,12 @@
     "RCSD1::ABLL"
   ],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Ph-like B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-db1c59b8f11b"
   ],
   "sections": [
     {
@@ -87,32 +89,57 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment.",
+      "source_ids": [
+        "cohort-phlike-function"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "4da197a15bc303bd1bc889e9f3d76ee29ac0a6a897a196f815a1a1777e1a4ca5",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-phlike-function",
+          "url": "https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL",
+          "location": "Results: functional role of kinase alterations; Figure 2A–B; Table 1, ALL9",
+          "scope": "experimental_function; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "RCSD1 encodes RCSD domain-containing protein 1. ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. RCSD1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "RCSD1 encodes RCSD domain-containing protein 1. ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. RCSD1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment.",
     "source_ids": [
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-phlike-function"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d7f3d5326eaff75b4f83db440aeb9305512d501fc64e6413b410baf4371cf8e6"
+  "text_sha256": "f9923cf6eecedba7a462a2e9be75f905fde7347a931f7cd250b412946458d811"
 }

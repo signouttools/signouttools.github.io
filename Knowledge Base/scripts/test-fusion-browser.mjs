@@ -28,6 +28,14 @@ assert(query('C11orf95 MAML2').includes('ZFTA::MAML2'),'source-era ZFTA symbol r
 assert(query('NTRK2 AFAP1').includes('AFAP1::NTRK2'),'new partner reverse search');
 assert.equal(vm.runInContext(`fusionEvidenceLabel(records.find(f=>f.label==='KMT2A::ABI1'))`,context),'Cohort observation · Draft');
 assert.equal(vm.runInContext(`fusionEvidenceLabel(records.find(f=>f.label==='EML4::ALK'))`,context),'Primary results checked · Draft');
+if (context.records.some(f=>f.label==='EGFR::RAD51')) {
+  assert(query('RAD51 EGFR').includes('EGFR::RAD51'),'adult EGFR partner search');
+  assert.equal(query('RAD51 EGFR')[0],'EGFR::RAD51','exact partner pair sorts before incidental mentions');
+  assert(query('EGFR')[0].startsWith('EGFR::'),'EGFR partner match sorts before AGK::BRAF resistance text');
+  assert(query('SMEK2 ALK').includes('PPP4R3B::ALK'),'adult source-era partner alias');
+  assert(query('AGGF1 RAF1').includes('AGGF1::RAF1'),'adult source orientation correction');
+  assert.equal(vm.runInContext(`fusionEvidenceLabel(records.find(f=>f.label==='AGK::BRAF'))`,context),'Pair-specific evidence · Draft');
+}
 assert(query('NTRK2 ETV6').includes('ETV6::NTRK2'),'restored fusion must be searchable');
 assert.equal(query('does-not-exist-unique-token').length,0);
 fields.search.value='';fields.category.value='hematologic';

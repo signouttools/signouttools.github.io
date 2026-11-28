@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric brain tumor, subtype unspecified"
+    "Pediatric brain tumor, subtype unspecified",
+    "Glioblastoma (trial diagnosis)"
   ],
   "disease_ids": [
-    "fusion-context-423a9a5a9014"
+    "fusion-context-423a9a5a9014",
+    "fusion-context-fe3720fb96ba"
   ],
   "sections": [
     {
@@ -84,33 +86,58 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel.",
+      "source_ids": [
+        "actionable-startrk-ng"
+      ],
+      "tumor_contexts": [
+        "Glioblastoma (trial diagnosis)"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "3d0e571c9d025c14634481d820570d227d8acfed304cd8353e3220464dfa7ea0",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "actionable-startrk-ng",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/",
+          "location": "Figure 2B, GKAP1::NTRK2 row; legend combines first CR/PR",
+          "scope": "case_response; exact reported pair and named tumor/model only.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "938c28a96c6073bf980e75ef33ed648dd9536cca0b29364a783909424da700e4"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "GKAP1 encodes G kinase anchoring protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "GKAP1 encodes G kinase anchoring protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "actionable-startrk-ng"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-28",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "58aee3a81f709089ada0f6255238b8fb19c4674b1a09505fca7d20c2a760607a"
+  "text_sha256": "1e8623b1969c8bde1236beaa10a3f0f8384df5e2e2398fbfbfb86f7e549adb40"
 }

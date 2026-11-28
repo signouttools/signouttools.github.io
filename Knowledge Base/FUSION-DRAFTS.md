@@ -2,8 +2,8 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-Evidence audit 2026-11-27. **382 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
-The library contains **186 interpretive drafts** and **196 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
+Evidence audit 2026-11-28. **445 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
+The library contains **215 interpretive drafts** and **230 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
 
 
 [Evidence audit and coverage](FUSION-REVIEW.md) · [Browse fusions](index.html?mode=fusions)
@@ -1496,6 +1496,510 @@ CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular
 
 MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. ([MALAT1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/378938)). TFEB encodes a MiT/TFE-family transcription factor that regulates lysosome biogenesis and autophagy. ([TFEB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7942)). MALAT1::TFEB has been detected by RNA sequencing in translocation renal cell carcinoma. It involves the noncoding MALAT1 partner and TFEB, rather than a partner-derived receptor-kinase product. ([Primary translocation renal carcinoma genomic cohort](https://www.jci.org/articles/view/170559/files/pdf)).
 
+## AGGF1::RAF1
+
+**Tumor scope:** Prostate adenocarcinoma; Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+AGGF1 encodes angiogenic factor with G-patch and FHA domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). AGGF1::RAF1 was reported in Prostate adenocarcinoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## GTF2IRD1::ALK
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+GTF2IRD1 encodes GTF2I repeat domain containing 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). GTF2IRD1::ALK was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## PPP4R3B::ALK
+
+**Tumor scope:** Rectal adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+PPP4R3B encodes protein phosphatase 4 regulatory subunit 3B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP4R3B::ALK was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TPM1::ALK
+
+**Tumor scope:** Bladder Urothelial Carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TPM1 encodes tropomyosin 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). TPM1::ALK was reported in Bladder Urothelial Carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## ATG7::BRAF
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ATG7 encodes autophagy related 7. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). ATG7::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## CDC27::BRAF
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CDC27 encodes cell division cycle 27. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). CDC27::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## FAM114A2::BRAF
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+FAM114A2 encodes family with sequence similarity 114 member A2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). FAM114A2::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## SND1::BRAF
+
+**Tumor scope:** Pancreas acinar cell carcinoma; Thyroid carcinoma; Unknown primary, carcinoma (NOS).
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+SND1 encodes staphylococcal nuclease and tudor domain containing 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). SND1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). SND1::BRAF was identified by genomic profiling in adult cases labeled Pancreas acinar cell carcinoma; Unknown primary, carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## ZC3HAV1::BRAF
+
+**Tumor scope:** Esophagus adenocarcinoma; Lung adenocarcinoma; Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ZC3HAV1 encodes zinc finger CCCH-type containing, antiviral 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). ZC3HAV1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). ZC3HAV1::BRAF was identified by genomic profiling in adult cases labeled Esophagus adenocarcinoma; Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## WASF2::FGR
+
+**Tumor scope:** Cutaneous melanoma; Lung squamous cell carcinoma; Ovarian serous cystadenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+WASF2 encodes WASP family member 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGR encodes FGR proto-oncogene, Src family tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). WASF2::FGR was reported in Lung squamous cell carcinoma; Ovarian serous cystadenocarcinoma; Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## BAIAP2L1::MET
+
+**Tumor scope:** Kidney renal papillary cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). BAIAP2L1::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## C8orf34::MET
+
+**Tumor scope:** Kidney renal papillary cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+C8orf34 encodes chromosome 8 open reading frame 34. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). C8orf34::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## KIF5B::MET
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+KIF5B encodes a kinesin motor protein that transports cargo along microtubules. ([KIF5B — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3799)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). KIF5B::MET was reported in Lung adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TFG::MET
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. ([TFG — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10342)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). TFG::MET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## PAN3::NTRK2
+
+**Tumor scope:** Head and neck squamous cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+PAN3 encodes poly(A) specific ribonuclease subunit PAN3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). PAN3::NTRK2 was reported in Head and neck squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TRIM24::NTRK2
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TRIM24 encodes tripartite motif containing 24. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). TRIM24::NTRK2 was reported in Lung adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## FNDC3B::PIK3CA
+
+**Tumor scope:** Uterine Corpus Endometrial Carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+FNDC3B encodes fibronectin type III domain containing 3B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PIK3CA encodes phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FNDC3B::PIK3CA was reported in Uterine Corpus Endometrial Carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TBL1XR1::PIK3CA
+
+**Tumor scope:** Breast invasive carcinoma; Prostate adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TBL1XR1 encodes TBL1X/Y related 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PIK3CA encodes phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TBL1XR1::PIK3CA was reported in Breast invasive carcinoma; Prostate adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## ANXA4::PKN1
+
+**Tumor scope:** Liver hepatocellular carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ANXA4 encodes annexin A4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PKN1 encodes protein kinase N1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ANXA4::PKN1 was reported in Liver hepatocellular carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TECR::PKN1
+
+**Tumor scope:** Lung squamous cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TECR encodes trans-2,3-enoyl-CoA reductase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PKN1 encodes protein kinase N1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TECR::PKN1 was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## IGF2BP3::PRKCA
+
+**Tumor scope:** Lung squamous cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PRKCA encodes protein kinase C alpha, a calcium- and diacylglycerol-regulated serine/threonine kinase. ([PRKCA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5578)). IGF2BP3::PRKCA was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TANC2::PRKCA
+
+**Tumor scope:** Lung squamous cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TANC2 encodes tetratricopeptide repeat, ankyrin repeat and coiled-coil containing 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PRKCA encodes protein kinase C alpha, a calcium- and diacylglycerol-regulated serine/threonine kinase. ([PRKCA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5578)). TANC2::PRKCA was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## ADCY9::PRKCB
+
+**Tumor scope:** Lung squamous cell carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ADCY9 encodes adenylate cyclase 9. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PRKCB encodes protein kinase C beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ADCY9::PRKCB was reported in Lung squamous cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## GGA2::PRKCB
+
+**Tumor scope:** Lower-grade glioma (TCGA study category).
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+GGA2 encodes golgi associated, gamma adaptin ear containing, ARF binding protein 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PRKCB encodes protein kinase C beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GGA2::PRKCB was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## SPNS1::PRKCB
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+SPNS1 encodes SPNS lysolipid transporter 1, lysophospholipid. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PRKCB encodes protein kinase C beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SPNS1::PRKCB was reported in Lung adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## AKAP13::RET
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+AKAP13 encodes A-kinase anchoring protein 13. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). AKAP13::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## ERC1::RET
+
+**Tumor scope:** Breast invasive carcinoma; Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ERC1 encodes ELKS/RAB6-interacting/CAST family member 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). ERC1::RET was reported in Breast invasive carcinoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## FKBP15::RET
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+FKBP15 encodes FKBP prolyl isomerase family member 15. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). FKBP15::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## SPECC1L::RET
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+SPECC1L encodes sperm antigen with calponin homology and coiled-coil domains 1 like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). SPECC1L::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TBL1XR1::RET
+
+**Tumor scope:** Thyroid carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TBL1XR1 encodes TBL1X/Y related 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). TBL1XR1::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## CEP85L::ROS1
+
+**Tumor scope:** Glioblastoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CEP85L encodes centrosomal protein 85L. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). CEP85L::ROS1 was reported in Glioblastoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## FGFR3::ELAVL3
+
+**Tumor scope:** Lower-grade glioma (TCGA study category).
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2261)). ELAVL3 encodes ELAV like RNA binding protein 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR3::ELAVL3 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## TRIO::TERT
+
+**Tumor scope:** Sarcoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TRIO encodes trio Rho guanine nucleotide exchange factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TERT encodes telomerase reverse transcriptase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TRIO::TERT was reported in Sarcoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+
+## MKRN1::BRAF
+
+**Tumor scope:** Colon adenocarcinoma (CRC); Head and neck neuroendocrine carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+MKRN1 encodes makorin ring finger protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). MKRN1::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Head and neck neuroendocrine carcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## AGAP3::BRAF
+
+**Tumor scope:** Colon adenocarcinoma (CRC); Cutaneous melanoma non‐Sptizoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+AGAP3 encodes ArfGAP with GTPase domain, ankyrin repeat and PH domain 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AGAP3::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma non‐Sptizoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## EPS15::BRAF
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+EPS15 encodes epidermal growth factor receptor pathway substrate 15. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). EPS15::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## NUP214::BRAF
+
+**Tumor scope:** Lung nonsmall‐cell lung carcinoma (NOS).
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+NUP214 encodes a nuclear pore component involved in nucleocytoplasmic transport. ([NUP214 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8021)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). NUP214::BRAF was identified by genomic profiling in adult cases labeled Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## ARMC10::BRAF
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ARMC10 encodes armadillo repeat containing 10. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). ARMC10::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## BTF3L4::BRAF
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+BTF3L4 encodes basic transcription factor 3 like 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). BTF3L4::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## GHR::BRAF
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+GHR encodes growth hormone receptor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). GHR::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## ZNF767P::BRAF
+
+**Tumor scope:** Mucosal melanoma non‐Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+ZNF767P is annotated by HGNC as zinc finger family member 767, pseudogene (pseudogene). ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). ZNF767P::BRAF was identified by genomic profiling in adult cases labeled Mucosal melanoma non‐Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## CCDC91::BRAF
+
+**Tumor scope:** Cutaneous melanoma non‐Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CCDC91 encodes coiled-coil domain containing 91. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). CCDC91::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma non‐Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## DYNC1I2::BRAF
+
+**Tumor scope:** Cutaneous melanoma Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+DYNC1I2 encodes dynein cytoplasmic 1 intermediate chain 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). DYNC1I2::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## ZKSCAN1::BRAF
+
+**Tumor scope:** Cutaneous melanoma Spitzoid.
+
+**Evidence:** Primary fusion results checked.
+
+ZKSCAN1 encodes zinc finger with KRAB and SCAN domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). ZKSCAN1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). A patient with ZKSCAN1::BRAF-positive metastatic spitzoid melanoma had radiographic tumor regression on trametinib in the reported case. This is single-patient evidence. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## MZT1::BRAF
+
+**Tumor scope:** Cutaneous melanoma Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+MZT1 encodes mitotic spindle organizing protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). MZT1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## CUX1::BRAF
+
+**Tumor scope:** Cutaneous melanoma Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CUX1 encodes cut like homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). CUX1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## SLC12A7::BRAF
+
+**Tumor scope:** Cutaneous melanoma Spitzoid.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+SLC12A7 encodes solute carrier family 12 member 7. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). SLC12A7::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## MYRIP::BRAF
+
+**Tumor scope:** Pancreas ductal adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+MYRIP encodes myosin VIIA and Rab interacting protein. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). MYRIP::BRAF was identified by genomic profiling in adult cases labeled Pancreas ductal adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## NUB1::BRAF
+
+**Tumor scope:** Prostate acinar adenocarcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+NUB1 encodes negative regulator of ubiquitin like proteins 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). NUB1::BRAF was identified by genomic profiling in adult cases labeled Prostate acinar adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## KLHL7::BRAF
+
+**Tumor scope:** Thyroid papillary carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+KLHL7 encodes kelch like family member 7. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). KLHL7::BRAF was identified by genomic profiling in adult cases labeled Thyroid papillary carcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## TANK::BRAF
+
+**Tumor scope:** Thyroid papillary carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+TANK encodes TRAF family member associated NFKB activator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). TANK::BRAF was identified by genomic profiling in adult cases labeled Thyroid papillary carcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## RBMS3::BRAF
+
+**Tumor scope:** Thyroid papillary carcinoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+RBMS3 encodes RNA binding motif single stranded interacting protein 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). RBMS3::BRAF was identified by genomic profiling in adult cases labeled Thyroid papillary carcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+
+## MAP4::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+MAP4 encodes microtubule associated protein 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). MAP4::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## CTNNA1::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CTNNA1 encodes catenin alpha 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). CTNNA1::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## LRCH3::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+LRCH3 encodes leucine rich repeats and calponin homology domain containing 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). LRCH3::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## GOLGA4::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+GOLGA4 encodes golgin A4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). GOLGA4::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## CTDSPL::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+CTDSPL encodes CTD small phosphatase like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). CTDSPL::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## PRKAR2A::RAF1
+
+**Tumor scope:** Cutaneous melanoma.
+
+**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+
+PRKAR2A encodes protein kinase cAMP-dependent type II regulatory subunit alpha. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAF1 encodes CRAF, a RAF-family serine/threonine kinase in the MAPK pathway. ([RAF1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5894)). PRKAR2A::RAF1 was a recurrent partner combination in the RAF1-rearranged melanoma series. The selected rearrangements removed the RAF1 regulatory region while retaining its kinase domain; this was a structural classification, rather than a separate transforming assay for every partner. ([RAF1-fusion melanoma clinicopathological cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384985/)).
+
+## EGFR::RAD51
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RAD51 encodes RAD51 recombinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EGFR::RAD51 retains the EGFR kinase domain and replaces its carboxyl-terminal tail with RAD51 sequence. It activated MAPK and PI3K/AKT signaling, supported interleukin-3-independent Ba/F3 growth and increased soft-agar colony formation in NR6 cells. ([Konduri et al. (2016), EGFR fusions in lung cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/)). In the reported lung-adenocarcinoma case series, three patients with EGFR::RAD51 had partial responses to erlotinib. This is pair-specific case-series evidence, rather than a fusion-specific regulatory indication. ([Konduri et al. (2016), EGFR fusions in lung cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/)).
+
+## EGFR::PURB
+
+**Tumor scope:** Lung adenocarcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PURB encodes purine rich element binding protein B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EGFR::PURB was reported in metastatic lung adenocarcinoma. ([Konduri et al. (2016), EGFR fusions in lung cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/)). One patient with EGFR::PURB-positive lung adenocarcinoma had a partial response to erlotinib, ongoing at 20 months in the report. This observation is individual-case treatment evidence. ([Konduri et al. (2016), EGFR fusions in lung cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC4893907/)).
+
+## FGFR3::BAIAP2L1
+
+**Tumor scope:** Bladder urothelial carcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2261)). BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1. ([Williams et al. (2013), oncogenic FGFR3 fusions in bladder cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3554204/)).
+
+## PAX8::PPARG
+
+**Tumor scope:** Follicular thyroid adenoma; Follicular thyroid carcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+PAX8 encodes paired box 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PPARG encodes peroxisome proliferator activated receptor gamma. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX8::PPARG was confirmed by RT-PCR and sequencing in follicular thyroid carcinomas and in a follicular adenoma in the reported series. Its occurrence in an adenoma means that fusion detection alone does not establish carcinoma. ([Follicular thyroid tumors with the PAX8-PPARgamma1 rearrangement](https://pmc.ncbi.nlm.nih.gov/articles/PMC1603430/)).
+
+## FGFR2::PPHLN1
+
+**Tumor scope:** Intrahepatic cholangiocarcinoma.
+
+**Evidence:** Primary fusion results checked.
+
+FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). PPHLN1 encodes periphilin 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). In cell models of the cholangiocarcinoma-associated FGFR2::PPHLN1 fusion, transformation required an active FGFR2 kinase and the PPHLN1 dimerization region. The fusion activated ERK, STAT3 and AKT signaling, and its biological activity depended on membrane localization. ([Li et al. (2020), FGFR2-PPHLN1 biological activation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7451725/)).
+
 ## ACIN1::NUTM1
 
 **Tumor scope:** Pediatric B-lymphoblastic leukemia.
@@ -1506,27 +2010,27 @@ ACIN1 encodes apoptotic chromatin condensation inducer 1. ([HGNC identity snapsh
 
 ## AFAP1::NTRK2
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Lower-grade glioma (TCGA study category).
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-AFAP1 encodes actin filament associated protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+AFAP1 encodes actin filament associated protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
 
 ## AGK::BRAF
 
-**Tumor scope:** Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric solid tumor, subtype unspecified; Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma; Cutaneous melanoma Spitzoid; EGFR-mutant lung adenocarcinoma after EGFR-inhibitor progression; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma; Papillary thyroid carcinoma; Thyroid carcinoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-AGK encodes acylglycerol kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+AGK encodes acylglycerol kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells. ([Ricarte-Filho et al. (2013), kinase fusions in radiation-associated thyroid cancer](https://www.jci.org/articles/view/69766)). AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study. ([Vojnic et al. (2019), acquired BRAF fusions and EGFR-inhibitor resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486868/)).
 
 ## AKAP9::BRAF
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid; Papillary thyroid carcinoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-AKAP9 encodes A-kinase anchoring protein 9. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AKAP9::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+AKAP9 encodes A-kinase anchoring protein 9. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AKAP9::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AKAP9::BRAF was identified by genomic profiling in adult cases labeled Brain pilocytic astrocytoma; Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). AKAP9::BRAF retains the BRAF catalytic region while losing its amino-terminal regulatory domains. The thyroid-cancer construct showed constitutive kinase activity and transformed NIH3T3 cells in focus assays. ([Ciampi et al. (2005), oncogenic AKAP9-BRAF fusion](https://www.jci.org/articles/view/23237)).
 
 ## ALK::BIRC6
 
@@ -1546,11 +2050,11 @@ ANTXR1 encodes ANTXR cell adhesion molecule 1. ([HGNC identity snapshot](https:/
 
 ## ARHGEF2::NTRK1
 
-**Tumor scope:** Pediatric neurofibroma/plexiform neurofibroma.
+**Tumor scope:** Pediatric neurofibroma/plexiform neurofibroma; Glioblastoma (trial diagnosis).
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-ARHGEF2 encodes Rho/Rac guanine nucleotide exchange factor 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK1 encodes TRKA, a neurotrophin receptor tyrosine kinase. ([NTRK1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4914)). ARHGEF2::NTRK1 was reported in specimens labeled as Pediatric neurofibroma/plexiform neurofibroma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ARHGEF2 encodes Rho/Rac guanine nucleotide exchange factor 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK1 encodes TRKA, a neurotrophin receptor tyrosine kinase. ([NTRK1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4914)). ARHGEF2::NTRK1 was reported in specimens labeled as Pediatric neurofibroma/plexiform neurofibroma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). STARTRK-NG documents entrectinib treatment of an ARHGEF2::NTRK1 glioblastoma patient. Its swimmer-plot row lacks the confirmed CR/PR marker; treatment duration alone does not establish an objective response. This glioblastoma observation does not establish benefit in neurofibroma. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## ARID1B::ZNF384
 
@@ -1562,11 +2066,11 @@ ARID1B encodes AT-rich interaction domain 1B. ([HGNC identity snapshot](https://
 
 ## ATF7IP::JAK2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-ATF7IP encodes activating transcription factor 7 interacting protein. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). ATF7IP::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ATF7IP encodes activating transcription factor 7 interacting protein. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). ATF7IP::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the Ph-like ALL functional study, the tested ATF7IP::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Ruxolitinib reduced leukemia burden in the ATF7IP::JAK2 patient-derived xenograft model; this was a mouse experiment. ([Oncogenic role and therapeutic targeting of ABL-class and JAK-STAT alterations in Ph-like ALL](https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL)).
 
 ## ATXN1::NUTM2B
 
@@ -1650,11 +2154,11 @@ CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differen
 
 ## CCDC88A::ALK
 
-**Tumor scope:** Pediatric high-grade glioma.
+**Tumor scope:** Pediatric high-grade glioma; Infant-type hemispheric glioma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-CCDC88A encodes coiled-coil and HOOK domain protein 88A. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CCDC88A::ALK was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+CCDC88A encodes coiled-coil and HOOK domain protein 88A. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CCDC88A::ALK was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). CCDC88A::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)). CCDC88A::ALK astrocyte models were more sensitive to entrectinib than their kinase-dead controls in vitro. These experiments support a therapeutic hypothesis; they do not establish a patient response or a clinical combination regimen. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)).
 
 ## CHD7::MYBL1
 
@@ -1682,19 +2186,19 @@ CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](
 
 ## CLIP1::ALK
 
-**Tumor scope:** Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric solid tumor, subtype unspecified; Adult advanced non-small cell lung cancer; Adult ALK-positive metastatic non-small cell lung cancer.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-CLIP1 encodes CAP-Gly domain containing linker protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CLIP1::ALK was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+CLIP1 encodes CAP-Gly domain containing linker protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CLIP1::ALK was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants. ([Rare ALK NSCLC multicenter cohort (2026)](https://www.nature.com/articles/s41698-026-01486-y)). Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors. ([FDA alectinib prescribing information (August 2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf)).
 
 ## CLIP1::ROS1
 
-**Tumor scope:** Pediatric high-grade glioma.
+**Tumor scope:** Pediatric high-grade glioma; Infant-type hemispheric glioma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-CLIP1 encodes CAP-Gly domain containing linker protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). CLIP1::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+CLIP1 encodes CAP-Gly domain containing linker protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). CLIP1::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). CLIP1::ROS1 expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)). CLIP1::ROS1 astrocyte models were more sensitive to entrectinib than their kinase-dead controls in vitro. These experiments support a therapeutic hypothesis; they do not establish a patient response or a clinical combination regimen. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)).
 
 ## CLIP2::ALK
 
@@ -1706,11 +2210,11 @@ CLIP2 encodes CAP-Gly domain containing linker protein 2. ([HGNC identity snapsh
 
 ## DCTN1::ALK
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Inflammatory myofibroblastic tumor; Adult advanced non-small cell lung cancer; Adult ALK-positive metastatic non-small cell lung cancer.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-DCTN1 encodes dynactin subunit 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). DCTN1::ALK was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+DCTN1 encodes dynactin subunit 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). DCTN1::ALK was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with DCTN1::ALK and Inflammatory myofibroblastic tumor had a confirmed complete response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)). The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate. ([Rare ALK NSCLC multicenter cohort (2026)](https://www.nature.com/articles/s41698-026-01486-y)). Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors. ([FDA alectinib prescribing information (August 2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf)).
 
 ## DDX3X::MLLT10
 
@@ -1738,11 +2242,11 @@ DIAPH2 encodes diaphanous related formin 2. ([HGNC identity snapshot](https://ww
 
 ## EEF1G::ROS1
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Desmoplastic infantile astrocytoma with anaplastic features.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-EEF1G encodes eukaryotic translation elongation factor 1 gamma. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). EEF1G::ROS1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+EEF1G encodes eukaryotic translation elongation factor 1 gamma. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). EEF1G::ROS1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with EEF1G::ROS1 and Desmoplastic infantile astrocytoma with anaplastic features had a confirmed partial response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## EGFR::ZNRF3
 
@@ -1754,11 +2258,11 @@ EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https:/
 
 ## EML1::NTRK2
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Anaplastic ganglioglioma (trial diagnosis).
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-EML1 encodes EMAP like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). EML1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+EML1 encodes EMAP like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). EML1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with EML1::NTRK2 and Anaplastic ganglioglioma (trial diagnosis) had a confirmed complete response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## EML4::BRAF
 
@@ -1906,11 +2410,11 @@ GATA2 encodes a zinc-finger transcription factor required for hematopoietic stem
 
 ## GKAP1::NTRK2
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Glioblastoma (trial diagnosis).
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-GKAP1 encodes G kinase anchoring protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+GKAP1 encodes G kinase anchoring protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## GOLGB1::JAK2
 
@@ -1930,27 +2434,27 @@ GSN encodes gelsolin. ([HGNC identity snapshot](https://www.genenames.org/downlo
 
 ## GTF2I::BRAF
 
-**Tumor scope:** Pediatric glioneuronal tumor, NOS.
+**Tumor scope:** Pediatric glioneuronal tumor, NOS; Melanoma of unknown primary.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-GTF2I encodes general transcription factor IIi. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). GTF2I::BRAF was reported in specimens labeled as Pediatric glioneuronal tumor, NOS in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+GTF2I encodes general transcription factor IIi. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). GTF2I::BRAF was reported in specimens labeled as Pediatric glioneuronal tumor, NOS in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). GTF2I::BRAF was detected in a metastatic melanoma of unknown primary in the Ross series. Patient age was unavailable. This adds an occurrence observation but does not establish an adult case, exact-partner transformation or drug response. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
 
 ## HIP1::ALK
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Adult advanced non-small cell lung cancer; Adult ALK-positive metastatic non-small cell lung cancer.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-HIP1 encodes huntingtin interacting protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). HIP1::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+HIP1 encodes huntingtin interacting protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). HIP1::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the international multicenter advanced-NSCLC cohort, the patient-level supplement lists six HIP1::ALK cases: five partial responses and one stable disease with the first ALK inhibitor received. Treatments included alectinib and brigatinib. These retrospective observations support clinical activity in this tumor setting; they do not establish benefit in pediatric glioma or every fusion variant. ([Rare ALK NSCLC multicenter cohort (2026)](https://www.nature.com/articles/s41698-026-01486-y)). Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of HIP1::ALK or an indication for pediatric brain tumors. ([FDA alectinib prescribing information (August 2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf)).
 
 ## HIP1::MET
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Infant-type hemispheric glioma.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-HIP1 encodes huntingtin interacting protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). HIP1::MET was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+HIP1 encodes huntingtin interacting protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). HIP1::MET was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). HIP1::MET was reported in an infant-type hemispheric glioma in the 2024 MET study. The capmatinib and radiotherapy experiments used TFG::MET and TRIM24::MET models; their efficacy is not direct HIP1::MET treatment evidence. ([Zuckermann et al. (2024), MET-fusion glioma models](https://pmc.ncbi.nlm.nih.gov/articles/PMC11157767/)).
 
 ## HMGA2::NCOR2
 
@@ -2002,11 +2506,11 @@ JAKMIP2 encodes janus kinase and microtubule interacting protein 2. ([HGNC ident
 
 ## KANK1::NTRK2
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; CNS ganglioneuroblastoma (trial diagnosis).
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-KANK1 encodes KN motif and ankyrin repeat domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). KANK1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+KANK1 encodes KN motif and ankyrin repeat domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). KANK1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with KANK1::NTRK2 and CNS ganglioneuroblastoma (trial diagnosis) had a confirmed partial response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## KAT6A::NCOA2
 
@@ -2250,11 +2754,11 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 ## MACF1::BRAF
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Thyroid carcinoma.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-MACF1 encodes microtubule actin crosslinking factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). MACF1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MACF1 encodes microtubule actin crosslinking factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). MACF1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). MACF1::BRAF was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
 
 ## MACF1::SLC6A18
 
@@ -2282,27 +2786,27 @@ MAP2K2 encodes mitogen-activated protein kinase kinase 2. ([HGNC identity snapsh
 
 ## MAP3K8::GNG2
 
-**Tumor scope:** Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric solid tumor, subtype unspecified; Spitzoid melanoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GNG2 encodes G protein subunit gamma 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::GNG2 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GNG2 encodes G protein subunit gamma 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::GNG2 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The MAP3K8::GNG2 spitzoid melanoma retained the MAP3K8 kinase region and replaced its terminal regulatory exon. Fusion protein and phosphorylated MEK were detected in tumor tissue. The study’s separate truncated-MAP3K8 transformation assay is not an exact-partner fusion assay. ([Newman et al. (2019), MAP3K8 fusions in melanoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673241/)). An adolescent with MAP3K8::GNG2 spitzoid melanoma initially improved on trametinib, then had a mixed response and cardiac toxicity; treatment was withdrawn. Disease later progressed despite further therapies. Increased fusion copy number and expression at relapse were associated findings, not a proven resistance mechanism. ([Newman et al. (2019), MAP3K8 fusions in melanoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673241/)).
 
 ## MAP3K8::STX7
 
-**Tumor scope:** Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric solid tumor, subtype unspecified; MAP3K8-rearranged melanocytic tumor.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). STX7 encodes syntaxin 7. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::STX7 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). STX7 encodes syntaxin 7. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::STX7 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). MAP3K8::STX7 was identified in the primary melanocytic-tumor series. This supports occurrence in that setting; pooled partner frequencies across studies and generic MAP3K8 truncation experiments do not establish an independent exact-partner drug response. ([Houlier et al. (2020), 33 MAP3K8-fused melanocytic tumors](https://www.nature.com/articles/s41379-019-0384-8)).
 
 ## MAP3K8::SVIL
 
-**Tumor scope:** Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric solid tumor, subtype unspecified; MAP3K8-rearranged melanocytic tumor.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SVIL encodes supervillin. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::SVIL was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MAP3K8 encodes mitogen-activated protein kinase kinase kinase 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SVIL encodes supervillin. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MAP3K8::SVIL was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). MAP3K8::SVIL was identified in the primary melanocytic-tumor series. This supports occurrence in that setting; pooled partner frequencies across studies and generic MAP3K8 truncation experiments do not establish an independent exact-partner drug response. ([Houlier et al. (2020), 33 MAP3K8-fused melanocytic tumors](https://www.nature.com/articles/s41379-019-0384-8)).
 
 ## MBNL1::BRAF
 
@@ -2410,11 +2914,11 @@ MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. (
 
 ## MYO5A::NTRK3
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Atypical Spitz tumor.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-MYO5A encodes myosin VA. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. ([NTRK3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4916)). MYO5A::NTRK3 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MYO5A encodes myosin VA. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. ([NTRK3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4916)). MYO5A::NTRK3 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). MYO5A::NTRK3 was identified in atypical Spitz tumors, including adult cases, and retains the NTRK3 kinase domain. Expression in immortalized mouse melanocytes activated MAPK, PI3K and PLCγ1 signaling without added neurotrophin-3; DS-6051a suppressed this signaling in vitro. ([Yeh et al. (2016), NTRK3 kinase fusions in Spitz tumours](https://pmc.ncbi.nlm.nih.gov/articles/PMC5071153/)).
 
 ## NAP1L1::MLLT10
 
@@ -2492,9 +2996,9 @@ NRF1 encodes nuclear respiratory factor 1. ([HGNC identity snapshot](https://www
 
 **Tumor scope:** Pediatric acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BPTF encodes bromodomain PHD finger transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BPTF was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BPTF encodes bromodomain PHD finger transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BPTF was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)).
 
 ## NUP98::BRWD3
 
@@ -2524,9 +3028,9 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 **Tumor scope:** Pediatric acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). PHF23 encodes PHD finger protein 23. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). PHF23 encodes PHD finger protein 23. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)).
 
 ## NUP98::PRRX1
 
@@ -2554,11 +3058,11 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 ## PAG1::ABL2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-PAG1 encodes phosphoprotein membrane anchor with glycosphingolipid microdomains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAG1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAG1 encodes phosphoprotein membrane anchor with glycosphingolipid microdomains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAG1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the Ph-like ALL functional study, the tested PAG1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. ([Oncogenic role and therapeutic targeting of ABL-class and JAK-STAT alterations in Ph-like ALL](https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL)).
 
 ## PAX3::INO80D
 
@@ -2722,19 +3226,19 @@ PID1 encodes phosphotyrosine interaction domain containing 1. ([HGNC identity sn
 
 ## PPFIBP1::JAK2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-PPFIBP1 encodes PPFIB scaffold protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). PPFIBP1::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PPFIBP1 encodes PPFIB scaffold protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). PPFIBP1::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). PPFIBP1::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay. ([Roberts et al. (2014), targetable kinase lesions in Ph-like ALL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
 
 ## PPP1CB::ALK
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma; Infant-type hemispheric glioma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)).
 
 ## PSIP1::NUP214
 
@@ -2770,11 +3274,11 @@ RAB10 encodes RAB10, member RAS oncogene family. ([HGNC identity snapshot](https
 
 ## RCSD1::ABL2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-RCSD1 encodes RCSD domain-containing protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RCSD1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+RCSD1 encodes RCSD domain-containing protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RCSD1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the Ph-like ALL functional study, the tested RCSD1::ABL2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. Dasatinib reduced leukemia burden in the RCSD1::ABL2 patient-derived xenograft model; this was a mouse experiment. ([Oncogenic role and therapeutic targeting of ABL-class and JAK-STAT alterations in Ph-like ALL](https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL)).
 
 ## RNF130::BRAF
 
@@ -2882,19 +3386,19 @@ SSBP2 encodes single-stranded DNA-binding protein 2. ([HGNC identity snapshot](h
 
 ## SSBP2::JAK2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-SSBP2 encodes single-stranded DNA-binding protein 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). SSBP2::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+SSBP2 encodes single-stranded DNA-binding protein 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). SSBP2::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the Ph-like ALL functional study, the tested SSBP2::JAK2 construct was in frame, retained the kinase domain and supported interleukin-3-independent proliferation of Ba/F3 cells. ([Oncogenic role and therapeutic targeting of ABL-class and JAK-STAT alterations in Ph-like ALL](https://ashpublications.org/bloodadvances/article/1/20/1657/16288/Oncogenic-role-and-therapeutic-targeting-of-ABL)).
 
 ## SSBP2::PDGFRB
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-SSBP2 encodes single-stranded DNA-binding protein 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). SSBP2::PDGFRB was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+SSBP2 encodes single-stranded DNA-binding protein 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). SSBP2::PDGFRB was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). SSBP2::PDGFRB was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay. ([Roberts et al. (2014), targetable kinase lesions in Ph-like ALL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
 
 ## STAG2::AFF2
 
@@ -2906,19 +3410,19 @@ STAG2 encodes STAG2 cohesin complex component. ([HGNC identity snapshot](https:/
 
 ## STRN3::JAK2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-STRN3 encodes striatin 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). STRN3::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+STRN3 encodes striatin 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). STRN3::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). STRN3::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay. ([Roberts et al. (2014), targetable kinase lesions in Ph-like ALL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
 
 ## TAX1BP1::BRAF
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; Cutaneous melanoma.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-TAX1BP1 encodes Tax1 binding protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). TAX1BP1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+TAX1BP1 encodes Tax1 binding protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). TAX1BP1::BRAF was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). TAX1BP1::BRAF was reported in Cutaneous melanoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
 
 ## TBL1XR1::RARB
 
@@ -2946,11 +3450,11 @@ TEC encodes tec protein tyrosine kinase. ([HGNC identity snapshot](https://www.g
 
 ## TFG::ROS1
 
-**Tumor scope:** Pediatric metastatic tumor, primary unspecified; Pediatric solid tumor, subtype unspecified.
+**Tumor scope:** Pediatric metastatic tumor, primary unspecified; Pediatric solid tumor, subtype unspecified; Inflammatory myofibroblastic tumor.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. ([TFG — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10342)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). TFG::ROS1 was reported in specimens labeled as Pediatric metastatic tumor, primary unspecified; Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. ([TFG — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10342)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). TFG::ROS1 was reported in specimens labeled as Pediatric metastatic tumor, primary unspecified; Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). STARTRK-NG documented entrectinib activity in TFG::ROS1 inflammatory myofibroblastic tumors, including a confirmed partial response and stable disease in different patients. The plotted outcomes are heterogeneous and should not be collapsed into a uniform response claim. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
 
 ## TNS3::BRAF
 
@@ -2962,19 +3466,19 @@ TNS3 encodes tensin 3. ([HGNC identity snapshot](https://www.genenames.org/downl
 
 ## TPR::JAK2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-TPR encodes a coiled-coil nuclear-pore-associated protein. ([TPR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7175)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). TPR::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+TPR encodes a coiled-coil nuclear-pore-associated protein. ([TPR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7175)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). TPR::JAK2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). TPR::JAK2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay. ([Roberts et al. (2014), targetable kinase lesions in Ph-like ALL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
 
 ## TRIM24::BRAF
 
-**Tumor scope:** Pediatric high-grade glioma.
+**Tumor scope:** Pediatric high-grade glioma; Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS); Rectal adenocarcinoma.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-TRIM24 encodes tripartite motif containing 24. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). TRIM24::BRAF was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+TRIM24 encodes tripartite motif containing 24. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). TRIM24::BRAF was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
 
 ## TRIM24::ROS1
 
@@ -3050,17 +3554,17 @@ YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 
 
 ## ZC3HAV1::ABL2
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Ph-like B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
-ZC3HAV1 encodes zinc finger CCCH-type containing, antiviral 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ZC3HAV1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ZC3HAV1 encodes zinc finger CCCH-type containing, antiviral 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL2 encodes ABL proto-oncogene 2, non-receptor tyrosine kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ZC3HAV1::ABL2 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). ZC3HAV1::ABL2 was identified in the Ph-like ALL kinase-fusion series. Its inclusion beside a kinase-class inhibitor in Table 1 establishes neither a patient response nor an exact-partner functional assay. ([Roberts et al. (2014), targetable kinase lesions in Ph-like ALL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
 
 ## ZCCHC8::ROS1
 
-**Tumor scope:** Pediatric high-grade glioma.
+**Tumor scope:** Pediatric high-grade glioma; Infant-type hemispheric glioma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-ZCCHC8 encodes zinc finger CCHC-type containing 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). ZCCHC8::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ZCCHC8 encodes zinc finger CCHC-type containing 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). ZCCHC8::ROS1 was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). Two previously reported infant-glioma cases received entrectinib. Updated follow-up describes sustained remission in one child, but tumor reduction followed by progression at eight months and death after repeat surgery in the other. The update concerns the same two patients and does not demonstrate uniformly durable benefit. ([Papusha et al. (2025), challenges in infant-type hemispheric gliomas](https://pmc.ncbi.nlm.nih.gov/articles/PMC12536489/)).
 

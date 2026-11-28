@@ -1,0 +1,417 @@
+{
+  "reviewed_on": "2026-11-28",
+  "scope": "established_clinical_actionability_only",
+  "clinical_scope_policy": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant.",
+  "patches": [
+    {
+      "label": "HIP1::ALK",
+      "before_sections_sha256": "ee8afc61acf57d2e30cc2611f3db1a060790ced7638187af97ec3ea278576294",
+      "added_sections": [
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "In the international multicenter advanced-NSCLC cohort, the patient-level supplement lists six HIP1::ALK cases: five partial responses and one stable disease with the first ALK inhibitor received. Treatments included alectinib and brigatinib. These retrospective observations support clinical activity in this tumor setting; they do not establish benefit in pediatric glioma or every fusion variant.",
+          "source_ids": [
+            "clinical-rare-alk-2026"
+          ],
+          "tumor_contexts": [
+            "Adult advanced non-small cell lung cancer"
+          ],
+          "evidence_type": "clinical_cohort_response"
+        },
+        {
+          "kind": "clinical_indication",
+          "text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of HIP1::ALK or an indication for pediatric brain tumors.",
+          "source_ids": [
+            "clinical-alectinib-fda-2026"
+          ],
+          "tumor_contexts": [
+            "Adult ALK-positive metastatic non-small cell lung cancer"
+          ],
+          "evidence_type": "regulatory_indication"
+        }
+      ],
+      "added_contexts": [
+        "Adult advanced non-small cell lung cancer",
+        "Adult ALK-positive metastatic non-small cell lung cancer"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "CLIP1::ALK",
+      "before_sections_sha256": "a75ed7727a0e78c3a51cb43e30d6551b42baa1a3a668d64a5525f824dc433a3d",
+      "added_sections": [
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants.",
+          "source_ids": [
+            "clinical-rare-alk-2026"
+          ],
+          "tumor_contexts": [
+            "Adult advanced non-small cell lung cancer"
+          ],
+          "evidence_type": "clinical_cohort_response"
+        },
+        {
+          "kind": "clinical_indication",
+          "text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors.",
+          "source_ids": [
+            "clinical-alectinib-fda-2026"
+          ],
+          "tumor_contexts": [
+            "Adult ALK-positive metastatic non-small cell lung cancer"
+          ],
+          "evidence_type": "regulatory_indication"
+        }
+      ],
+      "added_contexts": [
+        "Adult advanced non-small cell lung cancer",
+        "Adult ALK-positive metastatic non-small cell lung cancer"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    },
+    {
+      "label": "DCTN1::ALK",
+      "before_sections_sha256": "9e9100770f568964f5f1483130dfce4dbc4baaecc912b0aeb935cf6c9b7a5fc9",
+      "added_sections": [
+        {
+          "kind": "clinical_cohort_evidence",
+          "text": "The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate.",
+          "source_ids": [
+            "clinical-rare-alk-2026"
+          ],
+          "tumor_contexts": [
+            "Adult advanced non-small cell lung cancer"
+          ],
+          "evidence_type": "clinical_cohort_response"
+        },
+        {
+          "kind": "clinical_indication",
+          "text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors.",
+          "source_ids": [
+            "clinical-alectinib-fda-2026"
+          ],
+          "tumor_contexts": [
+            "Adult ALK-positive metastatic non-small cell lung cancer"
+          ],
+          "evidence_type": "regulatory_indication"
+        }
+      ],
+      "added_contexts": [
+        "Adult advanced non-small cell lung cancer",
+        "Adult ALK-positive metastatic non-small cell lung cancer"
+      ],
+      "reviewed_on": "2026-11-28",
+      "evidence_scope": "pair_specific_review"
+    }
+  ],
+  "decisions": [
+    {
+      "label": "HIP1::ALK",
+      "section_kind": "clinical_cohort_evidence",
+      "original_text": "In the international multicenter advanced-NSCLC cohort, the patient-level supplement lists six HIP1::ALK cases: five partial responses and one stable disease with the first ALK inhibitor received. Treatments included alectinib and brigatinib. These retrospective observations support clinical activity in this tumor setting; they do not establish benefit in pediatric glioma or every fusion variant.",
+      "original_text_sha256": "01c56ec8bf7c1c4477bb083bda0895fcfd3a506cefe45c13e27a0dfc44c1b9ed",
+      "replacement_text": "In the international multicenter advanced-NSCLC cohort, the patient-level supplement lists six HIP1::ALK cases: five partial responses and one stable disease with the first ALK inhibitor received. Treatments included alectinib and brigatinib. These retrospective observations support clinical activity in this tumor setting; they do not establish benefit in pediatric glioma or every fusion variant.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-rare-alk-2026",
+          "url": "https://www.nature.com/articles/s41698-026-01486-y",
+          "location": "Results: treatment outcome; patient-level supplementary table, exact fusion/drug/best-response rows",
+          "access_level": "primary_fulltext",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "document_sha256": "73c4f1ee402882f332f708b89c0b8a8dde3ac9b9ab573110e305a72143d18e77",
+          "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-026-01486-y/MediaObjects/41698_2026_1486_MOESM1_ESM.docx",
+          "supplement_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    },
+    {
+      "label": "HIP1::ALK",
+      "section_kind": "clinical_indication",
+      "original_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of HIP1::ALK or an indication for pediatric brain tumors.",
+      "original_text_sha256": "47af178dac84302ab32a940a85605ad94eab3c2f3331314aa27a193bcc58ae64",
+      "replacement_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of HIP1::ALK or an indication for pediatric brain tumors.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-alectinib-fda-2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf",
+          "location": "Sections 1.2 and 2.1, adult metastatic NSCLC indication and patient selection",
+          "access_level": "official_regulatory",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "retrieval_note": "Official FDA prescribing-information PDF body inspected through web."
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    },
+    {
+      "label": "CLIP1::ALK",
+      "section_kind": "clinical_cohort_evidence",
+      "original_text": "In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants.",
+      "original_text_sha256": "b32432aa63235c0ed5c65c2db3060ac5c606013a83fe4fb6ff6f92be7d5a8187",
+      "replacement_text": "In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-rare-alk-2026",
+          "url": "https://www.nature.com/articles/s41698-026-01486-y",
+          "location": "Results: treatment outcome; patient-level supplementary table, exact fusion/drug/best-response rows",
+          "access_level": "primary_fulltext",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "document_sha256": "73c4f1ee402882f332f708b89c0b8a8dde3ac9b9ab573110e305a72143d18e77",
+          "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-026-01486-y/MediaObjects/41698_2026_1486_MOESM1_ESM.docx",
+          "supplement_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    },
+    {
+      "label": "CLIP1::ALK",
+      "section_kind": "clinical_indication",
+      "original_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors.",
+      "original_text_sha256": "7b1c15a982bbe59a699c4a11e2bdeb9feff6a1f23beda17676f397d88f40de79",
+      "replacement_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-alectinib-fda-2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf",
+          "location": "Sections 1.2 and 2.1, adult metastatic NSCLC indication and patient selection",
+          "access_level": "official_regulatory",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "retrieval_note": "Official FDA prescribing-information PDF body inspected through web."
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    },
+    {
+      "label": "DCTN1::ALK",
+      "section_kind": "clinical_cohort_evidence",
+      "original_text": "The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate.",
+      "original_text_sha256": "a1a1a5a005d76345b43514ef788213ca711dfea64bd26b1fa7a140ee11f2a482",
+      "replacement_text": "The international multicenter advanced-NSCLC cohort included four DCTN1::ALK cases: two partial responses, one stable disease and one progressive disease with the first ALK inhibitor received. This clinical cohort supports activity with heterogeneous outcomes; the separate inflammatory-myofibroblastic-tumor trial response is not an NSCLC response estimate.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-rare-alk-2026",
+          "url": "https://www.nature.com/articles/s41698-026-01486-y",
+          "location": "Results: treatment outcome; patient-level supplementary table, exact fusion/drug/best-response rows",
+          "access_level": "primary_fulltext",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "document_sha256": "73c4f1ee402882f332f708b89c0b8a8dde3ac9b9ab573110e305a72143d18e77",
+          "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-026-01486-y/MediaObjects/41698_2026_1486_MOESM1_ESM.docx",
+          "supplement_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    },
+    {
+      "label": "DCTN1::ALK",
+      "section_kind": "clinical_indication",
+      "original_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors.",
+      "original_text_sha256": "032abcad8b19395b938a3850b4ac637d1d102244062a818bb221c3d3f2d320f8",
+      "replacement_text": "Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of DCTN1::ALK or an indication for pediatric brain tumors.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-28",
+      "evidence": [
+        {
+          "source_id": "clinical-alectinib-fda-2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf",
+          "location": "Sections 1.2 and 2.1, adult metastatic NSCLC indication and patient selection",
+          "access_level": "official_regulatory",
+          "scope": "Exact clinical setting only; no gene-family extrapolation or partner-specific FDA approval asserted.",
+          "retrieval_note": "Official FDA prescribing-information PDF body inspected through web."
+        }
+      ],
+      "rationale": "New additions require an established biomarker/tumor treatment indication plus exact-pair multi-patient clinical cohort evidence. Isolated case responses, single-patient trial subsets, preclinical studies and transcript occurrence do not qualify for this pass. Approval is biomarker/context-based, not separate approval of every partner or variant."
+    }
+  ],
+  "added_sources": [
+    {
+      "id": "clinical-rare-alk-2026",
+      "title": "Leßmann et al. (2026), multicenter clinical outcomes in rare ALK NSCLC",
+      "citation_label": "Rare ALK NSCLC multicenter cohort (2026)",
+      "url": "https://www.nature.com/articles/s41698-026-01486-y",
+      "kind": "primary_study",
+      "access_level": "primary_fulltext",
+      "accessed_on": "2026-11-28",
+      "document_sha256": "73c4f1ee402882f332f708b89c0b8a8dde3ac9b9ab573110e305a72143d18e77",
+      "review_scope": "Results and patient-level supplementary table; exact fusion, first TKI and best response. Do not transfer pooled ORR to each pair.",
+      "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-026-01486-y/MediaObjects/41698_2026_1486_MOESM1_ESM.docx",
+      "supplement_sha256": "d26b29bd96d5129e8dc377df5cd6132a683838bb1ebd7c797fcfb512f0dd7c2c"
+    },
+    {
+      "id": "clinical-alectinib-fda-2026",
+      "title": "FDA ALECENSA prescribing information, revised August 2026",
+      "citation_label": "FDA alectinib prescribing information (August 2026)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208434s017lbl.pdf",
+      "kind": "regulatory",
+      "access_level": "official_regulatory",
+      "accessed_on": "2026-11-28",
+      "review_scope": "Sections 1.2 and 2.1: adult ALK-positive metastatic NSCLC and FDA-approved test requirement. Biomarker indication, not individual partner approval.",
+      "retrieval_note": "Official FDA PDF inspected through web; direct download returned 404, so no local document hash is asserted."
+    }
+  ],
+  "disease_mapping": {
+    "Adult advanced non-small cell lung cancer": "fusion-context-e9f19e5ea462",
+    "Adult ALK-positive metastatic non-small cell lung cancer": "fusion-context-1c00840790f2"
+  },
+  "new_diseases": [
+    {
+      "id": "fusion-context-e9f19e5ea462",
+      "name": "Adult advanced non-small cell lung cancer",
+      "category": "solid",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    },
+    {
+      "id": "fusion-context-1c00840790f2",
+      "name": "Adult ALK-positive metastatic non-small cell lung cancer",
+      "category": "solid",
+      "parent_id": null,
+      "synonyms": [],
+      "ontology_mappings": [],
+      "mapping_status": "local_unmapped"
+    }
+  ],
+  "source_limits": [
+    "The patient-level table lists six HIP1::ALK patients (five PR, one SD); the summary frequency column lists five with ORR 83.3%. Patient rows are retained and no pooled/summary denominator is silently corrected.",
+    "The source abbreviates CLIP-ALK in its summary, while the three patient rows explicitly identify CLIP1-ALK.",
+    "The source reports DCTN1 exon 5 / ALK exon 2 in one nonresponder; this is retained as reported and not normalized to a canonical kinase-domain breakpoint."
+  ],
+  "patient_row_receipts": {
+    "HIP1::ALK": [
+      [
+        "HIP1-ALK",
+        "30",
+        "20",
+        "p",
+        "",
+        "Alectinib",
+        "PR"
+      ],
+      [
+        "HIP1-ALK",
+        "21",
+        "20",
+        "p",
+        "",
+        "Brigatinib",
+        "PR"
+      ],
+      [
+        "HIP1-ALK",
+        "21",
+        "20",
+        "",
+        "",
+        "Alectinib",
+        "PR"
+      ],
+      [
+        "HIP1-ALK",
+        "28",
+        "20",
+        "p",
+        "",
+        "Alectinib",
+        "SD"
+      ],
+      [
+        "HIP1-ALK",
+        "30",
+        "20",
+        "",
+        "p",
+        "Brigatinib",
+        "PR"
+      ],
+      [
+        "HIP1-ALK",
+        "21",
+        "20",
+        "",
+        "",
+        "Alectinib",
+        "PR"
+      ]
+    ],
+    "CLIP1::ALK": [
+      [
+        "CLIP1-ALK",
+        "12",
+        "20",
+        "p",
+        "n",
+        "Lorlatinib",
+        "PR"
+      ],
+      [
+        "CLIP1-ALK",
+        "13",
+        "20",
+        "p",
+        "",
+        "Alectinib",
+        "CR"
+      ],
+      [
+        "CLIP1-ALK",
+        "12",
+        "20",
+        "p",
+        "",
+        "Lorlatinib",
+        "PR"
+      ]
+    ],
+    "DCTN1::ALK": [
+      [
+        "DCTN1-ALK",
+        "26",
+        "20",
+        "p",
+        "n",
+        "Alectinib",
+        "PR"
+      ],
+      [
+        "DCTN1-ALK",
+        "26",
+        "20",
+        "p",
+        "",
+        "Crizotinib",
+        "SD"
+      ],
+      [
+        "DCTN1-ALK",
+        "26",
+        "20",
+        "p",
+        "",
+        "Brigatinib",
+        "PR"
+      ],
+      [
+        "DCTN1-ALK",
+        "5",
+        "2",
+        "p",
+        "p",
+        "Alectinib",
+        "PD"
+      ]
+    ]
+  }
+}

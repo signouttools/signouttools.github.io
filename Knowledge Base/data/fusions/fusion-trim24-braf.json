@@ -18,10 +18,18 @@
     "TIF1::BRAF"
   ],
   "tumor_contexts": [
-    "Pediatric high-grade glioma"
+    "Pediatric high-grade glioma",
+    "Colon adenocarcinoma (CRC)",
+    "Cutaneous melanoma Spitzoid",
+    "Lung nonsmall‐cell lung carcinoma (NOS)",
+    "Rectal adenocarcinoma"
   ],
   "disease_ids": [
-    "fusion-context-cca7a6625b3f"
+    "fusion-context-cca7a6625b3f",
+    "fusion-context-0b4110d3c4c4",
+    "fusion-context-1ada669ca394",
+    "fusion-context-9d1a0802396f",
+    "curation-intogen-READ"
   ],
   "sections": [
     {
@@ -86,14 +94,67 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Rectal adenocarcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "52490c292164beec0804cc6e8dfa872af42002832ff444c04f8869dd19d59026",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Supplementary Data 2, GENE1/GENE2/CANCER_TYPE, rows 34; corresponding named Results subsection",
+          "scope": "cohort_detection; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "source_rows": [
+            34
+          ],
+          "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
+        }
+      ]
+    },
+    {
+      "kind": "adult_case_observation",
+      "text": "TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+      "source_ids": [
+        "adult-ross-2016"
+      ],
+      "tumor_contexts": [
+        "Colon adenocarcinoma (CRC)",
+        "Cutaneous melanoma Spitzoid",
+        "Lung nonsmall‐cell lung carcinoma (NOS)"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "e59fe9c08e63dde559dc4b7f8deb7d28e4c84ff1da28ec35a3e69d6f7299e106",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-ross-2016",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/",
+          "location": "Table 1, main cases 2, 6, 30, 35; Figure 1 and Results, fusion architecture",
+          "scope": "predicted_architecture; restricted to the named tumor/model and reported fusion variant.",
+          "access_level": "primary_fulltext",
+          "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "TRIM24 encodes tripartite motif containing 24. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. TRIM24::BRAF was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "TRIM24 encodes tripartite motif containing 24. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. TRIM24::BRAF was reported in specimens labeled as Pediatric high-grade glioma in the RNA-sequencing cohort of Liu et al. TRIM24::BRAF was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. TRIM24::BRAF was identified by genomic profiling in adult cases labeled Colon adenocarcinoma (CRC); Cutaneous melanoma Spitzoid; Lung nonsmall‐cell lung carcinoma (NOS) in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "adult-stransky-2014",
+      "adult-ross-2016"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,16 +164,17 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
+    "source_checked_on": "2026-11-28",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-28",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "81f1cb4a580e0b2ff86b94e7b9b3a8c813cc2bdce5e2a22222ff442f269cca23"
+  "text_sha256": "9ff45b158fcabdf8d7daf947b8da787e85ebf2ff89ec0a4814df2f033d25bebc"
 }
