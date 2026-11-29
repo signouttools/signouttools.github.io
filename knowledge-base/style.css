@@ -43,3 +43,9 @@ details.variant-card > details { margin-top: 1rem; }
 .clinical-label{font-weight:600;font-size:.82rem;line-height:1.5;color:#284760}
 #fusion-evidence-summary{margin-top:.5rem}
 #fusion-evidence-field{grid-column:1/-1}
+
+/* Current-label check shown inside each FDA reference. */
+.label-check { margin-top: .6rem; padding: .6rem .8rem; background: #f5f8fa; border-radius: .4rem; font-size: .85rem; line-height: 1.6; }
+.label-check .tag { margin-right: .4rem; }
+.label-note { color: var(--muted); margin-top: .35rem; }
+.indication-list { margin: .25rem 0 0; padding-left: 1.2rem; color: var(--muted); }

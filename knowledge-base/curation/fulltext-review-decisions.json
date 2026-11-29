@@ -4155,7 +4155,7 @@
       "part": "somatic",
       "record_id": "gene:HGNC:25657:somatic",
       "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Main text (Ackermann et al., 416 neuroblastomas, WES/WGS) never mentions BCORL1; figures cover only RAS/p53 pathway, MYCN, TERT, ATRX. Any BCORL1 somatic call would be only in the variant-level tables S1-S13, which could not be retrieved; no evidence for the CNS BCOR/BCORL1-fusion tumor or high-grade glioma subclaims is possible from this neuroblastoma-only study.",
+      "support_scope": "Main text (Ackermann et al., 416 neuroblastomas, WES/WGS) never mentions BCORL1; figures cover only RAS/p53 pathway, MYCN, TERT, ATRX. Any BCORL1 somatic call would be only in the variant-level tables S1-S13, which could not be retrieved; no evidence for the CNS BCOR/BCORL1-fusion tumor or high-grade glioma subclaims is possible from this neuroblastoma-only study. Retried 2026-11-29: Europe PMC reports the article is not open access; the supplement is only on science.org, which refused automated access (HTTP 403).",
       "location": "Full-text JATS body and Fig. 1-4 legends searched (no BCORL1). Supplement NIHMS1662490-supplement-Tables_1-13.zip and Supplementary_Materials.pdf: Europe PMC supplementaryFiles returned 'not open access'; PMC /articles/instance/7875194/bin/ returns a proof-of-work bot-challenge page (not bypassed); science.org supplement returns HTTP 403 (Cloudflare challenge).",
       "pmcid": "PMC7875194",
       "fulltext_sha256": "07bc5ac16274b6ec1cf163d6f6c10f06ffbe56dd6209391f688ca5487ea507e9",
@@ -4172,7 +4172,7 @@
       "part": "somatic",
       "record_id": "gene:HGNC:24948:somatic",
       "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Main text (Ackermann et al., neuroblastoma WES/WGS) never mentions DOT1L; any DOT1L somatic call would be only in supplementary tables S1-S13, which could not be retrieved. The paper cannot support the diffuse large B-cell lymphoma subclaim (neuroblastoma-only cohort).",
+      "support_scope": "Main text (Ackermann et al., neuroblastoma WES/WGS) never mentions DOT1L; any DOT1L somatic call would be only in supplementary tables S1-S13, which could not be retrieved. The paper cannot support the diffuse large B-cell lymphoma subclaim (neuroblastoma-only cohort). Retried 2026-11-29: Europe PMC reports the article is not open access; the supplement is only on science.org, which refused automated access (HTTP 403).",
       "location": "Full-text JATS body and Fig. 1-4 legends searched (no DOT1L). Supplement NIHMS1662490-supplement-Tables_1-13.zip: Europe PMC supplementaryFiles 'not open access'; PMC bin download blocked by proof-of-work bot challenge (not bypassed); science.org supplement HTTP 403 (Cloudflare).",
       "pmcid": "PMC7875194",
       "fulltext_sha256": "07bc5ac16274b6ec1cf163d6f6c10f06ffbe56dd6209391f688ca5487ea507e9",
@@ -7960,15 +7960,24 @@
       "symbol": "BACH2",
       "part": "germline",
       "record_id": "gene:HGNC:14078:germline",
-      "decision": "needs_supplementary_or_additional_review",
-      "support_scope": "Single heterozygous BACH2 p.A529V in one patient with IPEX-like immune dysregulation, classified likely pathogenic by the authors; the functional supplement (NIHMS1693789-supplement-1.pdf) could not be retrieved, so support remains unverified.",
-      "location": "Table II (S093, BACH2, AD) and Table III (S093 BACH2 c.C1586T p.A529V, LP, het, gnomAD 5); Discussion on pulmonary screening for BACH2.",
+      "decision": "not_supporting_report_claim",
+      "support_scope": "Single heterozygous BACH2 p.A529V in one patient with IPEX-like immune dysregulation, called likely pathogenic by the authors. The supplements (Figures E1-E5, Tables EI-EII) contain no BACH2 segregation or functional data; Table EII lists one BACH2 patient with a screening recommendation only. One unverified variant is insufficient primary support for the immunodeficiency 60 association.",
+      "location": "Main text patient S093; supplementary mmc1.pdf (Figures E1-E5, no BACH2 content) and mmc2.docx (Table EI panel gene list; Table EII BACH2 N=1).",
       "pmcid": "PMC8526646",
       "fulltext_sha256": "65c378498b6c8a612e9a907cc13944ebc2953debcad70360ba58d784de4ae778",
       "report_text_sha256": "8319233958cdbaae85d9c2c192dbc10e4d90b551489f3ea520062642f75e9e31",
-      "reviewed_on": "2026-11-28",
+      "reviewed_on": "2026-11-29",
       "method": "LLM review of primary full-text and supplementary tables; specialist review pending.",
-      "supplement_files": [],
+      "supplement_files": [
+        {
+          "name": "1-s2.0-S0091674921006102-mmc1.pdf",
+          "sha256": "264edb85070aea8052fe87304e65fff0c643ae03cc9cc6977fd2c54099403ff2"
+        },
+        {
+          "name": "1-s2.0-S0091674921006102-mmc2.docx",
+          "sha256": "2106285e6ea1edbe84c19df69cf43fae27f8be05d053171812cabce825dc9cdd"
+        }
+      ],
       "previous_decision": "needs_supplementary_or_additional_review"
     },
     {
@@ -8030,5 +8039,5 @@
       "previous_decision": "needs_supplementary_or_additional_review"
     }
   ],
-  "updated_on": "2026-11-28"
+  "updated_on": "2026-11-29"
 }

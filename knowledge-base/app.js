@@ -424,6 +424,38 @@ function fdaSummary(refs, subject) {
   return `FDA references include ${subject}.`;
 }
 
+// Current-label check results (curation/fda-label-check.json); a label match is never an eligibility determination.
+const LABEL_STATUS = {
+  current_label_biomarker_present: 'Biomarker named in the current label',
+  current_label_biomarker_in_other_section: 'Mentioned in the current label, outside the selection sections',
+  current_label_drug_confirmed: 'Drug has a current label',
+  biomarker_not_found_in_current_label: 'Biomarker not found in the current label',
+  no_current_nda_bla_label_found: 'No current NDA/BLA label found in DailyMed',
+  group_label_not_drug_specific: 'Class-level test; no single drug label',
+};
+function renderLabelCheck(item, ref) {
+  const check = ref.label_check;
+  if (!check) return;
+  const box = el('div', {class: 'label-check'});
+  const line = el('p');
+  line.append(el('span', {class: 'tag'}, LABEL_STATUS[ref.review_status] || ref.review_status), ` Checked ${check.checked_on}`);
+  if (check.label_url) { line.append(' against '); line.append(el('a', {href: check.label_url, target: '_blank', rel: 'noopener noreferrer'}, `${check.label_title || 'the current label'} (DailyMed)`)); }
+  line.append('.');
+  box.append(line);
+  if (check.note) box.append(el('p', {class: 'label-note'}, check.note));
+  const match = ref.indication_match;
+  if (match?.indications?.length) {
+    const list = el('ul', {class: 'indication-list'});
+    for (const ind of match.indications) {
+      const parts = [ind.disease, ind.biomarker_criterion, ind.setting, ind.prior_therapy && `after ${ind.prior_therapy}`, ind.combination && `with ${ind.combination}`, ind.age, ind.approval_type === 'accelerated' ? 'accelerated approval' : ''].filter(Boolean);
+      list.append(el('li', {}, `${ind.label_section ? ind.label_section + ': ' : ''}${parts.join('; ')}`));
+    }
+    box.append(el('p', {class: 'label-note'}, 'Matching labeled indications:'), list);
+  } else if (match?.status === 'no_matching_indication') {
+    box.append(el('p', {class: 'label-note'}, 'No current labeled indication is defined by this biomarker; it appears as study, safety or exclusion context.'));
+  }
+  item.append(box);
+}
 function renderFDAEvidence(panel, refs) {
   const details = el('details', {class: 'fda-evidence'});
   details.append(el('summary', {}, 'View supporting FDA evidence'));
@@ -432,6 +464,7 @@ function renderFDAEvidence(panel, refs) {
     const item = el('details', {class: 'fda-reference'});
     item.append(el('summary', {}, `${ref.therapy} · ${ref.context}`));
     item.append(citeText({text: ref.criteria, source_ids: ref.source_ids}, ref.source_ids, 'p'));
+    renderLabelCheck(item, ref);
     const list = el('ul');
     ref.links.forEach(link => { const li = el('li'); li.append(el('a', {href: link.url, target: '_blank', rel: 'noopener noreferrer'}, link.title || 'FDA label / approval record')); list.append(li); });
     item.append(list); details.append(item);
