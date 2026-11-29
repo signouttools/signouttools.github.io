@@ -4,7 +4,7 @@ Pathologist review needed — LLM-generated summary/review.
 
 Audit date: 2026-11-27.
 
-All **1,305 genes** and **8,846 report sections/comments** are included. The current audit has **1,488 withdrawn/unconfirmed placements** and **7,639 retained placements across 222 distinct PMIDs** (updated 2026-11-28 after the supplementary-table review). Repeated citations across different comments are counted separately. The continuing [full-text review](FULLTEXT-REVIEW.md) has restored confirmed placements and records the remaining work.
+All **1,305 genes** and **8,846 report sections/comments** are included. The current audit has **1,330 withdrawn/unconfirmed placements** and **7,797 retained placements across 345 distinct PMIDs** (updated 2026-11-28 after full-text review). Repeated citations across different comments are counted separately. The continuing [full-text review](FULLTEXT-REVIEW.md) has restored confirmed placements and records the remaining work.
 
 ## What the audit means
 

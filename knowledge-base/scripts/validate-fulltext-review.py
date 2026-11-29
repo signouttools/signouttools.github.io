@@ -7,7 +7,7 @@ G={g['symbol']:g for g in load(root/'data/gene-index.json')};S={s['id']:s for s 
 def pmids(sym,part):return {S[i].get('pmid') for i in G[sym]['report_summary'][part]['source_ids']}
 assert len({(d['record_id'],d['pmid']) for d in decisions})==len(decisions)
 for d in decisions:
- assert d['support_scope'] and d['location'] and d['pmcid'] and len(d['fulltext_sha256'])==64
+ assert d['support_scope'] and d['location'] and (d.get('pmcid') or d.get('access_url')) and len(d['fulltext_sha256'])==64
  assert d['fulltext_sha256']==queue[d['pmid']]['fulltext_sha256']
  if d['decision']=='supports_specific_claim':
   sec=G[d['symbol']]['report_summary'][d['part']]

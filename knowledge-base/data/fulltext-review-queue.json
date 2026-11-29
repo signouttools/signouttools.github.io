@@ -2769,24 +2769,54 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/s41588-019-0569-6",
-      "reviewed_claims": [],
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/77737100/Genomic_landscape_of_lung_adenocarcinoma_in_East_Asians",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3236:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:23177:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:7029:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:9896:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11389:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-23177",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-9896",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-11389",
+          "decision": "supports_specific_claim"
+        }
+      ],
       "remaining_claim_record_ids": [
-        "gene:HGNC:3236:somatic",
         "gene:HGNC:3430:somatic",
-        "gene:HGNC:23177:somatic",
-        "gene:HGNC:7029:somatic",
         "gene:HGNC:7799:somatic",
         "gene:HGNC:9277:somatic",
-        "gene:HGNC:9896:somatic",
-        "gene:HGNC:11020:somatic",
-        "gene:HGNC:11389:somatic",
-        "disruption:disruption-HGNC-23177",
-        "disruption:disruption-HGNC-9896",
-        "disruption:disruption-HGNC-11389"
-      ]
+        "gene:HGNC:11020:somatic"
+      ],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-32015526-rendered.txt",
+      "fulltext_sha256": "73dbf20f2d37b331c32c744e5619f05fe68b06ea4b9c75f11555adc1dba9b5d6",
+      "body_characters": 33113,
+      "access_note": "Author-sharing page rendered text; hash refers to web rendering. Some genomic claims require figures or supplements absent in text rendering."
     },
     {
       "pmid": "22817889",
@@ -2998,17 +3028,37 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.2219",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11110:germline",
-        "gene:HGNC:18040:germline",
-        "gene:HGNC:11100:germline",
-        "gene:HGNC:11103:germline",
-        "gene:HGNC:11109:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://mhlw-grants.niph.go.jp/system/files/2012/123081/201224100A/201224100A0004.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11110:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:18040:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11100:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11103:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11109:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "SEARCH-22426308.pdf",
+      "fulltext_sha256": "599f3636f05c6abb8279e00223b82bbbd81a5588c6b4522dce7d181cbff64ca9",
+      "body_characters": 0,
+      "access_note": "Scanned government-hosted multi-paper PDF; requested primary article appears on printed pages 83–85; reviewed using web PDF text rendering."
     },
     {
       "pmid": "32649874",
@@ -3275,18 +3325,33 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4313862/unicode",
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/19927431/Mutational_landscape_of_gastric_adenocarcinoma_in_Chinese_Implications_for_prognosis_and_therapy",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4313862",
-      "reviewed_claims": [],
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1748:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:7997:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-1748",
+          "decision": "supports_specific_claim"
+        }
+      ],
       "remaining_claim_record_ids": [
-        "gene:HGNC:1748:somatic",
-        "gene:HGNC:7997:somatic",
-        "gene:HGNC:29484:somatic",
-        "disruption:disruption-HGNC-1748"
-      ]
+        "gene:HGNC:29484:somatic"
+      ],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-25583476-rendered.txt",
+      "fulltext_sha256": "fa2fc29d567610751643f9342b7f617c925f4142d0c90f6eb0cd789d75a206ae",
+      "body_characters": 30284,
+      "access_note": "Author-sharing page rendered article; hash refers to web rendering. TET1 claim requires supplementary dataset."
     },
     {
       "pmid": "16439621",
@@ -3313,15 +3378,29 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1126/science.1124642",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1097:germline",
-        "gene:HGNC:6840:germline",
-        "gene:HGNC:6842:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/31436335/Germline_Mutations_in_Genes_Within_the_MAPK_Pathway_Cause_Cardio_facio_cutaneous_Syndrome",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1097:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:6840:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:6842:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-16439621-rendered.txt",
+      "fulltext_sha256": "2dc80b81d857b6e3a1192969fb47e195dc1ad9cca83c78a97d131c5fa070f543",
+      "body_characters": 22678,
+      "access_note": "Complete article text obtained via web rendering of public author-sharing page; hash refers to rendered text, not original publisher PDF. An independent partial journal issue contains first article page only."
     },
     {
       "pmid": "22941188",
@@ -3519,13 +3598,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/(sici)1096-8628(19990604)84:4<346::aid-ajmg7>3.0.co;2-e",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:12362:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://escholarship.org/uc/item/50d208ch",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:12362:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-10340649-rendered.txt",
+      "fulltext_sha256": "ea95c0c28ab06dd01862408ce86243eb4262b8d52ee1cf825e825a915258d009",
+      "body_characters": 23650,
+      "access_note": "Complete UC Irvine repository PDF reviewed through web rendering; hash covers rendered text."
     },
     {
       "pmid": "10492163",
@@ -3561,13 +3648,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/13793",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10471:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/12790986_Haploinsufficiency_of_CBFA2_causes_familial_thrombocytopenia_with_propensity_to_develop_acute_myelogenous_leukaemia",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10471:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-10508512-rendered.txt",
+      "fulltext_sha256": "4dcc70bb991f8a90823beddfa8cff930ea4bcc4085d2a0a525eb9d8958aa2486",
+      "body_characters": 25854,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "10514502",
@@ -3582,13 +3677,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1074/jbc.274.42.30132",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3495:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://orbi.uliege.be/bitstream/2268/23452/1/Lopez%20et%20al%201999.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3495:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-10514502.pdf",
+      "text_cache_file": "OA2-10514502.txt",
+      "fulltext_sha256": "0be535e25f94fd8f5145f3a2d36b17360c517a83ab07f70c41669a05ca58b4aa",
+      "body_characters": 57433
     },
     {
       "pmid": "10521299",
@@ -3712,15 +3815,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC203359/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://doi.org/10.1093/emboj/19.12.3004",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=203359",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10471:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10471:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-10856244.html",
+      "text_cache_file": "HTML-10856244.txt",
+      "fulltext_sha256": "7878c683cf3873f8e3095f6e9b03881874b0a09eb35b78935e04751dad160c00",
+      "body_characters": 58833
     },
     {
       "pmid": "11062460",
@@ -3886,13 +3997,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1182/blood.v99.4.1364",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10471:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/14700417/In_vitro_analyses_of_known_and_novel_RUNX1_AML1_mutations_in_dominant_familial_platelet_disorder_with_predisposition_to_acute_myelogenous_leukemia_implications_for_mechanisms_of_pathogenesis",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10471:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-11830488-rendered.txt",
+      "fulltext_sha256": "a5d36d1f1f26c8192d4dfc96f773268ab0ea3dc4b8a3095b5cdff12b4e3e7c5f",
+      "body_characters": 32720,
+      "access_note": "Public author-sharing article rendering; hash refers to rendered text."
     },
     {
       "pmid": "11861370",
@@ -3951,13 +4070,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1056/NEJMoa020152",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10683:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.gim.org.uk/germ.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10683:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "SEARCH-12000816.pdf",
+      "text_cache_file": "SEARCH-12000816.txt",
+      "fulltext_sha256": "41b0a3a9c60fddde185b65dc084974216b20aa1023515a79beb7c3983553171c",
+      "body_characters": 56081
     },
     {
       "pmid": "12065746",
@@ -3972,13 +4099,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1126/science.1073834",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1101:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/11308327_Biallelic_Inactivation_of_BRCA2_in_Fanconi_Anemia",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1101:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-12065746-rendered.txt",
+      "fulltext_sha256": "ebd8982ea4996d5f59640280d52d15ce8a065eb64500aa3b2b6a01ffe8e9f7b8",
+      "body_characters": 23931,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "12094328",
@@ -4037,13 +4172,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1048",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:16783:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/13924368/HRPT2_encoding_parafibromin_is_mutated_in_hyperparathyroidism_jaw_tumor_syndrome",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:16783:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-12434154-rendered.txt",
+      "fulltext_sha256": "a60941209db6f43668763937958115fcb03628c0a134598eb49e0a6ce33aaef1",
+      "body_characters": 31004,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "12658451",
@@ -4100,15 +4243,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC402145/unicode",
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/21802593_Oncogenic_Point_Mutations_in_Exon_20_of_the_RB1_Gene_in_Families_Showing_Incomplete_Penetrance_and_Mild_Expression_of_the_Retinoblastoma_Phenotype",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=402145",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9884:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9884:germline",
+          "decision": "needs_supplementary_or_additional_review"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-1352883-rendered.txt",
+      "fulltext_sha256": "f5535162eea477c35a5bedd96273d2e26863bc6b18ae9df9db990ef9080c0391",
+      "body_characters": 16449,
+      "access_note": "Public author-sharing rendering of scanned article; hash covers rendered results excerpts."
     },
     {
       "pmid": "14576433",
@@ -4299,15 +4450,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2564630/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/7904758_Cleft_lippalate_and_CDH1E-cadherin_mutations_in_families_with_hereditary_diffuse_gastric_cancer",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2564630",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1748:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1748:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-15831593-rendered.txt",
+      "fulltext_sha256": "ada8552fe284e6c576451882dfbfcd1504c5af830f61650da29b1945e77f7102",
+      "body_characters": 22785,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts."
     },
     {
       "pmid": "15872200",
@@ -4343,13 +4502,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1093/hmg/ddi227",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10681:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/7755724_Accumulation_of_Krebs_cycle_intermediates_and_over-expression_of_HIF1a_in_tumours_which_result_from_germline_FH_and_SDH_mutations",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10681:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-15987702-rendered.txt",
+      "fulltext_sha256": "8a5ab60360cd2d408227543fa4264907aed36e90c26f54d2cd8f141bd5a56800",
+      "body_characters": 24614,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts."
     },
     {
       "pmid": "16116421",
@@ -4385,13 +4552,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1625",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:20473:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/25556311/The_DNA_helicase_BRIP1_is_defective_in_Fanconi_anemia_complementation_group_J",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:20473:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-16116423-rendered.txt",
+      "fulltext_sha256": "c719a128f55e3392ba1473fecb3e5f4bf9b4c91f388761f98f1dd8eed01cc996",
+      "body_characters": 13010,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "16169856",
@@ -4587,15 +4762,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1618815/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://authors.library.caltech.edu/records/970nj-ykk54/files/WALpnas06.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1618815",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10681:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10681:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-17056719.pdf",
+      "text_cache_file": "OA2-17056719.txt",
+      "fulltext_sha256": "8bfde4a359e34b2e60cc96cefed09c275b286834c5c66431720f7cdc2fae8a09",
+      "body_characters": 37611
     },
     {
       "pmid": "17200668",
@@ -4658,13 +4841,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1942",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:26144:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/25088931/Fanconi_anemia_is_associated_with_a_defect_in_the_BRCA2_partner_PALB2",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:26144:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-17200672-rendered.txt",
+      "fulltext_sha256": "3d9eeb02a7df5ecbbf1d6085a915899398ed997b15189e4ba2ba41b97ebed021",
+      "body_characters": 16637,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "17878164",
@@ -4700,13 +4891,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/humu.20616",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:5173:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/13012198/Mutation_analysis_in_Costello_syndrome_functional_and_structural_characterization_of_the_HRAS_p_Lys117Arg_mutation",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:5173:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-17979197-rendered.txt",
+      "fulltext_sha256": "719f5dfeff1f94e5db4f2dcbdfc8a59dbcd3051b2b33298e87cfa588c5796d55",
+      "body_characters": 30491,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "19035362",
@@ -4742,13 +4941,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.283",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11529:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/23680449_Heritable_somatic_methylation_and_inactivation_of_MSH2_in_families_with_Lynch_syndrome_due_to_deletion_of_the_3%27_exons_of_TACSTD1",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11529:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-19098912-rendered.txt",
+      "fulltext_sha256": "1f7959e629e9728da0c731e74e7026ad736bbee372750c038eda19e0c781f600",
+      "body_characters": 23029,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts."
     },
     {
       "pmid": "19177550",
@@ -4811,13 +5018,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1111/j.1365-2141.2009.07894.x",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7989:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://air.unimi.it/bitstream/2434/668246/2/Germ-line%20mutation.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7989:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-19775298.pdf",
+      "text_cache_file": "OA-19775298.txt",
+      "fulltext_sha256": "9d9889111e724f2e196bf475dee7066054b85e4f140b67a89ecd2d8f4477a478",
+      "body_characters": 21604
     },
     {
       "pmid": "19966803",
@@ -4978,13 +5193,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/humu.21446",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11529:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://hal.science/hal-00618183/document",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11529:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-21309036.pdf",
+      "text_cache_file": "OA-21309036.txt",
+      "fulltext_sha256": "35b0f55f6e029952db89607a5080ff54dc226f011fee6ca33b20eea7e63b0ffd",
+      "body_characters": 107402
     },
     {
       "pmid": "21467542",
@@ -4999,13 +5222,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1182/blood-2011-02-336537",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:29186:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://zenodo.org/records/14348770/files/fulltext.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:29186:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA6-21467542.pdf",
+      "text_cache_file": "OA6-21467542.txt",
+      "fulltext_sha256": "87f63826e206868810d8102ef6b45e5f514546774a4fdd34b4f22e79a4f7e658",
+      "body_characters": 58336
     },
     {
       "pmid": "2164159",
@@ -5222,15 +5453,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3714670/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://fileserver-az.core.ac.uk/download/83527680.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3714670",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:4171:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:4171:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-23223431-rendered.txt",
+      "fulltext_sha256": "87f0e5fdbdd18b695c9725a933544b5ddc6e81c391c6c1691920db67ef3fcb63",
+      "body_characters": 23827,
+      "access_note": "Primary published Blood paper embedded in public institutional dissertation; hash covers web-rendered excerpts, not PDF."
     },
     {
       "pmid": "23269703",
@@ -5299,13 +5538,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1111/cge.12225",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11103:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://mhlw-grants.niph.go.jp/system/files/2013/133151/201324129A/201324129A0010.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11103:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "SEARCH-23815551.pdf",
+      "fulltext_sha256": "0effc5bb60603881c6ea02220e28ab3793c39548cabe399ba2b45a1dad6fe1f2",
+      "body_characters": 0,
+      "access_note": "Scanned government-hosted multi-paper PDF; first article reviewed via web PDF rendering."
     },
     {
       "pmid": "24793288",
@@ -5421,15 +5668,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4863475/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/58905724/Point_Mutations_in_Exon_1B_of_APC_Reveal_Gastric_Adenocarcinoma_and_Proximal_Polyposis_of_the_Stomach_as_a_Familial_Adenomatous_Polyposis_Variant",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4863475",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:583:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:583:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-27087319-rendered.txt",
+      "fulltext_sha256": "d3511e44d36f75e3f5782be84c0699359666143f5a8b2cf9c43f6ce614e52477",
+      "body_characters": 27621,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "28969599",
@@ -6029,13 +6284,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1126/science.276.5311.404",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7010:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/14114618_Positional_Cloning_of_the_Gene_for_Multiple_Endocrine_Neoplasia-Type_1",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7010:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-9103196-rendered.txt",
+      "fulltext_sha256": "37358a6570387d27b6c3eec4682389dfedd452ef8e18b340bb799ec4374a0abc",
+      "body_characters": 20481,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts."
     },
     {
       "pmid": "9140396",
@@ -6071,13 +6334,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1126/science.277.5327.805",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:12362:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.eur.nl/ws/files/46310719/980916_Slegtenhorst_%20Marjon%20Annette%20van.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:12362:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-9242607-rendered.txt",
+      "fulltext_sha256": "b007b1fadf6c56e8d090eb35aac08de1a2e7197a9d5ce5c542a0fa90b42e040a",
+      "body_characters": 24457,
+      "access_note": "Primary Science article reprinted with permission in institutional thesis, chapter 2.6.3; hash covers rendered text."
     },
     {
       "pmid": "9259288",
@@ -6391,6 +6662,10 @@
       "body_characters": 34487,
       "reviewed_claims": [
         {
+          "record_id": "gene:HGNC:6119:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
           "record_id": "gene:HGNC:6913:somatic",
           "decision": "supports_specific_claim"
         },
@@ -6424,7 +6699,6 @@
         "gene:HGNC:1785:somatic",
         "gene:HGNC:3690:somatic",
         "gene:HGNC:6116:somatic",
-        "gene:HGNC:6119:somatic",
         "gene:HGNC:7797:somatic",
         "gene:HGNC:8986:somatic",
         "gene:HGNC:24712:somatic",
@@ -6543,11 +6817,23 @@
       "body_characters": 35478,
       "reviewed_claims": [
         {
+          "record_id": "gene:HGNC:1582:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:1785:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
           "record_id": "gene:HGNC:20604:somatic",
           "decision": "supports_specific_claim"
         },
         {
           "record_id": "gene:HGNC:6119:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:6913:somatic",
           "decision": "supports_specific_claim"
         },
         {
@@ -6563,7 +6849,15 @@
           "decision": "supports_specific_claim"
         },
         {
+          "record_id": "disruption:disruption-HGNC-1785",
+          "decision": "supports_specific_claim"
+        },
+        {
           "record_id": "disruption:disruption-HGNC-20604",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-6913",
           "decision": "supports_specific_claim"
         },
         {
@@ -6572,14 +6866,9 @@
         }
       ],
       "remaining_claim_record_ids": [
-        "gene:HGNC:1582:somatic",
-        "gene:HGNC:1785:somatic",
         "gene:HGNC:3690:somatic",
-        "gene:HGNC:6913:somatic",
         "gene:HGNC:12766:somatic",
         "gene:HGNC:777:somatic",
-        "disruption:disruption-HGNC-1785",
-        "disruption:disruption-HGNC-6913",
         "disruption:disruption-HGNC-777"
       ]
     },
@@ -6674,26 +6963,53 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.3525",
-      "reviewed_claims": [],
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/297380661_Genomic_analysis_identifies_new_drivers_and_progression_pathways_in_skin_basal_cell_carcinoma",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6514:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:9323:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:9585:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:9647:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11119:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-6514",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "disruption:disruption-HGNC-9585",
+          "decision": "supports_specific_claim"
+        }
+      ],
       "remaining_claim_record_ids": [
         "gene:HGNC:4591:somatic",
         "gene:HGNC:1509:somatic",
         "gene:HGNC:18782:somatic",
-        "gene:HGNC:6514:somatic",
         "gene:HGNC:7579:somatic",
         "gene:HGNC:9277:somatic",
-        "gene:HGNC:9323:somatic",
-        "gene:HGNC:9585:somatic",
-        "gene:HGNC:9647:somatic",
-        "gene:HGNC:11119:somatic",
         "gene:HGNC:11986:somatic",
-        "disruption:disruption-HGNC-1509",
-        "disruption:disruption-HGNC-6514",
-        "disruption:disruption-HGNC-9585"
-      ]
+        "disruption:disruption-HGNC-1509"
+      ],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-26950094-rendered.txt",
+      "fulltext_sha256": "e5592f65108edfd0d7e4766e0e26672259e27634de13ee7250d58e18ccbef47b",
+      "body_characters": 23907,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts; remaining gene claims pending."
     },
     {
       "pmid": "29713087",
@@ -6804,6 +7120,10 @@
           "decision": "supports_specific_claim"
         },
         {
+          "record_id": "gene:HGNC:6995:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
           "record_id": "disruption:disruption-HGNC-11920",
           "decision": "supports_specific_claim"
         }
@@ -6812,7 +7132,6 @@
         "gene:HGNC:24948:somatic",
         "gene:HGNC:4933:somatic",
         "gene:HGNC:13178:somatic",
-        "gene:HGNC:6995:somatic",
         "gene:HGNC:15524:somatic",
         "gene:HGNC:8619:somatic",
         "gene:HGNC:11648:somatic",
@@ -6880,21 +7199,30 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/nature14666",
-      "reviewed_claims": [],
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/21093250/Non_coding_recurrent_mutations_in_chronic_lymphocytic_leukaemia",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:13178:somatic",
+          "decision": "supports_specific_claim"
+        }
+      ],
       "remaining_claim_record_ids": [
         "gene:HGNC:591:somatic",
         "gene:HGNC:1917:somatic",
         "gene:HGNC:3060:somatic",
         "gene:HGNC:3239:somatic",
         "gene:HGNC:4004:somatic",
-        "gene:HGNC:13178:somatic",
         "gene:HGNC:8071:somatic",
         "gene:HGNC:17284:somatic",
         "gene:HGNC:12825:somatic"
-      ]
+      ],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-26200345-rendered.txt",
+      "fulltext_sha256": "913e5c3d75382b1687594797e13a70a241a1367e09ec61de8b3ab49eab4f1ba6",
+      "body_characters": 29107,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text; other gene claims remain pending."
     },
     {
       "pmid": "30617194",
@@ -6957,23 +7285,47 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6428665/unicode",
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://nmcdn.io/e186d21f8c7946a19faed23c3da2f0da/175261a1e3e046a184f06b50a03913b7/files/news/genome-wide-discovery-of-somatic-coding-and-noncoding-mutations-in-pediatric-endemic-and-sporadic-burkitt-lymphoma-published-in-blood/article.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=6428665",
-      "reviewed_claims": [],
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1585:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:13590:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:3819:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:5362:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:15524:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:8647:somatic",
+          "decision": "supports_specific_claim"
+        }
+      ],
       "remaining_claim_record_ids": [
-        "gene:HGNC:1585:somatic",
         "gene:HGNC:1789:somatic",
-        "gene:HGNC:13590:somatic",
-        "gene:HGNC:3819:somatic",
-        "gene:HGNC:5362:somatic",
-        "gene:HGNC:15524:somatic",
-        "gene:HGNC:8647:somatic",
         "gene:HGNC:29529:somatic",
         "disruption:disruption-HGNC-1789"
-      ]
+      ],
+      "format": "pdf",
+      "cache_file": "SEARCH-30617194.pdf",
+      "text_cache_file": "SEARCH-30617194.txt",
+      "fulltext_sha256": "bb35f06e910173766a3c034a11ccd153bd62b2d1f022e8d19bcdf405f93ea786",
+      "body_characters": 102008
     },
     {
       "pmid": "30275490",
@@ -7368,14 +7720,25 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1511",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11772:germline",
-        "gene:HGNC:11773:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/8001481_A_syndrome_of_altered_cardiovascular_craniofacial_neurocognitive_and_skeletal_development_caused_by_mutations_in_TGFBR1_or_TGFBR2",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11772:germline",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:11773:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-15731757-rendered.txt",
+      "fulltext_sha256": "49a032a3f138523756a3a902052adb9022930583d288923888ac26f6aaea0d67",
+      "body_characters": 22572,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text excerpts."
     },
     {
       "pmid": "17273969",
@@ -7454,16 +7817,27 @@
           "part": "somatic"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3309757/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://shipplab.dana-farber.org/uploads/1/3/8/7/138750603/lohr-jg-et-al-2012-proc-natl-acad-sci-usa.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3309757",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7067:somatic",
-        "gene:HGNC:6995:somatic"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7067:somatic",
+          "decision": "supports_specific_claim"
+        },
+        {
+          "record_id": "gene:HGNC:6995:somatic",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "SEARCH-22343534.pdf",
+      "text_cache_file": "SEARCH-22343534.txt",
+      "fulltext_sha256": "a362a0266db1c3b6cedc08701904425825002f647ff3a3eec269ec747eee0745",
+      "body_characters": 56421
     },
     {
       "pmid": "22366783",
@@ -7558,14 +7932,25 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1093/hmg/ddt366",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11110:germline",
-        "gene:HGNC:18040:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://openaccess.acibadem.edu.tr/bitstreams/3a99fe67-f703-4513-9f81-cba66c9577cd/download",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11110:germline",
+          "decision": "not_supporting_report_claim"
+        },
+        {
+          "record_id": "gene:HGNC:18040:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-23906836.pdf",
+      "text_cache_file": "OA-23906836.txt",
+      "fulltext_sha256": "3ae92f4b0a0c696d33f38bdc4b754c7d4486f8a6d60bc959dcba85e7b79a36e4",
+      "body_characters": 97359
     },
     {
       "pmid": "24523625",
@@ -8010,15 +8395,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC408126/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/5335/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=408126",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:43:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:43:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-10074494.pdf",
+      "text_cache_file": "OA-10074494.txt",
+      "fulltext_sha256": "5513659c2f2c62033e2d3ad26e62e095396c9ec758789f2cc04407cd50888e20",
+      "body_characters": 26938
     },
     {
       "pmid": "10074495",
@@ -8033,15 +8426,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC408129/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://doi.org/10.1172/jci5687",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=408129",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:43:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:43:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-10074495.html",
+      "text_cache_file": "HTML-10074495.txt",
+      "fulltext_sha256": "c91b0a8a67bb0f84972c02373f1dde74fbe89c783fce0b31c7582b735f5ab55c",
+      "body_characters": 38236
     },
     {
       "pmid": "10092300",
@@ -8077,13 +8478,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/7701",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:5439:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/8829256/A_human_IFNGR1_small_deletion_hotspot_associated_with_dominant_susceptibility_to_mycobacterial_infection",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:5439:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-10192386-rendered.txt",
+      "fulltext_sha256": "917d986aba801af32fb29fed0dfb29cba2c63f4aa26d33b38e2b2521ff6df015",
+      "body_characters": 30676,
+      "access_note": "Public author-sharing rendering of primary article; hash covers rendered text."
     },
     {
       "pmid": "10204841",
@@ -8312,13 +8721,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1046/j.1523-1747.1999.00614.x",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2214:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.sciencedirect.com/science/article/pii/S0022202X15405184/pdfft?md5=0bad6300734350b0c4cb6bc245e5d22e&pid=1-s2.0-S0022202X15405184-main.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2214:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-10383749-rendered.txt",
+      "fulltext_sha256": "c7fb3ba4e68f1613ce5ece765f62cd0c8ec012d03f59b7328cb70dd38235ab74",
+      "body_characters": 29151,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "10385121",
@@ -8375,13 +8792,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1126/science.285.5425.263",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9181:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/112225605/hRAD30_Mutations_in_the_Variant_Form_of_Xeroderma_Pigmentosum",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9181:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html_rendered_text",
+      "cache_file": "SEARCH-10398605-rendered.txt",
+      "fulltext_sha256": "61383e2474a3377a87c26b30c6d5fa60ce6b7f11a211ebc960b02bcfcddf4eec",
+      "body_characters": 22774,
+      "access_note": "Public author-sharing rendering of original paper with adjacent unrelated article text; hash covers rendered text."
     },
     {
       "pmid": "10400625",
@@ -8612,13 +9037,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/s0092-8674(00)81646-3",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:15979:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://eprints.qut.edu.au/134320/1/134320.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:15979:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-10535733.pdf",
+      "text_cache_file": "OA-10535733.txt",
+      "fulltext_sha256": "6eb07ecaa5ab781ea051d4bd39281f876f27c948c26f61afe0dd4bf215b8294e",
+      "body_characters": 77604
     },
     {
       "pmid": "10545954",
@@ -10148,13 +10581,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1182/blood.v97.11.3327",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:17820:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://zenodo.org/records/14431159/files/fulltext.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:17820:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA4-11369620.pdf",
+      "text_cache_file": "OA4-11369620.txt",
+      "fulltext_sha256": "aedcc109d985ff63ff6ee90a58bb2325cd00d16be88ebbcf776922efa6dcc261",
+      "body_characters": 47996
     },
     {
       "pmid": "11371508",
@@ -10297,13 +10738,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1161/01.str.32.8.1767",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7883:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://helda.helsinki.fi/server/api/core/bitstreams/dbe71d82-247a-4c9a-be4a-d95522f79ac8/content",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7883:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-11486103.pdf",
+      "text_cache_file": "OA-11486103.txt",
+      "fulltext_sha256": "37318dffd3bb72a009b763581c5e2b6c09abdf195d5d780009225bc0a5ef39ff",
+      "body_characters": 83913
     },
     {
       "pmid": "11489998",
@@ -10818,15 +11267,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC150877/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://doi.org/10.1172/jci200214192",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=150877",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11825:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11825:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-11854318.html",
+      "text_cache_file": "HTML-11854318.txt",
+      "fulltext_sha256": "3c99c907ea7f98a59452df9fd2e55619c2e93309a82af740a5508c32f30e8940",
+      "body_characters": 36719
     },
     {
       "pmid": "11854319",
@@ -10841,15 +11298,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC150790/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://doi.org/10.1172/jci200214341",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=150790",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11825:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11825:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-11854319.html",
+      "text_cache_file": "HTML-11854319.txt",
+      "fulltext_sha256": "8aa0bc604441892a7a3b3332a795b489c5b0a214c6855fbbe86dece4e375ba82",
+      "body_characters": 42060
     },
     {
       "pmid": "11865300",
@@ -11344,15 +11809,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC137753/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://cdr.lib.unc.edu/downloads/xw42nh101",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=137753",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6768:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6768:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-12432092.pdf",
+      "text_cache_file": "OA-12432092.txt",
+      "fulltext_sha256": "fdc6bea869076321e8c4d4057b990bc8992a9d4724ce517edc615696d42af9c6",
+      "body_characters": 49634
     },
     {
       "pmid": "12434152",
@@ -12353,13 +12826,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1046/j.1523-1747.2003.12499.x",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3700:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://digital.csic.es/bitstream/10261/39437/3/Germline_2003.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3700:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-14632190.pdf",
+      "text_cache_file": "OA2-14632190.txt",
+      "fulltext_sha256": "3152f66e422af4361d4d2cedd0becc91c243467b047a0ca0447de7395189ea99",
+      "body_characters": 21567
     },
     {
       "pmid": "14639529",
@@ -12531,15 +13012,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC338262/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/19081/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=338262",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3680:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3680:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-14966565.pdf",
+      "text_cache_file": "OA-14966565.txt",
+      "fulltext_sha256": "42189911c411b7763187557a5d5b24ba032a4bc495519114fd630cd61b278763",
+      "body_characters": 50643
     },
     {
       "pmid": "15004558",
@@ -12971,15 +13460,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC522785/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://link.springer.com/content/pdf/10.1038/sj.emboj.7600375.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=522785",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9154:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9154:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-15385968.pdf",
+      "text_cache_file": "OA-15385968.txt",
+      "fulltext_sha256": "aff2b6d51973c4f5394792b7a843a6e3b055a16779c1ba5e777c32b43cf898f9",
+      "body_characters": 120884
     },
     {
       "pmid": "15467982",
@@ -13038,13 +13535,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1458",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3583:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/171783116/X_linked_inheritance_of_Fanconi_anemia_complementation_group_B",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3583:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-15502827-rendered.txt",
+      "fulltext_sha256": "dbf8c7aa7c2bc569e3fa62e50c633facbdbfc69dfb47a9b172abc0c853e7cf2f",
+      "body_characters": 31776,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "15525722",
@@ -13273,15 +13778,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1199295/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.uva.nl/ws/files/3901512/45835_207985y.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1199295",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3373:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3373:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-15706485.pdf",
+      "text_cache_file": "OA2-15706485.txt",
+      "fulltext_sha256": "816c51e8ba1007cc0ec597ea37905d0da8037431d002ad59263bbbcf03c218d6",
+      "body_characters": 53544
     },
     {
       "pmid": "15713641",
@@ -13487,13 +14000,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1056/NEJMoa042980",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11730:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa042980",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11730:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-15814878-rendered.txt",
+      "fulltext_sha256": "5ece1380d43b0fea4abbc9d50167adcecbd181809fd31edc4558d8a1bd6308c6",
+      "body_characters": 27502,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "15821733",
@@ -13529,13 +14050,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1546",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7559:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/7914536_MYCN_haploinsufficiency_is_associated_with_reduced_brain_size_and_intestinal_atresia_in_Feingold_syndrome",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7559:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-15821734-rendered.txt",
+      "fulltext_sha256": "f4e24a10ea9aa42605063d82969e44e8190dbe58d2670b5c09eba71dea24eacf",
+      "body_characters": 23231,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "15827093",
@@ -13594,15 +14123,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1087158/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/22760/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1087158",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2197:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2197:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-15864348.pdf",
+      "text_cache_file": "OA-15864348.txt",
+      "fulltext_sha256": "d10b4b7beea11fde8f440e91f79c14b686c5a13c5ba5d8ff2a589f302c4d2269",
+      "body_characters": 62513
     },
     {
       "pmid": "15870292",
@@ -13856,15 +14393,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1317614/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://cdr.lib.unc.edu/downloads/c821gs62f",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1317614",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:16262:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:16262:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-16354681.pdf",
+      "text_cache_file": "OA-16354681.txt",
+      "fulltext_sha256": "ed28839cea8bb16160776e8edaa6e38d88030230799c1f1af2c7a088e21a1e9b",
+      "body_characters": 83435
     },
     {
       "pmid": "16357105",
@@ -14284,15 +14829,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1472477/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://cdr.lib.unc.edu/downloads/4x51hr429",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1472477",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11195:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11195:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-16651659.pdf",
+      "text_cache_file": "OA-16651659.txt",
+      "fulltext_sha256": "cba364b99a62af326ee3259f3a23270e1e62e4565fe0d58437127dbd24c6c42c",
+      "body_characters": 92292
     },
     {
       "pmid": "16728643",
@@ -14397,15 +14950,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC296608/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/114607/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=296608",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:90:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:90:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-1692038.pdf",
+      "text_cache_file": "OA-1692038.txt",
+      "fulltext_sha256": "474760fc5c26b7bc23b0df0c6646771a4ea242d7905611e7219bcbd14477c473",
+      "body_characters": 69480
     },
     {
       "pmid": "16923396",
@@ -14759,13 +15320,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1939",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11187:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://digital.library.unt.edu/ark:/67531/metadc879496/m2/1/high_res_d/918659.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11187:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-17143282.pdf",
+      "text_cache_file": "OA-17143282.txt",
+      "fulltext_sha256": "36cc3db7dbb34ba5b46c93703b8aed1a9d7459045b4da21672e25600b3151da9",
+      "body_characters": 33754
     },
     {
       "pmid": "17143285",
@@ -14912,13 +15481,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1210/jc.2006-2513",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:358:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://orbi.uliege.be/bitstream/2268/11949/1/Aryl%20hydrocarbon.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:358:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA5-17244780.pdf",
+      "text_cache_file": "OA5-17244780.txt",
+      "fulltext_sha256": "cbc12fdc876c243a9dfc764e0de96bc6673cef77dbb80aaffd6999704dd29676",
+      "body_characters": 50196
     },
     {
       "pmid": "17262014",
@@ -15331,15 +15908,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC295753/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/115507/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=295753",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6677:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6677:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-1752947.pdf",
+      "text_cache_file": "OA-1752947.txt",
+      "fulltext_sha256": "bbcce3994bd7459518145eed741d2b931b5e3c50d706086ef2f84efeb7aa7bd7",
+      "body_characters": 71785
     },
     {
       "pmid": "17551924",
@@ -15396,13 +15981,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ajmg.a.31793",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3522:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://zenodo.org/records/1229113/files/article.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3522:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-17567890.pdf",
+      "text_cache_file": "OA2-17567890.txt",
+      "fulltext_sha256": "8679d30f67d8e85195d535a3206bb4cd8c02dfeaf3c36ffa75b02761f3483ad6",
+      "body_characters": 30105
     },
     {
       "pmid": "17567962",
@@ -15987,15 +16580,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2268172/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://usiena-air.unisi.it/bitstream/11365/36367/1/Castelletti%202008%20Proc%20Natl%20Acad%20Sci%20USA.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2268172",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3778:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3778:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-18268355.pdf",
+      "text_cache_file": "OA2-18268355.txt",
+      "fulltext_sha256": "ffea7f917332082cc0cc5be9cc8c1598af8c87c5469d2597f79d4bd9d35747e7",
+      "body_characters": 77848
     },
     {
       "pmid": "18297069",
@@ -16052,13 +16653,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1093/hmg/ddn116",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:27230:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://zenodo.org/records/14336446/files/fulltext.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:27230:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA5-18411254.pdf",
+      "text_cache_file": "OA5-18411254.txt",
+      "fulltext_sha256": "9fdf5335401d34ab089c0ef196be9989001f65d859271ff5814084321098c802",
+      "body_characters": 62509
     },
     {
       "pmid": "18425120",
@@ -16159,13 +16768,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1093/tropej/fmn034",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10555:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://orbi.uliege.be/bitstream/2268/7328/1/SCA2%20paper.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10555:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-18499737.pdf",
+      "text_cache_file": "OA2-18499737.txt",
+      "fulltext_sha256": "e1ee54b40bccea0bff4432bb1b90f2db543caeffc99b4bf11798058d801be1f8",
+      "body_characters": 16317
     },
     {
       "pmid": "18508787",
@@ -16180,13 +16797,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.3324/haematol.13210",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3374:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://haematologica.org/article/download/4915/19933",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3374:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-18508787.pdf",
+      "text_cache_file": "OA-18508787.txt",
+      "fulltext_sha256": "7d284eaaeb6a9a0d8f01ff2d12aedebd6c1d0bdab984bba0dac234066863425d",
+      "body_characters": 22699
     },
     {
       "pmid": "18596921",
@@ -16201,15 +16826,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2441855/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/34538/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2441855",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3686:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3686:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-18596921.pdf",
+      "text_cache_file": "OA-18596921.txt",
+      "fulltext_sha256": "639836f53a4373d6baa42601406cc565445c4417a2432e98f9d2aa7e9c6b5323",
+      "body_characters": 75379
     },
     {
       "pmid": "18602572",
@@ -16444,15 +17077,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2613452/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/37141/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2613452",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9413:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9413:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-19075392.pdf",
+      "text_cache_file": "OA-19075392.txt",
+      "fulltext_sha256": "65c3c6412a861658d88920d801ed794302ca16143b0020277044a9d44d48a2a7",
+      "body_characters": 70150
     },
     {
       "pmid": "19079258",
@@ -17005,15 +17646,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2673872/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/37901/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2673872",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6171:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6171:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-19425169.pdf",
+      "text_cache_file": "OA-19425169.txt",
+      "fulltext_sha256": "6bdc8a61434e8ec081b5999fa4d9fa4ff977add6e2b040d527985f3ac41a912a",
+      "body_characters": 61002
     },
     {
       "pmid": "19438935",
@@ -17242,15 +17891,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2848840/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://inserm.hal.science/inserm-00406331/document",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=2848840",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6996:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6996:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-19592390.pdf",
+      "text_cache_file": "OA-19592390.txt",
+      "fulltext_sha256": "9cddab7da79e23267a1f15f94137d4b9b897e9c47222435173be81268e977cf3",
+      "body_characters": 51045
     },
     {
       "pmid": "19620979",
@@ -17530,13 +18187,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1136/jmg.2009.071688",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6470:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.uva.nl/ws/files/1261799/101572_342052.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6470:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-19846429.pdf",
+      "text_cache_file": "OA-19846429.txt",
+      "fulltext_sha256": "aedcbc35faa5c16346c05dbe061a40643e9c6d971803c37edec9044a69e545b9",
+      "body_characters": 63378
     },
     {
       "pmid": "19853239",
@@ -18891,13 +19556,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.861",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6913:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repisalud.isciii.es/rest/api/core/bitstreams/3723a167-2c0a-4d8b-9791-05fa2ef55566/content",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6913:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-21685915-rendered.txt",
+      "fulltext_sha256": "16aa0a15523593de9e310e974866bfde4f7d96de35fcfa13f3f6e82841356e7c",
+      "body_characters": 27597,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "21706002",
@@ -18961,15 +19634,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3155157/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.sciencedirect.com/science/article/pii/S0002929711002606/pdfft?md5=eae433c015d049c976e557fd135a1b79&pid=1-s2.0-S0002929711002606-main.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3155157",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:21316:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:21316:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-21782149-rendered.txt",
+      "fulltext_sha256": "b51bbcd7043ce55c9655d00d8fbbe2c1fd0221cf797eef9be1334d71f864fed2",
+      "body_characters": 29371,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "21802062",
@@ -19229,15 +19910,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3248925/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://haematologica.org/article/download/6195/32229",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3248925",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1232:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1232:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-21933857.pdf",
+      "text_cache_file": "OA-21933857.txt",
+      "fulltext_sha256": "df04cc5c2ed83de58a0ddc3f6d659a448df0fe02b527b2ad90fddabfb40b2ab1",
+      "body_characters": 49994
     },
     {
       "pmid": "21979934",
@@ -19525,15 +20214,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3257956/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/18388882/Mutations_in_EZH2_Cause_Weaver_Syndrome",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3257956",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3527:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3527:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-22177091-rendered.txt",
+      "fulltext_sha256": "3157ced8fcaa72cb1a8eb5c5b59461ec1bfadaff9647a5e24cb64748ee2eabd6",
+      "body_characters": 30251,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22184204",
@@ -19653,15 +20350,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3276662/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/47886460/Mutations_in_SRCAP_Encoding_SNF2_Related_CREBBP_Activator_Protein_Cause_Floating_Harbor_Syndrome",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3276662",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:16974:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:16974:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-22265015-rendered.txt",
+      "fulltext_sha256": "6c37c7427227afb8623ba587653b4230c43458a37886b7ef4d07a4420be06938",
+      "body_characters": 26847,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22265016",
@@ -19676,15 +20381,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3276661/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/91519725/RHBDF2_Mutations_Are_Associated_with_Tylosis_a_Familial_Esophageal_Cancer_Syndrome",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3276661",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:20788:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:20788:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-22265016-rendered.txt",
+      "fulltext_sha256": "d15907f6c35e242624eb2511c13c26cd1e97562e25a8e25b5f2c57ac705ceac9",
+      "body_characters": 29583,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22266938",
@@ -19777,13 +20490,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.1071",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:28648:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/19019486/Germline_mutations_in_DIS3L2_cause_the_Perlman_syndrome_of_overgrowth_and_Wilms_tumor_susceptibility",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:28648:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-22306653-rendered.txt",
+      "fulltext_sha256": "46893a901c2a26f86fa5c1e26a38ceabea1601e0cba80983e930db103b70588c",
+      "body_characters": 30412,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22328086",
@@ -19798,15 +20519,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3465691/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://academic.oup.com/hmg/article-pdf/21/10/2205/17254642/dds035.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3465691",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2976:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2976:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-22328086-rendered.txt",
+      "fulltext_sha256": "0774ad46271844687e22a4713434db03ca39154ae507acea585cad1491ff5aaf",
+      "body_characters": 29153,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22366787",
@@ -19821,13 +20550,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.1105",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11098:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.esat.kuleuven.be/stadius/docs/NatLet_20120305.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11098:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-22366787-rendered.txt",
+      "fulltext_sha256": "9ed741559391ec076f2ace6543e1b7811787e01d755dc256674f5fa6d597a0a9",
+      "body_characters": 21289,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "22387013",
@@ -19842,15 +20579,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3309183/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repository.uantwerpen.be/docman/irua/dba9d1/5005.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3309183",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6408:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6408:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-22387013.pdf",
+      "text_cache_file": "OA-22387013.txt",
+      "fulltext_sha256": "fe873326c01756c71bdbb1bc3d819f635d653c83e5a0c3435a39c5ffc77037b9",
+      "body_characters": 51470
     },
     {
       "pmid": "22405089",
@@ -19888,15 +20633,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3343459/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://doi.org/10.1038/emboj.2012.11",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3343459",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11354:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11354:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-22415365.html",
+      "text_cache_file": "HTML-22415365.txt",
+      "fulltext_sha256": "21510237c3531913b7c81443a0e9588b76a7694e8d2de112c156125339279c7f",
+      "body_characters": 67834
     },
     {
       "pmid": "22419483",
@@ -20674,13 +21427,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/humu.22265",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:4392:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://iris.unito.it/bitstream/2318/142972/1/142972_Hum_Mut_4aperto.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:4392:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-23281139.pdf",
+      "text_cache_file": "OA2-23281139.txt",
+      "fulltext_sha256": "c52f4658e5f036082346c6e68b8465a6807eae13c57659681ef19c50d39cc526",
+      "body_characters": 49899
     },
     {
       "pmid": "2330056",
@@ -21236,15 +21997,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3644630/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://ddd.uab.cat/pub/artpub/2013/132517/amejouhum_a2013m5v92p800.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3644630",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3436:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3436:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-23623386.pdf",
+      "text_cache_file": "OA-23623386.txt",
+      "fulltext_sha256": "7da635bb9c221c63c53a7d23200c28523a92b12146c75cef5e45e662f05c8e1a",
+      "body_characters": 52417
     },
     {
       "pmid": "23623389",
@@ -21282,13 +22051,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/j.celrep.2013.04.007",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:5358:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://edoc.mdc-berlin.de/id/eprint/13026/1/13026oa.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:5358:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-23623495.pdf",
+      "text_cache_file": "OA-23623495.txt",
+      "fulltext_sha256": "a0a16786349f1eaceeea3022177510783d6d5d9d1d38e8ad65cfc12293e4f563",
+      "body_characters": 118749
     },
     {
       "pmid": "23643363",
@@ -21530,13 +22307,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1159/000351820",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:644:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repub.eur.nl/pub/41096/23774508.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:644:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA8-23774508.pdf",
+      "text_cache_file": "OA8-23774508.txt",
+      "fulltext_sha256": "c263ea7b72294d5c1e6e5bf26cca430a7c36b7cc6087e75d00500d260e675090",
+      "body_characters": 90803
     },
     {
       "pmid": "23778141",
@@ -22269,15 +23054,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3824114/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://lirias.kuleuven.be/retrieve/674f5bad-e7d8-40ad-acea-85c349aae2af",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3824114",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1917:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1917:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-24207121.pdf",
+      "text_cache_file": "OA-24207121.txt",
+      "fulltext_sha256": "b3107f716825e0145cdf15721545f1879a8ee6b5a5942592a45c8f2ad2fc8d95",
+      "body_characters": 73416
     },
     {
       "pmid": "24259288",
@@ -22506,13 +23299,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/j.bbrc.2013.12.143",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:25789:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/55598/EFL1_SBDS_journal.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:25789:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-24406167.pdf",
+      "text_cache_file": "OA-24406167.txt",
+      "fulltext_sha256": "5ba7f672c4830659d4eb2424ab5b9657ec7d88581cf945e0b0d958e15203e7ac",
+      "body_characters": 73560
     },
     {
       "pmid": "24424121",
@@ -22624,15 +23425,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3973091/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/70372/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=3973091",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2514:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2514:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-24614104.pdf",
+      "text_cache_file": "OA-24614104.txt",
+      "fulltext_sha256": "2eb1ac3076b242b0827f2e4afdda40a3c775259655a5c25e4d3025af36b0d2eb",
+      "body_characters": 96675
     },
     {
       "pmid": "24646103",
@@ -22849,15 +23658,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4055927/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/164945598/Inherited_biallelic_CSF3R_mutations_in_severe_congenital_neutropenia",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4055927",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2439:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2439:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-24753537-rendered.txt",
+      "fulltext_sha256": "e435484177fbdbdebd3a723af90cfc29d1fc1c13635447676186fa58a1d85e28",
+      "body_characters": 30833,
+      "access_note": "Publicly available primary full text reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "24796539",
@@ -22927,13 +23744,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
       "access_url": "https://doi.org/10.1038/ncomms5011",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11191:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11191:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "html",
+      "cache_file": "HTML-24886874.html",
+      "text_cache_file": "HTML-24886874.txt",
+      "fulltext_sha256": "3e030073f39b209ca36e5cf2242ba63eccab72a17920fd33831c6a9f7e237280",
+      "body_characters": 42208
     },
     {
       "pmid": "25028416",
@@ -23020,15 +23845,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4326722/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://uwo.scholaris.ca/bitstreams/bf0ace32-c5c1-43a8-8b9d-fa3a5e65e795/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4326722",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:132:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:132:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-25052316.pdf",
+      "text_cache_file": "OA-25052316.txt",
+      "fulltext_sha256": "ab46df4937cc1f69f155d92c06c63dc83957552ec0c40d7820ff65a897b84b28",
+      "body_characters": 71301
     },
     {
       "pmid": "25102098",
@@ -23196,15 +24029,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4191022/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/77162/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4191022",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11724:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11724:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-25202984.pdf",
+      "text_cache_file": "OA-25202984.txt",
+      "fulltext_sha256": "7bfe806f72a30a23597ec983a5f6327087b2b6fb82dd40b76f848018301edd4b",
+      "body_characters": 29528
     },
     {
       "pmid": "25217958",
@@ -23369,13 +24210,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1007/s00439-014-1498-1",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2514:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/9bbc8489-665c-4642-a0ff-4cbc52b279c9/download",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2514:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA5-25326669.pdf",
+      "text_cache_file": "OA5-25326669.txt",
+      "fulltext_sha256": "d929ca0b4248ffd30926083d1bf852cd4264b8514f794989b8043709b81184e9",
+      "body_characters": 75051
     },
     {
       "pmid": "25335493",
@@ -23813,13 +24662,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/jhg.2015.29",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:5009:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.nature.com/articles/jhg201529.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:5009:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-25809938-rendered.txt",
+      "fulltext_sha256": "faf0a881180a82daa0be8175f4f9731edb0c1b92a23ed77ea77d3a422848b8a9",
+      "body_characters": 29548,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "25814141",
@@ -24003,15 +24860,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4463202/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/78963/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4463202",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:8609:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:8609:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-25893599.pdf",
+      "text_cache_file": "OA-25893599.txt",
+      "fulltext_sha256": "a9f71024886153eba378bbf5419518ded768b09722ef0461deb0f560f77c1e28",
+      "body_characters": 63842
     },
     {
       "pmid": "25938944",
@@ -24026,13 +24891,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.3287",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:8028:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/276456229_A_germline_homozygous_mutation_in_the_base-excision_repair_gene_NTHL1_causes_adenomatous_polyposis_and_colorectal_cancer",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:8028:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-25938944-rendered.txt",
+      "fulltext_sha256": "ed6a1d34aea4a6647ebba69b6818146e0f6c23dc507150c34818ebda84a7a080",
+      "body_characters": 23785,
+      "access_note": "Publicly available primary full text reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "25959749",
@@ -24237,15 +25110,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4623570/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/79860/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4623570",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9302:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9302:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-26168268.pdf",
+      "text_cache_file": "OA-26168268.txt",
+      "fulltext_sha256": "50401c1de6e912a1fc093a20ea615bf441684bc5360217bcd96125aa4575d01c",
+      "body_characters": 82089
     },
     {
       "pmid": "26173930",
@@ -24358,15 +25239,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4573244/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://clinicforspecialchildren.org/wp-content/uploads/2015/08/Mutations-in-DDX3X.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4573244",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2745:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2745:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-26235985-rendered.txt",
+      "fulltext_sha256": "4b52a1a22d5cafceb447a0d11b3e26a69738a70bce64ce06b8df4997d8a39da2",
+      "body_characters": 26766,
+      "access_note": "Institution-hosted publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "26238514",
@@ -24402,13 +25291,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1136/jmedgenet-2015-103279",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3513:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/16644253/Old_gene_new_phenotype_mutations_in_heparan_sulfate_synthesis_enzyme_EXT2_leads_to_seizure_and_developmental_disorder_no_exostoses",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3513:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-26246518-rendered.txt",
+      "fulltext_sha256": "94dd48050c22bfb2d6c29c30275adbdb623c88e89e1f757d4959a537547e4105",
+      "body_characters": 32410,
+      "access_note": "Publicly rendered primary full text reviewed; hash covers rendered text."
     },
     {
       "pmid": "26253028",
@@ -25038,13 +25935,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ajmg.a.37506",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2092:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.researchgate.net/publication/292304871_CLTC_as_a_clinically_novel_gene_associated_with_multiple_malformations_and_developmental_delay",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2092:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-26822784-rendered.txt",
+      "fulltext_sha256": "5d3364665f8200eb42e7d3fef909dde0ba517bf5c664768443e4b082be00ebd6",
+      "body_characters": 26985,
+      "access_note": "Public primary full text reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "26864810",
@@ -25059,13 +25964,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.2340/00015555-2364",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2214:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pdfs.semanticscholar.org/0f90/74b45ebaff82b7c1bfd35b95404c21d8df5a.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2214:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "ACT-26864810.pdf",
+      "text_cache_file": "ACT-26864810.txt",
+      "fulltext_sha256": "427b41b4c36e7ba2ad6664bd13961f0e59555e3437bd22472bb17b49dd159c8c",
+      "body_characters": 27695
     },
     {
       "pmid": "26878725",
@@ -25163,12 +26076,17 @@
         }
       ],
       "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1007/s00467-016-3368-7",
+      "access_status": "repository_copy_not_full_article",
+      "access_url": null,
       "reviewed_claims": [],
       "remaining_claim_record_ids": [
         "gene:HGNC:3778:germline"
-      ]
+      ],
+      "format": null,
+      "cache_file": null,
+      "text_cache_file": null,
+      "fulltext_sha256": null,
+      "body_characters": 0
     },
     {
       "pmid": "27106595",
@@ -25204,15 +26122,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4863562/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.wjdpn.cn/epilepsy/article/GNB1/27108799.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=4863562",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:4396:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:4396:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-27108799-rendered.txt",
+      "fulltext_sha256": "2c809758ae3d50eb4267333c225df5916693231562411582acea72064f5c85d2",
+      "body_characters": 26130,
+      "access_note": "Publicly available full PDF reviewed through web rendering; hash covers rendered text."
     },
     {
       "pmid": "27153400",
@@ -25551,15 +26477,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5005432/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://discovery.ucl.ac.uk/id/eprint/1509536/1/1-s2.0-S0002929716301367-main.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5005432",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:27030:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:27030:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-27346687-rendered.txt",
+      "fulltext_sha256": "88eb7c938151e65160ee62968eda5e463c78c109c0564cb33eb5dcfc9e1a50b8",
+      "body_characters": 26717,
+      "access_note": "Publicly available full PDF reviewed through web rendering; hash covers rendered text."
     },
     {
       "pmid": "27392482",
@@ -25712,15 +26646,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5065651/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/c9985708-ef0c-4863-8549-da3f33d15df5/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5065651",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1919:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1919:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-27616479.pdf",
+      "text_cache_file": "OA2-27616479.txt",
+      "fulltext_sha256": "99f0bc4a62355168e45c9c4dc692ccd8f5a78d5c83c6264fb7761b5eaaa35939",
+      "body_characters": 57544
     },
     {
       "pmid": "27620904",
@@ -25835,13 +26777,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1136/jmedgenet-2016-104143",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3444:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://eprints.whiterose.ac.uk/106142/1/2nd%20Revision%20MB%20Hyperphalangism%20of%20Chitayat%20vF%20Clean%20Copy%20Revision%20v1%28F%29%201.9.16.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3444:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-27738187.pdf",
+      "text_cache_file": "OA-27738187.txt",
+      "fulltext_sha256": "20bcf41e2376fb2b619ff88326bfbc8de2755b27815e5719144f781f938e1637",
+      "body_characters": 52860
     },
     {
       "pmid": "27824329",
@@ -25961,13 +26911,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng.3740",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:15840:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://eprints.bbk.ac.uk/id/eprint/17860/1/17860.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:15840:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-27992417.pdf",
+      "text_cache_file": "OA-27992417.txt",
+      "fulltext_sha256": "19714c7ad2d51e3477b2d7cd4195a793d015dd54c353ae3a45830b0c7aecd119",
+      "body_characters": 138935
     },
     {
       "pmid": "28097321",
@@ -26003,13 +26961,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1136/jmedgenet-2016-104468",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11354:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/40f6dba7-7b88-4f57-9657-425fe7738c23/download",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11354:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA4-28119487.pdf",
+      "text_cache_file": "OA4-28119487.txt",
+      "fulltext_sha256": "a020216f1669fe6f9c90414c0ccca918f9aaafb86db4139c2d3db6b8a06ea396",
+      "body_characters": 121344
     },
     {
       "pmid": "28124119",
@@ -26195,15 +27161,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5384016/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://scispace.com/pdf/de-novo-truncating-mutations-in-the-last-and-penultimate-32uifgll2k.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5384016",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9277:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9277:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-28343630-rendered.txt",
+      "fulltext_sha256": "69b6c8b17d29b56ab6b7e7ce09b487a45ce5d917e12d5464eafee67e456de77a",
+      "body_characters": 23437,
+      "access_note": "Public primary full PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "28343847",
@@ -26322,13 +27296,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ajmg.a.38267",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6859:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.amsterdamumc.nl/ws/files/159136318/Autosomal-dominant-frontometaphyseal-dysplasia-delineation-of-the-clinical-phenotype.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6859:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-28498505.pdf",
+      "text_cache_file": "OA-28498505.txt",
+      "fulltext_sha256": "8f6420c20c6210ec8d6f10bf0ecacd058f4cdfbf5dcb11e23f0da300d6544b1a",
+      "body_characters": 46799
     },
     {
       "pmid": "28506985",
@@ -26515,15 +27497,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5501868/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://openaccess.marmara.edu.tr/server/api/core/bitstreams/eb26f1eb-23ab-4985-a8ac-04a87ed3dc2c/content",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5501868",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9966:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9966:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-28686854-rendered.txt",
+      "fulltext_sha256": "6cddfaaa5df36ee87e033275fe4aebffda363b71c7b0259a7df54c9f783fd06b",
+      "body_characters": 30610,
+      "access_note": "University repository full PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "28687524",
@@ -26587,15 +27577,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5544390/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://uwo.scholaris.ca/bitstreams/b56b5878-eef4-4890-9873-b76218bcfdc4/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5544390",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:12511:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:12511:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-28777933.pdf",
+      "text_cache_file": "OA-28777933.txt",
+      "fulltext_sha256": "05a1ebac7e95e5e462da3864a933a2372a97c632ccfaad4f959b02cd0121afd0",
+      "body_characters": 67536
     },
     {
       "pmid": "28796236",
@@ -26638,13 +27636,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/gim.2017.123",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:23168:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://ddd.uab.cat/pub/artpub/2018/182643/genmed_a2018v20p452.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:23168:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-28837162.pdf",
+      "text_cache_file": "OA-28837162.txt",
+      "fulltext_sha256": "99443418aea8c6377db4b97449b9d0505c36234688b8d0afa601c1d4bfe21206",
+      "body_characters": 37954
     },
     {
       "pmid": "28852709",
@@ -26783,15 +27789,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5591022/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://ora.ox.ac.uk/objects/uuid:435bf373-023f-4837-89fd-3110d6f77192/files/m58a34c6bfb42f857b01f96302996c005",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5591022",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9801:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9801:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-28886345.pdf",
+      "text_cache_file": "OA-28886345.txt",
+      "fulltext_sha256": "6f19ef00fd52c90fb35d09c7c9947b9940103e0531cda6ac99b54dfb2f18d7e0",
+      "body_characters": 58994
     },
     {
       "pmid": "28941273",
@@ -26827,15 +27841,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5663364/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/92876/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5663364",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11301:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11301:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-28972538.pdf",
+      "text_cache_file": "OA-28972538.txt",
+      "fulltext_sha256": "d6fc7fb629a61ff9c8e3e73239b6111b8849d974d0af8d5602a6281cd7fd945e",
+      "body_characters": 101158
     },
     {
       "pmid": "2897363",
@@ -26977,13 +27999,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1182/blood-2017-09-806489",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:27030:germline"
-      ]
+      "review_status": "partial_claim_review",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/87063868/A_landscape_of_germline_mutations_in_a_cohort_of_inherited_bone_marrow_failure_patients",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:27030:germline",
+          "decision": "needs_supplementary_or_additional_review"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-29146883-rendered.txt",
+      "fulltext_sha256": "fc0d9ce9712279a6ac236350581a5b844008d6c41b48136f06da70145effc2cc",
+      "body_characters": 28082,
+      "access_note": "Full main article reviewed; individual DNAJC21 genotypes require supplemental tables."
     },
     {
       "pmid": "29152073",
@@ -27073,13 +28103,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1111/cge.13185",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10249:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://vbn.aau.dk/ws/files/321278609/Targeted_Gene_Sequencing_and_Whole_Exome_Sequencing_in_Autopsied_Fetuses_with_Prenatally_Diagnosed_Kidney_Anomalies.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10249:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-29194579.pdf",
+      "text_cache_file": "OA-29194579.txt",
+      "fulltext_sha256": "374f0f796a3a525949d6f1a6619a7dd2c09cd7f4bae594f71b32868a762fa290",
+      "body_characters": 72545
     },
     {
       "pmid": "29209020",
@@ -27094,15 +28132,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5839042/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/5d386d39-857f-4f7e-b070-1c14699f4eed/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5839042",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:15673:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:15673:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA6-29209020.pdf",
+      "text_cache_file": "OA6-29209020.txt",
+      "fulltext_sha256": "a65d9c738b847ac932c364f1d8e3fccdbc472e48eeaf2549a120f933816db4aa",
+      "body_characters": 93766
     },
     {
       "pmid": "29216221",
@@ -27367,13 +28413,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ajmg.a.38626",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2348:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.amsterdamumc.nl/ws/files/158550816/Further-delineation-of-an-entity-caused-by-crebbp-and-ep300-mutations-but-not-resembling-rubinstein-taybi-syndrome.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2348:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-29460469.pdf",
+      "text_cache_file": "OA-29460469.txt",
+      "fulltext_sha256": "f86291f9391c5103c0406b52e7ac2032cf7726d0b9ea4ad3381b3621f0b39e9f",
+      "body_characters": 110046
     },
     {
       "pmid": "29469822",
@@ -27465,15 +28519,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5873238/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://ashpublications.org/bloodadvances/article/2/6/586/15812/",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5873238",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3498:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3498:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-29540340-rendered.txt",
+      "fulltext_sha256": "a8d2510410b51444f6db81b88c595b943744d4c0ad2282c871f8fa095c3f990d",
+      "body_characters": 25157,
+      "access_note": "Public primary full PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "29650961",
@@ -27516,15 +28578,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5986694/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/79366/1?col=81522199330002711",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=5986694",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:23794:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:23794:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-29656858.pdf",
+      "text_cache_file": "OA-29656858.txt",
+      "fulltext_sha256": "c8b2e82b6af768a7547cf7cc30059bf1d4f360f11ab61eeaad04ec44632e1ac5",
+      "body_characters": 76838
     },
     {
       "pmid": "29666472",
@@ -27683,13 +28753,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/s41586-018-0153-8",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:1919:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-018-0153-8/MediaObjects/41586_2018_153_MOESM1_ESM.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:1919:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-29795351.pdf",
+      "text_cache_file": "OA2-29795351.txt",
+      "fulltext_sha256": "eaf43666226e39e0d2ff84430f1eb79ae39397cfe332f10c38c5500f47f1d92d",
+      "body_characters": 24859
     },
     {
       "pmid": "29844444",
@@ -27731,13 +28809,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/s41436-018-0014-8",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:12766:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.nature.com/articles/s41436-018-0014-8.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:12766:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-29892088-rendered.txt",
+      "fulltext_sha256": "b2bc996efa1619d7ef7b5d0e8a1a0c24891ffac302bf213766c34c55f594fff6",
+      "body_characters": 20159,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "29896733",
@@ -27800,15 +28886,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6536700/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.sciencedirect.com/science/article/pii/S0006497120607479/pdfft?md5=dc89f5ba897927d74bdf017b33991e0d&pid=1-s2.0-S0006497120607479-main.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=6536700",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11301:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11301:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-29914977-rendered.txt",
+      "fulltext_sha256": "dddf3038947685ec3337f954a5966f01b9483212159e6b88edaed7db9b1c5740",
+      "body_characters": 27166,
+      "access_note": "Publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "29961569",
@@ -27846,13 +28940,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ana.25278",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2557:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/59ca046a-ad25-46e6-836a-8bc831214e73/download",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2557:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA3-30014507.pdf",
+      "text_cache_file": "OA3-30014507.txt",
+      "fulltext_sha256": "14b6bab707ee1c294d20accdd15d5fa00b30c1d20f0ddb01ccec2f20a395ee42",
+      "body_characters": 69358
     },
     {
       "pmid": "30019515",
@@ -27888,15 +28990,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6080769/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/29bd3d12-9dd3-40d6-b374-9ef69a4f04a3/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=6080769",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:13590:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:13590:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA4-30057029.pdf",
+      "text_cache_file": "OA4-30057029.txt",
+      "fulltext_sha256": "915a13defdbc8a766a6b24c95c8dbc7ffb5d8871158af6b0c5390f3ada280a8b",
+      "body_characters": 81322
     },
     {
       "pmid": "30061370",
@@ -28093,13 +29203,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/s41588-018-0251-4",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:18437:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/98115657/Germline_HAVCR2_mutations_altering_TIM_3_characterize_subcutaneous_panniculitis_like_T_cell_lymphomas_with_hemophagocytic_lymphohistiocytic_syndrome",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:18437:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-30374066-rendered.txt",
+      "fulltext_sha256": "1cb51a596113ebd0953f9db62f57a7421adc9f76bbb7a555edb02fc7317a4e83",
+      "body_characters": 27359,
+      "access_note": "Public primary full text reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "30388402",
@@ -28114,15 +29232,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6218805/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://lirias.kuleuven.be/retrieve/1ea51cff-18d6-442a-9c56-10920b06d06d",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=6218805",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7785:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7785:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-30388402.pdf",
+      "text_cache_file": "OA-30388402.txt",
+      "fulltext_sha256": "a142e32699939e5e8cf3e96cd26a46dcbf5d8ba097d455cae3a8a4651aaa44dc",
+      "body_characters": 99854
     },
     {
       "pmid": "30397230",
@@ -28270,13 +29396,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/j.stem.2018.11.021",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11752:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/d0c258a3-a45c-46cc-9efa-06348c33fa95/download",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11752:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA7-30595499.pdf",
+      "text_cache_file": "OA7-30595499.txt",
+      "fulltext_sha256": "264d526eb3fa7f5f232b71d7c6b5b627899aca1e25d1ddb936d815eaf9b4ca34",
+      "body_characters": 175869
     },
     {
       "pmid": "30599297",
@@ -28754,14 +29888,19 @@
         }
       ],
       "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7962909/unicode",
+      "access_status": "repository_copy_not_full_article",
+      "access_url": null,
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=7962909",
       "reviewed_claims": [],
       "remaining_claim_record_ids": [
         "gene:HGNC:7180:germline"
-      ]
+      ],
+      "format": null,
+      "cache_file": null,
+      "text_cache_file": null,
+      "fulltext_sha256": null,
+      "body_characters": 0
     },
     {
       "pmid": "31855247",
@@ -28872,13 +30011,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/ajmg.a.61515",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7623:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://push-zb.helmholtz-munich.de/deliver.php?id=27340",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7623:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-32065501.pdf",
+      "text_cache_file": "OA-32065501.txt",
+      "fulltext_sha256": "8b594ea07fef9d3ba4689b3d8f5334490676eac173b96efa6dbad72a96026576",
+      "body_characters": 74436
     },
     {
       "pmid": "32083401",
@@ -28947,15 +30094,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7058825/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/9f0d2496-5bae-42bf-b8fc-14be44555c27/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=7058825",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11254:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11254:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-32109420.pdf",
+      "text_cache_file": "OA2-32109420.txt",
+      "fulltext_sha256": "ee811bee81d4bea31d19d5883939c7d987c7df078981711675cd73180c987808",
+      "body_characters": 48991
     },
     {
       "pmid": "32207811",
@@ -29079,15 +30234,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7273534/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://hal.science/hal-03490735v1/file/S0002929720301191.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=7273534",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:11119:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:11119:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA3-32413283.pdf",
+      "text_cache_file": "OA3-32413283.txt",
+      "fulltext_sha256": "06954ff83f3365b9824cc0181a9440c5d4913a4b1193b11142365998631f6b1e",
+      "body_characters": 69681
     },
     {
       "pmid": "32437664",
@@ -29181,13 +30344,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1182/blood.2020005844",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:25941:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://eprints.whiterose.ac.uk/161804/7/TET2_200417_final_SS.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:25941:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-32518946.pdf",
+      "text_cache_file": "OA-32518946.txt",
+      "fulltext_sha256": "3e04baab968af563861ec6db6498dcf5f639dec51900e8514eb9f63e530a34e1",
+      "body_characters": 62709
     },
     {
       "pmid": "32546566",
@@ -29202,13 +30373,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1136/jmedgenet-2019-106756",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:29187:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.amsterdamumc.nl/ws/files/143267248/Setd1b-associated-neurodevelopmental-disorder.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:29187:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-32546566.pdf",
+      "text_cache_file": "OA-32546566.txt",
+      "fulltext_sha256": "3f88a500a1de61e5b82191a0be409f070e7915d910daf044071533b0d7a6de1a",
+      "body_characters": 88429
     },
     {
       "pmid": "32817298",
@@ -29244,15 +30423,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7536580/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.amsterdamumc.nl/ws/files/229159114/Mutations-of-the-transcriptional-corepressor-zmym2-cause-syndromic-urinary-tract-malformations.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=7536580",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:12989:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:12989:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-32891193.pdf",
+      "text_cache_file": "OA-32891193.txt",
+      "fulltext_sha256": "f368224b9b53793f4b2860e13855a809a715ad363df39eb6266d658e339948d5",
+      "body_characters": 115292
     },
     {
       "pmid": "33077894",
@@ -29444,15 +30631,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8059373/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://dspace.library.uu.nl/bitstreams/e4cbfc29-4948-483f-8c0d-2b8c97ce512b/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=8059373",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:2717:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:2717:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-33743206.pdf",
+      "text_cache_file": "OA2-33743206.txt",
+      "fulltext_sha256": "094534a3aa4e14224c46884f2203cfc606cb281ae453b8d52baaa3bc7c01a8a1",
+      "body_characters": 54167
     },
     {
       "pmid": "33782605",
@@ -29521,13 +30716,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/s41380-021-01072-7",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:29905:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://hal.science/hal-03208858v1/file/ElKhouri_2021_CSDE1.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:29905:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-33867523.pdf",
+      "text_cache_file": "OA-33867523.txt",
+      "fulltext_sha256": "2ed6a1f0cfcc7b70c32b7fa760b5c3493b7c2137acef51997bea83f730f2c5e5",
+      "body_characters": 68964
     },
     {
       "pmid": "33909990",
@@ -29694,13 +30897,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/humu.24346",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:14214:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://pure.amsterdamumc.nl/ws/files/137334054/Novel-cic-variants-identified-in-individuals-with-neurodevelopmental-phenotypes.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:14214:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-35165976.pdf",
+      "text_cache_file": "OA-35165976.txt",
+      "fulltext_sha256": "00a60203706387c212fb186f8a7605eaad441d1059fa6326f5671730b87f362e",
+      "body_characters": 68981
     },
     {
       "pmid": "35227688",
@@ -29742,15 +30953,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9069070/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://opinvisindi.is/bitstreams/8b6fbd58-0d57-4914-a6d8-dae098df29a1/download",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=9069070",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:16712:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:16712:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-35395208.pdf",
+      "text_cache_file": "OA-35395208.txt",
+      "fulltext_sha256": "66d22a8b48660d32b3a3f88d4bedecf2cb4b5773c289451c1fc32e3be3b470d9",
+      "body_characters": 123734
     },
     {
       "pmid": "35533077",
@@ -29882,13 +31101,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1002/art.42354",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6735:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/art.42354",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6735:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-36122175-rendered.txt",
+      "fulltext_sha256": "94c24f2d552d907c9b5455114af63d4f2bb6376d8f154d759a7b11cd748c02bb",
+      "body_characters": 29609,
+      "access_note": "Open-access publisher PDF reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "36216080",
@@ -30119,15 +31346,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11227619/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://openaccess.sgul.ac.uk/id/eprint/116594/1/Accepted%20version.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=11227619",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:4893:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:4893:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-38676400.pdf",
+      "text_cache_file": "OA-38676400.txt",
+      "fulltext_sha256": "cc02f9c732ea9c64b49de99fa9cab9f6db57f68e915c66f996d455793ae99569",
+      "body_characters": 75830
     },
     {
       "pmid": "39320016",
@@ -30169,15 +31404,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11739880/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://amu.hal.science/hal-05020352v1/document",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=11739880",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:16806:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:16806:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-39721588.pdf",
+      "text_cache_file": "OA-39721588.txt",
+      "fulltext_sha256": "b36c7b45462b3460c6adc78f55e9f6f51e79941a7dbcc9aa350e8a792db9a42d",
+      "body_characters": 102442
     },
     {
       "pmid": "7477409",
@@ -31135,13 +32378,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/0092-8674(94)90137-6",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9008:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repub.eur.nl/pub/55815/REPUB_55815_OA.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9008:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-8004675.pdf",
+      "text_cache_file": "OA2-8004675.txt",
+      "fulltext_sha256": "d1cadb41c326914a00a87cf28092c6848b2b84810df9ff9b5983b0ed071e8e76",
+      "body_characters": 93284
     },
     {
       "pmid": "8023854",
@@ -31391,15 +32642,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC394671/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.embopress.org/doi/pdf/10.1002/j.1460-2075.1995.tb00244.x?download=true",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=394671",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7217:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7217:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-8521814.pdf",
+      "text_cache_file": "OA-8521814.txt",
+      "fulltext_sha256": "472723065119e36e637fd64e0c50245fc35d21b3ad0768ae9742e9bb1b910700",
+      "body_characters": 73439
     },
     {
       "pmid": "8528244",
@@ -31544,13 +32803,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/s1074-7613(00)80681-0",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:7067:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repub.eur.nl/pub/59167/1-s2.0-S1074761300806810-main.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:7067:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-8624807.pdf",
+      "text_cache_file": "OA2-8624807.txt",
+      "fulltext_sha256": "91a9f20dc8d7dbabdce05c806ca7910a8d1a4f80145ad098f1cb936d35b35417",
+      "body_characters": 74525
     },
     {
       "pmid": "8625410",
@@ -31842,15 +33109,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC185959/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/118319/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=185959",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6677:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6677:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-8675619.pdf",
+      "text_cache_file": "OA-8675619.txt",
+      "fulltext_sha256": "eb51bd6004a5774342a6041308df400e0ded9b55cc5b518d4899b1297db485ed",
+      "body_characters": 94811
     },
     {
       "pmid": "8681379",
@@ -31993,13 +33268,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/s0092-8674(00)80155-5",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3436:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repub.eur.nl/pub/3110/eur_hoeijmakers_9028.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3436:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA2-8797827.pdf",
+      "text_cache_file": "OA2-8797827.txt",
+      "fulltext_sha256": "af45bd19ddd226c2fc158db0b727b8335c77e2ac3c10c1fa82f256f394cb6db7",
+      "body_characters": 83853
     },
     {
       "pmid": "8798150",
@@ -32335,15 +33618,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC507729/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/119090/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=507729",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:9008:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:9008:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-8981910.pdf",
+      "text_cache_file": "OA-8981910.txt",
+      "fulltext_sha256": "85873a232b591e1a8c76cc22756eaf4ab5bafc2f93cf2622652b7daedcfb9da0",
+      "body_characters": 51675
     },
     {
       "pmid": "8981950",
@@ -32358,15 +33649,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "public_fulltext_fetch_failed",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1712567/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://upload.orthobullets.com/journalclub/pubmed_central/8981950.pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1712567",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3512:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3512:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf_rendered_text",
+      "cache_file": "SEARCH-8981950-rendered.txt",
+      "fulltext_sha256": "faaa2df903f7efcec6b0c9c6cc0d4644898f56ee053139fe57517752434b3a27",
+      "body_characters": 24180,
+      "access_note": "Public full article reviewed via PDF text rendering; hash covers rendered text."
     },
     {
       "pmid": "8986714",
@@ -32643,13 +33942,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/s0092-8674(00)80223-8",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:3438:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://repub.eur.nl/pub/3116/eur_hoeijmakers_9030.pdf",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:3438:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA3-9150142.pdf",
+      "text_cache_file": "OA3-9150142.txt",
+      "fulltext_sha256": "569b46d461f982a49981e96d0c1f8c55ff212691c010fc3c58db442a549a2b23",
+      "body_characters": 73561
     },
     {
       "pmid": "9166684",
@@ -32685,13 +33992,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1016/s0092-8674(00)80260-3",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:10472:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://cdr.lib.unc.edu/downloads/pr76fc122",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:10472:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-9182765.pdf",
+      "text_cache_file": "OA-9182765.txt",
+      "fulltext_sha256": "a44a16f426ce5dbbbeb45699abecc8e7c2bbc2731a68bb94d42688ff1b44038d",
+      "body_characters": 47636
     },
     {
       "pmid": "9192675",
@@ -33480,15 +34795,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC508901/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.jci.org/articles/view/3205/files/pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=508901",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6524:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6524:germline",
+          "decision": "not_supporting_report_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "pdf",
+      "cache_file": "OA-9664084.pdf",
+      "text_cache_file": "OA-9664084.txt",
+      "fulltext_sha256": "588a3dc0ff54a361aa5d6cc29015fe39da8a27b22c710d7eaff052050c982879",
+      "body_characters": 67374
     },
     {
       "pmid": "9697838",
