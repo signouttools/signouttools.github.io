@@ -1,0 +1,46 @@
+{
+  "id": "egfr-amplification-glioblastoma",
+  "gene_id": "HGNC:3236",
+  "label": "EGFR gene amplification",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "EGFR amp",
+      "EGFR copy-number amplification"
+    ],
+    "definition": "Amplification involving the EGFR locus.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Demonstrate EGFR amplification using assay-specific criteria.",
+      "baseline": "Compare with chromosome 7 and the tumor ploidy baseline."
+    }
+  },
+  "disease_id": "atlas-nm-gbm",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "EGFR gene amplification is a recurrent genomic alteration in glioblastoma. It can occur with other EGFR alterations, including EGFRvIII, in the same tumor.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ]
+  },
+  "applicability_notes": [
+    "Apply the assay-specific amplification criterion. Account for chromosome 7 copy number and report EGFRvIII independently when detected."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

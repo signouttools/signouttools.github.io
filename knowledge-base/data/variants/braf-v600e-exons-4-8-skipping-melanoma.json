@@ -1,0 +1,52 @@
+{
+  "id": "braf-v600e-exons-4-8-skipping-melanoma",
+  "gene_id": "HGNC:1097",
+  "label": "BRAF V600E with exon 4–8 skipping",
+  "selector": {
+    "kind": "exon_skipping",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "BRAF V600E splice variant",
+      "BRAF p61",
+      "BRAF RAF inhibitor resistance"
+    ],
+    "definition": "BRAF p.Val600Glu context with expression of an RNA isoform lacking exons 4 through 8.",
+    "source_ids": [
+      "primary-pmid-22113612"
+    ],
+    "exons": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rna_junction": [
+      3,
+      9
+    ]
+  },
+  "disease_id": "melanoma",
+  "includes_descendants": true,
+  "interpretation_scope": "resistance_observation",
+  "comment": {
+    "text": "BRAF V600E splice isoforms lacking the RAS-binding region were identified in melanomas with acquired resistance to vemurafenib. The exon 4–8-skipped p61 isoform increased dimerization in experimental models.",
+    "source_ids": [
+      "primary-pmid-22113612"
+    ]
+  },
+  "applicability_notes": [
+    "This observation concerns an acquired resistance setting. Establish both the V600E change and the expressed splice configuration."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

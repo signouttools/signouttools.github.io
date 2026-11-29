@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-**Status: in progress. The remaining full-text reviews are not complete.**
+**Status: historical inventory; full-text review is targeted, not a requirement for every queued paper.** Apply the [review-depth guidelines](README.md#review-depth-and-reconciliation) to remaining claims. Prioritize a paper when its detail could change a relevant comment, resolve a conflict or fill a meaningful gap. An authoritative synthesis or abstract can suffice when it supports the claim. Leave unsupported details out or qualified; do not mark a paper reviewed without checking it. The counts below describe the earlier pass, not a remaining full-text quota.
 
 - 1,311 candidate papers in the remaining queue.
 - 436 papers have at least one full-text claim decision; this is not a count of papers completely cleared.
@@ -19,7 +19,7 @@ Pathologist review needed — LLM-generated summary/review.
 | invalid fulltext response | 188 |
 | repository copy not full article | 2 |
 
-No PMC link is a publisher-lookup queue, not a determination that a paper cannot be obtained. BioC failures were also retried through the official PMC JATS API. Full-text access and verification remain separate states.
+The earlier access inventory is not a requirement to pursue publisher access for every paper, nor a determination that a paper cannot be obtained. Full-text access and verification remain separate states.
 
 ## Paper-level review status
 

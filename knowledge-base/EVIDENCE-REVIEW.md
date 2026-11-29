@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-**145 previously missing somatic contexts have been assigned. 528 remain pending targeted literature review.** Stage two was held at the time of this review; stage-two drafting was subsequently authorized on 2026-11-26 (see README.md). All 1,133 gene records remain unreviewed drafts.
+**145 previously missing somatic contexts were assigned; 528 gaps were recorded at this checkpoint.** Prioritize those gaps by relevance to useful report comments and apply the [proportionate source-review guidelines](README.md#review-depth-and-reconciliation), rather than treating every gap as a mandate for a full literature review. Stage two was held at the time of this review; stage-two drafting was subsequently authorized on 2026-11-26 (see README.md). All 1,133 gene records remain unreviewed drafts.
 
 ## What changed
 
@@ -17,7 +17,7 @@ Pathologist review needed — LLM-generated summary/review.
 
 ## What remains open
 
-- **528 genes still need targeted somatic literature review.** They were screened against the qualifying sequence-driver compendium, but absence there does not rule out rare mutations, fusions, copy-number changes, epigenetic mechanisms, or marker-only use. These are still gaps; they are not declared negative associations.
+- **528 genes had unresolved somatic gaps at this checkpoint.** They were screened against the qualifying sequence-driver compendium, but absence there does not rule out rare mutations, fusions, copy-number changes, epigenetic mechanisms, or marker-only use. Address useful claims with focused source checks as prioritized; these gaps are not negative associations.
 - 632 genes have no retained constitutional association under the current rules. This category includes limited/disputed evidence and genes with no qualifying assertion; absence in the snapshot is not a comprehensive negative literature conclusion.
 - The 79 relationship decisions still require a pathologist to review the selected source, phenotype boundaries, and allele mechanism. The original evidence remains in data/evidence.json; the source-selection reasoning is in data/evidence-curation.json.
 - No new stage-two comments were generated. The two original examples remain unchanged. data/evidence-curation.json explicitly sets stage_two_ready=false.

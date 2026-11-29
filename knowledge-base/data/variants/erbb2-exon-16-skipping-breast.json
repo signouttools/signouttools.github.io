@@ -1,0 +1,48 @@
+{
+  "id": "erbb2-exon-16-skipping-breast",
+  "gene_id": "HGNC:3430",
+  "label": "ERBB2 exon 16 skipping",
+  "selector": {
+    "kind": "exon_skipping",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "HER2Δ16",
+      "d16HER2",
+      "ERBB2 E16 skipping"
+    ],
+    "definition": "HER2 transcript isoform with exon 16 excluded.",
+    "source_ids": [
+      "primary-pmid-19671734"
+    ],
+    "exons": [
+      16
+    ],
+    "rna_junction": [
+      15,
+      17
+    ]
+  },
+  "disease_id": "curation-intogen-BRCA",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "The HER2Δ16 transcript was described in HER2-positive breast tumors. Model experiments linked the splice isoform to increased receptor dimerization. The observation has investigational clinical significance.",
+    "source_ids": [
+      "primary-pmid-19671734"
+    ]
+  },
+  "applicability_notes": [
+    "Use the RNA junction and the clinical HER2 testing results to describe these distinct biomarkers. For therapeutic interpretation, use a validated indication-specific test."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

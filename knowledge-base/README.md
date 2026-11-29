@@ -2,6 +2,8 @@
 
 Alteration expansion · 2026-11-29. The Variant comments tab includes source-linked drafts for copy-number gain, amplification, loss, internal and partial tandem duplication, kinase-domain duplication, tandem multiplication, exon skipping, intragenic deletion, indels, and post-treatment splice observations. The [submitted table](curation/alteration-intake.md) is preserved as searchable curation intake. Its proposed assay windows, priorities, and restricted targets appear under **Submitted alteration scope**. They are outside the report comments.
 
+Version 0.5.1 has 59 disease-scoped variant comments. The second pass adds pediatric EGFR duplications, BCOR ITD in infantile soft-tissue tumors, additional KMT2A and UBTF duplications, ERG and PAX5 loss, CTNNB1 and CBL exon events, selected reportable indels, and new EGFR and CDK4 copy-number entries.
+
 ## Static browser build
 
 Edit authoritative gene and variant JSON under `data/genes/` and `data/variants/`, register new records in `data/manifest.json`, and place citations and tumor IDs in the shared registries. Copy-number selectors carry extent, assay, criterion, and reference baseline. For tandem and exon events, exon numbers and RNA junctions are optional structured fields. Use source-specific numbering and document any transcript limitations.
@@ -87,6 +89,14 @@ Use a local disease hierarchy now; adopt a pinned OncoTree release and NCIt mapp
 Broad pan-cancer genes remain discoverable through their actual curated disease links and a separate pan-cancer category. Do not propagate germline syndrome-associated cancers into somatic search results. Stage two must filter individual comments by disease applicability independently of gene-level associations; a BRAF melanoma comment must not be presented as a colorectal comment.
 
 ## Editorial guidelines
+
+### Review depth and reconciliation
+
+Use a focused, proportionate source review. Start with an appropriate authoritative source or the relevant publication and check that it supports the specific statement and its scope. An abstract or existing authoritative synthesis may be sufficient when it supports the claim; do not routinely download and exhaustively review every paper or supplement. Read the relevant full text, tables, or additional sources when needed to establish support, resolve a meaningful conflict, address a suspected omission, or understand nuance that could change the comment. If the available source does not support the intended detail, qualify or omit that detail and record the gap.
+
+Reconciliation means resolving differences that matter to the proposed claim, such as the exact alteration, fusion orientation, disease, mechanism, or evidence type. It does not require explaining every difference between publications or resolving unrelated questions. Retain a concise citation and, when a decision is non-obvious, a short reason and any material limitation. Avoid exhaustive search receipts and new audit ledgers for routine claims; use existing records and required validation. Do not represent a focused review as an exhaustive literature review.
+
+The depth of the report comment is independent of the depth of the search: include detailed, relevant mechanisms and other useful nuance when supported, without padding or an arbitrary length cap. Apply this approach to remaining gene, variant, fusion, citation and FDA evidence work: prioritize claims useful to report drafting, use existing credible sources first, and investigate further only as needed for the claim. Historical audits and queues document their own scope and do not by themselves require exhaustive continuation. Keep unresolved gaps visible without treating them as negative findings or completed reviews. Existing validation and claim-specific citation safeguards still apply.
 
 ### Gene paragraph
 
@@ -188,4 +198,4 @@ The automatic supplementation pass is superseded by the [report citation audit](
 
 ## Continuing full-text reviews
 
-[FULLTEXT-REVIEW.md](FULLTEXT-REVIEW.md) separates retrieved papers, explicit claim decisions, and unresolved work. The queue is in `data/fulltext-review-queue.json`; manual statement-specific decisions, with document hashes and Results/table locations, are in `curation/fulltext-review-decisions.json`. Retrieval never counts as verification. Reviewed support is restored only to the exact matching report statement; function, germline, mosaic and somatic claims are distinct. `validate-fulltext-review.py` checks these distinctions and the restored placements. The full-text review remains in progress.
+[FULLTEXT-REVIEW.md](FULLTEXT-REVIEW.md) records the historical full-text review, its decisions, and unresolved work. The queue is in `data/fulltext-review-queue.json`; existing statement-specific decisions are in `curation/fulltext-review-decisions.json`. Retrieval never counts as verification. Reviewed support is restored only to the matching report statement; function, germline, mosaic and somatic claims are distinct. `validate-fulltext-review.py` checks these distinctions and the restored placements. Future work on this queue follows the proportionate review guidance above; its existence alone does not mandate full-text review of every queued paper.

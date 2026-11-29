@@ -1,0 +1,47 @@
+{
+  "id": "cdk4-gain-mdm2-nonamplified-liposarcoma",
+  "gene_id": "HGNC:1773",
+  "label": "CDK4 copy-number gain in MDM2-nonamplified liposarcoma",
+  "selector": {
+    "kind": "copy_number_gain",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDK4 copy number gain",
+      "CDK4 gain",
+      "MDM2 nonamplified"
+    ],
+    "definition": "CDK4 copy-number gain as reported in the cited case series.",
+    "source_ids": [
+      "primary-pmid-42099000"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "DNA copy-number profiling",
+      "criterion": "Apply the assay definition of gain and record the absolute or relative value when available.",
+      "baseline": "Consider the chromosome 12 background, tumor purity and ploidy."
+    }
+  },
+  "disease_id": "kb-wdl-ddl",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "CDK4 copy-number gain was described in a small series of MDM2-nonamplified dedifferentiated liposarcomas arising in histologically confirmed well-differentiated tumors. Interpret this observation in the specific morphologic setting.",
+    "source_ids": [
+      "primary-pmid-42099000"
+    ]
+  },
+  "applicability_notes": [
+    "Report the measured copy number and assay class when available. The study observation has limited standalone diagnostic specificity."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

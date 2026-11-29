@@ -1,0 +1,49 @@
+{
+  "id": "pax5-intragenic-loss-ball",
+  "gene_id": "HGNC:8619",
+  "label": "PAX5 intragenic copy-number loss",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PAX5 deletion",
+      "PAX5 exon loss",
+      "IKZF1plus"
+    ],
+    "definition": "Genomic copy-number loss restricted to part of PAX5.",
+    "source_ids": [
+      "pax5-b-all-2019",
+      "primary-pmid-29498923"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Exon-level DNA copy-number profiling",
+      "criterion": "Qualifying loss across part of PAX5 using assay-specific criteria.",
+      "baseline": "Compare with retained exons and account for tumor fraction and ploidy."
+    }
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Focal intragenic PAX5 deletions have been described in B-progenitor acute lymphoblastic leukemia. A qualifying PAX5 deletion may contribute to the composite IKZF1plus profile when the other protocol criteria are met.",
+    "source_ids": [
+      "pax5-b-all-2019",
+      "primary-pmid-29498923"
+    ]
+  },
+  "applicability_notes": [
+    "Report the genomic extent and assess IKZF1 and ERG status with the rest of the protocol-defined profile."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

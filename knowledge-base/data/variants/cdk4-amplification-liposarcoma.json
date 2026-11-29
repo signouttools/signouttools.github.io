@@ -1,0 +1,46 @@
+{
+  "id": "cdk4-amplification-liposarcoma",
+  "gene_id": "HGNC:1773",
+  "label": "CDK4 amplification in liposarcoma",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDK4 amp",
+      "CDK4 copy-number amplification"
+    ],
+    "definition": "Amplification involving the CDK4 locus at 12q.",
+    "source_ids": [
+      "primary-pmid-16938516"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "FISH or DNA copy-number profiling",
+      "criterion": "Apply validated amplification criteria for the assay.",
+      "baseline": "Use the assay reference to assess locus-specific amplification."
+    }
+  },
+  "disease_id": "kb-wdl-ddl",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "CDK4 amplification can accompany MDM2 amplification in atypical lipomatous tumor/well-differentiated and dedifferentiated liposarcoma. Interpret with morphology, anatomic site and the MDM2 result.",
+    "source_ids": [
+      "primary-pmid-16938516"
+    ]
+  },
+  "applicability_notes": [
+    "An isolated CDK4 result has limited diagnostic specificity."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

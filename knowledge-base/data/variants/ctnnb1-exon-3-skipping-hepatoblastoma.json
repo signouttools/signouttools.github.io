@@ -1,0 +1,47 @@
+{
+  "id": "ctnnb1-exon-3-skipping-hepatoblastoma",
+  "gene_id": "HGNC:2514",
+  "label": "CTNNB1 exon 3 skipping",
+  "selector": {
+    "kind": "exon_skipping",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CTNNB1 E3 skipping",
+      "beta-catenin exon 3 skipping"
+    ],
+    "definition": "RNA exon 3 exclusion with a junction from exon 2 to exon 4.",
+    "source_ids": [
+      "ctnnb1-splice-liver-2023"
+    ],
+    "exons": [
+      3
+    ],
+    "rna_junction": [
+      2,
+      4
+    ]
+  },
+  "disease_id": "atlas-v-hepatoblastoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "CTNNB1 transcripts excluding exon 3 were observed in human hepatoblastoma samples in the cited study. The RNA finding describes loss of an exon from the transcript.",
+    "source_ids": [
+      "ctnnb1-splice-liver-2023"
+    ]
+  },
+  "applicability_notes": [
+    "Use DNA findings to determine whether an underlying genomic deletion is present."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

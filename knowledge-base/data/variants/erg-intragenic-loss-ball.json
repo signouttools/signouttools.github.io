@@ -1,0 +1,50 @@
+{
+  "id": "erg-intragenic-loss-ball",
+  "gene_id": "HGNC:3446",
+  "label": "ERG intragenic deletion in DUX4-rearranged B-ALL",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "ERG deletion",
+      "ERGdel",
+      "DUX4-rearranged",
+      "IKZF1plus"
+    ],
+    "definition": "Genomic loss involving part of ERG in B-lymphoblastic leukemia.",
+    "source_ids": [
+      "primary-pmid-27776115",
+      "primary-pmid-29498923"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Exon-level DNA copy-number profiling",
+      "criterion": "Demonstrate loss of the affected ERG interval relative to retained exons.",
+      "baseline": "Use validated normalization and interpret with tumor fraction and ploidy."
+    }
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Intragenic ERG deletions recur in DUX4-rearranged B-lymphoblastic leukemia. ERG deletion status contributes to the definition of IKZF1plus in the cited pediatric risk framework.",
+    "source_ids": [
+      "primary-pmid-27776115",
+      "primary-pmid-29498923"
+    ]
+  },
+  "applicability_notes": [
+    "The ERGalt transcript and a genomic ERG deletion are distinct findings. Interpret with the DUX4 result and the applicable risk protocol."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}
