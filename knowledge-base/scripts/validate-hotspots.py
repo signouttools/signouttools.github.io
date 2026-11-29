@@ -33,7 +33,7 @@ for kind,records in [('site',sites),('allele',alleles),('disruption',disruptions
  for item in records:shape(item,schema['$defs'][kind],kind+':'+item['id'])
 assert len(by_site)==len(sites)==r['site_count'];assert len(by_allele)==len(alleles)==r['allele_count']
 assert len({x['gene_id'] for x in sites})==r['canonical_hotspot_gene_count']
-assert len(genes)==1133+len(r['added_genes'])
+assert sum(g['selection_reason']!='Requested alteration intake.' for g in genes)==1133+len(r['added_genes'])
 assert r['unrepresented_genes']==[]
 assert all(m['gene_id'] in geneids for m in r['symbol_mapping'].values())
 for receipt in r['original_files']:
@@ -78,7 +78,11 @@ for i in index:
  assert {s['id'] for s in shard}=={s['id'] for s in expected}
  for item in shard:
   original=by_site[item['id']];assert item['comment']==original['comment'];assert item.get('report_comment')==original.get('report_comment');assert item['fda_reference_ids']==original['fda_reference_ids'];assert {a['id'] for a in item['alleles']}==set(original['allele_ids'])
-  for a in item['alleles']:assert a=={k:v for k,v in by_allele[a['id']].items() if k!='observations'}
+  for a in item['alleles']:
+   observed=by_allele[a['id']]
+   assert a['disease_ids']==sorted({'hotspots-cohort-'+code for row in observed['observations'] for code,count in row['tumor_counts'].items() if count})
+   assert all(id in diseases for id in a['disease_ids'])
+   assert {k:v for k,v in a.items() if k!='disease_ids'}=={k:v for k,v in observed.items() if k!='observations'}
 if len(sys.argv)>1:
  cache=Path(sys.argv[1]);sys.path.insert(0,str(cache/'python-deps'));import xlrd,openpyxl
  observed={(o['workbook'],o['sheet'],o['row']) for s in sites for o in s['observations']}

@@ -11,7 +11,7 @@ const typeOf = value => value === null ? 'null' : Array.isArray(value) ? 'array'
 
 // Dependency-free validation for this contract's explicit keyword subset.
 // Fail on new unsupported keywords so schema changes cannot silently bypass checks.
-const keywords = new Set(['$schema', '$id', '$defs', '$ref', 'title', 'description', 'type', 'properties', 'required', 'additionalProperties', 'items', 'minItems', 'uniqueItems', 'minLength', 'minimum', 'pattern', 'enum', 'const', 'allOf', 'if', 'then']);
+const keywords = new Set(['$schema', '$id', '$defs', '$ref', 'title', 'description', 'type', 'properties', 'required', 'additionalProperties', 'items', 'minItems', 'maxItems', 'uniqueItems', 'minLength', 'minimum', 'pattern', 'enum', 'const', 'allOf', 'if', 'then']);
 function inspectSchema(node) {
   for (const key of Object.keys(node)) if (!keywords.has(key)) throw new Error(`Unsupported schema keyword: ${key}`);
   for (const child of Object.values(node.properties || {})) inspectSchema(child);
@@ -40,6 +40,7 @@ function validate(value, rule, at, output = errors) {
   if (typeof value === 'number' && value < rule.minimum) error('number below minimum');
   if (Array.isArray(value)) {
     if (value.length < (rule.minItems || 0)) error('array too short');
+    if (value.length > rule.maxItems) error('array too long');
     if (rule.uniqueItems && new Set(value.map(item => JSON.stringify(item))).size !== value.length) error('duplicate array items');
     if (rule.items) value.forEach((item, index) => validate(item, rule.items, `${at}[${index}]`, output));
   }

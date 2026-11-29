@@ -19476,6 +19476,82 @@
     ]
   },
   {
+    "id": "HGNC:1633",
+    "symbol": "CD19",
+    "name": "CD19 molecule",
+    "ncbi_gene_id": "930",
+    "aliases": [
+      "B4",
+      "CVID3",
+      "Leu-12"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "CD19 encodes a B-cell surface co-receptor that modulates signaling through the B-cell antigen receptor.",
+        "source_ids": [
+          "ncbi-930"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-930"
+        ]
+      },
+      "somatic": {
+        "text": "Altered CD19 splicing has been implicated in antigen escape after CD19-directed CAR T-cell therapy in B-cell acute lymphoblastic leukemia.",
+        "source_ids": [
+          "primary-pmid-26516065"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-ball",
+        "mechanism": "CD19 exon skipping in post-CAR T-cell antigen escape.",
+        "source_ids": [
+          "primary-pmid-26516065"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "Requested alteration intake.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-29",
+      "revision": 1,
+      "change_note": "Added for the submitted alteration intake.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "CD19 encodes a B-cell surface co-receptor that modulates signaling through the B-cell antigen receptor.",
+        "source_ids": [
+          "ncbi-930"
+        ]
+      },
+      "somatic": {
+        "text": "Altered CD19 splicing has been implicated in antigen escape after CD19-directed CAR T-cell therapy in B-cell acute lymphoblastic leukemia.",
+        "source_ids": [
+          "primary-pmid-26516065"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:17635",
     "symbol": "CD274",
     "name": "CD274 molecule",
@@ -34583,6 +34659,107 @@
     ]
   },
   {
+    "id": "HGNC:2928",
+    "symbol": "DMD",
+    "name": "dystrophin",
+    "ncbi_gene_id": "1756",
+    "aliases": [
+      "DYS",
+      "DXS142"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "DMD encodes dystrophin. The full-length muscle isoform connects the cytoskeleton to the dystrophin-associated membrane protein complex and helps stabilize muscle fibers.",
+        "source_ids": [
+          "ncbi-1756"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional DMD variants cause X-linked dystrophinopathies, including Duchenne and Becker muscular dystrophy and DMD-associated cardiomyopathy.",
+        "source_ids": [
+          "genereviews-dystrophinopathies"
+        ]
+      },
+      "somatic": {
+        "text": "Intragenic DMD deletions affecting larger dystrophin isoforms have been reported in gastrointestinal stromal tumor, rhabdomyosarcoma and leiomyosarcoma.",
+        "source_ids": [
+          "primary-pmid-24793134"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "kb-dystrophinopathies",
+        "mechanism": "X-linked dystrophinopathy due to pathogenic constitutional DMD variants.",
+        "source_ids": [
+          "genereviews-dystrophinopathies"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-s-gist",
+        "mechanism": "Intragenic DMD deletion affecting larger dystrophin isoforms.",
+        "source_ids": [
+          "primary-pmid-24793134"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-rms",
+        "mechanism": "Intragenic DMD deletion affecting larger dystrophin isoforms.",
+        "source_ids": [
+          "primary-pmid-24793134"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-lms",
+        "mechanism": "Intragenic DMD deletion affecting larger dystrophin isoforms.",
+        "source_ids": [
+          "primary-pmid-24793134"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "Requested alteration intake.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-29",
+      "revision": 1,
+      "change_note": "Added for the submitted alteration intake.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "DMD encodes dystrophin. The full-length muscle isoform connects the cytoskeleton to the dystrophin-associated membrane protein complex and helps stabilize muscle fibers.",
+        "source_ids": [
+          "ncbi-1756"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional DMD variants cause X-linked dystrophinopathies, including Duchenne and Becker muscular dystrophy and DMD-associated cardiomyopathy.",
+        "source_ids": [
+          "genereviews-dystrophinopathies"
+        ]
+      },
+      "somatic": {
+        "text": "Intragenic DMD deletions affecting larger dystrophin isoforms have been reported in gastrointestinal stromal tumor, rhabdomyosarcoma and leiomyosarcoma.",
+        "source_ids": [
+          "primary-pmid-24793134"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
     "id": "HGNC:2934",
     "symbol": "DMRT1",
     "name": "doublesex and mab-3 related transcription factor 1",
@@ -37087,9 +37264,11 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations are described across multiple tumor groups, including Lung adenocarcinoma; Gastric adenocarcinoma; Esophageal adenocarcinoma. The alteration class and exact variant must be assessed in the disease context.",
+        "text": "Somatic EGFR sequence variants recur in lung adenocarcinoma, and EGFR amplification is a recurrent alteration in glioblastoma.",
         "source_ids": [
-          "atlas-draft"
+          "primary-pmid-30150660",
+          "primary-pmid-32015526",
+          "tcga-gbm-landscape-2013"
         ]
       }
     },
@@ -37265,6 +37444,13 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "Recurrent EGFR copy-number amplification in glioblastoma.",
+        "source_ids": [
+          "tcga-gbm-landscape-2013"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -37333,9 +37519,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Prioritized the hallmark somatic mechanism and tumor context.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -37352,12 +37538,11 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations involving EGFR have been reported in lung adenocarcinoma, glioblastoma, IDH-wildtype, and glioblastoma.",
+        "text": "Somatic EGFR sequence variants recur in lung adenocarcinoma, and EGFR amplification is a recurrent alteration in glioblastoma.",
         "source_ids": [
-          "atlas-draft",
-          "intogen-20240920",
           "primary-pmid-30150660",
-          "primary-pmid-32015526"
+          "primary-pmid-32015526",
+          "tcga-gbm-landscape-2013"
         ]
       }
     },
@@ -38608,7 +38793,7 @@
         ]
       },
       "germline": {
-        "text": "Pathogenic germline variants are associated with Riley-Day syndrome (autosomal recessive); medulloblastoma (autosomal dominant).",
+        "text": "Pathogenic germline variants are associated with Riley-Day syndrome (autosomal recessive); medulloblastoma (autosomal dominant). ELP1-associated medulloblastomas commonly belong to the sonic hedgehog-activated subgroup.",
         "source_ids": [
           "gencc-snapshot",
           "primary-pmid-32296180"
@@ -39800,7 +39985,7 @@
         ]
       },
       "germline": {
-        "text": "Germline disease associations include Lynch syndrome (autosomal dominant); Lynch syndrome 8 (autosomal dominant).",
+        "text": "Germline disease associations include Lynch syndrome (autosomal dominant); Lynch syndrome 8 (autosomal dominant). Deletions involving the 3′ end of EPCAM can cause Lynch syndrome through epigenetic silencing of the adjacent MSH2 gene.",
         "source_ids": [
           "gencc-snapshot",
           "primary-pmid-21309036",
@@ -40448,9 +40633,9 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations are described across multiple tumor groups, including Urachal carcinoma; Lung adenocarcinoma; Urothelial carcinoma. The alteration class and exact variant must be assessed in the disease context.",
+        "text": "ERBB2 amplification is an established component of HER2 status assessment in invasive breast carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "cap-asco-her2-breast-2023"
         ]
       }
     },
@@ -40718,6 +40903,13 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "refseq-tumor-4effb7767b61",
+        "mechanism": "ERBB2 amplification evaluated by the invasive breast HER2 testing algorithm.",
+        "source_ids": [
+          "cap-asco-her2-breast-2023"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -40786,9 +40978,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Prioritized the hallmark somatic mechanism and tumor context.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -40799,10 +40991,9 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations involving ERBB2 have been reported in urachal carcinoma, lung adenocarcinoma, and urothelial carcinoma.",
+        "text": "ERBB2 amplification is an established component of HER2 status assessment in invasive breast carcinoma.",
         "source_ids": [
-          "atlas-draft",
-          "intogen-20240920"
+          "cap-asco-her2-breast-2023"
         ]
       }
     },
@@ -42514,7 +42705,8 @@
         "text": "Pathogenic germline variants are associated with Roberts-SC phocomelia syndrome (autosomal recessive).",
         "source_ids": [
           "gencc-snapshot",
-          "primary-pmid-18411254"
+          "primary-pmid-18411254",
+          "primary-pmid-15821733"
         ]
       }
     },
@@ -49315,6 +49507,13 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "kb-pediatric-low-grade-glial-glioneuronal",
+        "mechanism": "Tandem duplication containing the FGFR1 kinase domain; configurations can include a linker.",
+        "source_ids": [
+          "primary-pmid-23583981"
         ]
       }
     ],
@@ -73353,6 +73552,13 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "aml",
+        "mechanism": "N-terminal KMT2A tandem repeat with conventional exons 2–8 duplicated.",
+        "source_ids": [
+          "kmt2a-ptd-ogm-2024"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -77592,7 +77798,8 @@
       "germline": {
         "text": "Germline disease associations include LRP5-related exudative vitreoretinopathy (autosomal recessive); osteoporosis-pseudoglioma syndrome (autosomal recessive).",
         "source_ids": [
-          "gencc-snapshot"
+          "gencc-snapshot",
+          "primary-pmid-15346351"
         ]
       },
       "somatic": {
@@ -82213,6 +82420,13 @@
         "source_ids": [
           "atlas-draft"
         ]
+      },
+      {
+        "disease_id": "kb-wdl-ddl",
+        "mechanism": "Focal amplification involving MDM2 at 12q15.",
+        "source_ids": [
+          "primary-pmid-23826411"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -86344,6 +86558,81 @@
     ]
   },
   {
+    "id": "HGNC:7315",
+    "symbol": "MS4A1",
+    "name": "membrane spanning 4-domains A1",
+    "ncbi_gene_id": "931",
+    "aliases": [
+      "CD20",
+      "B1"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "MS4A1 encodes CD20, a membrane protein expressed on B lymphocytes.",
+        "source_ids": [
+          "ncbi-931"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-931"
+        ]
+      },
+      "somatic": {
+        "text": "Altered CD20 transcript usage has been reported in follicular lymphoma relapse after CD20-directed therapy.",
+        "source_ids": [
+          "primary-pmid-37683180"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-fl",
+        "mechanism": "Shift in 5′ UTR transcript usage associated with CD20 downregulation after therapy.",
+        "source_ids": [
+          "primary-pmid-37683180"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "Requested alteration intake.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-29",
+      "revision": 1,
+      "change_note": "Added for the submitted alteration intake.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "MS4A1 encodes CD20, a membrane protein expressed on B lymphocytes.",
+        "source_ids": [
+          "ncbi-931"
+        ]
+      },
+      "somatic": {
+        "text": "Altered CD20 transcript usage has been reported in follicular lymphoma relapse after CD20-directed therapy.",
+        "source_ids": [
+          "primary-pmid-37683180"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:7325",
     "symbol": "MSH2",
     "name": "mutS homolog 2",
@@ -89099,9 +89388,9 @@
         ]
       },
       "somatic": {
-        "text": "Reported somatic alteration contexts include Ependymoma; Retinoblastoma; Medulloblastoma. The alteration class and exact variant must be assessed in the disease context.",
+        "text": "MYCN amplification is recurrent in neuroblastoma and contributes to risk classification.",
         "source_ids": [
-          "atlas-draft"
+          "nci-neuroblastoma-pdq"
         ]
       }
     },
@@ -89200,6 +89489,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-NBL",
+        "mechanism": "High-level MYCN amplification contributes to neuroblastoma risk classification.",
+        "source_ids": [
+          "primary-pmid-6719137",
+          "nci-neuroblastoma-pdq"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -89267,9 +89564,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Prioritized the hallmark somatic mechanism and tumor context.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -89287,10 +89584,9 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations involving MYCN have been reported in ependymoma, retinoblastoma, and medulloblastoma.",
+        "text": "MYCN amplification is recurrent in neuroblastoma and contributes to risk classification.",
         "source_ids": [
-          "atlas-draft",
-          "intogen-20240920"
+          "nci-neuroblastoma-pdq"
         ]
       }
     },
@@ -97268,7 +97564,7 @@
         ]
       },
       "germline": {
-        "text": "Pathogenic germline variants are associated with NTHL1-deficiency tumor predisposition syndrome (autosomal recessive); familial adenomatous polyposis 3 (autosomal recessive).",
+        "text": "Pathogenic germline variants are associated with NTHL1-deficiency tumor predisposition syndrome (autosomal recessive); familial adenomatous polyposis 3 (autosomal recessive). Associated neoplasms include colorectal adenomas and colorectal carcinoma.",
         "source_ids": [
           "gencc-snapshot",
           "primary-pmid-25938944"
@@ -109412,7 +109708,7 @@
         ]
       },
       "germline": {
-        "text": "Pathogenic germline variants are associated with tumor predisposition syndrome 3 (autosomal dominant).",
+        "text": "Pathogenic germline variants are associated with tumor predisposition syndrome 3 (autosomal dominant). Familial melanoma is among the associated malignancies.",
         "source_ids": [
           "gencc-snapshot",
           "primary-pmid-24686849"
@@ -135241,7 +135537,7 @@
         ]
       },
       "somatic": {
-        "text": "Somatic alterations involving SPOP have been reported in prostate adenocarcinoma, prostate, and non-Hodgkin lymphoma.",
+        "text": "Somatic alterations involving SPOP have been reported in prostate adenocarcinoma, prostate, and non-Hodgkin lymphoma. In prostate adenocarcinoma, recurrent SPOP missense mutations cluster in the substrate-binding cleft.",
         "source_ids": [
           "atlas-draft",
           "intogen-20240920",
@@ -150377,6 +150673,13 @@
         "mechanism": "Educational atlas reports rearrangement context; exact allele and disease applicability require review.",
         "source_ids": [
           "atlas-draft"
+        ]
+      },
+      {
+        "disease_id": "aml",
+        "mechanism": "In-frame internal tandem duplication involving UBTF exon 13.",
+        "source_ids": [
+          "ubtf-td-pediatric-2024"
         ]
       }
     ],

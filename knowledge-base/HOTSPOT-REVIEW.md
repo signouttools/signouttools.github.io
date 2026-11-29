@@ -6,7 +6,7 @@ Updated 2026-11-26. The user authorized stage-two drafting while unresolved stag
 
 ## Coverage
 
-- **1,305 gene drafts**: original 848 + 285 roster, plus 172 hotspot supplement genes.
+- **1,308 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, and 3 alteration-intake genes.
 - **432 distinct HGNC genes** from 433 submitted symbols across all three original release workbooks. **Zero unrepresented genes.**
 - **1,633 residue/indel-region records** and **4,468 source allele annotations**, each with a cited recurrence draft.
 - **112 conditional disruption/truncation comments** for genes selected for loss-of-function review. These do not classify every truncation as pathogenic.
@@ -41,7 +41,7 @@ Conditional disruption comments require a relevant transcript, credible loss of 
 
 The index contains **788 FDA reference rows**, with gene-level links for **80 genes**: all 235 rows from the specific companion-diagnostic table, 9 group-label rows, 333 Oncology rows from the pharmacogenomic-labeling table, and 211 approval notifications present at retrieval. **48 allele annotations** match exact allele text in FDA criteria/notification descriptions.
 
-The browser displays therapy names, source biomarker criteria, tumor context, FDA source links, and available label/approval-record links. Exact allele text matches are shown alongside the allele and copied with their criteria. This is a reference match, not an eligibility determination. Negative/exclusion contexts are separated from candidate positive criteria. Expression and rearrangement criteria are not treated as point-mutation approval.
+The browser displays therapy names, source biomarker criteria, tumor context, FDA source links, and available label/approval-record links. The allele card labels exact source-text matches and possible exclusions. Copyable hotspot comments contain the cited observation; unadjudicated FDA matches stay in the reference panel.
 
 - FDA notifications are not a complete list of approvals or label updates.
 - The companion-diagnostic list does not replace a therapeutic label and may retain historic diagnostics.
@@ -256,6 +256,7 @@ python3 "knowledge-base/scripts/draft-disruptions.py"
 python3 "knowledge-base/scripts/link-hotspot-fda.py"
 python3 "knowledge-base/scripts/prepare-report-comments.py"
 python3 "knowledge-base/scripts/build-hotspot-browser.py"
+python3 "knowledge-base/scripts/build-browser-data.py"
 python3 "knowledge-base/scripts/write-hotspot-review.py"
 node "knowledge-base/scripts/validate.mjs"
 python3 "knowledge-base/scripts/validate-curation.py"

@@ -2,10 +2,13 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const DISCLAIMER = 'Pathologist review needed — LLM-generated summary/review.';
-const state = { genes: [], variants: [], diseases: [], sources: [], selected: null, letter: '', tab: 'gene', diseaseMap: new Map(), searchMap: new Map() };
-Object.assign(state, {hotspots: [], hotspotMap: new Map(), hotspotCache: new Map(), disruptions: [], fda: []});
-Object.assign(state, {mode: 'genes', fusions: [], fusionSources: [], fusionSearchMap: new Map(), fusionDiseases: []});
-state.reportOverrides = {};
+const state = {
+  genes: [], variants: [], diseases: [], sources: [], selected: null, letter: '', tab: 'gene',
+  diseaseMap: new Map(), searchMap: new Map(), hotspots: [], hotspotMap: new Map(),
+  hotspotCache: new Map(), geneDetails: new Map(), disruptions: [], fda: [], intake: [],
+  mode: 'genes', fusions: [], fusionSearchMap: new Map(), fusionDetails: new Map(), fusionLoaded: false,
+  requests: new Map()
+};
 const categories = {solid: 'Solid tumors', hematologic: 'Hematologic neoplasms', cns: 'CNS tumors', pan_cancer: 'Multiple cancer types'};
 const roleNames = {oncogene: 'Oncogene', tumor_suppressor: 'Tumor suppressor', metabolic_driver: 'Metabolic driver', other: 'Role not assigned'};
 function el(tag, attrs = {}, text = '') {
@@ -68,18 +71,13 @@ function commentsFor(gene) {
 function siteInContext(item) {
   return !($('category').value || $('tumor').value) || item.disease_ids.some(matchesDisease);
 }
-function fdaFor(gene) { return state.fda.filter(r => r.gene_ids.includes(gene.id)); }
-function searchable(gene) {
-  const associations = [...gene.germline_associations, ...gene.somatic_associations, ...gene.mosaic_associations];
-  const terms = associations.flatMap(a => { const d = disease(a.disease_id); return d ? [d.name, ...d.synonyms] : []; });
-  const variants = state.variants.filter(v => v.gene_id === gene.id).flatMap(v =>
-    [v.label, v.selector.hgvs_c || '', v.selector.hgvs_p || '', ...v.selector.aliases, v.comment.text]);
-  return normalize([gene.symbol, gene.name, ...gene.aliases, ...gene.roles, ...gene.pathways,
-    ...Object.values(gene.report_summary || gene.summary).map(s => s.text), ...terms, ...variants,
-    ...(state.hotspotMap.get(gene.id)?.terms || []),
-    ...fdaFor(gene).map(r => `${r.therapy} ${r.biomarker} ${r.criteria}`),
-    ...fusionsForGene(gene).flatMap(f => [f.label, ...f.aliases])].join(' '));
-}
+function geneDiseaseIDs(gene) { return gene.disease_ids; }
+const alterationScopes = {
+  biological: 'Biological context', observation: 'Published observation',
+  diagnostic: 'Diagnostic or classification evidence', prognostic: 'Prognostic evidence',
+  predictive: 'Predictive evidence in the stated indication', clinical_study: 'Clinical study evidence',
+  resistance_observation: 'Post-treatment resistance observation'
+};
 const fusionNormalize = text => normalize(text).replace(/[^a-z0-9]+/g, ' ').trim();
 const clinicalClassNames = {
   clinically_established: 'Clinically proven treatment evidence',
@@ -113,11 +111,17 @@ function fusionClinicalMatches(fusion) {
   const category = fusionClinicalClass(fusion);
   return !selected || (selected === 'not_established' ? category !== 'clinically_established' : category === selected);
 }
-function fusionSearchable(fusion) {
-  return fusionNormalize([fusion.label, ...fusion.aliases, ...fusion.partners.map(p => p.symbol), ...fusion.tumor_contexts,
-    ...fusion.sections.map(s => s.text), ...((fusion.clinical_assessment?.settings || []).flatMap(s => [s.therapy, s.tumor_scope, s.indication]))].join(' '));
+function fusionsForGene(gene) { return state.fusionPartners.get(gene.id) || []; }
+function indexFusionPartners(records) {
+  const partners = new Map();
+  for (const fusion of records) {
+    for (const id of new Set(fusion.partners.map(p => p.hgnc_id))) {
+      if (!partners.has(id)) partners.set(id, []);
+      partners.get(id).push(fusion);
+    }
+  }
+  return partners;
 }
-function fusionsForGene(gene) { return state.fusions.filter(f => f.partners.some(p => p.hgnc_id === gene.id)); }
 function fusionInContext(fusion) {
   return !($('category').value || $('tumor').value) || [...fusion.disease_ids, ...(fusion.clinical_disease_ids || [])].some(matchesDisease) || fusionClinicalSettings(fusion).length > 0;
 }
@@ -137,15 +141,13 @@ function setMode(mode) {
 }
 function matchingGenes() {
   const tokens = normalize($('search').value.trim()).split(/\s+/).filter(Boolean);
+  const symbolMatch = gene => Number(tokens.includes(normalize(gene.symbol)));
   const filteringTumors = $('category').value || $('tumor').value;
   return state.genes.filter(gene => (!state.letter || gene.symbol.startsWith(state.letter)) &&
     tokens.every(token => state.searchMap.get(gene.id).includes(token)) &&
-    (!filteringTumors || gene.somatic_associations.some(a => matchesDisease(a.disease_id)) ||
+    (!filteringTumors || geneDiseaseIDs(gene).some(matchesDisease) ||
       state.hotspotMap.get(gene.id)?.disease_ids.some(matchesDisease) || fusionsForGene(gene).some(fusionInContext)))
-    .sort((a, b) => {
-      const q = normalize($('search').value.trim());
-      return Number(normalize(b.symbol) === q) - Number(normalize(a.symbol) === q) || a.symbol.localeCompare(b.symbol);
-    });
+    .sort((a, b) => symbolMatch(b) - symbolMatch(a) || a.symbol.localeCompare(b.symbol));
 }
 function updateURL() {
   const params = new URLSearchParams();
@@ -161,7 +163,7 @@ function updateURL() {
 function populateTumors() {
   const previous = $('tumor').value;
   $('tumor').replaceChildren(el('option', {value: ''}, 'All tumor types'));
-  const somaticIDs = new Set(state.mode === 'fusions' ? state.fusions.flatMap(f => [...f.disease_ids, ...(f.clinical_disease_ids || [])]) : state.genes.flatMap(g => g.somatic_associations.map(a => a.disease_id)));
+  const somaticIDs = new Set(state.mode === 'fusions' ? state.fusions.flatMap(f => [...f.disease_ids, ...(f.clinical_disease_ids || [])]) : state.genes.flatMap(geneDiseaseIDs));
   if (state.mode === 'genes') {
     state.hotspots.forEach(h => h.disease_ids.forEach(id => somaticIDs.add(id)));
     state.fusions.forEach(f => [...f.disease_ids, ...(f.clinical_disease_ids || [])].forEach(id => somaticIDs.add(id)));
@@ -197,9 +199,14 @@ function render() {
   $('browse-title').textContent = state.mode === 'fusions' ? 'Browse fusions' : 'Browse genes';
   $('fusion-evidence-field').hidden = state.mode !== 'fusions';
   $('fusion-evidence-summary').hidden = state.mode !== 'fusions';
-  $('search').placeholder = state.mode === 'fusions' ? 'Fusion, partner, alias, tumor, or therapy…' : 'Gene, alias, pathway, disease, or hotspot…';
-  $('search-help').textContent = state.mode === 'fusions' ? 'Try “EML4::ALK”, “ALK EML4”, “MLL”, or “synovial”. Either partner order finds the same catalog entry.' : 'Try “p53”, “MAPK”, “AML”, or “R132H”. All search words must match.';
-  if (state.mode === 'fusions') { renderFusionBrowser(); updateURL(); return; }
+  $('search').placeholder = state.mode === 'fusions' ? 'Fusion, partner, alias, tumor, or therapy…' : 'Gene, disease, pathway, or alteration…';
+  $('search-help').textContent = state.mode === 'fusions' ? 'Try “EML4::ALK”, “ALK EML4”, “MLL”, or “synovial”. Either partner order finds the same catalog entry.' : 'Try “FLT3 ITD”, “MYCN amplification”, “IKZF1 deletion”, or “R132H”. All search words must match.';
+  if (state.mode === 'fusions') {
+    if (state.fusionLoaded) renderFusionBrowser();
+    else renderPendingFusions();
+    updateURL();
+    return;
+  }
   const genes = matchingGenes();
   if (!genes.some(g => g.id === state.selected)) state.selected = genes[0]?.id || null;
   $('result-count').textContent = `${genes.length} of ${state.genes.length.toLocaleString()} draft genes`;
@@ -217,9 +224,55 @@ function render() {
     $('entry').replaceChildren(el('h2', {}, 'No matching genes'), el('p', {class: 'empty'}, 'Try a broader search or reset the filters. Tumor filters include only the disease associations currently assigned in these drafts.'));
     const reset = el('button', {type: 'button', class: 'quiet'}, 'Reset filters');
     reset.addEventListener('click', resetFilters); $('entry').append(reset);
-  } else renderEntry(genes.find(g => g.id === state.selected));
+  } else renderGeneSelection(genes.find(g => g.id === state.selected));
   updateURL();
   if (focusID && /^(letter-|gene-)/.test(focusID)) $(focusID)?.focus({preventScroll: true});
+}
+
+function loadingEntry(message) {
+  const loading = el('p', {role: 'status', class: 'loading'}, message);
+  $('entry').replaceChildren(loading);
+  return loading;
+}
+
+function detailError(loading, error) {
+  if (!loading.isConnected) return;
+  loading.textContent = error.message;
+  const retry = el('button', {type: 'button', class: 'quiet'}, 'Retry');
+  retry.addEventListener('click', render);
+  loading.after(retry);
+}
+
+function renderPendingFusions() {
+  $('gene-list').replaceChildren();
+  $('result-count').textContent = 'Loading fusion catalog…';
+  $('fusion-evidence-summary').textContent = '';
+  const loading = loadingEntry('Loading source-linked fusion drafts…');
+  readOnce('browser/fusion-search.json')
+    .then(index => {
+      state.fusionSearchMap = new Map(Object.entries(index));
+      state.fusionLoaded = true;
+      if (loading.isConnected) render();
+    }).catch(error => detailError(loading, error));
+}
+
+function renderGeneSelection(row) {
+  const show = ({gene, details, sources}) => {
+    Object.assign(state, {sources, variants: details.variants, disruptions: details.disruptions,
+      fda: details.fda, intake: details.intake});
+    renderEntry(gene);
+  };
+  const cached = state.geneDetails.get(row.id);
+  if (cached) { show(cached); return; }
+  const loading = loadingEntry(`Loading ${row.symbol}…`);
+  const bucket = String(row.bucket).padStart(2, '0');
+  Promise.all([readOnce(row.path), readOnce(`browser/genes-${bucket}.json`)])
+    .then(([gene, bundle]) => {
+      const details = {gene, details: bundle.genes[row.id], sources: bundle.sources};
+      if (!details.details) throw new Error(`Missing detail data for ${row.symbol}`);
+      state.geneDetails.set(row.id, details);
+      if (loading.isConnected) show(details);
+    }).catch(error => detailError(loading, error));
 }
 function citationLabel(source) {
   return source.pmid ? `PMID ${source.pmid}` : source.citation_label || source.title;
@@ -243,13 +296,28 @@ function renderFusionBrowser() {
     $('entry').replaceChildren(el('h2', {}, 'No matching fusions'), el('p', {class: 'empty'}, 'Try either partner name, a fusion alias, or reset the filters.'));
     const reset = el('button', {type: 'button', class: 'quiet'}, 'Reset filters'); reset.addEventListener('click', resetFilters); $('entry').append(reset); return;
   }
-  const fusion = rows.find(f => f.id === state.selected), entry = $('entry'); entry.replaceChildren();
+  renderFusionSelection(rows.find(f => f.id === state.selected));
+}
+
+function renderFusionSelection(row) {
+  const cached = state.fusionDetails.get(row.id);
+  if (cached) { renderFusionDetail(cached.fusion, cached.sources); return; }
+  const loading = loadingEntry(`Loading ${row.label}…`);
+  Promise.all([readOnce(`fusions/${row.id}.json`), readOnce(state.manifest.fusion_source_file)])
+    .then(([fusion, sources]) => {
+      state.fusionDetails.set(row.id, {fusion, sources});
+      if (loading.isConnected) renderFusionDetail(fusion, sources);
+    }).catch(error => detailError(loading, error));
+}
+
+function renderFusionDetail(fusion, sources) {
+  const entry = $('entry'); entry.replaceChildren();
   entry.setAttribute('aria-label', `${fusion.label} fusion entry`);
   const heading = el('div', {class: 'entry-heading'});
   heading.append(el('h2', {}, fusion.label), el('span', {class: 'badge'}, 'Draft · specialist review pending')); entry.append(heading);
   entry.append(el('p', {class: 'notice entry-disclaimer'}, DISCLAIMER));
   entry.append(el('p', {class: 'context'}, 'Reported biological/occurrence contexts: ' + fusion.tumor_contexts.join(' · ')));
-  entry.append(renderFusionClinicalAssessment(fusion));
+  entry.append(renderFusionClinicalAssessment(fusion, sources));
   if (fusion.evidence_scope === 'cohort_observation') entry.append(el('p', {class: 'notice'}, 'Cohort observation. The cited study reports this fusion in the listed specimens. Functional significance, diagnostic specificity, prognosis and treatment response have not been adjudicated for this entry.'));
   entry.append(el('p', {class: 'metadata'}, `${fusion.event_class.replaceAll('_', ' ')}${fusion.aliases.length ? ' · Also known as ' + fusion.aliases.join(', ') : ''}`));
   const partnerLinks = el('div', {class: 'tags', 'aria-label': 'Gene partners'});
@@ -265,10 +333,10 @@ function renderFusionBrowser() {
   const sections = fusion.sections, ids = [...new Set([...fusion.report_comment.source_ids, ...fusionClinicalSettings(fusion).flatMap(s => [...s.clinical_source_ids, ...s.regulatory_source_ids])])];
   const sectionHeading = el('div', {class: 'section-heading'});
   const copy = el('button', {type: 'button', class: 'quiet'}, fusion.evidence_scope === 'cohort_observation' ? 'Copy observation draft' : 'Copy fusion draft');
-  copy.addEventListener('click', () => copyDraft(fusionClinicalCopyPrefix(fusion) + (fusion.evidence_scope === 'cohort_observation' ? 'Cohort observation; functional and clinical significance not adjudicated. ' : '') + sections.map(s => `${s.text} ${citationText(s.source_ids, state.fusionSources)}`).join(' '), ids, state.fusionSources, fusion.audit?.audited_on || fusion.editorial.drafted_on));
+  copy.addEventListener('click', () => copyDraft(fusionClinicalCopyPrefix(fusion, sources) + (fusion.evidence_scope === 'cohort_observation' ? 'Cohort observation; functional and clinical significance not adjudicated. ' : '') + sections.map(s => `${s.text} ${citationText(s.source_ids, sources)}`).join(' '), ids, sources, fusion.audit?.audited_on || fusion.editorial.drafted_on));
   sectionHeading.append(el('h3', {}, fusion.evidence_scope === 'cohort_observation' ? 'Fusion observation' : 'Report paragraph'), copy); entry.append(sectionHeading);
   const paragraph = el('p', {class: 'paragraph'});
-  sections.forEach((s, i) => { if (i) paragraph.append(document.createTextNode(' ')); paragraph.append(citeText(s, ids, 'span', state.fusionSources)); }); entry.append(paragraph);
+  sections.forEach((s, i) => { if (i) paragraph.append(document.createTextNode(' ')); paragraph.append(citeText(s, ids, 'span', sources)); }); entry.append(paragraph);
   const audit = el('details', {class: 'association-group evidence-review'});
   audit.append(el('summary', {}, 'Evidence audit and remaining limits'));
   audit.append(el('p', {}, fusion.audit?.summary || 'Source review recorded; specialist approval remains pending.'));
@@ -281,7 +349,7 @@ function renderFusionBrowser() {
     }
     decisions.append(item);
   }
-  audit.append(decisions); entry.append(audit, renderSources(ids, state.fusionSources));
+  audit.append(decisions); entry.append(audit, renderSources(ids, sources));
   entry.append(el('p', {class: 'review-line'}, `Evidence audit ${fusion.audit?.audited_on || 'pending'} · Specialist review pending. Held claims are excluded from this paragraph.`));
 }
 function fusionEvidenceLabel(fusion) {
@@ -289,11 +357,11 @@ function fusionEvidenceLabel(fusion) {
   if (fusion.evidence_scope === 'pair_specific_review') return 'Pair-specific evidence · Draft';
   return fusion.audit?.status === 'primary_fulltext_supported' ? 'Primary results checked · Draft' : 'Reference-supported · Draft';
 }
-function fusionClinicalCopyPrefix(fusion) {
+function fusionClinicalCopyPrefix(fusion, sources) {
   const settings = fusionClinicalSettings(fusion);
-  return `${fusionClinicalLabel(fusion)}. ${settings.length ? 'Verified settings: ' + settings.map(s => `${s.therapy} — ${s.tumor_scope}. ${s.clinical_result} ${citationText(s.clinical_source_ids, state.fusionSources)} Indication: ${s.indication} ${citationText(s.regulatory_source_ids, state.fusionSources)} ${s.limitations}`).join(' ') : 'No established exact-pair treatment claim is assigned in the selected setting.'} `;
+  return `${fusionClinicalLabel(fusion)}. ${settings.length ? 'Verified settings: ' + settings.map(s => `${s.therapy} — ${s.tumor_scope}. ${s.clinical_result} ${citationText(s.clinical_source_ids, sources)} Indication: ${s.indication} ${citationText(s.regulatory_source_ids, sources)} ${s.limitations}`).join(' ') : 'No established exact-pair treatment claim is assigned in the selected setting.'} `;
 }
-function renderFusionClinicalAssessment(fusion) {
+function renderFusionClinicalAssessment(fusion, sources) {
   const assessment = fusion.clinical_assessment;
   const box = el('section', {class: `clinical-assessment ${fusionClinicalClass(fusion) === 'clinically_established' ? 'clinical-established' : ''}`, 'aria-label': 'Clinical treatment evidence'});
   box.append(el('h3', {}, fusionClinicalLabel(fusion)), el('p', {}, assessment?.reason || 'Clinical treatment evidence has not been verified.'));
@@ -303,7 +371,7 @@ function renderFusionClinicalAssessment(fusion) {
     detail.append(el('strong', {}, `${setting.therapy} · ${setting.tumor_scope}`), el('p', {}, setting.clinical_result), el('p', {}, `Indication: ${setting.indication}`));
     if (setting.limitations) detail.append(el('p', {class: 'metadata'}, setting.limitations));
     const ids = [...new Set([...setting.clinical_source_ids, ...setting.regulatory_source_ids])];
-    detail.append(renderSources(ids, state.fusionSources));
+    detail.append(renderSources(ids, sources));
     box.append(detail);
   }
   if (assessment?.focused_check) {
@@ -370,12 +438,13 @@ function renderEntry(gene) {
   }
   else {
     if (variants.length) renderVariants(panel, variants);
+    if (state.intake.length) renderIntake(panel);
     if (gene.literature_variant_observations?.length) {
       const section = el('section', {class: 'literature-variants'});
       section.append(el('h3', {}, 'Published variant observations'));
       for (const observation of gene.literature_variant_observations) {
         section.append(el('p', {}, observation.labels.join(', ')));
-        section.append(citeText(observation));
+        section.append(citeText(observation, observation.source_ids));
         section.append(el('p', {class: 'metadata'}, observation.classification));
       }
       panel.append(section);
@@ -391,7 +460,7 @@ function renderGenePanel(panel, gene) {
   const sourceIDs = [...new Set([...sections.flatMap(s => s.source_ids), ...associations.flatMap(a => a.source_ids)])];
   const heading = el('div', {class: 'section-heading'});
   const copy = el('button', {type: 'button', class: 'quiet'}, 'Copy draft paragraph');
-  copy.addEventListener('click', () => copyDraft(sections.map(s => `${s.text} ${citationText(s.source_ids)}`).join(' '), [...new Set(sections.flatMap(s => s.source_ids))]));
+  copy.addEventListener('click', () => copyDraft(sections.map(s => `${s.text} ${citationText(s.source_ids)}`).join(' '), [...new Set(sections.flatMap(s => s.source_ids))], state.sources, gene.editorial.sources_checked_on));
   heading.append(el('h3', {}, 'Report paragraph'), copy); panel.append(heading);
   const paragraph = el('p', {class: 'paragraph'});
   sections.forEach((section, index) => { if (index) paragraph.append(document.createTextNode(' ')); paragraph.append(citeText(section, sourceIDs)); });
@@ -415,7 +484,9 @@ function renderGenePanel(panel, gene) {
       gene[key].forEach(a => {
         const d = disease(a.disease_id);
         const item = el('li');
-        item.append(citeText({text: d.name, source_ids: a.source_ids}, sourceIDs)); list.append(item);
+        item.append(citeText({text: d.name, source_ids: a.source_ids}, sourceIDs));
+        item.append(el('p', {class: 'metadata'}, a.mechanism));
+        list.append(item);
       });
       group.append(list);
     }
@@ -431,17 +502,17 @@ function renderGenePanel(panel, gene) {
   panel.append(renderSources(sourceIDs));
   renderFDA(panel, gene);
 }
-function fdaSummary(refs, subject) {
-  return `FDA references include ${subject}.`;
-}
-
-function renderFDAEvidence(panel, refs) {
+function renderFDAEvidence(panel, refs, exclusions = []) {
   const details = el('details', {class: 'fda-evidence'});
-  details.append(el('summary', {}, 'View supporting FDA evidence'));
-  const unique = [...new Map(refs.map(ref => [[ref.therapy, ref.context, ref.criteria].join('|'), ref])).values()];
+  details.append(el('summary', {}, 'View FDA source references'));
+  const unique = [...new Map(refs.map(ref => [[ref.therapy, ref.context, ref.criteria, exclusions.includes(ref.id)].join('|'), ref])).values()];
   for (const ref of unique) {
     const item = el('details', {class: 'fda-reference'});
     item.append(el('summary', {}, `${ref.therapy} · ${ref.context}`));
+    const status = exclusions.includes(ref.id) || ref.evidence_types.includes('negative_or_exclusion_biomarker_possible')
+      ? 'Possible exclusion or negative biomarker in source text · applicability unverified'
+      : ref.eligibility_asserted ? 'Applicability adjudicated for the cited indication' : 'Source text match · applicability unverified';
+    item.append(el('p', {class: 'metadata'}, status));
     item.append(citeText({text: ref.criteria, source_ids: ref.source_ids}, ref.source_ids, 'p'));
     const list = el('ul');
     ref.links.forEach(link => { const li = el('li'); li.append(el('a', {href: link.url, target: '_blank', rel: 'noopener noreferrer'}, link.title || 'FDA label / approval record')); list.append(li); });
@@ -450,16 +521,15 @@ function renderFDAEvidence(panel, refs) {
   panel.append(details);
 }
 function renderFDA(panel, gene) {
-  const refs = fdaFor(gene);
+  const refs = state.fda.filter(r => r.gene_ids.includes(gene.id));
   if (!refs.length) return;
   const section = el('section', {class: 'fda-references'});
-  section.append(el('h3', {}, 'FDA therapy context'));
-  const ids = [...new Set(refs.flatMap(r => r.source_ids))];
-  section.append(citeText({text: fdaSummary(refs, `${gene.symbol}-related biomarkers`), source_ids: ids}, ids, 'p'));
+  section.append(el('h3', {}, 'FDA source index'));
+  section.append(el('p', {class: 'metadata'}, 'Gene-linked source references. Check the specific biomarker, tumor and indication in each source.'));
   renderFDAEvidence(section, refs);
   panel.append(section);
 }
-function draftCard(record, title, context) {
+function draftCard(record, title, context, {regulatory = true} = {}) {
   const card = el('details', {class: 'variant-card'});
   card.append(el('summary', {}, title), el('p', {class: 'notice'}, DISCLAIMER));
   const comment = record.report_comment || record.comment;
@@ -469,21 +539,12 @@ function draftCard(record, title, context) {
   const notes = el('ul');
   (record.applicability_notes || []).forEach(note => notes.append(el('li', {}, note)));
   technical.append(notes); card.append(technical);
-  const regulatory = [...(record.fda_reference_ids || []), ...(record.fda_exclusion_reference_ids || [])];
-  const regulatoryRefs = regulatory.map(id => state.fda.find(r => r.id === id));
-  const alleleNames = [...new Set(regulatory.flatMap(id => record.fda_allele_labels?.[id] || [record.label]))].join(', ');
-  const regulatorySummary = regulatoryRefs.length ? fdaSummary(regulatoryRefs, `the allele${alleleNames.includes(',') ? 's' : ''} ${alleleNames}`) : '';
-  if (regulatoryRefs.length) {
-    const ids = [...new Set(regulatoryRefs.flatMap(ref => ref.source_ids))];
-    card.append(citeText({text: regulatorySummary, source_ids: ids}, ids, 'p'));
-    renderFDAEvidence(card, regulatoryRefs);
-  }
+  const exclusions = record.fda_exclusion_reference_ids || [];
+  const regulatoryIDs = [...(record.fda_reference_ids || []), ...exclusions];
+  const refs = regulatory ? state.fda.filter(ref => regulatoryIDs.includes(ref.id)) : [];
+  if (refs.length) renderFDAEvidence(card, refs, exclusions);
   const copy = el('button', {type: 'button', class: 'quiet'}, 'Copy draft comment');
-  copy.addEventListener('click', () => {
-    const refs = regulatory.map(id => state.fda.find(r => r.id === id));
-    const fdaText = refs.length ? `\n\n${regulatorySummary} ${citationText([...new Set(refs.flatMap(r => r.source_ids))])}` : '';
-    copyDraft(`${comment.text} ${citationText(comment.source_ids)}${fdaText}`, [...new Set([...comment.source_ids, ...refs.flatMap(r => r.source_ids)])]);
-  });
+  copy.addEventListener('click', () => copyDraft(`${comment.text} ${citationText(comment.source_ids)}`, comment.source_ids));
   card.append(copy, renderSources(comment.source_ids));
   return card;
 }
@@ -495,7 +556,7 @@ async function renderHotspots(panel, gene) {
   if (index) {
     const loading = el('p', {role: 'status'}, 'Loading source-linked hotspot comments…'); panel.append(loading);
     try {
-      if (!state.hotspotCache.has(gene.id)) state.hotspotCache.set(gene.id, await loadJSON(index.file));
+      if (!state.hotspotCache.has(gene.id)) state.hotspotCache.set(gene.id, await readOnce(index.file));
       if (!panel.isConnected) return;
       loading.remove();
       const input = el('input', {type: 'search', id: 'site-search', placeholder: 'Filter residues or observed alleles, e.g. V600E'});
@@ -506,21 +567,28 @@ async function renderHotspots(panel, gene) {
       $('tab-variants').textContent = `Variant comments (${items.length + disruptions.length + commentsFor(gene).length + (gene.literature_variant_observations?.length || 0)})`;
       const draw = () => {
         const q = normalize(input.value.trim());
-        const filtered = items.filter(s => normalize([s.residue, ...s.alleles.map(a => a.label)].join(' ')).includes(q));
+        const filtered = items.filter(s => normalize([s.residue, ...s.alleles.filter(siteInContext).map(a => a.label)].join(' ')).includes(q));
         count.textContent = `${filtered.length} of ${items.length} hotspot sites in this tumor context. Open a site for its draft and observed allele comments.`;
         list.replaceChildren();
         for (const site of filtered) {
           const context = `${site.releases.join(', ').toUpperCase()} · ${site.kind.replaceAll('_', ' ')} · Source transcript: ${site.source_transcript || 'not supplied'}`;
-          const card = draftCard(site, `${gene.symbol} ${site.residue} · ${site.alleles.length} observed alleles`, context);
+          const matchingAlleles = site.alleles.filter(siteInContext);
+          const card = draftCard(site, `${gene.symbol} ${site.residue} · ${matchingAlleles.length} observed alleles`, context, {regulatory: false});
           const contexts = el('details'); contexts.append(el('summary', {}, 'View all reported tumor contexts'), el('p', {}, [...new Set(site.disease_ids.map(id => disease(id).name))].join('; ') || 'not supplied')); card.append(contexts);
-          if (site.alleles.length) {
-            const alleles = el('details'); alleles.append(el('summary', {}, `Observed allele drafts (${site.alleles.length})`));
-            alleles.append(el('p', {class: 'notice'}, 'These alleles were observed across the source cohorts. A tumor filter identifies sites reported in that context; it does not establish that every listed allele was seen in the selected tumor type.'));
+          if (matchingAlleles.length) {
+            const alleles = el('details');
+            alleles.append(el('summary', {}, `Observed allele drafts (${matchingAlleles.length})`));
+            alleles.append(el('p', {class: 'metadata'}, 'Allele observations use the tumor contexts recorded for that allele in the source cohorts.'));
             let built = false;
             alleles.addEventListener('toggle', () => {
               if (!alleles.open || built) return;
               built = true;
-              site.alleles.forEach(a => alleles.append(draftCard(a, `${gene.symbol} ${a.label}`, 'Source protein annotation; clinical HGVS mapping and allele-specific significance need review.')));
+              matchingAlleles.forEach(a => {
+                const contexts = [...new Set(a.disease_ids.map(id => disease(id)?.name).filter(Boolean))];
+                const alleleCard = draftCard(a, `${gene.symbol} ${a.label}`, 'Source protein annotation; clinical HGVS mapping and allele-specific significance need review.');
+                alleleCard.append(el('p', {class: 'context'}, contexts.length ? `Reported tumor contexts: ${contexts.join(' · ')}` : 'Allele-level tumor context was unavailable.'));
+                alleles.append(alleleCard);
+              });
             });
             card.append(alleles);
           }
@@ -538,19 +606,45 @@ function renderVariants(panel, variants) {
     return;
   }
   for (const variant of variants) {
-    const comment = state.reportOverrides[variant.id] || variant.comment;
+    const comment = variant.comment;
     const sourceIDs = [...new Set([...variant.comment.source_ids, ...variant.selector.source_ids])];
     const card = el('section', {class: 'variant-card'});
     const top = el('div', {class: 'variant-top'});
     top.append(el('h3', {}, variant.label), el('span', {class: 'badge'}, 'Draft')); card.append(top);
-    card.append(el('p', {class: 'context'}, `${disease(variant.disease_id).name} · Biological context`));
-    card.append(el('p', {class: 'hgvs'}, `${variant.selector.transcript}:${variant.selector.hgvs_c} · ${variant.selector.hgvs_p}`));
+    const context = `${disease(variant.disease_id).name} · ${alterationScopes[variant.interpretation_scope]}`;
+    card.append(el('p', {class: 'context'}, context));
+    const selector = variant.selector;
+    const hgvs = [[selector.transcript, selector.hgvs_c].filter(Boolean).join(':'), selector.hgvs_p].filter(Boolean);
+    if (hgvs.length) card.append(el('p', {class: 'hgvs'}, hgvs.join(' · ')));
+    card.append(el('p', {class: 'metadata'}, selector.definition));
+    if (selector.rna_junction) card.append(el('p', {class: 'metadata'}, `RNA junction E${selector.rna_junction.join(' → E')} (conventional exon numbering)`));
+    if (selector.copy_number) {
+      const {extent, assay, criterion, baseline} = selector.copy_number;
+      const copyNumber = el('dl', {class: 'alteration-fields'});
+      for (const [label, value] of [['Extent', extent], ['Assay', assay], ['Criterion', criterion], ['Baseline', baseline]]) {
+        copyNumber.append(el('dt', {}, label), el('dd', {}, value));
+      }
+      card.append(copyNumber);
+    }
     const p = el('p', {class: 'paragraph'}); p.append(citeText(comment, sourceIDs)); card.append(p);
     const notes = el('ul'); variant.applicability_notes.forEach(note => notes.append(el('li', {}, note))); card.append(notes);
     const copy = el('button', {type: 'button', class: 'quiet'}, 'Copy draft comment');
-    copy.addEventListener('click', () => copyDraft(`${comment.text} ${citationText(comment.source_ids)}`, comment.source_ids));
+    copy.addEventListener('click', () => copyDraft(`${context}\n${comment.text} ${citationText(comment.source_ids)}`, comment.source_ids, state.sources, variant.editorial.sources_checked_on));
     card.append(copy, renderSources(sourceIDs)); panel.append(card);
   }
+}
+
+function renderIntake(panel) {
+  const intake = el('details', {class: 'association-group'});
+  intake.append(el('summary', {}, `Submitted alteration scope (${state.intake.length})`));
+  intake.append(el('p', {class: 'metadata'}, 'Curation intake from the submitted table. These rows record proposed scope and are shown outside the report comments.'));
+  for (const row of state.intake) {
+    intake.append(el('h4', {}, row.section));
+    const fields = el('dl', {class: 'alteration-fields'});
+    for (const [key, value] of Object.entries(row.fields)) fields.append(el('dt', {}, key), el('dd', {}, value));
+    intake.append(fields);
+  }
+  panel.append(intake);
 }
 function renderSources(ids, registry = state.sources) {
   const details = el('details', {class: 'source-list'});
@@ -590,26 +684,29 @@ async function loadJSON(path) {
   if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
   return response.json();
 }
+function readOnce(path) {
+  if (!state.requests.has(path)) {
+    state.requests.set(path, loadJSON(path).catch(error => {
+      state.requests.delete(path);
+      throw error;
+    }));
+  }
+  return state.requests.get(path);
+}
 async function init() {
   try {
     const manifest = await loadJSON('manifest.json');
-    const [genes, variants, diseases, sources, hotspots, disruptions, fda, reportOverrides, fusionBundle, fusionSources, fusionDiseases, tumorTypes] = await Promise.all([
-      manifest.gene_index_file ? loadJSON(manifest.gene_index_file) : Promise.all(manifest.gene_files.map(loadJSON)), Promise.all(manifest.variant_files.map(loadJSON)),
-      loadJSON(manifest.disease_file), loadJSON(manifest.source_file),
-      manifest.hotspot_index_file ? loadJSON(manifest.hotspot_index_file) : [],
-      manifest.disruption_file ? loadJSON(manifest.disruption_file) : [],
-      manifest.fda_reference_file ? loadJSON(manifest.fda_reference_file) : [],
-      manifest.report_comment_override_file ? loadJSON(manifest.report_comment_override_file) : {},
-      manifest.fusion_browser_file ? loadJSON(manifest.fusion_browser_file) : {records: []},
-      manifest.fusion_source_file ? loadJSON(manifest.fusion_source_file) : [],
-      manifest.fusion_disease_file ? loadJSON(manifest.fusion_disease_file) : [],
-      loadJSON('tumor-type-aliases.json')
+    const [index, diseases, fusionDiseases, tumorTypes] = await Promise.all([
+      loadJSON('browser/index.json'), loadJSON(manifest.disease_file),
+      loadJSON(manifest.fusion_disease_file), loadJSON('tumor-type-aliases.json')
     ]);
-    Object.assign(state, {genes, variants, diseases: [...diseases, ...fusionDiseases.filter(d => !diseases.some(existing => existing.id === d.id))], sources, hotspots, disruptions, fda, reportOverrides, fusions: fusionBundle.records, fusionSources, fusionDiseases});
+    const {genes, hotspots, fusions, variant_count} = index;
+    const diseaseIDs = new Set(diseases.map(d => d.id));
+    Object.assign(state, {manifest, genes, hotspots, fusions, fusionPartners: indexFusionPartners(fusions),
+      diseases: [...diseases, ...fusionDiseases.filter(d => !diseaseIDs.has(d.id))]});
     state.hotspotMap = new Map(hotspots.map(h => [h.gene_id, h]));
     configureTumorTypes(tumorTypes);
-    state.searchMap = new Map(genes.map(g => [g.id, searchable(g)]));
-    state.fusionSearchMap = new Map(state.fusions.map(f => [f.id, fusionSearchable(f)]));
+    state.searchMap = new Map(genes.map(g => [g.id, normalize(g.search)]));
     const params = new URLSearchParams(location.search);
     state.mode = params.get('mode') === 'fusions' ? 'fusions' : 'genes';
     if (['clinically_established','not_established','limited_clinical','indication_only','other_supported','observation_only'].includes(params.get('evidence'))) $('fusion-evidence').value = params.get('evidence');
@@ -622,7 +719,7 @@ async function init() {
     state.letter = /^[A-Z]$/.test(letter) ? letter : '';
     state.selected = state.mode === 'fusions' ? (state.fusions.some(f => f.id === params.get('fusion')) ? params.get('fusion') : null) : (genes.some(g => g.id === params.get('gene')) ? params.get('gene') : null);
     state.tab = ['variants', 'fusions'].includes(params.get('view')) ? params.get('view') : 'gene';
-    $('gene-total').textContent = genes.length.toLocaleString(); $('variant-total').textContent = (variants.length + disruptions.length + hotspots.reduce((sum, h) => sum + h.site_count, 0)).toLocaleString();
+    $('gene-total').textContent = genes.length.toLocaleString(); $('variant-total').textContent = variant_count.toLocaleString();
     $('search').addEventListener('input', render);
     $('fusion-total').textContent = state.fusions.length.toLocaleString();
     for (const mode of ['genes', 'fusions']) { $(`mode-${mode}`).disabled = false; $(`mode-${mode}`).addEventListener('click', () => setMode(mode)); }

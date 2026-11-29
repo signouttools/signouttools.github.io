@@ -1,0 +1,52 @@
+{
+  "id": "egfrviii-glioblastoma",
+  "gene_id": "HGNC:3236",
+  "label": "EGFRvIII, exons 2–7 loss",
+  "selector": {
+    "kind": "intragenic_deletion",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "EGFR vIII",
+      "EGFR ΔE2–7"
+    ],
+    "definition": "EGFRvIII configuration involving loss of exons 2–7.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ],
+    "exons": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "rna_junction": [
+      1,
+      8
+    ]
+  },
+  "disease_id": "atlas-nm-gbm",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "EGFRvIII is an altered EGFR isoform associated with loss of exons 2–7 and an exon 1 to exon 8 transcript junction. It is a recurrent EGFR alteration described in glioblastoma.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ]
+  },
+  "applicability_notes": [
+    "Use DNA evidence to establish the genomic deletion. The RNA junction describes the expressed isoform."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

@@ -13,10 +13,13 @@ const context=vm.createContext({document:{getElementById:id=>fields[id]},locatio
 const code=fs.readFileSync(path.join(root,'app.js'),'utf8').replace(/\ninit\(\);\s*$/,'\n');
 vm.runInContext(code,context);
 context.records=read('data/fusion-browser.json').records;
-context.genes=read('data/gene-index.json');
+const index=read('data/browser/index.json');
+context.listing=index.fusions;
+context.genes=index.genes;
+context.fusionSearch=read('data/browser/fusion-search.json');
 context.diseases=[...read('data/diseases.json'),...read('data/fusion-diseases.json')];
 context.fusionSources=read('data/fusion-sources.json');
-vm.runInContext(`state.fusions=records; state.fusionSources=fusionSources; state.genes=genes; state.diseaseMap=new Map(diseases.map(d=>[d.id,d])); state.fusionSearchMap=new Map(records.map(f=>[f.id,fusionSearchable(f)]));`,context);
+vm.runInContext(`state.fusions=listing; state.fusionPartners=indexFusionPartners(listing); state.genes=genes; state.diseaseMap=new Map(diseases.map(d=>[d.id,d])); state.fusionSearchMap=new Map(Object.entries(fusionSearch));`,context);
 const result=()=>JSON.parse(vm.runInContext('JSON.stringify(matchingFusions().map(f=>f.label))',context));
 const query=q=>{fields.search.value=q;return result();};
 assert(query('EML4::ALK').includes('EML4::ALK'));
@@ -88,7 +91,7 @@ fields.category.value='';fields.tumor.value='';fields.search.value='pemigatinib'
 assert(result().includes('FGFR2::BICC1'),'audited treatment is searchable');
 assert(result().includes('FGFR2::AHCYL1'));
 fields.search.value='';
-const copyPrefix=label=>vm.runInContext(`fusionClinicalCopyPrefix(records.find(f=>f.label===${JSON.stringify(label)}))`,context);
+const copyPrefix=label=>vm.runInContext(`fusionClinicalCopyPrefix(records.find(f=>f.label===${JSON.stringify(label)}), fusionSources)`,context);
 assert(copyPrefix('FGFR2::BICC1').includes('Pemigatinib'));
 assert(copyPrefix('FGFR2::BICC1').includes('FDA pemigatinib clinical review'),'copied clinical evidence retains its source');
 assert(copyPrefix('PTPRZ1::MET').includes('China'));

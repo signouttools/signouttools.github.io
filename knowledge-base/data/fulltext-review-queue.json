@@ -13393,15 +13393,23 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "invalid_fulltext_response",
-      "access_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1182117/unicode",
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://citeseerx.ist.psu.edu/document?doi=9f4b12f1c332140c8643032b2880ba3c404eef2c&repid=rep1&type=pdf",
       "jats_fallback_status": "fulltext_not_returned_or_not_matched",
       "jats_access_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&retmode=xml&id=1182117",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:6697:germline"
-      ]
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:6697:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-15346351-rendered.txt",
+      "fulltext_sha256": "26bafae60a06d36220941946da9a851eeed6e2cf3ceaa2970b9ff40e643d416a",
+      "body_characters": 26437,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "15384081",
@@ -14029,13 +14037,21 @@
           "part": "germline"
         }
       ],
-      "review_status": "pending_fulltext_review",
-      "access_status": "no_pmc_fulltext_in_pubmed_record",
-      "access_url": "https://doi.org/10.1038/ng1548",
-      "reviewed_claims": [],
-      "remaining_claim_record_ids": [
-        "gene:HGNC:27230:germline"
-      ]
+      "review_status": "candidate_claims_adjudicated",
+      "access_status": "public_fulltext_downloaded",
+      "access_url": "https://www.academia.edu/23618110/Roberts_syndrome_is_caused_by_mutations_in_ESCO2_a_human_homolog_of_yeast_ECO1_that_is_essential_for_the_establishment_of_sister_chromatid_cohesion",
+      "reviewed_claims": [
+        {
+          "record_id": "gene:HGNC:27230:germline",
+          "decision": "supports_specific_claim"
+        }
+      ],
+      "remaining_claim_record_ids": [],
+      "format": "web_rendered_text",
+      "cache_file": "SEARCH-15821733-rendered.txt",
+      "fulltext_sha256": "4f6a68c1a4e87de49a48961ab7b8d8d1dd9719ef70682a004194790ba46f8efc",
+      "body_characters": 30231,
+      "access_note": "Public primary article reviewed via web rendering; hash covers rendered text."
     },
     {
       "pmid": "15821734",

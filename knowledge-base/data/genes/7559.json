@@ -27,9 +27,9 @@
       ]
     },
     "somatic": {
-      "text": "Reported somatic alteration contexts include Ependymoma; Retinoblastoma; Medulloblastoma. The alteration class and exact variant must be assessed in the disease context.",
+      "text": "MYCN amplification is recurrent in neuroblastoma and contributes to risk classification.",
       "source_ids": [
-        "atlas-draft"
+        "nci-neuroblastoma-pdq"
       ]
     }
   },
@@ -128,6 +128,14 @@
       "source_ids": [
         "intogen-20240920"
       ]
+    },
+    {
+      "disease_id": "curation-intogen-NBL",
+      "mechanism": "High-level MYCN amplification contributes to neuroblastoma risk classification.",
+      "source_ids": [
+        "primary-pmid-6719137",
+        "nci-neuroblastoma-pdq"
+      ]
     }
   ],
   "mosaic_associations": [],
@@ -195,9 +203,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Prioritized the hallmark somatic mechanism and tumor context.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -215,10 +223,9 @@
       ]
     },
     "somatic": {
-      "text": "Somatic alterations involving MYCN have been reported in ependymoma, retinoblastoma, and medulloblastoma.",
+      "text": "MYCN amplification is recurrent in neuroblastoma and contributes to risk classification.",
       "source_ids": [
-        "atlas-draft",
-        "intogen-20240920"
+        "nci-neuroblastoma-pdq"
       ]
     }
   },

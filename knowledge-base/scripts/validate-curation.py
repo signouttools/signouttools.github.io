@@ -5,7 +5,8 @@ root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 r=load(root/'data/evidence-curation.json');genes=load(root/'data/gene-index.json');by={g['symbol']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')};diseases={d['id']:d for d in load(root/'data/diseases.json')};baseline=load(root/'curation/baseline.json')
 supplement=load(root/'data/hotspot-import.json') if (root/'data/hotspot-import.json').exists() else {'added_genes':[]}
-assert len(genes)==1133+len(supplement['added_genes'])
+original_roster=[g for g in genes if g['selection_reason']!='Requested alteration intake.']
+assert len(original_roster)==1133+len(supplement['added_genes'])
 assert not r['stage_two_ready']
 assert r['disclaimer']=='Pathologist review needed — LLM-generated summary/review.'
 assert all(g['editorial']['disclaimer']==r['disclaimer'] for g in genes)

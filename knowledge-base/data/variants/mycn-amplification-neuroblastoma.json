@@ -1,0 +1,48 @@
+{
+  "id": "mycn-amplification-neuroblastoma",
+  "gene_id": "HGNC:7559",
+  "label": "MYCN amplification",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "N-MYC amplification",
+      "MYCN amp"
+    ],
+    "definition": "High-level MYCN amplification as determined by a validated neuroblastoma assay.",
+    "source_ids": [
+      "primary-pmid-6719137",
+      "nci-neuroblastoma-pdq"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated MYCN copy-number assay",
+      "criterion": "Apply the assay-specific amplification criteria for the applicable risk protocol.",
+      "baseline": "Interpret relative to the chromosome or assay reference."
+    }
+  },
+  "disease_id": "curation-intogen-NBL",
+  "includes_descendants": false,
+  "interpretation_scope": "prognostic",
+  "comment": {
+    "text": "MYCN amplification is a recurrent finding in neuroblastoma and contributes to risk classification together with stage, age, and other factors used by the applicable protocol.",
+    "source_ids": [
+      "primary-pmid-6719137",
+      "nci-neuroblastoma-pdq"
+    ]
+  },
+  "applicability_notes": [
+    "Evaluate relative to the assay reference. A low-level gain or extra copies attributable to polysomy do not establish MYCN amplification."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

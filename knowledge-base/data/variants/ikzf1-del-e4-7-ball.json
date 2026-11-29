@@ -1,0 +1,60 @@
+{
+  "id": "ikzf1-del-e4-7-ball",
+  "gene_id": "HGNC:13176",
+  "label": "IKZF1 ΔE4–7",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "IKZF1 deletion",
+      "IKZF1 copy number loss",
+      "IK6"
+    ],
+    "definition": "Genomic deletion of IKZF1 exons 4–7, using conventional exon numbering.",
+    "source_ids": [
+      "primary-pmid-19129520",
+      "primary-pmid-29498923"
+    ],
+    "exons": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "rna_junction": [
+      3,
+      8
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Validated exon-level DNA CNV or breakpoint assay",
+      "criterion": "Loss supported across the stated exon interval.",
+      "baseline": "Normalize to unaffected regions and consider tumor purity and ploidy."
+    }
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "prognostic",
+  "comment": {
+    "text": "Intragenic IKZF1 deletions are recurrent in B-cell precursor acute lymphoblastic leukemia and have protocol-specific prognostic implications. This record describes deletion of exons 4–7.",
+    "source_ids": [
+      "primary-pmid-19129520",
+      "primary-pmid-29498923"
+    ]
+  },
+  "applicability_notes": [
+    "An RNA junction can support exon loss, but genomic evidence is needed to identify a DNA deletion.",
+    "IKZF1plus requires the co-deletion and ERG-exclusion criteria of the applicable protocol and cannot be assigned from IKZF1 alone."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

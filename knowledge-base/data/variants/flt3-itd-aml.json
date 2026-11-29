@@ -1,0 +1,48 @@
+{
+  "id": "flt3-itd-aml",
+  "gene_id": "HGNC:3765",
+  "label": "FLT3 internal tandem duplication",
+  "selector": {
+    "kind": "internal_tandem_duplication",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "FLT3 ITD",
+      "FLT3-ITD",
+      "tandem duplication"
+    ],
+    "definition": "Variable-length internal tandem duplication of the FLT3 juxtamembrane region or proximal TKD1, conventionally involving the exon 14–15 region.",
+    "source_ids": [
+      "eln-aml-2022",
+      "fda-quizartinib-itd-2023"
+    ],
+    "exons": [
+      14,
+      15
+    ]
+  },
+  "disease_id": "aml",
+  "includes_descendants": false,
+  "interpretation_scope": "predictive",
+  "comment": {
+    "text": "FLT3 internal tandem duplications are clinically relevant in AML. The FDA quizartinib indication includes adults with newly diagnosed FLT3-ITD-positive AML identified by an FDA-approved test, in the specified combination and maintenance setting.",
+    "source_ids": [
+      "eln-aml-2022",
+      "fda-quizartinib-itd-2023"
+    ]
+  },
+  "applicability_notes": [
+    "Use the complete AML genotype and the applicable risk framework. ELN 2022 does not use the FLT3-ITD allelic ratio for baseline risk grouping.",
+    "Long ITDs may escape some sequencing assays."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

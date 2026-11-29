@@ -43,3 +43,17 @@ details.variant-card > details { margin-top: 1rem; }
 .clinical-label{font-weight:600;font-size:.82rem;line-height:1.5;color:#284760}
 #fusion-evidence-summary{margin-top:.5rem}
 #fusion-evidence-field{grid-column:1/-1}
+
+.alteration-fields {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 0.4fr) minmax(0, 1.6fr);
+  gap: .35rem .75rem;
+  font-size: .875rem;
+  line-height: 1.55;
+  margin: .85rem 0;
+}
+.alteration-fields dt { font-weight: 650; }
+.alteration-fields dd { margin: 0; overflow-wrap: anywhere; }
+#panel-variants > .association-group { margin-top: 1.2rem; }
+#panel-variants > .association-group h4 { margin: 1rem 0 .35rem; }
+.association-group li > .metadata { margin-top: 0; padding-bottom: .45rem; }

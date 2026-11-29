@@ -362,6 +362,46 @@
               "somatic_association_requires_curation"
             ]
           }
+        },
+        "literature_variant_observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "labels": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "classification": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "labels",
+              "text",
+              "source_ids",
+              "classification"
+            ]
+          }
         }
       },
       "required": [
@@ -395,7 +435,17 @@
             "loss_of_function",
             "amplification",
             "deletion",
-            "fusion"
+            "fusion",
+            "copy_number_gain",
+            "copy_number_loss",
+            "internal_tandem_duplication",
+            "partial_tandem_duplication",
+            "kinase_domain_duplication",
+            "tandem_multiplication",
+            "exon_skipping",
+            "intragenic_deletion",
+            "indel",
+            "alternative_splicing"
           ]
         },
         "transcript": {
@@ -436,6 +486,58 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "exons": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "rna_junction": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "copy_number": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "extent": {
+              "type": "string",
+              "enum": [
+                "intragenic",
+                "gene",
+                "locus",
+                "arm",
+                "chromosome"
+              ]
+            },
+            "assay": {
+              "type": "string",
+              "minLength": 1
+            },
+            "criterion": {
+              "type": "string",
+              "minLength": 1
+            },
+            "baseline": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "extent",
+            "assay",
+            "criterion",
+            "baseline"
+          ]
         }
       },
       "required": [
@@ -472,6 +574,24 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "amplification",
+                  "copy_number_gain",
+                  "copy_number_loss"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "copy_number"
+            ]
+          }
         }
       ]
     },
@@ -504,7 +624,13 @@
         "interpretation_scope": {
           "type": "string",
           "enum": [
-            "biological"
+            "biological",
+            "observation",
+            "diagnostic",
+            "prognostic",
+            "predictive",
+            "clinical_study",
+            "resistance_observation"
           ]
         },
         "comment": {
@@ -644,7 +770,8 @@
             "primary_study",
             "variant_reference",
             "panel_reference",
-            "regulatory_reference"
+            "regulatory_reference",
+            "guideline"
           ]
         },
         "accessed_on": {

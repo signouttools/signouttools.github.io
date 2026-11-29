@@ -1,0 +1,54 @@
+{
+  "id": "pax5-intragenic-gain-ball",
+  "gene_id": "HGNC:8619",
+  "label": "PAX5 intragenic copy-number gain",
+  "selector": {
+    "kind": "copy_number_gain",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PAX5 copy number gain",
+      "PAX5 exon gain"
+    ],
+    "definition": "Increased copy number in part of PAX5 relative to other exons, with reported gains involving the paired-box region.",
+    "source_ids": [
+      "pax5-b-all-2019",
+      "pax5-intragenic-amp-2017"
+    ],
+    "exons": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Exon-level copy-number profiling",
+      "criterion": "Relative increase restricted to part of the gene; interpret using validated assay criteria.",
+      "baseline": "Compare with unaffected exons and account for tumor purity and ploidy."
+    }
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Intragenic PAX5 copy-number increases involving exons 2–5 have been observed in B-progenitor acute lymphoblastic leukemia. A relative exon-level gain can flag the locus for evaluation of tandem multiplication.",
+    "source_ids": [
+      "pax5-b-all-2019",
+      "pax5-intragenic-amp-2017"
+    ]
+  },
+  "applicability_notes": [
+    "Depth alone cannot establish the junction, orientation or number of tandem copies."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

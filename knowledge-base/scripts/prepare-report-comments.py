@@ -7,7 +7,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 def save(p,d):p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
-genes=load(root/'data/gene-index.json');by={g['id']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')};diseases={d['id']:d for d in load(root/'data/diseases.json')};sites=load(root/'data/hotspots.json');alleles=load(root/'data/hotspot-alleles.json');disruptions=load(root/'data/disruption-comments.json')
+genes=[load(root/'data'/file) for file in load(root/'data/manifest.json')['gene_files']];by={g['id']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')};diseases={d['id']:d for d in load(root/'data/diseases.json')};sites=load(root/'data/hotspots.json');alleles=load(root/'data/hotspot-alleles.json');disruptions=load(root/'data/disruption-comments.json')
 def clean_report_text(text):
  # Editorial safeguards remain outside copyable prose. Keep disease-specific
  # mechanisms and exceptions; remove generic interpretation instructions.
@@ -133,6 +133,12 @@ generated_somatic=('Reported somatic alteration contexts include','Somatic alter
 literature=load(root/'data/primary-citation-review.json').get('added_links',[]) if (root/'data/primary-citation-review.json').exists() else []
 no_germline=0;no_somatic=0
 for g in genes:
+ # Existing report sections are authored alongside the gene evidence. A
+ # fresh import can seed missing projections without replacing curated prose.
+ if g.get('report_summary'):
+  no_germline+='germline_association_requires_curation' in g.get('report_gaps',[])
+  no_somatic+='somatic_association_requires_curation' in g.get('report_gaps',[])
+  continue
  parts={'function':section(function_text(g),g['summary']['function']['source_ids'])};gaps=[]
  germ=g['summary']['germline']
  if g['germline_associations']:

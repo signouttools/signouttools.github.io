@@ -1,5 +1,22 @@
 # Knowledge Base — plan and draft implementation
 
+Alteration expansion · 2026-11-29. The Variant comments tab includes source-linked drafts for copy-number gain, amplification, loss, internal and partial tandem duplication, kinase-domain duplication, tandem multiplication, exon skipping, intragenic deletion, indels, and post-treatment splice observations. The [submitted table](curation/alteration-intake.md) is preserved as searchable curation intake. Its proposed assay windows, priorities, and restricted targets appear under **Submitted alteration scope**. They are outside the report comments.
+
+## Static browser build
+
+Edit authoritative gene and variant JSON under `data/genes/` and `data/variants/`, register new records in `data/manifest.json`, and place citations and tumor IDs in the shared registries. Copy-number selectors carry extent, assay, criterion, and reference baseline. For tandem and exon events, exon numbers and RNA junctions are optional structured fields. Use source-specific numbering and document any transcript limitations.
+
+The browser starts with a generated search index and tumor definitions. It loads the selected gene and its scoped citation bundle, hotspot details when the variants tab opens, and individual fusion details when selected. The full gene and fusion exports remain available to offline tools.
+
+Edit existing report prose in its gene record and update its citation bindings when the claim changes. The historical report generator seeds gene projections for fresh imports and preserves authored sections during rebuilds.
+
+```sh
+python3 knowledge-base/scripts/build-hotspot-browser.py  # after changing hotspot records
+python3 knowledge-base/scripts/build-browser-data.py
+python3 knowledge-base/scripts/build-browser-data.py --check
+node knowledge-base/scripts/validate.mjs
+```
+
 Clinical treatment audit · 2026-11-28: **34 of 560 entries meet the exact-pair clinical-evidence plus established-indication threshold in a listed setting.** The other entries are separated into 19 with limited clinical evidence, 31 with indication context only, 247 with other supported findings and 229 unproven observations. These are treatment-evidence classes, separate from diagnostic validity and editorial approval. See [FUSION-CLINICAL-AUDIT.md](FUSION-CLINICAL-AUDIT.md).
 
 Report-prompted KB update · 2026-11-28: the continuation reviewed all 140 previously absent explicit expressions and added **109 primary-supported diagnostic or experimental records**. **31 expressions remain held** for exact-pair/source-access or representation gaps, with individual reasons in [the review ledger](curation/fusions/report-remaining140-review.json). There are now **560 entries and 1,852 retained claim placements**. The 34 treatment-proven entries are unchanged and include one China-specific indication. This report queue is separate from the 159 original cohort scientific reviews. See [FUSION-REPORT-UPDATES.md](FUSION-REPORT-UPDATES.md).
@@ -12,7 +29,7 @@ Fusion expansion · 2026-11-28: **560 fusion/rearrangement drafts** are integrat
 
 Build a searchable molecular pathology reference that helps a sign-out professional draft a report. Stage one is a dictionary of approximately 500–1,000 cancer-panel genes, each with one concise paragraph covering normal function, germline disease associations, and somatic cancer associations. Stage two adds alteration-specific comments in explicitly defined disease contexts.
 
-The dictionary has **1,305 source-linked gene drafts**: the original 848 proposed + 285 reserve genes, plus **172 additional genes** from the Cancer Hotspots workbooks. All **432 distinct hotspot genes** are represented. The three releases yield **1,633 site drafts and 4,468 observed-allele drafts**, with **112 conditional disruption comments**. The original two disease-specific pilot files remain unchanged. See [HOTSPOT-REVIEW.md](HOTSPOT-REVIEW.md) for provenance, added genes, licensing, and the incomplete FDA label-adjudication queue. See [EVIDENCE-REVIEW.md](EVIDENCE-REVIEW.md) for the original 528 unresolved somatic-association gaps. All entries remain unreviewed drafts.
+The dictionary has **1,308 source-linked gene drafts**: the original 848 proposed and 285 reserve genes, 172 hotspot supplement genes, and three genes added from the alteration intake. All **432 distinct hotspot genes** are represented. The three releases yield **1,633 site drafts and 4,468 observed-allele drafts**, with **112 conditional disruption comments**. The original two disease-specific pilot files remain unchanged. See [HOTSPOT-REVIEW.md](HOTSPOT-REVIEW.md) for provenance, added genes, licensing, and the incomplete FDA label-adjudication queue. See [EVIDENCE-REVIEW.md](EVIDENCE-REVIEW.md) for the original 528 unresolved somatic-association gaps. All entries remain unreviewed drafts.
 
 The user authorized stage-two drafting and US FDA evidence indexing on 2026-11-26 while stage-one review remains open. This supersedes the original proposed sequencing below. The FDA index contains 788 official-source reference rows. On 2026-11-28 each row was checked against the current DailyMed NDA/BLA label (see [HOTSPOT-REVIEW.md](HOTSPOT-REVIEW.md)); row-level eligibility is **not yet adjudicated**, so it is not an indication database.
 
@@ -122,7 +139,7 @@ The two pilot comments are **BRAF p.Val600Glu in melanoma** and **IDH1 p.Arg132H
 
 Stage one is complete only when every included gene has the required paragraph, verified identity, explicit germline status, source-backed somatic tags, and specialist approval. Counts reflect records actually present; never show 600 placeholders as completed entries. Every record remains labeled as a draft; the preview reads its counts from the bundled data.
 
-The validator checks required structure, duplicate IDs, source and disease references, hierarchy cycles, panel version references, gene links, exact-variant selector requirements, URL schemes, and approval metadata. Build a compact generated search index after the inventory grows; avoid fetching 800 individual files at page load. Preserve source records as the authority and verify the generated index against them. Current loading is intentionally simple for the three-record pilot. Add automated browser interaction coverage when the pilot becomes production functionality.
+The validator checks required structure, duplicate IDs, source and disease references, hierarchy cycles, panel version references, gene links, exact-variant selector requirements, URL schemes, and approval metadata. Build a compact generated search index after the inventory grows; avoid fetching 800 individual files at page load. Preserve source records as the authority and verify the generated index against them. The current browser uses the generated static index and lazy detail loads described above.
 
 ## Questions to settle before expansion
 

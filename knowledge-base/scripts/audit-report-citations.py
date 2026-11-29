@@ -7,7 +7,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 def save(p,d):p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
-S={s['id']:s for s in load(root/'data/sources.json')};genes=load(root/'data/gene-index.json');G={g['id']:g for g in genes};sites=load(root/'data/hotspots.json');alleles=load(root/'data/hotspot-alleles.json');disruptions=load(root/'data/disruption-comments.json');pilots=load(root/'data/report-comment-overrides.json');D={d['id']:d for d in load(root/'data/diseases.json')}
+S={s['id']:s for s in load(root/'data/sources.json')};genes=[load(root/'data'/file) for file in load(root/'data/manifest.json')['gene_files']];G={g['id']:g for g in genes};sites=load(root/'data/hotspots.json');alleles=load(root/'data/hotspot-alleles.json');disruptions=load(root/'data/disruption-comments.json');pilots=load(root/'data/report-comment-overrides.json');D={d['id']:d for d in load(root/'data/diseases.json')}
 # Each scope below was checked against the primary abstract, or specified full text.
 # A paper is not asserted to support every other statement in the same comment.
 scopes={
@@ -40,6 +40,9 @@ scopes={
  ('U2AF1','somatic'):{'22158538':'Recurrent somatic U2AF1 Ser34 mutations in de novo MDS.'},
  ('SRSF2','somatic'):{'22389253':'Somatic SRSF2 mutations in an MDS cohort; does not establish the MDS/MPN part of the broader statement.'},
  ('ZRSR2','somatic'):{'22389253':'Somatic ZRSR2 mutations in MDS; does not experimentally establish the splicing mechanism.'},
+ ('DMD','somatic'):{'24793134':'Intragenic DMD loss affecting larger dystrophin isoforms in the studied GIST, rhabdomyosarcoma and leiomyosarcoma specimens.'},
+ ('CD19','somatic'):{'26516065':'Altered CD19 splicing as a mechanism of antigen escape after CD19-directed CAR T-cell therapy in B-ALL.'},
+ ('MS4A1','somatic'):{'37683180':'Altered CD20 5′ UTR isoform usage in a small series of post-mosunetuzumab follicular lymphoma relapses.'},
 }
 release_pmid={'v1':'26619011','v2':'29247016','v3':'41895280'};pmid_release={v:k for k,v in release_pmid.items()};dataset=collections.defaultdict(list)
 for s in sites:

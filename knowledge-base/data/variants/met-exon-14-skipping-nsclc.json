@@ -1,0 +1,48 @@
+{
+  "id": "met-exon-14-skipping-nsclc",
+  "gene_id": "HGNC:7029",
+  "label": "MET exon 14 skipping",
+  "selector": {
+    "kind": "exon_skipping",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "METex14",
+      "MET exon 14",
+      "METex14 skipping"
+    ],
+    "definition": "Skipping of MET exon 14, demonstrated by the exon 13 to exon 15 RNA junction or a DNA alteration established to cause this splice outcome.",
+    "source_ids": [
+      "fda-capmatinib-met14-2024"
+    ],
+    "exons": [
+      14
+    ],
+    "rna_junction": [
+      13,
+      15
+    ]
+  },
+  "disease_id": "curation-intogen-NSCLC",
+  "includes_descendants": true,
+  "interpretation_scope": "predictive",
+  "comment": {
+    "text": "A mutation leading to MET exon 14 skipping is an established treatment biomarker in metastatic non-small cell lung cancer. The FDA capmatinib label specifies adults with the qualifying alteration detected by an FDA-approved test.",
+    "source_ids": [
+      "fda-capmatinib-met14-2024"
+    ]
+  },
+  "applicability_notes": [
+    "A DNA finding near exon 14 requires evidence that it causes skipping. RNA confirms the transcript outcome and may leave the DNA mechanism unresolved."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

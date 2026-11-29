@@ -1,0 +1,47 @@
+{
+  "id": "erbb2-amplification-breast",
+  "gene_id": "HGNC:3430",
+  "label": "ERBB2 amplification",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "HER2 amplification",
+      "HER2 amp",
+      "copy-number amplification"
+    ],
+    "definition": "ERBB2 amplification classified by the applicable invasive breast carcinoma HER2 testing algorithm.",
+    "source_ids": [
+      "cap-asco-her2-breast-2023"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "ISH, with IHC integration where specified",
+      "criterion": "Apply the applicable ASCO/CAP ISH group algorithm; no universal sequencing cutoff is assigned.",
+      "baseline": "CEP17 reference for dual-probe ISH."
+    }
+  },
+  "disease_id": "curation-intogen-BRCA",
+  "includes_descendants": false,
+  "interpretation_scope": "diagnostic",
+  "comment": {
+    "text": "ERBB2 amplification is an established component of HER2 status assessment in invasive breast carcinoma. Interpretation of ISH uses HER2 copy number and, for dual-probe assays, the HER2-to-CEP17 ratio, with concurrent IHC review for selected ISH groups.",
+    "source_ids": [
+      "cap-asco-her2-breast-2023"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm the assay and indication-specific HER2 test criteria. DNA copy-number gain, HER2 IHC expression and ERBB2 sequence variants are distinct biomarkers."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

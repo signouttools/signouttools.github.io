@@ -1,0 +1,47 @@
+{
+  "id": "cd19-exon-2-skipping-ball",
+  "gene_id": "HGNC:1633",
+  "label": "CD19 exon 2 skipping",
+  "selector": {
+    "kind": "exon_skipping",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CD19 delta exon 2",
+      "CD19 antigen escape"
+    ],
+    "definition": "CD19 transcript lacking exon 2.",
+    "source_ids": [
+      "primary-pmid-26516065"
+    ],
+    "exons": [
+      2
+    ],
+    "rna_junction": [
+      1,
+      3
+    ]
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "resistance_observation",
+  "comment": {
+    "text": "CD19 exon 2 skipping was implicated in antigen escape after CD19-directed CAR T-cell therapy in B-cell acute lymphoblastic leukemia.",
+    "source_ids": [
+      "primary-pmid-26516065"
+    ]
+  },
+  "applicability_notes": [
+    "Interpret in the post-treatment setting with antigen expression and the exact transcript. The RNA junction alone leaves the underlying DNA mechanism unresolved."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

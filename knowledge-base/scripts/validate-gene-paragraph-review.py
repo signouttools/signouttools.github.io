@@ -1,11 +1,13 @@
 """Check source-review coverage, scoped evidence, and biological role regressions."""
-import hashlib,json,re
+import hashlib,itertools,json,re
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 def sha(s):return hashlib.sha256(s.encode()).hexdigest()
 review=load(root/'curation/gene-paragraph-source-review.json');report=load(root/'data/gene-paragraph-review.json');curated=load(root/'curation/gene-paragraph-expansions.json')
 genes=load(root/'data/gene-index.json');by={g['id']:g for g in genes};symbols={g['symbol']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')}
+policy=load(root/'curation/citation-audit-policy.json')['bindings']
+audit=load(root/'data/citation-audit.json')['bindings']
 restored={}
 for d in load(root/'curation/fulltext-review-decisions.json')['decisions']:
  if d['decision']=='supports_specific_claim':restored.setdefault(d['record_id'],set()).add(d['pmid'])
@@ -23,9 +25,15 @@ for r in review['records']:
  for k,h in r['unchanged_disease_section_hashes'].items():
   sec=g['report_summary'][k]
   if sha(json.dumps(sec,sort_keys=True))!=h:
-   # Later full-text review may only append citations it explicitly supports; text must be unchanged.
-   added={i for i in sec['source_ids'] if str(sources.get(i,{}).get('pmid','')) in restored.get('gene:'+g['id']+':'+k,set())}
-   import itertools
+   key='gene:'+g['id']+':'+k
+   # A later editorial revision must be explicitly bound to the current text.
+   revision=policy.get(key,{})
+   if revision.get('text_sha256')==audit[key]['text_sha256']==sha(sec['text']):
+    verified={entry['source_id'] for entry in audit[key]['verified_pmids']}
+    assert all(not sources[i].get('pmid') or i in verified for i in sec['source_ids']),key
+    continue
+   # A full-text pass can also append specifically supported citations to unchanged prose.
+   added={i for i in sec['source_ids'] if str(sources.get(i,{}).get('pmid','')) in restored.get(key,set())}
    ok=any(sha(json.dumps(dict(sec,source_ids=[i for i in sec['source_ids'] if i not in drop]),sort_keys=True))==h for n in range(1,len(added)+1) for drop in itertools.combinations(sorted(added),n))
    assert ok,(r['symbol'],k,'Disease section changed during function-only expansion')
  if r['decision'].startswith('expanded_'):

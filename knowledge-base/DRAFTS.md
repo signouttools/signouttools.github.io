@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-All 1,305 entries remain drafts. Includes the original 1,133-gene roster and 172 hotspot supplement genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
+All 1,308 entries remain drafts. Includes the original 1,133-gene roster, 172 hotspot supplement genes, and 3 alteration-intake genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
 
 ## ABCB11
 
@@ -1114,6 +1114,14 @@ CCT8 encodes chaperonin containing TCP1 subunit 8. It forms part of the chaperon
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## CD19
+
+Pathologist review needed — LLM-generated summary/review.
+
+CD19 encodes a B-cell surface co-receptor that modulates signaling through the B-cell antigen receptor. ([CD19 CD19 molecule [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/930)). Altered CD19 splicing has been implicated in antigen escape after CD19-directed CAR T-cell therapy in B-cell acute lymphoblastic leukemia. ([PMID 26516065](https://pubmed.ncbi.nlm.nih.gov/26516065/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## CD274
 
 Pathologist review needed — LLM-generated summary/review.
@@ -2030,6 +2038,12 @@ DMC1 encodes meiotic recombination protein DMC1 homolog. It specifically require
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## DMD
+
+Pathologist review needed — LLM-generated summary/review.
+
+DMD encodes dystrophin. The full-length muscle isoform connects the cytoskeleton to the dystrophin-associated membrane protein complex and helps stabilize muscle fibers. ([DMD dystrophin [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1756)). Pathogenic constitutional DMD variants cause X-linked dystrophinopathies, including Duchenne and Becker muscular dystrophy and DMD-associated cardiomyopathy. ([Dystrophinopathies](https://www.ncbi.nlm.nih.gov/books/NBK1119/)). Intragenic DMD deletions affecting larger dystrophin isoforms have been reported in gastrointestinal stromal tumor, rhabdomyosarcoma and leiomyosarcoma. ([PMID 24793134](https://pubmed.ncbi.nlm.nih.gov/24793134/)).
+
 ## DMRT1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -2218,7 +2232,7 @@ Curation note (outside report text): germline_association_requires_curation, som
 
 Pathologist review needed — LLM-generated summary/review.
 
-EGFR encodes a cell-surface receptor tyrosine kinase that recognizes members of the epidermal growth factor family. Ligand binding promotes receptor dimerization and phosphorylation of tyrosine residues on the receptor itself, initiating signals that support cell proliferation. Its normal activity thus couples an extracellular growth signal to an intracellular response through regulated receptor assembly and kinase activation. ([NCBI Gene 1956](https://www.ncbi.nlm.nih.gov/gene/1956)). Pathogenic germline variants are associated with non-small cell lung carcinoma (autosomal dominant); lung cancer (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving EGFR have been reported in lung adenocarcinoma, glioblastoma, IDH-wildtype, and glioblastoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 30150660](https://pubmed.ncbi.nlm.nih.gov/30150660/), [PMID 32015526](https://pubmed.ncbi.nlm.nih.gov/32015526/)).
+EGFR encodes a cell-surface receptor tyrosine kinase that recognizes members of the epidermal growth factor family. Ligand binding promotes receptor dimerization and phosphorylation of tyrosine residues on the receptor itself, initiating signals that support cell proliferation. Its normal activity thus couples an extracellular growth signal to an intracellular response through regulated receptor assembly and kinase activation. ([NCBI Gene 1956](https://www.ncbi.nlm.nih.gov/gene/1956)). Pathogenic germline variants are associated with non-small cell lung carcinoma (autosomal dominant); lung cancer (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic EGFR sequence variants recur in lung adenocarcinoma, and EGFR amplification is a recurrent alteration in glioblastoma. ([PMID 30150660](https://pubmed.ncbi.nlm.nih.gov/30150660/), [PMID 32015526](https://pubmed.ncbi.nlm.nih.gov/32015526/), [The somatic genomic landscape of glioblastoma](https://doi.org/10.1016/j.ccr.2013.09.020)).
 
 ## EGLN1
 
@@ -2308,7 +2322,7 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-ELP1 encodes a scaffold component of the Elongator complex. Its molecular role concerns organization of a multiprotein assembly involved in RNA modification and regulation of gene expression. A scaffold contribution is distinct from assigning the catalytic activities of every Elongator subunit directly to ELP1. ([NCBI Gene 8518](https://www.ncbi.nlm.nih.gov/gene/8518), [UniProt O95163](https://www.uniprot.org/uniprotkb/O95163/entry)). Pathogenic germline variants are associated with Riley-Day syndrome (autosomal recessive); medulloblastoma (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 32296180](https://pubmed.ncbi.nlm.nih.gov/32296180/)).
+ELP1 encodes a scaffold component of the Elongator complex. Its molecular role concerns organization of a multiprotein assembly involved in RNA modification and regulation of gene expression. A scaffold contribution is distinct from assigning the catalytic activities of every Elongator subunit directly to ELP1. ([NCBI Gene 8518](https://www.ncbi.nlm.nih.gov/gene/8518), [UniProt O95163](https://www.uniprot.org/uniprotkb/O95163/entry)). Pathogenic germline variants are associated with Riley-Day syndrome (autosomal recessive); medulloblastoma (autosomal dominant). ELP1-associated medulloblastomas commonly belong to the sonic hedgehog-activated subgroup. ([GenCC snapshot](https://thegencc.org/download), [PMID 32296180](https://pubmed.ncbi.nlm.nih.gov/32296180/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
 
@@ -2384,7 +2398,7 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-EPCAM encodes epithelial cell adhesion molecule. It participates in positive regulation of transcription by RNA polymerase II and signal transduction involved in regulation of gene expression. Functional annotations also associate the protein with cadherin binding involved in cell-cell adhesion. ([NCBI Gene 4072](https://www.ncbi.nlm.nih.gov/gene/4072), [UniProt P16422](https://www.uniprot.org/uniprotkb/P16422/entry)). Germline disease associations include Lynch syndrome (autosomal dominant); Lynch syndrome 8 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 21309036](https://pubmed.ncbi.nlm.nih.gov/21309036/), [PMID 19098912](https://pubmed.ncbi.nlm.nih.gov/19098912/)).
+EPCAM encodes epithelial cell adhesion molecule. It participates in positive regulation of transcription by RNA polymerase II and signal transduction involved in regulation of gene expression. Functional annotations also associate the protein with cadherin binding involved in cell-cell adhesion. ([NCBI Gene 4072](https://www.ncbi.nlm.nih.gov/gene/4072), [UniProt P16422](https://www.uniprot.org/uniprotkb/P16422/entry)). Germline disease associations include Lynch syndrome (autosomal dominant); Lynch syndrome 8 (autosomal dominant). Deletions involving the 3′ end of EPCAM can cause Lynch syndrome through epigenetic silencing of the adjacent MSH2 gene. ([GenCC snapshot](https://thegencc.org/download), [PMID 21309036](https://pubmed.ncbi.nlm.nih.gov/21309036/), [PMID 19098912](https://pubmed.ncbi.nlm.nih.gov/19098912/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
 
@@ -2432,7 +2446,7 @@ Curation note (outside report text): somatic_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-ERBB2 encodes HER2, a receptor tyrosine kinase in the epidermal growth factor receptor family. Rather than binding a growth-factor ligand independently, HER2 forms heterodimers with ligand-bound family members and strengthens downstream signaling. These receptor partnerships can enhance MAPK and PI3K pathway activity. Amplification or increased expression can therefore change signaling through receptor abundance as well as through the receptor's intrinsic kinase function. ([NCBI Gene 2064](https://www.ncbi.nlm.nih.gov/gene/2064)). Somatic alterations involving ERBB2 have been reported in urachal carcinoma, lung adenocarcinoma, and urothelial carcinoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+ERBB2 encodes HER2, a receptor tyrosine kinase in the epidermal growth factor receptor family. Rather than binding a growth-factor ligand independently, HER2 forms heterodimers with ligand-bound family members and strengthens downstream signaling. These receptor partnerships can enhance MAPK and PI3K pathway activity. Amplification or increased expression can therefore change signaling through receptor abundance as well as through the receptor's intrinsic kinase function. ([NCBI Gene 2064](https://www.ncbi.nlm.nih.gov/gene/2064)). ERBB2 amplification is an established component of HER2 status assessment in invasive breast carcinoma. ([HER2 breast cancer testing guideline update algorithms](https://documents.cap.org/documents/her2_breast_update_algorithms_2023.pdf)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -2530,7 +2544,7 @@ Curation note (outside report text): germline_association_requires_curation, som
 
 Pathologist review needed — LLM-generated summary/review.
 
-ESCO2 encodes n-acetyltransferase ESCO2. It participates in post-translational protein acetylation and sister chromatid cohesion. Functional annotations also associate the protein with N-acetyltransferase activity and acetyltransferase activity. ([NCBI Gene 157570](https://www.ncbi.nlm.nih.gov/gene/157570), [UniProt Q56NI9](https://www.uniprot.org/uniprotkb/Q56NI9/entry)). Pathogenic germline variants are associated with Roberts-SC phocomelia syndrome (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 18411254](https://pubmed.ncbi.nlm.nih.gov/18411254/)).
+ESCO2 encodes n-acetyltransferase ESCO2. It participates in post-translational protein acetylation and sister chromatid cohesion. Functional annotations also associate the protein with N-acetyltransferase activity and acetyltransferase activity. ([NCBI Gene 157570](https://www.ncbi.nlm.nih.gov/gene/157570), [UniProt Q56NI9](https://www.uniprot.org/uniprotkb/Q56NI9/entry)). Pathogenic germline variants are associated with Roberts-SC phocomelia syndrome (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 18411254](https://pubmed.ncbi.nlm.nih.gov/18411254/), [PMID 15821733](https://pubmed.ncbi.nlm.nih.gov/15821733/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
 
@@ -4740,7 +4754,7 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-LRP5 encodes LDL receptor related protein 5. Based in part on similarity, it functions as a coreceptor with members of the frizzled family of seven-transmembrane spanning receptors to transduce signal by Wnt proteins. It activates the canonical Wnt signaling pathway that controls cell fate determination and self-renewal during embryonic development and adult tissue regeneration. It functions as a coreceptor for non-Wnt proteins, such as norrin/NDP. ([NCBI Gene 4041](https://www.ncbi.nlm.nih.gov/gene/4041), [UniProt O75197](https://www.uniprot.org/uniprotkb/O75197/entry)). Germline disease associations include LRP5-related exudative vitreoretinopathy (autosomal recessive); osteoporosis-pseudoglioma syndrome (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving LRP5 have been reported in lung adenocarcinoma, prostate adenocarcinoma, and pancreatic adenocarcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+LRP5 encodes LDL receptor related protein 5. Based in part on similarity, it functions as a coreceptor with members of the frizzled family of seven-transmembrane spanning receptors to transduce signal by Wnt proteins. It activates the canonical Wnt signaling pathway that controls cell fate determination and self-renewal during embryonic development and adult tissue regeneration. It functions as a coreceptor for non-Wnt proteins, such as norrin/NDP. ([NCBI Gene 4041](https://www.ncbi.nlm.nih.gov/gene/4041), [UniProt O75197](https://www.uniprot.org/uniprotkb/O75197/entry)). Germline disease associations include LRP5-related exudative vitreoretinopathy (autosomal recessive); osteoporosis-pseudoglioma syndrome (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 15346351](https://pubmed.ncbi.nlm.nih.gov/15346351/)). Somatic alterations involving LRP5 have been reported in lung adenocarcinoma, prostate adenocarcinoma, and pancreatic adenocarcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
 
 ## LRRC71
 
@@ -5320,6 +5334,14 @@ MRTFB encodes myocardin-related transcription factor B. It participates in posit
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## MS4A1
+
+Pathologist review needed — LLM-generated summary/review.
+
+MS4A1 encodes CD20, a membrane protein expressed on B lymphocytes. ([MS4A1 membrane spanning 4-domains A1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/931)). Altered CD20 transcript usage has been reported in follicular lymphoma relapse after CD20-directed therapy. ([PMID 37683180](https://pubmed.ncbi.nlm.nih.gov/37683180/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## MSH2
 
 Pathologist review needed — LLM-generated summary/review.
@@ -5506,7 +5528,7 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-MYCN encodes an MYC-family transcription factor that regulates developmental growth and differentiation programs, particularly in neural and embryonal tissues. ([NCBI Gene 4613](https://www.ncbi.nlm.nih.gov/gene/4613)). Pathogenic germline variants are associated with Feingold syndrome type 1 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 15821734](https://pubmed.ncbi.nlm.nih.gov/15821734/)). Somatic alterations involving MYCN have been reported in ependymoma, retinoblastoma, and medulloblastoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+MYCN encodes an MYC-family transcription factor that regulates developmental growth and differentiation programs, particularly in neural and embryonal tissues. ([NCBI Gene 4613](https://www.ncbi.nlm.nih.gov/gene/4613)). Pathogenic germline variants are associated with Feingold syndrome type 1 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 15821734](https://pubmed.ncbi.nlm.nih.gov/15821734/)). MYCN amplification is recurrent in neuroblastoma and contributes to risk classification. ([Neuroblastoma Treatment (PDQ), health professional version](https://www.cancer.gov/types/neuroblastoma/hp/neuroblastoma-treatment-pdq)).
 
 ## MYD88
 
@@ -5942,7 +5964,7 @@ NT5C3A encodes 5'-nucleotidase, cytosolic IIIA. Its functions include 5'-nucleot
 
 Pathologist review needed — LLM-generated summary/review.
 
-NTHL1 encodes nth like DNA glycosylase 1. The DNA N-glycosylase activity releases the damaged DNA base from DNA by cleaving the N-glycosidic bond, leaving an AP site. The AP-lyase activity cleaves the phosphodiester bond 3' to the AP site by a beta-elimination. It also has 8-oxo-7,8-dihydroguanine (8-oxoG) DNA glycosylase activity. ([NCBI Gene 4913](https://www.ncbi.nlm.nih.gov/gene/4913), [UniProt P78549](https://www.uniprot.org/uniprotkb/P78549/entry)). Pathogenic germline variants are associated with NTHL1-deficiency tumor predisposition syndrome (autosomal recessive); familial adenomatous polyposis 3 (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 25938944](https://pubmed.ncbi.nlm.nih.gov/25938944/)).
+NTHL1 encodes nth like DNA glycosylase 1. The DNA N-glycosylase activity releases the damaged DNA base from DNA by cleaving the N-glycosidic bond, leaving an AP site. The AP-lyase activity cleaves the phosphodiester bond 3' to the AP site by a beta-elimination. It also has 8-oxo-7,8-dihydroguanine (8-oxoG) DNA glycosylase activity. ([NCBI Gene 4913](https://www.ncbi.nlm.nih.gov/gene/4913), [UniProt P78549](https://www.uniprot.org/uniprotkb/P78549/entry)). Pathogenic germline variants are associated with NTHL1-deficiency tumor predisposition syndrome (autosomal recessive); familial adenomatous polyposis 3 (autosomal recessive). Associated neoplasms include colorectal adenomas and colorectal carcinoma. ([GenCC snapshot](https://thegencc.org/download), [PMID 25938944](https://pubmed.ncbi.nlm.nih.gov/25938944/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
 
@@ -6722,7 +6744,7 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-POT1 encodes protection of telomeres protein 1. It forms part of the telomerase ribonucleoprotein (RNP) complex that is essential for the replication of chromosome termini. It is a component of the double-stranded telomeric DNA-binding TRF1 complex which is involved in the regulation of telomere length by cis-inhibition of telomerase. It also acts as a single-stranded telomeric DNA-binding protein and thus may act as a downstream effector of the TRF1 complex and may transduce information about telomere maintenance and/or length to the telomere terminus. ([NCBI Gene 25913](https://www.ncbi.nlm.nih.gov/gene/25913), [UniProt Q9NUX5](https://www.uniprot.org/uniprotkb/Q9NUX5/entry)). Pathogenic germline variants are associated with tumor predisposition syndrome 3 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 24686849](https://pubmed.ncbi.nlm.nih.gov/24686849/)). Somatic alterations involving POT1 have been reported in angiosarcoma and chronic lymphocytic leukemia/Small lymphocytic lymphoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 23415222](https://pubmed.ncbi.nlm.nih.gov/23415222/)).
+POT1 encodes protection of telomeres protein 1. It forms part of the telomerase ribonucleoprotein (RNP) complex that is essential for the replication of chromosome termini. It is a component of the double-stranded telomeric DNA-binding TRF1 complex which is involved in the regulation of telomere length by cis-inhibition of telomerase. It also acts as a single-stranded telomeric DNA-binding protein and thus may act as a downstream effector of the TRF1 complex and may transduce information about telomere maintenance and/or length to the telomere terminus. ([NCBI Gene 25913](https://www.ncbi.nlm.nih.gov/gene/25913), [UniProt Q9NUX5](https://www.uniprot.org/uniprotkb/Q9NUX5/entry)). Pathogenic germline variants are associated with tumor predisposition syndrome 3 (autosomal dominant). Familial melanoma is among the associated malignancies. ([GenCC snapshot](https://thegencc.org/download), [PMID 24686849](https://pubmed.ncbi.nlm.nih.gov/24686849/)). Somatic alterations involving POT1 have been reported in angiosarcoma and chronic lymphocytic leukemia/Small lymphocytic lymphoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 23415222](https://pubmed.ncbi.nlm.nih.gov/23415222/)).
 
 ## POU5F1
 
@@ -8306,7 +8328,7 @@ SPI1 encodes transcription factor PU.1. Based in part on similarity, FCER1A tran
 
 Pathologist review needed — LLM-generated summary/review.
 
-SPOP encodes a substrate-recognition adaptor for a CUL3-based ubiquitin-ligase assembly. Its MATH domain recognizes short consensus sequences in protein substrates, while its BTB region and an adjacent helical structure support CUL3 binding. SPOP can form dimers, allowing multiple substrate-recognition sites to cooperate. This architecture connects selective substrate binding with ubiquitination, while distinguishing the adaptor from the catalytic functions of the complete ligase assembly. ([NCBI Gene 8405](https://www.ncbi.nlm.nih.gov/gene/8405), [UniProt O43791](https://www.uniprot.org/uniprotkb/O43791/entry), [PMID 19818708](https://pubmed.ncbi.nlm.nih.gov/19818708/)). Pathogenic germline variants are associated with neurodevelopmental disorder with relative macrocephaly and with or without cardiac or endocrine anomalies (autosomal dominant); neurodevelopmental disorder with microcephaly and dysmorphic facies (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 32109420](https://pubmed.ncbi.nlm.nih.gov/32109420/)). Somatic alterations involving SPOP have been reported in prostate adenocarcinoma, prostate, and non-Hodgkin lymphoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/)).
+SPOP encodes a substrate-recognition adaptor for a CUL3-based ubiquitin-ligase assembly. Its MATH domain recognizes short consensus sequences in protein substrates, while its BTB region and an adjacent helical structure support CUL3 binding. SPOP can form dimers, allowing multiple substrate-recognition sites to cooperate. This architecture connects selective substrate binding with ubiquitination, while distinguishing the adaptor from the catalytic functions of the complete ligase assembly. ([NCBI Gene 8405](https://www.ncbi.nlm.nih.gov/gene/8405), [UniProt O43791](https://www.uniprot.org/uniprotkb/O43791/entry), [PMID 19818708](https://pubmed.ncbi.nlm.nih.gov/19818708/)). Pathogenic germline variants are associated with neurodevelopmental disorder with relative macrocephaly and with or without cardiac or endocrine anomalies (autosomal dominant); neurodevelopmental disorder with microcephaly and dysmorphic facies (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 32109420](https://pubmed.ncbi.nlm.nih.gov/32109420/)). Somatic alterations involving SPOP have been reported in prostate adenocarcinoma, prostate, and non-Hodgkin lymphoma. In prostate adenocarcinoma, recurrent SPOP missense mutations cluster in the substrate-binding cleft. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/)).
 
 ## SPRED1
 

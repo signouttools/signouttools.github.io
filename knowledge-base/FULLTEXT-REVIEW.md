@@ -5,18 +5,18 @@ Pathologist review needed — LLM-generated summary/review.
 **Status: in progress. The remaining full-text reviews are not complete.**
 
 - 1,311 candidate papers in the remaining queue.
-- 434 papers have at least one full-text claim decision; this is not a count of papers completely cleared.
-- 676 explicit claim decisions: 283 not supporting report claim, 388 supports specific claim, 5 needs supplementary or additional review.
-- 416 report citation placements now have confirmed full-text support, involving 320 distinct PMIDs.
+- 436 papers have at least one full-text claim decision; this is not a count of papers completely cleared.
+- 678 explicit claim decisions: 283 not supporting report claim, 390 supports specific claim, 5 needs supplementary or additional review.
+- 418 report citation placements now have confirmed full-text support, involving 322 distinct PMIDs.
 
 ## Access inventory
 
 | Access result | Papers |
 | --- | ---: |
-| public fulltext downloaded | 434 |
-| no pmc fulltext in pubmed record | 610 |
+| public fulltext downloaded | 436 |
+| no pmc fulltext in pubmed record | 609 |
 | public fulltext fetch failed | 76 |
-| invalid fulltext response | 189 |
+| invalid fulltext response | 188 |
 | repository copy not full article | 2 |
 
 No PMC link is a publisher-lookup queue, not a determination that a paper cannot be obtained. BioC failures were also retried through the official PMC JATS API. Full-text access and verification remain separate states.
@@ -25,9 +25,9 @@ No PMC link is a publisher-lookup queue, not a determination that a paper cannot
 
 | Status | Papers |
 | --- | ---: |
-| candidate claims adjudicated | 412 |
+| candidate claims adjudicated | 414 |
 | partial claim review | 22 |
-| pending fulltext review | 877 |
+| pending fulltext review | 875 |
 
 ## Findings applied
 
@@ -59,7 +59,7 @@ No PMC link is a publisher-lookup queue, not a determination that a paper cannot
 | [29610475](https://pubmed.ncbi.nlm.nih.gov/29610475/) | PTEN | somatic | supports specific claim | Main Results paragraphs: SMG identification; DNA-repair alterations; primary versus metastatic comparison, Fig. 1b, Fig. 4a. Somatic alterations in primary/metastatic prostate cancer; gene-specific occurrence and CDK12 truncation findings. |
 | [22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/) | FOXA1 | somatic | supports specific claim | Main results paragraphs 2-5; Figure 1 and Supplementary Table 4 references. Somatic mutations in prostate cancer; FOXA1 and SPOP tumor sequencing and PTEN enrichment. |
 | [22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/) | PTEN | somatic | supports specific claim | Main results paragraphs 2-5; Figure 1 and Supplementary Table 4 references. Somatic mutations in prostate cancer; FOXA1 and SPOP tumor sequencing and PTEN enrichment. |
-| [22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/) | SPOP | somatic | supports specific claim | Main results paragraphs 2-5; Figure 1 and Supplementary Table 4 references. Somatic mutations in prostate cancer; FOXA1 and SPOP tumor sequencing and PTEN enrichment. |
+| [22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/) | SPOP | somatic | supports specific claim | Main results paragraphs 2-5; Figure 1 and Supplementary Table 4 references. Somatic mutations in prostate cancer; FOXA1 and SPOP tumor sequencing and PTEN enrichment. Recurrent prostate-cancer missense variants clustered in the substrate-binding cleft. |
 | [22817889](https://pubmed.ncbi.nlm.nih.gov/22817889/) | BRAF | somatic | supports specific claim | Results: functional mutation burden, Figure 1C/Table S5; PPP6C mutation results. Somatic mutations in melanoma; significantly mutated genes and direct tumor sequencing results. |
 | [22817889](https://pubmed.ncbi.nlm.nih.gov/22817889/) | NRAS | somatic | supports specific claim | Results: functional mutation burden, Figure 1C/Table S5; PPP6C mutation results. Somatic mutations in melanoma; significantly mutated genes and direct tumor sequencing results. |
 | [22817889](https://pubmed.ncbi.nlm.nih.gov/22817889/) | PPP6C | somatic | supports specific claim | Results: functional mutation burden, Figure 1C/Table S5; PPP6C mutation results. Somatic mutations in melanoma; significantly mutated genes and direct tumor sequencing results. |
@@ -424,7 +424,7 @@ No PMC link is a publisher-lookup queue, not a determination that a paper cannot
 | [16651659](https://pubmed.ncbi.nlm.nih.gov/16651659/) | SOX2 | germline | not supporting report claim | Results: engineered Sox2 allelic series in mice. Sox2 mutant mouse retinal progenitor studies do not establish human anophthalmia-esophageal atresia syndrome. |
 | [23623495](https://pubmed.ncbi.nlm.nih.gov/23623495/) | IRF8 | germline | not supporting report claim | Primary mouse progenitor and chromatin Results. Murine PU.1/Irf8 chromatin and myeloid progenitor experiments do not establish the stated human inherited immune disorders. |
 | [38676400](https://pubmed.ncbi.nlm.nih.gov/38676400/) | HGF | germline | not supporting report claim | Primary lymphedema cohort and disease phenotype. Primary HGF cases have lymphedema, not the recessive nonsyndromic hearing loss stated. |
-| [21309036](https://pubmed.ncbi.nlm.nih.gov/21309036/) | EPCAM | germline | supports specific claim | Primary cohort Results, deletion breakpoint analysis and families. Terminal EPCAM deletions were identified in MSH2-deficient Lynch-like families, supporting Lynch syndrome. |
+| [21309036](https://pubmed.ncbi.nlm.nih.gov/21309036/) | EPCAM | germline | supports specific claim | Primary cohort Results, deletion breakpoint analysis and families. Terminal EPCAM deletions were identified in MSH2-deficient Lynch-like families, supporting Lynch syndrome. Deletions at the 3-prime end cause epigenetic silencing of adjacent MSH2. |
 | [19846429](https://pubmed.ncbi.nlm.nih.gov/19846429/) | L1CAM | germline | supports specific claim | Primary mutation screen and genotype-phenotype results, cohort tables. L1CAM mutations are found in patients assessed for the X-linked L1 syndrome spectrum, including hydrocephalus. |
 | [22387013](https://pubmed.ncbi.nlm.nih.gov/22387013/) | MAFB | germline | supports specific claim | Primary genetic Results and family analysis. Heterozygous MAFB variants occur in simplex cases and affected members of dominant multicentric carpotarsal osteolysis families. |
 | [23623386](https://pubmed.ncbi.nlm.nih.gov/23623386/) | ERCC4 | germline | supports specific claim | Primary genetic Results, Figure 1 and cell reversion assays. Biallelic ERCC4 variants segregate in Fanconi anemia patients and patient-cell reversion supports FA-Q. Does not independently support xeroderma pigmentosum. |
@@ -555,6 +555,8 @@ No PMC link is a publisher-lookup queue, not a determination that a paper cannot
 | [15814878](https://pubmed.ncbi.nlm.nih.gov/15814878/) | TERT | germline | supports specific claim | Patient variant Results, Table 1, family studies and telomerase activity assays, Figures 1–2. Supports the aplastic anemia subclaim: heterozygous TERT variants were identified in seven patients with apparently acquired aplastic anemia and reduced telomerase activity. Buccal testing established germline origin in three patients. The paper does not independently establish either named dyskeratosis congenita inheritance pattern. |
 | [15502827](https://pubmed.ncbi.nlm.nih.gov/15502827/) | FANCB | germline | supports specific claim | Patient variants and carrier pedigrees, Figures 3–5, and complementation assays. Hemizygous FANCB variants were identified in males with Fanconi anemia, with heterozygous carrier mothers and complementation of patient cells, supporting X-linked Fanconi anemia group B. |
 | [15821734](https://pubmed.ncbi.nlm.nih.gov/15821734/) | MYCN | germline | supports specific claim | Patient sequencing and deletion analysis Results; family and gene variant figures. Heterozygous MYCN sequence variants and deletions were identified in patients and families with Feingold syndrome, supporting the dominant disease association. |
+| [15346351](https://pubmed.ncbi.nlm.nih.gov/15346351/) | LRP5 | germline | supports specific claim | Patient pedigrees and mutation analysis, Tables 1–2. Homozygous LRP5 variants in three consanguineous families support recessive familial exudative vitreoretinopathy; this paper does not independently establish osteoporosis-pseudoglioma syndrome. |
+| [15821733](https://pubmed.ncbi.nlm.nih.gov/15821733/) | ESCO2 | germline | supports specific claim | Primary family sequencing, segregation and variant results. Biallelic ESCO2 variants in affected individuals from multiple families support the recessive Roberts syndrome association. |
 
 The two resource-paper rejections cover many gene-specific placements; every affected claim remains recorded in `curation/fulltext-review-decisions.json`. Full-text documents are cached outside the repository; source locations and content hashes are preserved.
 

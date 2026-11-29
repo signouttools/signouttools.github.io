@@ -586,7 +586,7 @@
     "id": "atlas-e-melanoma",
     "name": "Cutaneous melanoma",
     "category": "solid",
-    "parent_id": null,
+    "parent_id": "melanoma",
     "synonyms": [],
     "ontology_mappings": [],
     "mapping_status": "local_unmapped"
@@ -622,7 +622,7 @@
     "id": "atlas-v-lung-adenocarcinoma",
     "name": "Lung adenocarcinoma",
     "category": "solid",
-    "parent_id": null,
+    "parent_id": "curation-intogen-NSCLC",
     "synonyms": [],
     "ontology_mappings": [],
     "mapping_status": "local_unmapped"
@@ -3088,7 +3088,7 @@
     "id": "atlas-v-lung-squamous-cell-carcinoma",
     "name": "Lung squamous cell carcinoma",
     "category": "solid",
-    "parent_id": null,
+    "parent_id": "curation-intogen-NSCLC",
     "synonyms": [],
     "ontology_mappings": [],
     "mapping_status": "local_unmapped"
@@ -15094,6 +15094,40 @@
     "category": "constitutional",
     "parent_id": null,
     "synonyms": [],
+    "ontology_mappings": [],
+    "mapping_status": "local_unmapped"
+  },
+  {
+    "id": "kb-pediatric-low-grade-glial-glioneuronal",
+    "name": "Pediatric low-grade glial and glioneuronal tumors",
+    "synonyms": [],
+    "parent_id": "glioma",
+    "category": "cns",
+    "ontology_mappings": [],
+    "mapping_status": "local_unmapped"
+  },
+  {
+    "id": "kb-wdl-ddl",
+    "name": "Atypical lipomatous tumor / well-differentiated and dedifferentiated liposarcoma",
+    "synonyms": [
+      "ALT",
+      "WDLPS",
+      "DDLPS"
+    ],
+    "parent_id": "atlas-nm-lipo",
+    "category": "solid",
+    "ontology_mappings": [],
+    "mapping_status": "local_unmapped"
+  },
+  {
+    "id": "kb-dystrophinopathies",
+    "name": "Dystrophinopathies",
+    "category": "constitutional",
+    "parent_id": null,
+    "synonyms": [
+      "Duchenne muscular dystrophy",
+      "Becker muscular dystrophy"
+    ],
     "ontology_mappings": [],
     "mapping_status": "local_unmapped"
   }

@@ -1,0 +1,47 @@
+{
+  "id": "met-amplification-nsclc",
+  "gene_id": "HGNC:7029",
+  "label": "MET high-level amplification",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MET amp",
+      "MET amplified",
+      "MET copy-number increase"
+    ],
+    "definition": "MET amplification as defined by the cited tumor-tissue trial cohort.",
+    "source_ids": [
+      "wolf-metamplified-2020"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Tumor tissue gene copy number in GEOMETRY mono-1",
+      "criterion": "At least 10 copies for the high-copy trial cohort.",
+      "baseline": "Apply assay- and study-specific normalization."
+    }
+  },
+  "disease_id": "curation-intogen-NSCLC",
+  "includes_descendants": true,
+  "interpretation_scope": "clinical_study",
+  "comment": {
+    "text": "In GEOMETRY mono-1, patients with advanced NSCLC and MET gene copy number of at least 10 had a higher observed response rate to capmatinib than previously treated patients in lower-copy-number cohorts.",
+    "source_ids": [
+      "wolf-metamplified-2020"
+    ]
+  },
+  "applicability_notes": [
+    "The threshold is study-specific. MET amplification and MET exon 14 skipping represent different biomarkers. Interpret with assay method, focality, and chromosome 7 background."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

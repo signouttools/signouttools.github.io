@@ -1,0 +1,48 @@
+{
+  "id": "pdgfra-exons-8-9-deletion-gbm",
+  "gene_id": "HGNC:8803",
+  "label": "PDGFRA exons 8–9 deletion",
+  "selector": {
+    "kind": "intragenic_deletion",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PDGFRA Δ8–9",
+      "PDGFRA E8–9 deletion"
+    ],
+    "definition": "Deletion configuration involving PDGFRA exons 8–9 with a predicted exon 7 to exon 10 junction.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ],
+    "exons": [
+      8,
+      9
+    ],
+    "rna_junction": [
+      7,
+      10
+    ]
+  },
+  "disease_id": "atlas-nm-gbm",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "An expressed PDGFRA transcript lacking exons 8 and 9 was observed in the TCGA glioblastoma study.",
+    "source_ids": [
+      "tcga-gbm-landscape-2013"
+    ]
+  },
+  "applicability_notes": [
+    "Transcript evidence supports the isoform. Establish the DNA event separately when reporting genomic deletion."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

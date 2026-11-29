@@ -2,7 +2,7 @@
 
 Completed the source pass for all **1,251 remaining short entries**. **887 paragraphs were expanded or materially clarified**; each remaining entry has an explicit retention decision.
 
-Across the full 1,305-gene library, **411 paragraphs are 80–300 words**, **894 are shorter**, and **0 are longer. The range is a soft editorial target. A short paragraph is not an unfinished source-review task.
+Across the full 1,308-gene library, **411 paragraphs are 80–300 words**, **897 are shorter**, and **0 are longer**. The range is a soft editorial target. A short paragraph is not an unfinished source-review task.
 
 ## Sources and scope
 

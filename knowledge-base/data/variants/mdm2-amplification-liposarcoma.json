@@ -1,0 +1,46 @@
+{
+  "id": "mdm2-amplification-liposarcoma",
+  "gene_id": "HGNC:6973",
+  "label": "MDM2 amplification",
+  "selector": {
+    "kind": "amplification",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MDM2 amp",
+      "12q15 amplification"
+    ],
+    "definition": "Focal amplification involving MDM2 at 12q15.",
+    "source_ids": [
+      "primary-pmid-23826411"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "FISH in the cited study",
+      "criterion": "Use the validated assay-specific amplification criteria.",
+      "baseline": "Use the assay reference to distinguish focal amplification from polysomy."
+    }
+  },
+  "disease_id": "kb-wdl-ddl",
+  "includes_descendants": false,
+  "interpretation_scope": "diagnostic",
+  "comment": {
+    "text": "MDM2 amplification supports atypical lipomatous tumor/well-differentiated or dedifferentiated liposarcoma in the appropriate morphologic and anatomic context.",
+    "source_ids": [
+      "primary-pmid-23826411"
+    ]
+  },
+  "applicability_notes": [
+    "Interpret with morphology and anatomic site."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A draft molecular pathology knowledge base with source-linked genes, hotspot and disruption comments, and audited fusion and rearrangement drafts.">
+  <meta name="description" content="Source-linked molecular pathology drafts for genes, sequence and copy-number alterations, fusions, and rearrangements.">
   <meta name="theme-color" content="#14273a">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
@@ -17,18 +17,19 @@
   <header class="masthead">
     <div class="shell">
       <nav aria-label="Site"><a href="../index.html">Signout Tools</a><a href="#about-library">About this library</a></nav>
-      <div class="heading-row"><div><p class="eyebrow">Molecular pathology reference</p><h1>Knowledge Base</h1></div><span class="pilot-label">Draft library · v0.4</span></div>
+      <div class="heading-row"><div><p class="eyebrow">Molecular pathology reference</p><h1>Knowledge Base</h1></div><span class="pilot-label">Draft library · v0.5</span></div>
       <p class="intro">Gene biology, inherited disease, and somatic cancer associations.<br> A concise starting point for molecular report drafting.</p>
-      <div class="metrics" aria-label="Draft coverage"><span><strong id="gene-total">1,305</strong> draft genes</span><span><strong id="variant-total">1,747</strong> site / disruption comments</span><span><strong>4,468</strong> allele drafts</span><span><strong id="fusion-total">—</strong> fusion drafts</span></div>
+      <div class="metrics" aria-label="Draft coverage"><span><strong id="gene-total">—</strong> draft genes</span><span><strong id="variant-total">—</strong> site and alteration comments</span><span><strong>4,468</strong> allele drafts</span><span><strong id="fusion-total">—</strong> fusion drafts</span></div>
     </div>
   </header>
   <main class="shell">
-    <aside class="notice"><strong>Pathologist review needed — LLM-generated summary/review.</strong> All 1,305 genes have an initial draft, including every gene in the three hotspot workbooks. Some disease associations remain unresolved. <a href="EVIDENCE-REVIEW.md">Evidence review</a> · <a href="HOTSPOT-REVIEW.md">Hotspot import &amp; FDA review status</a>.</aside>
+    <aside class="notice"><strong>Pathologist review needed — LLM-generated summary/review.</strong> <a href="EVIDENCE-REVIEW.md">Evidence review</a> · <a href="HOTSPOT-REVIEW.md">Hotspot import &amp; FDA review status</a>.</aside>
     <details id="about-library" class="about-library">
       <summary>About this knowledge base</summary>
       <p>This library provides draft report comments about gene function, inherited disease, somatic alterations, and cancer associations. All comments require molecular pathologist review.</p>
       <p>The original 1,133-gene roster combines versioned gene lists from MSK-IMPACT 505, MSK-IMPACT Heme, DFCI OncoPanel 3, FoundationOne, and TruSight Oncology 500, supplemented by AMP educational guides and the Tumor Driver Atlas. Another 172 genes were added to represent every gene in the three Cancer Hotspots releases. Panel membership explains selection; it does not establish clinical significance.</p>
       <p>Biological comments draw on NCBI/RefSeq, UniProt, germline disease assertions, and linked literature. Cohort recurrence is distinguished from variant-specific pathogenicity. FDA references provide regulatory context and require current-label review.</p>
+      <p>The Variant comments tab includes copy-number changes, tandem duplications, exon skipping and other intragenic events. Expand Submitted alteration scope to see entries from the <a href="curation/alteration-intake.md">submitted table</a>.</p>
       <p>Fusion entries have a separate clinical treatment classification. Clinically proven treatment evidence requires a verified exact-pair clinical cohort and an established indication in the listed setting. Other supported biological or diagnostic findings retain their own status. <a href="FUSION-CLINICAL-AUDIT.md">Clinical classification audit</a>. Fusion entries also distinguish interpretive drafts from cohort observations. Cohort observations report detection or predicted structures in the cited study's specimens; experimental function and patient response require separate evidence. <a href="FUSION-COVERAGE.md">Fusion coverage and remaining gaps</a> · <a href="FUSION-ADULT-REVIEW.md">Adult expansion and cohort significance review</a>.</p>
       <p><a href="inventory/review.html">Original roster and panel provenance</a> · <a href="README.md">Database plan and editorial guidelines</a> · <a href="HOTSPOT-REVIEW.md">Hotspot import and FDA review</a> · <a href="CITATION-AUDIT.md">Report citation audit</a> · <a href="FULLTEXT-REVIEW.md">Full-text review progress</a> · <a href="FUSION-REVIEW.md">Fusion evidence audit</a></p>
     </details>

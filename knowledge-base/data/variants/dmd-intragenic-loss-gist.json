@@ -1,0 +1,46 @@
+{
+  "id": "dmd-intragenic-loss-gist",
+  "gene_id": "HGNC:2928",
+  "label": "DMD intragenic copy-number loss",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "DMD exon loss",
+      "DMD deletion"
+    ],
+    "definition": "Intragenic DMD deletion encompassing exons used by longer dystrophin isoforms.",
+    "source_ids": [
+      "primary-pmid-24793134"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Exon-level DNA copy-number or breakpoint assay",
+      "criterion": "Use validated assay-specific loss criteria.",
+      "baseline": "Interpret relative to the X-chromosome baseline and tumor purity."
+    }
+  },
+  "disease_id": "atlas-s-gist",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Intragenic DMD loss affecting larger dystrophin isoforms has been reported in gastrointestinal stromal tumors. The cited study observed retention of the shorter Dp71 isoform.",
+    "source_ids": [
+      "primary-pmid-24793134"
+    ]
+  },
+  "applicability_notes": [
+    "Use the affected exons and isoforms to describe the event. The observation is scoped to tumor specimens."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}

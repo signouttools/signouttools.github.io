@@ -13,13 +13,14 @@ function node(tag, attrs = {}) {
 const fields = Object.fromEntries(['search', 'category', 'tumor'].map(id => [id, node('select')]));
 const context = vm.createContext({document: {getElementById: id => fields[id] ||= node('div'), createElement: node}, URLSearchParams});
 vm.runInContext(fs.readFileSync(new URL('app.js', root), 'utf8').replace(/\ninit\(\);\s*$/, '\n'), context);
-context.genes = read('data/gene-index.json');
-context.records = read('data/fusion-browser.json').records;
-context.hotspots = read('data/hotspot-index.json');
+const index = read('data/browser/index.json');
+context.genes = index.genes;
+context.records = index.fusions;
+context.hotspots = index.hotspots;
 context.originals = [...read('data/diseases.json'), ...read('data/fusion-diseases.json')];
 context.registry = read('data/tumor-type-aliases.json');
 const run = code => vm.runInContext(code, context);
-run(`state.genes = genes; state.fusions = records; state.hotspots = hotspots;
+run(`state.genes = genes; state.fusions = records; state.fusionPartners = indexFusionPartners(records); state.hotspots = hotspots;
 state.diseases = originals; state.diseaseMap = new Map(originals.map(d => [d.id, d]));
 state.hotspotMap = new Map(hotspots.map(h => [h.gene_id, h]));
 state.searchMap = new Map(genes.map(g => [g.id, '']));
@@ -50,7 +51,7 @@ for (const group of context.registry.groups) {
     context.canonicalID = group.canonical_id;
     assert(run('isWithin(canonicalID, sourceID)'), 'Legacy alias works as ancestor');
   }
-  const expectedGenes = context.genes.filter(g => g.somatic_associations.some(a => group.member_ids.includes(a.disease_id))).map(g => g.id);
+  const expectedGenes = context.genes.filter(g => g.disease_ids.some(id => group.member_ids.includes(id))).map(g => g.id);
   const matched = new Set(JSON.parse(run('JSON.stringify(matchingGenes().map(g=>g.id))')));
   for (const id of expectedGenes) assert(matched.has(id), `Merged filter lost gene ${id}`);
 }
@@ -85,7 +86,8 @@ context.location = {search: '?tumor=curation-intogen-WT'};
 await run(`loadJSON = loadFixture; render = () => {}; init();`);
 assert.equal(fields.tumor.value, 'atlas-e-wilms', 'Bookmarked Wilms alias selects the merged option');
 assert(!fields.entry, 'Initialization must finish without a load error');
-assert(run(`state.searchMap.get(state.genes.find(g=>g.symbol==='WT1').id).includes("wilms' tumor")`), 'Original tumor wording remains searchable');
+fields.search.value = "wilms' tumor";
+assert(run(`matchingGenes().some(g => g.symbol === 'WT1')`), 'Original tumor wording remains searchable');
 context.location.search = '?mode=fusions&tumor=fusion-context-ea801e61035d';
 await run('init();');
 assert.equal(fields.tumor.value, 'fusion-context-db1c59b8f11b', 'Fusion URL alias selects the merged option');
