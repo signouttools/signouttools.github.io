@@ -31,17 +31,23 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "The H3C3 p.Lys28Met substitution, conventionally called H3.1 K27M, was documented in diffuse midline glioma together with an H3C3 G34R substitution on the same sequencing reads.",
       "source_ids": [
-        "panel-glioma_dfci_2020_dfci_oncopanel3",
-        "panel-impact505",
-        "panel-tso500"
+        "sara-core-h3c3-k28m"
       ]
     }
   },
   "germline_status": "not_established_in_reviewed_sources",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-nm-dmg",
+      "mechanism": "H3C3 p.Lys28Met was documented in a molecularly characterized diffuse midline glioma.",
+      "source_ids": [
+        "sara-core-h3c3-k28m"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -97,10 +103,15 @@
         "ncbi-8352",
         "uniprot-P68431"
       ]
+    },
+    "somatic": {
+      "text": "The H3C3 p.Lys28Met substitution, conventionally called H3.1 K27M, was documented in diffuse midline glioma together with an H3C3 G34R substitution on the same sequencing reads.",
+      "source_ids": [
+        "sara-core-h3c3-k28m"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

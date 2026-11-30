@@ -1,0 +1,42 @@
+{
+  "id": "id3-l64f-burkitt",
+  "gene_id": "HGNC:5362",
+  "label": "ID3 L64F",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_002167.5",
+    "hgvs_c": "c.190C>T",
+    "hgvs_p": "p.Leu64Phe",
+    "aliases": [
+      "L64F",
+      "p.L64F",
+      "ID3 p.Leu64Phe"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-core-id3-identity"
+    ]
+  },
+  "disease_id": "atlas-h-burkitt",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "ID3 p.Leu64Phe was recurrent in pediatric and adult Burkitt lymphoma. The mutant protein bound TCF3 less strongly than wild-type ID3 in co-immunoprecipitation experiments.",
+    "source_ids": [
+      "sara-core-id3-burkitt",
+      "sara-core-id3-function"
+    ]
+  },
+  "applicability_notes": [
+    "The effect on binding was measured experimentally. Correlate with other lymphoma findings."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

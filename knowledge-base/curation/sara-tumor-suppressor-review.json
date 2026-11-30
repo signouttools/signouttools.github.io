@@ -630,5 +630,2339 @@
         "primary-pmid-24686850"
       ]
     }
-  ]
+  ],
+  "followup": {
+    "reviewed_on": "2026-11-30",
+    "reviewed_candidates": 163,
+    "disposition_counts": {
+      "added": 72,
+      "different_mechanism": 35,
+      "limited": 35,
+      "conflicting": 21
+    },
+    "added_role_counts": {
+      "tumor_suppressor": 48,
+      "other": 24
+    },
+    "candidate_scope": "The 163 previously absent SARA candidates remaining after the initial 18 additions.",
+    "method": "Each approved HGNC symbol received a targeted literature search. The CancerMine citation index supplemented discovery and was not treated as evidence. Additions were based on human tumor observations with mechanism-specific experiments or a separately scoped recurrent or directly measured disease observation.",
+    "evidence_index": "https://zenodo.org/records/16849846",
+    "candidates_with_cancermine_suppressor_mentions": 89,
+    "decisions": [
+      {
+        "symbol": "ABI1",
+        "gene_id": "HGNC:11320",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-31530281"
+        ],
+        "reviewed_pmids": [
+          "31530281"
+        ],
+        "reason": "Reduced ABI1 protein expression was reported in higher-grade human prostate carcinomas. Experimental ABI1 depletion in prostate epithelial cells disrupted adhesion and promoted noncanonical WNT signaling."
+      },
+      {
+        "symbol": "ACKR3",
+        "gene_id": "HGNC:23692",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "35365782"
+        ],
+        "reason": "Functional work reported tumor promotion through ACKR3 signaling. The search did not resolve a suppressive human tumor alteration."
+      },
+      {
+        "symbol": "ACP3",
+        "gene_id": "HGNC:125",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Human studies support prostatic acid phosphatase expression as a lineage marker. The reviewed work did not establish recurrent loss driving a human tumor."
+      },
+      {
+        "symbol": "ADAMTS9",
+        "gene_id": "HGNC:13202",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-gastric-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-22907434"
+        ],
+        "reviewed_pmids": [
+          "22907434"
+        ],
+        "reason": "ADAMTS9 promoter methylation occurs in gastric carcinoma. Restoration of ADAMTS9 suppressed gastric cancer cell growth and AKT–mTOR signaling in experimental models."
+      },
+      {
+        "symbol": "AFF3",
+        "gene_id": "HGNC:6473",
+        "sara_tier": "maximal",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "26214578"
+        ],
+        "reason": "Functional evidence linked AFF3 to beta-catenin-driven adrenocortical tumor biology. The lung loss-of-function screen signal lacked direct support."
+      },
+      {
+        "symbol": "AIM2",
+        "gene_id": "HGNC:357",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-28802238",
+          "primary-pmid-26095253"
+        ],
+        "reviewed_pmids": [
+          "28802238",
+          "26095253"
+        ],
+        "reason": "Reduced AIM2 expression has been reported in colorectal carcinoma. In experimental models, Aim2 limited intestinal stem-cell proliferation and colon tumorigenesis."
+      },
+      {
+        "symbol": "AKAP9",
+        "gene_id": "HGNC:379",
+        "sara_tier": "maximal",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "26786868"
+        ],
+        "reason": "Coding-repeat frameshifts in MSI gastric and colorectal tumors were reported. Their frequency and the tumor-promoting gastric studies leave the suppressor mechanism unsettled."
+      },
+      {
+        "symbol": "ALDH2",
+        "gene_id": "HGNC:404",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "34026438",
+          "40558540"
+        ],
+        "reason": "Alcohol metabolism, exposure-related risk and divergent tumor-model effects have been reported. These studies do not establish a tumor-specific somatic suppressor relationship."
+      },
+      {
+        "symbol": "ALOX15B",
+        "gene_id": "HGNC:434",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-pancreatic-ductal-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-40569151"
+        ],
+        "reviewed_pmids": [
+          "40569151"
+        ],
+        "reason": "Reduced ALOX15B expression was reported in KRAS-mutant pancreatic ductal adenocarcinoma. Oncogenic KRAS reduced ALOX15B protein stability and lipid peroxidation in experimental pancreatic cancer models."
+      },
+      {
+        "symbol": "ALOX5",
+        "gene_id": "HGNC:435",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "26070487"
+        ],
+        "reason": "The p53 target relationship is mechanistic. Glioma experiments also support tumor-promoting lipid signaling, with no established human tumor-cell loss mechanism."
+      },
+      {
+        "symbol": "ANK1",
+        "gene_id": "HGNC:492",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "28965852",
+          "27144336"
+        ],
+        "reason": "Human methylation work centers on an intronic microRNA locus. Experimental pancreatic cancer findings support an overexpression phenotype."
+      },
+      {
+        "symbol": "APCDD1",
+        "gene_id": "HGNC:15718",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "12384519"
+        ],
+        "reason": "Human colorectal studies identified a WNT-responsive expression program. WNT inhibition in another experimental context does not assign the direction of APCDD1 alteration in tumors."
+      },
+      {
+        "symbol": "ARHGAP5",
+        "gene_id": "HGNC:675",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Transposon and cell-model studies nominated ARHGAP5. The p190A suppressor studies concern ARHGAP35, a different gene."
+      },
+      {
+        "symbol": "ARHGEF10",
+        "gene_id": "HGNC:14103",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-pancreatic-ductal-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-31477830"
+        ],
+        "reviewed_pmids": [
+          "31477830"
+        ],
+        "reason": "ARHGEF10 copy-number loss has been documented in pancreatic ductal adenocarcinoma patient-derived xenografts. Experimental ARHGEF10 loss increased growth and invasion in pancreatic cancer models."
+      },
+      {
+        "symbol": "ARHGEF10L",
+        "gene_id": "HGNC:25540",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "29089486"
+        ],
+        "reason": "Deletion mapping supplies candidate evidence. Cervical tumor experiments reported tumor promotion by ARHGEF10L, and the separate ARHGEF10 pancreatic data cannot establish this paralog's role."
+      },
+      {
+        "symbol": "ARNT",
+        "gene_id": "HGNC:700",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "26909609"
+        ],
+        "reason": "The experimental effects were isoform dependent. The sequence screen did not establish the responsible loss mechanism in human small cell lung carcinoma."
+      },
+      {
+        "symbol": "ATF7IP",
+        "gene_id": "HGNC:20092",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "35175239",
+          "41973040"
+        ],
+        "reason": "A colorectal MSI coding-repeat study found frameshifts. Their driver effect was unresolved, and tumor immune studies supported distinct effects in other cell types."
+      },
+      {
+        "symbol": "ATG5",
+        "gene_id": "HGNC:589",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-40625641"
+        ],
+        "reviewed_pmids": [
+          "40625641"
+        ],
+        "reason": "Loss of ATG5 expression was found in a subset of human prostate carcinomas. Experimental ATG5 loss promoted prostate tumor growth through accumulation of the autophagy substrate p62."
+      },
+      {
+        "symbol": "ATG7",
+        "gene_id": "HGNC:16935",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "26090719",
+          "35867735"
+        ],
+        "reason": "A lung cancer cell line was autophagy deficient, and experimental effects depended on dose and stage. The screened renal context lacked direct human tumor evidence for a suppressive effect."
+      },
+      {
+        "symbol": "ATMIN",
+        "gene_id": "HGNC:29034",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-31481498"
+        ],
+        "reviewed_pmids": [
+          "31481498"
+        ],
+        "reason": "ATMIN alterations have been described in lung adenocarcinoma. In a KRAS-driven mouse model, Atmin deficiency accelerated lung tumor development."
+      },
+      {
+        "symbol": "ATP1A1",
+        "gene_id": "HGNC:799",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-ccrcc"
+        ],
+        "source_ids": [
+          "primary-pmid-28484360"
+        ],
+        "reviewed_pmids": [
+          "28484360"
+        ],
+        "reason": "Reduced ATP1A1 expression has been reported in clear cell renal cell carcinoma. Experimental ATP1A1 reduction promoted renal cancer cell growth.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "ATP2B3",
+        "gene_id": "HGNC:816",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "26606680"
+        ],
+        "reason": "Somatic pump alterations have mechanistic support in aldosterone-producing adrenal adenomas. The breast loss-of-function signal lacked a verified suppressive mechanism."
+      },
+      {
+        "symbol": "ATRIP",
+        "gene_id": "HGNC:33499",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "36977412"
+        ],
+        "reason": "A germline breast cancer association study and evidence of inherited replication stress do not establish a tumor-specific somatic suppressor association."
+      },
+      {
+        "symbol": "BAZ1A",
+        "gene_id": "HGNC:960",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "39112459",
+          "29089486"
+        ],
+        "reason": "The studies describe splice changes and genomic deletion candidates. These data did not resolve a tumor-specific inactivation mechanism with demonstrated tumor suppression."
+      },
+      {
+        "symbol": "BCL9",
+        "gene_id": "HGNC:1008",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "19738061"
+        ],
+        "reason": "Functional studies support WNT-dependent tumor promotion. The colorectal loss mechanism established for BCL9L cannot be transferred to BCL9."
+      },
+      {
+        "symbol": "BCL9L",
+        "gene_id": "HGNC:23688",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-28073006"
+        ],
+        "reviewed_pmids": [
+          "28073006"
+        ],
+        "reason": "Loss-of-function BCL9L mutations have been reported in colorectal carcinoma. Experimental BCL9L deficiency reduced caspase-2 expression and allowed survival after chromosome missegregation."
+      },
+      {
+        "symbol": "BCLAF1",
+        "gene_id": "HGNC:16863",
+        "sara_tier": "broad",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "35660018",
+          "38340178"
+        ],
+        "reason": "Reports describe different transcriptional and tumor-promoting effects. A human uterine carcinosarcoma loss mechanism was unresolved."
+      },
+      {
+        "symbol": "BIRC6",
+        "gene_id": "HGNC:13516",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "25196217"
+        ],
+        "reason": "Functional studies support a prosurvival role in hepatocellular carcinoma. The broad mutation screen did not resolve the direction of the separate candidate calls."
+      },
+      {
+        "symbol": "BRSK1",
+        "gene_id": "HGNC:18994",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "refseq-tumor-4effb7767b61"
+        ],
+        "source_ids": [
+          "primary-pmid-25036402"
+        ],
+        "reviewed_pmids": [
+          "25036402"
+        ],
+        "reason": "Reduced cytoplasmic BRSK1 expression was reported in human breast carcinoma. Experimental BRSK1 re-expression inhibited growth and altered JAB1 stability and PI3K–AKT signaling in breast cancer cells.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "BTG2",
+        "gene_id": "HGNC:1131",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-11470758"
+        ],
+        "reviewed_pmids": [
+          "11470758"
+        ],
+        "reason": "BTG2 protein downregulation was documented in human prostatic intraepithelial neoplasia and prostate carcinoma. The study found evidence of post-transcriptional regulation.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "CACNA1D",
+        "gene_id": "HGNC:1391",
+        "sara_tier": "maximal",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "23913001"
+        ],
+        "reason": "Human adrenal tumors support activating channel variants. The breast and stomach loss-of-function screen signals lacked corroborating suppressor evidence."
+      },
+      {
+        "symbol": "CASR",
+        "gene_id": "HGNC:1514",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-24691920"
+        ],
+        "reviewed_pmids": [
+          "24691920"
+        ],
+        "reason": "CASR expression can be reduced in colorectal carcinoma in association with promoter methylation and altered histone acetylation.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "CASZ1",
+        "gene_id": "HGNC:26002",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-nm-neuroblast"
+        ],
+        "source_ids": [
+          "primary-pmid-36243768"
+        ],
+        "reviewed_pmids": [
+          "36243768"
+        ],
+        "reason": "Reduced CASZ1 activity has been linked to altered lineage transcription in neuroblastoma. Restoring CASZ1 curtailed tumor growth in experimental neuroblastoma models."
+      },
+      {
+        "symbol": "CAV1",
+        "gene_id": "HGNC:1527",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "refseq-tumor-4a05d08284cf"
+        ],
+        "source_ids": [
+          "primary-pmid-11696424"
+        ],
+        "reviewed_pmids": [
+          "11696424"
+        ],
+        "reason": "Reduced caveolin-1 expression was reported in ovarian carcinoma. Re-expression limited growth in ovarian carcinoma cell models, supporting a context-dependent suppressive effect.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "CCAR1",
+        "gene_id": "HGNC:24236",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "19520846",
+          "28230774"
+        ],
+        "reason": "Experimental evidence supports beta-catenin coactivation and growth in gastrointestinal cancer models. The medulloblastoma loss signal lacked validation."
+      },
+      {
+        "symbol": "CCR7",
+        "gene_id": "HGNC:1608",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [],
+        "reason": "Functional studies linked receptor signaling to tumor progression and migration. The lymphoma screen signal did not resolve a suppressor alteration."
+      },
+      {
+        "symbol": "CDH10",
+        "gene_id": "HGNC:1749",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-v-pancreatic-ductal-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-28124395"
+        ],
+        "reviewed_pmids": [
+          "28124395"
+        ],
+        "reason": "Loss of heterozygosity at the CDH10 region and altered cadherin-10 staining were documented in pancreatic ductal adenocarcinoma.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "CHRDL1",
+        "gene_id": "HGNC:29861",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-gastric-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-28423564"
+        ],
+        "reviewed_pmids": [
+          "28423564"
+        ],
+        "reason": "CHRDL1 promoter hypermethylation and reduced expression have been reported in gastric carcinoma. Experimental CHRDL1 restoration restrained growth and invasion in gastric cancer models."
+      },
+      {
+        "symbol": "CHTF8",
+        "gene_id": "HGNC:24353",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The search identified functional references for chromosome cohesion without a gene-specific primary human tumor loss study."
+      },
+      {
+        "symbol": "CHUK",
+        "gene_id": "HGNC:1974",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-29311298"
+        ],
+        "reviewed_pmids": [
+          "29311298"
+        ],
+        "reason": "Inactivating mutations and deletions of CHUK have been reported in lung adenocarcinoma. Lung-specific Ikk-alpha loss accelerated KRAS-driven lung adenocarcinoma in mice."
+      },
+      {
+        "symbol": "CLTCL1",
+        "gene_id": "HGNC:2093",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "22496928"
+        ],
+        "reason": "Human ductal progression studies reported lower expression. The evidence did not tie a specific somatic lesion to a suppressive mechanism."
+      },
+      {
+        "symbol": "CNTRL",
+        "gene_id": "HGNC:1858",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "41266899"
+        ],
+        "reason": "The supported hematologic mechanism is a CNTRL–FGFR1 fusion. The nasopharyngeal and thymic loss signals remained unverified."
+      },
+      {
+        "symbol": "COL6A6",
+        "gene_id": "HGNC:27023",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "curation-intogen-NSCLC"
+        ],
+        "source_ids": [
+          "primary-pmid-35116307"
+        ],
+        "reviewed_pmids": [
+          "35116307"
+        ],
+        "reason": "Reduced COL6A6 expression was reported in non-small cell lung carcinoma. Experimental COL6A6 depletion increased cancer cell proliferation and invasion and activated JAK signaling."
+      },
+      {
+        "symbol": "CTNNA2",
+        "gene_id": "HGNC:2510",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-larynx"
+        ],
+        "source_ids": [
+          "primary-pmid-24100690"
+        ],
+        "reviewed_pmids": [
+          "24100690"
+        ],
+        "reason": "Somatic CTNNA2 mutations were identified in laryngeal squamous cell carcinoma. Experimental disruption of alpha-N-catenin increased migratory and invasive behavior in cell models."
+      },
+      {
+        "symbol": "CTNND2",
+        "gene_id": "HGNC:2516",
+        "sara_tier": "broad",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "18978817"
+        ],
+        "reason": "Prostate tumor studies reported sequence variation and other literature reported growth-supporting effects. A recurrent inactivating lung mechanism was unresolved."
+      },
+      {
+        "symbol": "D2HGDH",
+        "gene_id": "HGNC:28358",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-h-dlbcl"
+        ],
+        "source_ids": [
+          "primary-pmid-26178471"
+        ],
+        "reviewed_pmids": [
+          "26178471"
+        ],
+        "reason": "Enzymatically inactive D2HGDH variants have been identified in diffuse large B-cell lymphoma. Experimental studies linked D2HGDH activity to regulation of mitochondrial IDH2 and alpha-ketoglutarate availability.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "DDX6",
+        "gene_id": "HGNC:2747",
+        "sara_tier": "maximal",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "29314290",
+          "36322827"
+        ],
+        "reason": "Primary studies showed that DDX6 can support cancer cell growth or leukemia survival. The leiomyosarcoma loss-of-function association remained computational."
+      },
+      {
+        "symbol": "DSP",
+        "gene_id": "HGNC:3052",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "curation-intogen-NSCLC"
+        ],
+        "source_ids": [
+          "primary-pmid-22791817"
+        ],
+        "reviewed_pmids": [
+          "22791817"
+        ],
+        "reason": "DSP expression can be reduced by epigenetic silencing in non-small cell lung carcinoma. Experimental desmoplakin restoration attenuated WNT–beta-catenin signaling in lung cancer cells."
+      },
+      {
+        "symbol": "DUSP9",
+        "gene_id": "HGNC:3076",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-gastric-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-25998184"
+        ],
+        "reviewed_pmids": [
+          "25998184"
+        ],
+        "reason": "Promoter methylation and reduced DUSP9 expression have been described in gastric carcinoma. Experimental loss of DUSP9 increased JNK signaling and gastric cancer cell proliferation."
+      },
+      {
+        "symbol": "ECT2L",
+        "gene_id": "HGNC:21118",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Search results principally contained assay listings and expression data. A gene-specific human tumor inactivation study was not identified."
+      },
+      {
+        "symbol": "EIF2B1",
+        "gene_id": "HGNC:3257",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The colorectal study addressed dependence on eIF2B activity at the complex level. It did not establish tumor suppression from loss of the EIF2B1 subunit in human tumors."
+      },
+      {
+        "symbol": "ELF4",
+        "gene_id": "HGNC:3319",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "26921333"
+        ],
+        "reason": "Tumor-derived variants affected growth in epithelial cell models, while other studies supported tumor-promoting roles. The screened AML and glioma contexts lacked a resolved suppressive mechanism."
+      },
+      {
+        "symbol": "ELL2",
+        "gene_id": "HGNC:17064",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "30009504"
+        ],
+        "reason": "Prostate cell studies examined ELL2 protein stability. The reviewed publications did not establish recurrent inactivation in a human tumor cohort."
+      },
+      {
+        "symbol": "ELN",
+        "gene_id": "HGNC:3327",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "42171610"
+        ],
+        "reason": "Available functional evidence emphasizes extracellular matrix biology and tumor promotion. The screen did not establish inactivation as a selected event."
+      },
+      {
+        "symbol": "EPHA2",
+        "gene_id": "HGNC:3386",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "refseq-tumor-4effb7767b61"
+        ],
+        "source_ids": [
+          "primary-pmid-37816703"
+        ],
+        "reviewed_pmids": [
+          "37816703"
+        ],
+        "reason": "An inverse relationship between EphA2 and RNF5 expression was reported in breast carcinoma. Experimental stabilization of EphA2 after RNF5 inhibition reduced migration and tumor growth in HER2-negative breast cancer models.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "FAM135B",
+        "gene_id": "HGNC:28029",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "curation-intogen-GB"
+        ],
+        "source_ids": [
+          "primary-pmid-42260484"
+        ],
+        "reviewed_pmids": [
+          "42260484"
+        ],
+        "reason": "Reduced FAM135B expression has been reported in glioblastoma. Experimental FAM135B depletion promoted angiogenic signaling through the NF-kappa-B–IL-6 pathway."
+      },
+      {
+        "symbol": "FAT2",
+        "gene_id": "HGNC:3596",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "24686850"
+        ],
+        "reason": "Sequencing studies described FAT-family alterations. The reviewed results did not resolve a FAT2-specific suppressive effect in the candidate vulvar context."
+      },
+      {
+        "symbol": "FAT4",
+        "gene_id": "HGNC:23109",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-hepatocellular-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-31395065",
+          "primary-pmid-38055646"
+        ],
+        "reviewed_pmids": [
+          "31395065",
+          "38055646"
+        ],
+        "reason": "Deleterious FAT4 mutations have been identified in hepatitis B virus-associated hepatocellular carcinoma. Experimental FAT4 loss promoted liver tumorigenesis and a shift toward noncanonical WNT signaling."
+      },
+      {
+        "symbol": "FBLN2",
+        "gene_id": "HGNC:3601",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-nasoph"
+        ],
+        "source_ids": [
+          "primary-pmid-21743496"
+        ],
+        "reviewed_pmids": [
+          "21743496"
+        ],
+        "reason": "The short FBLN2 isoform was downregulated in nasopharyngeal carcinoma. Re-expression of this isoform reduced invasion and angiogenesis in experimental models."
+      },
+      {
+        "symbol": "FBN2",
+        "gene_id": "HGNC:3604",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "19288010",
+          "22238052"
+        ],
+        "reason": "Human studies reported tumor methylation and marker associations. A suppressive mechanism or recurrent inactivating neuroblastoma alteration was not established."
+      },
+      {
+        "symbol": "FCGR2B",
+        "gene_id": "HGNC:3618",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "11753646",
+          "30275490"
+        ],
+        "reason": "Human lymphoma evidence centers on rearrangement or regulatory change and altered expression. Loss-mediated suppression was not established."
+      },
+      {
+        "symbol": "FCRL4",
+        "gene_id": "HGNC:18507",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Human studies chiefly used FCRL4 as a B-cell state marker. The pancreatic candidate signal lacked gene-specific validation."
+      },
+      {
+        "symbol": "FMN2",
+        "gene_id": "HGNC:14074",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-30510376"
+        ],
+        "reviewed_pmids": [
+          "30510376"
+        ],
+        "reason": "FMN2 promoter hypermethylation and reduced expression have been documented in colorectal carcinoma, including early-stage tumors.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "FNDC3B",
+        "gene_id": "HGNC:24670",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "22510613"
+        ],
+        "reason": "Copy-number and functional results support an amplified, tumor-promoting role rather than an established loss mechanism."
+      },
+      {
+        "symbol": "FOXA2",
+        "gene_id": "HGNC:5022",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-endometrioid"
+        ],
+        "source_ids": [
+          "primary-pmid-27538367",
+          "primary-pmid-35703180"
+        ],
+        "reviewed_pmids": [
+          "27538367",
+          "35703180"
+        ],
+        "reason": "Inactivating FOXA2 variants occur in endometrioid endometrial carcinoma. Experimental Foxa2 loss cooperated with activated PI3K signaling to promote endometrial tumor formation."
+      },
+      {
+        "symbol": "FZR1",
+        "gene_id": "HGNC:24824",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-h-ball"
+        ],
+        "source_ids": [
+          "primary-pmid-28143883"
+        ],
+        "reviewed_pmids": [
+          "28143883"
+        ],
+        "reason": "Low FZR1 protein expression has been observed in B-cell acute lymphoblastic leukemia. Experimental Fzr1 deficiency promoted B-lineage leukemia and altered DNA damage responses in mice."
+      },
+      {
+        "symbol": "GPC5",
+        "gene_id": "HGNC:4453",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-lung-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-27157618"
+        ],
+        "reviewed_pmids": [
+          "27157618"
+        ],
+        "reason": "GPC5 promoter hypermethylation and reduced expression have been documented in lung adenocarcinoma. Experimental GPC5 restoration attenuated WNT–beta-catenin signaling and tumor growth."
+      },
+      {
+        "symbol": "GSTP1",
+        "gene_id": "HGNC:4638",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-9788592",
+          "primary-pmid-11696442"
+        ],
+        "reviewed_pmids": [
+          "9788592",
+          "11696442"
+        ],
+        "reason": "GSTP1 CpG island hypermethylation is a documented mechanism of gene silencing in prostate carcinoma. Demethylation restored GSTP1 expression in a prostate cancer cell model.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "HIP1",
+        "gene_id": "HGNC:4913",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "39303527"
+        ],
+        "reason": "Model studies reported altered receptor trafficking and context-dependent effects of HIP1 depletion. A suppressive human tumor alteration was not verified."
+      },
+      {
+        "symbol": "HIRA",
+        "gene_id": "HGNC:4916",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-fh"
+        ],
+        "source_ids": [
+          "primary-pmid-42638137",
+          "primary-pmid-36269833"
+        ],
+        "reviewed_pmids": [
+          "42638137",
+          "36269833"
+        ],
+        "reason": "HIRA protein loss was found in a subset of human fumarate hydratase-deficient renal cell carcinomas. Experimental HIRA depletion enhanced proliferation and invasion of FH-deficient cells."
+      },
+      {
+        "symbol": "HOXA11",
+        "gene_id": "HGNC:5101",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-gastric-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-25590359"
+        ],
+        "reviewed_pmids": [
+          "25590359"
+        ],
+        "reason": "HOXA11 methylation and reduced expression have been described in gastric carcinoma. Experimental restoration curtailed gastric cancer cell growth."
+      },
+      {
+        "symbol": "HOXC13",
+        "gene_id": "HGNC:5125",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "24085196"
+        ],
+        "reason": "Human liposarcoma evidence describes increased expression. The breast loss call lacks gene-specific functional evidence."
+      },
+      {
+        "symbol": "HSD17B2",
+        "gene_id": "HGNC:5211",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-30228209"
+        ],
+        "reviewed_pmids": [
+          "30228209"
+        ],
+        "reason": "Reduced HSD17B2 expression has been reported in prostate carcinoma. Experimental HSD17B2 inactivation increased androgen availability and promoted growth of prostate cancer models."
+      },
+      {
+        "symbol": "HSP90AB1",
+        "gene_id": "HGNC:5258",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "31801945",
+          "35929142"
+        ],
+        "reason": "Human cancer models support chaperone dependence and pro-growth effects. The loss screen did not establish a human melanoma suppressor role."
+      },
+      {
+        "symbol": "HTATIP2",
+        "gene_id": "HGNC:16637",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "curation-intogen-GB"
+        ],
+        "source_ids": [
+          "primary-pmid-37491696",
+          "primary-pmid-25617528"
+        ],
+        "reviewed_pmids": [
+          "37491696",
+          "25617528"
+        ],
+        "reason": "Promoter methylation and reduced HTATIP2 expression have been reported in glioma. Experimental silencing in glioblastoma models increased nuclear localization of the DNA repair enzyme MPG.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "INTS6",
+        "gene_id": "HGNC:14879",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-hepatocellular-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-28899352"
+        ],
+        "reviewed_pmids": [
+          "28899352"
+        ],
+        "reason": "Reduced INTS6 expression has been reported in hepatocellular carcinoma. Restoring INTS6 suppressed cell growth and WNT signaling in experimental models."
+      },
+      {
+        "symbol": "IRAK1",
+        "gene_id": "HGNC:6112",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "38113335"
+        ],
+        "reason": "The literature primarily supports activated signaling, tumor-cell survival or a damage-response dependency. The plasma cell myeloma loss signal lacked independent validation."
+      },
+      {
+        "symbol": "ITGAV",
+        "gene_id": "HGNC:6150",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "34174926"
+        ],
+        "reason": "The pancreatic study supported integrin-driven growth and progression. A gastric suppressor mechanism from ITGAV loss was not established."
+      },
+      {
+        "symbol": "KAT7",
+        "gene_id": "HGNC:17016",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-ccrcc"
+        ],
+        "source_ids": [
+          "primary-pmid-38960363"
+        ],
+        "reviewed_pmids": [
+          "38960363"
+        ],
+        "reason": "Reduced KAT7 expression was reported in clear cell renal cell carcinoma datasets. Experimental KAT7 restoration suppressed proliferation and altered ferroptosis sensitivity in renal cancer cells.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "KDM3B",
+        "gene_id": "HGNC:1337",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "31822799"
+        ],
+        "reason": "Functional work identified model-dependent epigenetic effects and dependencies. The surveyed medulloblastoma and pancreatic loss associations were not independently resolved."
+      },
+      {
+        "symbol": "KDM5D",
+        "gene_id": "HGNC:11115",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-29863497",
+          "primary-pmid-26747897"
+        ],
+        "reviewed_pmids": [
+          "29863497",
+          "26747897"
+        ],
+        "reason": "Loss or reduction of KDM5D has been documented in aggressive prostate carcinoma. Experimental KDM5D depletion increased invasive behavior or replication stress in prostate cancer models."
+      },
+      {
+        "symbol": "KLF3",
+        "gene_id": "HGNC:16516",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "28423541",
+          "37600783"
+        ],
+        "reason": "Colorectal associations were expression-based. Functional work in pancreatic cancer reported a tumor-promoting direction."
+      },
+      {
+        "symbol": "KLF6",
+        "gene_id": "HGNC:2235",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-hepatocellular-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-16972326"
+        ],
+        "reviewed_pmids": [
+          "16972326"
+        ],
+        "reason": "Somatic KLF6 mutations and reduced expression have been described in hepatocellular carcinoma. The tumor findings support loss of KLF6 activity in this setting."
+      },
+      {
+        "symbol": "KNL1",
+        "gene_id": "HGNC:24054",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "37928953",
+          "26348410"
+        ],
+        "reason": "Expression analyses and knockdown experiments did not identify a recurrent suppressive somatic alteration in the screened tumors."
+      },
+      {
+        "symbol": "LDB1",
+        "gene_id": "HGNC:6532",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "35071313"
+        ],
+        "reason": "Mouse liver loss studies and human colorectal expression studies addressed different contexts. The medulloblastoma loss call lacked confirmatory evidence."
+      },
+      {
+        "symbol": "LEF1",
+        "gene_id": "HGNC:6551",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-h-tall"
+        ],
+        "source_ids": [
+          "primary-pmid-20124220"
+        ],
+        "reviewed_pmids": [
+          "20124220"
+        ],
+        "reason": "Focal deletions and inactivating LEF1 mutations have been documented in T-cell acute lymphoblastic leukemia."
+      },
+      {
+        "symbol": "LPA",
+        "gene_id": "HGNC:6667",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [],
+        "reason": "Search results frequently referred to lysophosphatidic acid or its receptors. These are distinct from the LPA gene encoding apolipoprotein(a)."
+      },
+      {
+        "symbol": "LRIG3",
+        "gene_id": "HGNC:30991",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-32107843"
+        ],
+        "reviewed_pmids": [
+          "32107843"
+        ],
+        "reason": "Reduced LRIG3 expression has been reported in colorectal carcinoma. Experimental LRIG3 expression restrained cell motility through effects on ERK signaling and SLUG expression."
+      },
+      {
+        "symbol": "LZTS1",
+        "gene_id": "HGNC:13861",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-11464283"
+        ],
+        "reviewed_pmids": [
+          "11464283"
+        ],
+        "reason": "Chromosome 8p22 deletions in prostate carcinoma have implicated the LZTS1 region. Experimental LZTS1 expression suppressed colony formation in some prostate cancer cell models.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "MACC1",
+        "gene_id": "HGNC:30215",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "34814302"
+        ],
+        "reason": "The primary tumor literature centers on elevated expression and metastatic behavior. A human lung cancer suppression mechanism from MACC1 loss was not established."
+      },
+      {
+        "symbol": "MAL2",
+        "gene_id": "HGNC:13634",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "35847380",
+          "42762965"
+        ],
+        "reason": "Colorectal functional studies reported opposing effects, including suppression in one cell system and promotion of liver metastasis in another."
+      },
+      {
+        "symbol": "MAP2K7",
+        "gene_id": "HGNC:6847",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "29666306",
+          "35753528"
+        ],
+        "reason": "Pan-cancer truncation modeling and a gastric MAP2K7 regulatory pathway supported candidacy. Human tumor-specific evidence for loss of MAP2K7 itself was not resolved."
+      },
+      {
+        "symbol": "MARK2",
+        "gene_id": "HGNC:3332",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "25907283"
+        ],
+        "reason": "Evidence centered on kinase dependency and damage-response phenotypes. The pancreatic mutation signal lacked a verified suppressor mechanism."
+      },
+      {
+        "symbol": "MB21D2",
+        "gene_id": "HGNC:30438",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "32979859"
+        ],
+        "reason": "Experimental wild-type and Q311E expression promoted malignant phenotypes in head and neck models. Recurrent tumor-suppressive loss remained unverified."
+      },
+      {
+        "symbol": "MBD6",
+        "gene_id": "HGNC:20445",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "25638327",
+          "36180891"
+        ],
+        "reason": "MSI repeat mutations coexist with functional evidence that MBD6 supports BAP1-dependent cancer. A validated suppressor mechanism in the repeat-mutant tumors was not identified."
+      },
+      {
+        "symbol": "MCM7",
+        "gene_id": "HGNC:6950",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "16518415",
+          "21619671"
+        ],
+        "reason": "Human and experimental work supports replication licensing and growth associated with increased activity. The cervical loss call remained uncorroborated."
+      },
+      {
+        "symbol": "MED23",
+        "gene_id": "HGNC:2372",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-esophageal-squamous-cell-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-23625751"
+        ],
+        "reviewed_pmids": [
+          "23625751"
+        ],
+        "reason": "Reduced MED23 expression has been documented in esophageal squamous cell carcinoma. Experimental MED23 depletion increased tumorigenicity in esophageal squamous carcinoma models."
+      },
+      {
+        "symbol": "MIB2",
+        "gene_id": "HGNC:30577",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-e-melanoma"
+        ],
+        "source_ids": [
+          "primary-pmid-14507647"
+        ],
+        "reviewed_pmids": [
+          "14507647"
+        ],
+        "reason": "Loss of MIB2 protein expression was observed in a subset of primary cutaneous melanomas. Demethylating treatment restored expression in an experimental melanoma cell line.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "MIDEAS",
+        "gene_id": "HGNC:19853",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "29089486",
+          "40505660"
+        ],
+        "reason": "A human deletion screen nominated MIDEAS. Functional inhibition of its product ELMSAN1 restrained tumor growth in other models, and a human loss mechanism remained unverified."
+      },
+      {
+        "symbol": "MLF1",
+        "gene_id": "HGNC:7125",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "17967869"
+        ],
+        "reason": "Experimental MLF1 localization affected p53 stability. Fusion and expression effects are context dependent, and a human suppressor loss association was not resolved."
+      },
+      {
+        "symbol": "MSN",
+        "gene_id": "HGNC:7373",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "22266319"
+        ],
+        "reason": "Human cancer studies primarily reported tumor-promoting effects and a separate myeloid mutation. The screened renal and esophageal loss mechanisms were not verified."
+      },
+      {
+        "symbol": "MYO5A",
+        "gene_id": "HGNC:7602",
+        "sara_tier": "broad",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The frequently retrieved colorectal loss study concerned MYO5B, a different gene. The MYO5A breast mutation signal lacked independent support."
+      },
+      {
+        "symbol": "N4BP2",
+        "gene_id": "HGNC:29851",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "29089486",
+          "41379955"
+        ],
+        "reason": "Deletion nomination and recent evidence that N4BP2 activity can generate chromothripsis support different interpretations. Human cholangiocarcinoma or upper tract urothelial loss causality was unresolved."
+      },
+      {
+        "symbol": "NBEA",
+        "gene_id": "HGNC:7648",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-h-myeloma"
+        ],
+        "source_ids": [
+          "primary-pmid-19135901"
+        ],
+        "reviewed_pmids": [
+          "19135901"
+        ],
+        "reason": "Recurrent interstitial deletions of chromosome 13q13 encompassing NBEA have been documented in plasma cell myeloma and monoclonal gammopathy of undetermined significance.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "NCKIPSD",
+        "gene_id": "HGNC:15486",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The functional depletion study analyzed stromal fibroblasts. A recurrent human endometrial tumor-cell loss mechanism was not verified."
+      },
+      {
+        "symbol": "NFKB2",
+        "gene_id": "HGNC:7795",
+        "sara_tier": "broad",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "7949142"
+        ],
+        "reason": "Certain lymphoma truncations affect p100 processing and signaling. The mesothelioma screen did not establish a human tumor-suppressive loss mechanism."
+      },
+      {
+        "symbol": "NHERF1",
+        "gene_id": "HGNC:11075",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "refseq-tumor-4effb7767b61"
+        ],
+        "source_ids": [
+          "primary-pmid-15467753",
+          "primary-pmid-24012959"
+        ],
+        "reviewed_pmids": [
+          "15467753",
+          "24012959"
+        ],
+        "reason": "Somatic NHERF1 mutations and loss of heterozygosity at its locus have been reported in breast carcinoma. Selected tumor-derived variants interfered with regulatory interactions and growth factor signaling in cell models.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "NIN",
+        "gene_id": "HGNC:14906",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "22179688"
+        ],
+        "reason": "A gastric methylation marker and rare kinase fusion supply distinct observations. Neither established NIN loss as a recurrent tumor suppressor mechanism."
+      },
+      {
+        "symbol": "NIPBL",
+        "gene_id": "HGNC:28862",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "23912250"
+        ],
+        "reason": "MSI gastric and colorectal cancers harbor recurrent NIPBL repeat mutations. Other tumor work suggests prosurvival effects of expression and the clinical relevance of the observed frameshifts remains unresolved."
+      },
+      {
+        "symbol": "NPRL2",
+        "gene_id": "HGNC:24969",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "glioma"
+        ],
+        "source_ids": [
+          "primary-pmid-26455908"
+        ],
+        "reviewed_pmids": [
+          "26455908"
+        ],
+        "reason": "Reduced NPRL2 expression has been documented in human gliomas. Experimental NPRL2 restoration slowed glioma growth and reduced PDK1–AKT signaling."
+      },
+      {
+        "symbol": "NRK",
+        "gene_id": "HGNC:25391",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "33387038"
+        ],
+        "reason": "The lung study focused on cancer-associated fibroblasts. The squamous tumor-cell loss signal was not independently established."
+      },
+      {
+        "symbol": "PDZD2",
+        "gene_id": "HGNC:18486",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "16873542",
+          "18639375"
+        ],
+        "reason": "Secreted-fragment studies demonstrated effects in cancer cell models. They did not establish a recurrent suppressor alteration in human mesothelioma."
+      },
+      {
+        "symbol": "PEG3",
+        "gene_id": "HGNC:8826",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-ccrcc"
+        ],
+        "source_ids": [
+          "primary-pmid-37001595"
+        ],
+        "reviewed_pmids": [
+          "37001595"
+        ],
+        "reason": "Reduced PEG3 expression has been reported in clear cell renal cell carcinoma. Experimental reactivation of PEG3 inhibited malignant phenotypes in renal cancer models."
+      },
+      {
+        "symbol": "PHLPP2",
+        "gene_id": "HGNC:29149",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "31092557",
+          "42438210"
+        ],
+        "reason": "Experimental work reported a prostate tumor-promoting role and challenged earlier phosphatase and suppressor assignments. A reproducible human tumor suppressor context was not identified."
+      },
+      {
+        "symbol": "PLXNC1",
+        "gene_id": "HGNC:9106",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-melanoma"
+        ],
+        "source_ids": [
+          "primary-pmid-19318806",
+          "primary-pmid-23160370"
+        ],
+        "reviewed_pmids": [
+          "19318806",
+          "23160370"
+        ],
+        "reason": "Plexin C1 expression was reduced in metastatic melanoma relative to primary lesions in human specimens. Experimental restoration reduced migration and proliferation in melanoma cells."
+      },
+      {
+        "symbol": "PPP3CA",
+        "gene_id": "HGNC:9314",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Calcineurin-complex studies do not assign a specific mechanism to PPP3CA loss in human gastric carcinoma."
+      },
+      {
+        "symbol": "PRDM2",
+        "gene_id": "HGNC:9347",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-29228717"
+        ],
+        "reviewed_pmids": [
+          "29228717"
+        ],
+        "reason": "An inactivating PRDM2 frameshift has been documented in microsatellite-unstable colorectal carcinoma. Correcting the mutation in a colorectal cancer model restored histone methylation and reduced tumor growth."
+      },
+      {
+        "symbol": "PRPF8",
+        "gene_id": "HGNC:17340",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-h-mds"
+        ],
+        "source_ids": [
+          "primary-pmid-24781015"
+        ],
+        "reviewed_pmids": [
+          "24781015"
+        ],
+        "reason": "Somatic PRPF8 mutations and reduced gene dosage have been documented in myeloid neoplasms, including myelodysplastic neoplasms. Mutant and depleted models showed abnormal splice-site usage.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "PRUNE2",
+        "gene_id": "HGNC:25209",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-e-prad"
+        ],
+        "source_ids": [
+          "primary-pmid-26080435"
+        ],
+        "reviewed_pmids": [
+          "26080435"
+        ],
+        "reason": "PRUNE2 downregulation by the intronic long noncoding RNA PCA3 has been demonstrated in human prostate carcinoma. Experimental PRUNE2 expression restrained prostate cancer growth."
+      },
+      {
+        "symbol": "PSIP1",
+        "gene_id": "HGNC:9527",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "39485844"
+        ],
+        "reason": "Experimental T-cell leukemia models describe context- and isoform-dependent effects. The bladder and gallbladder screen calls were not independently resolved."
+      },
+      {
+        "symbol": "PTPN13",
+        "gene_id": "HGNC:9646",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "curation-intogen-NSCLC"
+        ],
+        "source_ids": [
+          "primary-pmid-22245727"
+        ],
+        "reviewed_pmids": [
+          "22245727"
+        ],
+        "reason": "Deletions, sequence mutations, and loss of PTPN13 expression have been documented in non-small cell lung carcinoma. Experimental restoration restrained growth and reduced growth factor receptor signaling in lung cancer models."
+      },
+      {
+        "symbol": "PTPN3",
+        "gene_id": "HGNC:9655",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "15155950"
+        ],
+        "reason": "Human phosphatome sequencing documented variants in colorectal cancer. A reproducible loss-mediated pancreatic tumor mechanism was not verified."
+      },
+      {
+        "symbol": "PTPRC",
+        "gene_id": "HGNC:9666",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Many retrieved papers concerned other receptor phosphatases or used CD45 as an immune marker. Gene-specific evidence did not establish a suppressive alteration in the screened tumors."
+      },
+      {
+        "symbol": "PTPRK",
+        "gene_id": "HGNC:9674",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-h-enkt"
+        ],
+        "source_ids": [
+          "primary-pmid-25612622"
+        ],
+        "reviewed_pmids": [
+          "25612622"
+        ],
+        "reason": "Deletion and epigenetic silencing of PTPRK have been documented in extranodal NK/T-cell lymphoma. Experimental re-expression reduced STAT3 activation and tumor growth."
+      },
+      {
+        "symbol": "PWWP2A",
+        "gene_id": "HGNC:29406",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "28645917"
+        ],
+        "reason": "The primary work characterized chromatin binding and differentiation. The stomach loss signal lacked direct tumor evidence."
+      },
+      {
+        "symbol": "RAD17",
+        "gene_id": "HGNC:9807",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "17657792",
+          "29089486"
+        ],
+        "reason": "Human studies reported reduced expression or nominated deletions. Gene-specific causal evidence was primarily experimental and did not resolve a particular human tumor relationship at the same level."
+      },
+      {
+        "symbol": "RAP1B",
+        "gene_id": "HGNC:9857",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "28119087"
+        ],
+        "reason": "Functional studies supported activated signaling and tumor promotion. The bladder loss screen lacked orthogonal confirmation."
+      },
+      {
+        "symbol": "RAP1GDS1",
+        "gene_id": "HGNC:9859",
+        "sara_tier": "maximal",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "11325654"
+        ],
+        "reason": "The established human event is a NUP98 rearrangement in T-cell leukemia. A suppressive esophageal loss mechanism was not verified."
+      },
+      {
+        "symbol": "RBFOX1",
+        "gene_id": "HGNC:18222",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "40395202"
+        ],
+        "reason": "Expression and broad deletion observations did not establish a recurrent prostate alteration or a suppressive phenotype."
+      },
+      {
+        "symbol": "RBM38",
+        "gene_id": "HGNC:15818",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-hepatocellular-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-30176896"
+        ],
+        "reviewed_pmids": [
+          "30176896"
+        ],
+        "reason": "Reduced RBM38 expression was documented in hepatocellular carcinoma. Experimental RBM38 restoration destabilized MDM2 messenger RNA and reduced tumorigenicity."
+      },
+      {
+        "symbol": "RGPD3",
+        "gene_id": "HGNC:32416",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Sequencing results did not establish locus-specific loss and a functional tumor effect for this paralog in the nominated tumors."
+      },
+      {
+        "symbol": "RHPN2",
+        "gene_id": "HGNC:19974",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "23774217"
+        ],
+        "reason": "Functional work supported RhoA-mediated mesenchymal transformation in glioma. The lung screen loss hypothesis remained unverified."
+      },
+      {
+        "symbol": "RIPK1",
+        "gene_id": "HGNC:10019",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "26992898"
+        ],
+        "reason": "Tumor studies reported cell-compartment-dependent inflammatory and survival effects. No validated suppressive CLL loss mechanism was identified."
+      },
+      {
+        "symbol": "RNASEH2B",
+        "gene_id": "HGNC:25671",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-nm-lms"
+        ],
+        "source_ids": [
+          "primary-pmid-38561019"
+        ],
+        "reviewed_pmids": [
+          "38561019"
+        ],
+        "reason": "Homozygous RNASEH2B deletion was documented in a subset of uterine leiomyosarcomas. Loss of RNase H2 immunostaining and RNASEH2B homozygous deletion showed incomplete concordance.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "RNF213",
+        "gene_id": "HGNC:14539",
+        "sara_tier": "core",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "31953610",
+          "40503863"
+        ],
+        "reason": "Experimental studies reported divergent signaling effects. The broad discovery calls did not define a reproducible human tumor suppressor mechanism."
+      },
+      {
+        "symbol": "RNF6",
+        "gene_id": "HGNC:10069",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-v-esophageal-squamous-cell-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-12154016"
+        ],
+        "reviewed_pmids": [
+          "12154016"
+        ],
+        "reason": "Somatic RNF6 sequence mutations were documented in a series of primary esophageal squamous cell carcinomas.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "ROBO2",
+        "gene_id": "HGNC:10250",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-pancreatic-ductal-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-34148491"
+        ],
+        "reviewed_pmids": [
+          "34148491"
+        ],
+        "reason": "Reduced ROBO2 expression has been reported in pancreatic ductal adenocarcinoma. Experimental restoration restrained migratory and invasive behavior in pancreatic cancer models."
+      },
+      {
+        "symbol": "RPL22",
+        "gene_id": "HGNC:10315",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-39146182"
+        ],
+        "reviewed_pmids": [
+          "39146182"
+        ],
+        "reason": "Recurrent RPL22 frameshift mutations occur in microsatellite-unstable cancers, including colorectal carcinoma. Experimental RPL22 loss altered MDM4 splicing and increased cell proliferation."
+      },
+      {
+        "symbol": "SDCBP",
+        "gene_id": "HGNC:10662",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "34638436",
+          "36828627"
+        ],
+        "reason": "Functional studies supported tumor-promoting signaling in head and neck or pancreatic carcinoma models."
+      },
+      {
+        "symbol": "SFRP1",
+        "gene_id": "HGNC:10776",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-14871816",
+          "primary-pmid-15034581"
+        ],
+        "reviewed_pmids": [
+          "14871816",
+          "15034581"
+        ],
+        "reason": "Truncating SFRP1 mutations and promoter methylation have been documented in colorectal neoplasia. Re-expression of SFRP family members attenuated WNT signaling in colorectal cancer models."
+      },
+      {
+        "symbol": "SFRP2",
+        "gene_id": "HGNC:10777",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "refseq-tumor-4effb7767b61"
+        ],
+        "source_ids": [
+          "primary-pmid-18990230"
+        ],
+        "reviewed_pmids": [
+          "18990230"
+        ],
+        "reason": "SFRP2 promoter hypermethylation has been documented in primary breast carcinoma and is associated with reduced expression.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "SIN3A",
+        "gene_id": "HGNC:19353",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "curation-intogen-NSCLC"
+        ],
+        "source_ids": [
+          "primary-pmid-17854949"
+        ],
+        "reviewed_pmids": [
+          "17854949"
+        ],
+        "reason": "Reduced SIN3A expression was reported in non-small cell lung carcinoma, including tumors with allelic loss involving the chromosome 15q23 region.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "SIRPA",
+        "gene_id": "HGNC:9662",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [
+          "39904995"
+        ],
+        "reason": "Human tumor models supported immune evasion. The cervical loss signal was unverified as a tumor suppressor event."
+      },
+      {
+        "symbol": "SLIT3",
+        "gene_id": "HGNC:11087",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "colorectal"
+        ],
+        "source_ids": [
+          "primary-pmid-15534609"
+        ],
+        "reviewed_pmids": [
+          "15534609"
+        ],
+        "reason": "SLIT3 promoter hypermethylation has been documented in colorectal carcinomas. Demethylation restored expression in selected cancer cell lines.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "SOX21",
+        "gene_id": "HGNC:11197",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-gastric-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-40676553"
+        ],
+        "reviewed_pmids": [
+          "40676553"
+        ],
+        "reason": "Epigenetic suppression of SOX21 has been described in gastric carcinoma. In experimental models, restoring SOX21 repressed CKS2 transcription and restrained tumor cell growth."
+      },
+      {
+        "symbol": "TAF1L",
+        "gene_id": "HGNC:18056",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "27571988",
+          "30854104"
+        ],
+        "reason": "Coding-repeat frameshifts and expression promotion were reported in different settings. Direct functional selection of the colorectal frameshifts was unresolved."
+      },
+      {
+        "symbol": "TFAP4",
+        "gene_id": "HGNC:11745",
+        "sara_tier": "maximal",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-h-burkitt"
+        ],
+        "source_ids": [
+          "primary-pmid-34283887"
+        ],
+        "reviewed_pmids": [
+          "34283887"
+        ],
+        "reason": "Somatic TFAP4 mutations have been reported in Burkitt lymphoma. Experimental TFAP4 deficiency accelerated MYC-driven B-cell transformation in mice."
+      },
+      {
+        "symbol": "TGIF1",
+        "gene_id": "HGNC:11776",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-v-pancreatic-ductal-adenocarcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-31268604"
+        ],
+        "reviewed_pmids": [
+          "31268604"
+        ],
+        "reason": "Functional suppression of TGIF1 through KRAS–MAPK-dependent phosphorylation has been described in pancreatic ductal adenocarcinoma. Experimental Tgif1 inactivation promoted progression in KRAS-driven mouse tumors."
+      },
+      {
+        "symbol": "THRAP3",
+        "gene_id": "HGNC:22964",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "29112714"
+        ],
+        "reason": "DNA damage and RNA processing experiments defined function without establishing a particular recurrent inactivating alteration in human AML."
+      },
+      {
+        "symbol": "TMSB4X",
+        "gene_id": "HGNC:11881",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "36321670"
+        ],
+        "reason": "Human reports emphasized variable thymosin beta-4 expression. The Y-linked paralog results do not validate TMSB4X loss in lymphoma."
+      },
+      {
+        "symbol": "TRIP11",
+        "gene_id": "HGNC:12305",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The bladder signal and preliminary renal model evidence did not establish a reproducible tumor-specific suppressor association."
+      },
+      {
+        "symbol": "TRRAP",
+        "gene_id": "HGNC:12347",
+        "sara_tier": "broad",
+        "disposition": "conflicting",
+        "reviewed_pmids": [
+          "29653964",
+          "31188495"
+        ],
+        "reason": "Functional studies support context-dependent growth and p53 stability effects. Lung or angiosarcoma loss-mediated suppression was unverified."
+      },
+      {
+        "symbol": "UBE2A",
+        "gene_id": "HGNC:12472",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "Expression and sequencing signals did not establish recurrent tumor-specific inactivation with functional support."
+      },
+      {
+        "symbol": "USP7",
+        "gene_id": "HGNC:12630",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-h-tall"
+        ],
+        "source_ids": [
+          "primary-pmid-33664368"
+        ],
+        "reviewed_pmids": [
+          "33664368"
+        ],
+        "reason": "Somatic heterozygous loss-of-function USP7 variants were reported in pediatric T-cell acute lymphoblastic leukemia, particularly with aberrant TAL1 activation. Experimental partial USP7 loss reduced E-protein activity and increased cell growth in this setting."
+      },
+      {
+        "symbol": "WEE1",
+        "gene_id": "HGNC:12761",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [
+          "25088202"
+        ],
+        "reason": "Mouse deficiency can cause genomic instability and tumor formation, while tumor models often depend on WEE1. A disease-specific human inactivation relationship was not established."
+      },
+      {
+        "symbol": "WIF1",
+        "gene_id": "HGNC:18081",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "atlas-nm-osteo"
+        ],
+        "source_ids": [
+          "primary-pmid-19307728"
+        ],
+        "reviewed_pmids": [
+          "19307728"
+        ],
+        "reason": "Reduced WIF1 expression has been described in human osteosarcoma. Experimental Wif1 disruption accelerated osteosarcoma development in mice."
+      },
+      {
+        "symbol": "WNK2",
+        "gene_id": "HGNC:14542",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "glioma"
+        ],
+        "source_ids": [
+          "primary-pmid-17578925",
+          "primary-pmid-19001526"
+        ],
+        "reviewed_pmids": [
+          "17578925",
+          "19001526"
+        ],
+        "reason": "Promoter methylation and reduced WNK2 expression have been documented in subsets of gliomas. Experimental WNK2 re-expression suppressed colony formation in glioma cells."
+      },
+      {
+        "symbol": "WNT1",
+        "gene_id": "HGNC:12774",
+        "sara_tier": "core",
+        "disposition": "different_mechanism",
+        "reviewed_pmids": [],
+        "reason": "Tumor-promoting WNT1 signaling is well studied. The uterine carcinosarcoma loss hypothesis did not have confirmatory evidence."
+      },
+      {
+        "symbol": "ZBTB20",
+        "gene_id": "HGNC:13503",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "curation-intogen-GB"
+        ],
+        "source_ids": [
+          "primary-pmid-38881713"
+        ],
+        "reviewed_pmids": [
+          "38881713"
+        ],
+        "reason": "A comparison of human glioma expression datasets found lower ZBTB20 expression in glioblastoma relative to lower-grade gliomas. Experimental ZBTB20 restoration reduced glioblastoma cell proliferation.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "ZBTB7B",
+        "gene_id": "HGNC:18668",
+        "sara_tier": "core",
+        "disposition": "added",
+        "roles": [
+          "tumor_suppressor"
+        ],
+        "disease_ids": [
+          "glioma"
+        ],
+        "source_ids": [
+          "primary-pmid-41294275"
+        ],
+        "reviewed_pmids": [
+          "41294275"
+        ],
+        "reason": "Reduced ZBTB7B protein expression was documented in a human glioma tissue series. Experimental ZBTB7B restoration restrained glioma growth and increased signaling through GPR17 and CXCL10."
+      },
+      {
+        "symbol": "ZNF429",
+        "gene_id": "HGNC:20817",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "The reviewed structural-variation and annotation results did not resolve a gene-specific urothelial or biliary inactivation mechanism."
+      },
+      {
+        "symbol": "ZNF521",
+        "gene_id": "HGNC:24605",
+        "sara_tier": "maximal",
+        "disposition": "added",
+        "roles": [
+          "other"
+        ],
+        "disease_ids": [
+          "atlas-v-hepatocellular-carcinoma"
+        ],
+        "source_ids": [
+          "primary-pmid-32913476"
+        ],
+        "reviewed_pmids": [
+          "32913476"
+        ],
+        "reason": "Reduced ZNF521 expression was reported in hepatocellular carcinoma. Experimental ZNF521 restoration restrained liver cancer cell growth through regulation of RUNX2 and AKT signaling.",
+        "role_note": "The evidence supports a scoped tumor observation. The gene-level role remains unassigned."
+      },
+      {
+        "symbol": "ZXDB",
+        "gene_id": "HGNC:13199",
+        "sara_tier": "core",
+        "disposition": "limited",
+        "reviewed_pmids": [],
+        "reason": "An isolated breast tumor sequencing mention did not establish recurrence or a suppressive mechanism."
+      }
+    ]
+  }
 }

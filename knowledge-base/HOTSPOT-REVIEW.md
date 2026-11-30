@@ -55,6 +55,16 @@ Examples include CSF3R T618I in chronic neutrophilic leukemia, FGFR4 N535K in rh
 
 Residue entries without verifiable allele or tumor evidence remain candidate leads. SARA’s tumor suppressor lists contain gene symbols, and its COSMIC matrices describe mutational signatures. The ClinGen somatic oncogenicity framework distinguishes biological classification from clinical impact. [ClinGen somatic oncogenicity recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9081216/).
 
+## SARA Core follow-up
+
+The follow-up screened all 580 Core positions outside the imported Cancer Hotspots catalog. Previously added exact-variant comments covered 12 of those positions. The new pass added **17 exact-allele drafts across 15 positions and 13 genes** in Variant comments. [Position dispositions and source locations](curation/sara-core-hotspot-followup.json).
+
+The GRCh37 ClinVar snapshot contained coding missense SNV leads at 293 positions, including 221 with an oncogenicity or somatic clinical-impact label. The screen used versioned RefSeq coding coordinates. One genomic substitution can map to different residue numbers across transcripts. Exact-allele sources establish the selector, and published studies establish the stated tumor context and evidence scope.
+
+New entries include ABL1 V299L on BCR::ABL1 after tyrosine kinase inhibitor treatment in chronic myeloid leukemia, NOTCH1 V1576E, L1593P and R1598P in T-cell acute lymphoblastic leukemia, and H3C3 p.Lys28Met in diffuse midline glioma. For POLE codon 424, the endometrial carcinoma draft cites evidence for c.1270C>A (p.Leu424Ile). SARA’s bundled snapshot instead flags c.1270C>G (p.Leu424Val).
+
+553 positions lack an exact-variant draft after this pass. The position ledger records the snapshot screen across the full set. Primary-source adjudication was focused on selected alleles. Indels, splice alterations and alleles absent from the snapshot may need separate review.
+
 ## FDA evidence: source index complete; current labels checked; eligibility not adjudicated
 
 The index contains **788 FDA reference rows**, with gene-level links for **80 genes**: all 235 rows from the specific companion-diagnostic table, 9 group-label rows, 333 Oncology rows from the pharmacogenomic-labeling table, and 211 approval notifications present at retrieval. **48 allele annotations** match exact allele text in FDA criteria/notification descriptions.

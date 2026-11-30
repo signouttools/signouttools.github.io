@@ -1,0 +1,81 @@
+{
+  "id": "HGNC:11115",
+  "symbol": "KDM5D",
+  "name": "lysine demethylase 5D",
+  "ncbi_gene_id": "8284",
+  "aliases": [
+    "HY",
+    "HYA",
+    "JARID1D",
+    "KIAA0234",
+    "SMCY"
+  ],
+  "roles": [
+    "tumor_suppressor"
+  ],
+  "pathways": [],
+  "summary": {
+    "function": {
+      "text": "KDM5D is a Y-linked histone demethylase that removes methyl marks from histone H3 lysine 4.",
+      "source_ids": [
+        "ncbi-gene-8284"
+      ]
+    },
+    "germline": {
+      "text": "Germline disease scope is pending curation.",
+      "source_ids": [
+        "ncbi-gene-8284"
+      ]
+    },
+    "somatic": {
+      "text": "Loss or reduction of KDM5D has been documented in aggressive prostate carcinoma. Experimental KDM5D depletion increased invasive behavior or replication stress in prostate cancer models.",
+      "source_ids": [
+        "primary-pmid-29863497",
+        "primary-pmid-26747897"
+      ]
+    }
+  },
+  "germline_status": "uncertain",
+  "germline_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-e-prad",
+      "mechanism": "Loss or reduction of KDM5D has been documented in aggressive prostate carcinoma. Experimental KDM5D depletion increased invasive behavior or replication stress in prostate cancer models.",
+      "source_ids": [
+        "primary-pmid-29863497",
+        "primary-pmid-26747897"
+      ]
+    }
+  ],
+  "mosaic_associations": [],
+  "panel_memberships": [],
+  "selection_reason": "SARA tumor suppressor evidence review.",
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after primary-literature review of the remaining SARA candidates.",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "report_summary": {
+    "function": {
+      "text": "KDM5D is a Y-linked histone demethylase that removes methyl marks from histone H3 lysine 4.",
+      "source_ids": [
+        "ncbi-gene-8284"
+      ]
+    },
+    "somatic": {
+      "text": "Loss or reduction of KDM5D has been documented in aggressive prostate carcinoma. Experimental KDM5D depletion increased invasive behavior or replication stress in prostate cancer models.",
+      "source_ids": [
+        "primary-pmid-29863497",
+        "primary-pmid-26747897"
+      ]
+    }
+  },
+  "report_gaps": [
+    "germline_association_requires_curation"
+  ]
+}

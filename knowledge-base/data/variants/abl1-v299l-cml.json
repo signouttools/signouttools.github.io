@@ -1,0 +1,41 @@
+{
+  "id": "abl1-v299l-cml",
+  "gene_id": "HGNC:76",
+  "label": "ABL1 V299L",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_005157.6",
+    "hgvs_c": "c.895G>C",
+    "hgvs_p": "p.Val299Leu",
+    "aliases": [
+      "V299L",
+      "p.V299L",
+      "ABL1 p.Val299Leu"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-selector-clinvar-000428688"
+    ]
+  },
+  "disease_id": "atlas-h-cml",
+  "includes_descendants": false,
+  "interpretation_scope": "resistance_observation",
+  "comment": {
+    "text": "BCR::ABL1 p.Val299Leu, numbered on ABL1 isoform a, was identified after tyrosine kinase inhibitor treatment in chronic myeloid leukemia. It is associated with resistance to dasatinib and bosutinib.",
+    "source_ids": [
+      "sara-core-abl1-v299l"
+    ]
+  },
+  "applicability_notes": [
+    "This comment applies to the kinase-domain substitution on BCR::ABL1 in the post-treatment setting."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

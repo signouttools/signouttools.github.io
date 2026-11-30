@@ -58,5 +58,23 @@ if sara_path.exists():
     ]
     fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
     text[fda_heading:fda_heading] = sara_section
+
+core_followup_path = root / 'curation/sara-core-hotspot-followup.json'
+if core_followup_path.exists():
+    summary = load(core_followup_path)['summary']
+    followup_section = [
+        '## SARA Core follow-up',
+        '',
+        f'The follow-up screened all {summary["screened_positions"]:,} Core positions outside the imported Cancer Hotspots catalog. Previously added exact-variant comments covered {summary["prior_positions"]} of those positions. The new pass added **{summary["added_records"]} exact-allele drafts across {summary["new_positions"]} positions and {summary["new_record_genes"]} genes** in Variant comments. [Position dispositions and source locations](curation/sara-core-hotspot-followup.json).',
+        '',
+        f'The GRCh37 ClinVar snapshot contained coding missense SNV leads at {summary["positions_with_snapshot_missense_leads"]} positions, including {summary["positions_with_snapshot_somatic_labels"]} with an oncogenicity or somatic clinical-impact label. The screen used versioned RefSeq coding coordinates. One genomic substitution can map to different residue numbers across transcripts. Exact-allele sources establish the selector, and published studies establish the stated tumor context and evidence scope.',
+        '',
+        'New entries include ABL1 V299L on BCR::ABL1 after tyrosine kinase inhibitor treatment in chronic myeloid leukemia, NOTCH1 V1576E, L1593P and R1598P in T-cell acute lymphoblastic leukemia, and H3C3 p.Lys28Met in diffuse midline glioma. For POLE codon 424, the endometrial carcinoma draft cites evidence for c.1270C>A (p.Leu424Ile). SARA’s bundled snapshot instead flags c.1270C>G (p.Leu424Val).',
+        '',
+        f'{summary["remaining_positions_without_exact_record"]} positions lack an exact-variant draft after this pass. The position ledger records the snapshot screen across the full set. Primary-source adjudication was focused on selected alleles. Indels, splice alterations and alleles absent from the snapshot may need separate review.',
+        '',
+    ]
+    fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
+    text[fda_heading:fda_heading] = followup_section
 (root/'HOTSPOT-REVIEW.md').write_text('\n'.join(text)+'\n')
 print('Wrote review report and',len(genes),'gene paragraphs')

@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-All 1,326 entries remain drafts. Includes the original 1,133-gene roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 18 SARA review genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
+All 1,398 entries remain drafts. Includes the original 1,133-gene roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
 
 ## ABCB11
 
@@ -17,6 +17,14 @@ Curation note (outside report text): somatic_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 ABCC10 encodes multidrug resistance protein 7 (MRP7), an ATP-binding cassette transporter that exports compounds from cells. In cell models, MRP7 expression confers resistance to taxanes, including docetaxel. In cell models, MRP7 expression also reduced intracellular cytarabine accumulation and conferred resistance to cytarabine and gemcitabine. In non-small cell lung cancer cell lines, higher ABCC10 expression correlated with lower paclitaxel sensitivity. ([NCBI Gene 89845](https://www.ncbi.nlm.nih.gov/gene/89845), [UniProt Q5T3U5](https://www.uniprot.org/uniprotkb/Q5T3U5/entry), [PMID 15256465](https://pubmed.ncbi.nlm.nih.gov/15256465/), [PMID 19118001](https://pubmed.ncbi.nlm.nih.gov/19118001/), [PMID 18445659](https://pubmed.ncbi.nlm.nih.gov/18445659/)). Somatic alterations involving ABCC10 have been reported in glioblastoma, breast carcinoma, and low-grade glioma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## ABI1
+
+Pathologist review needed — LLM-generated summary/review.
+
+ABI1 is an adaptor in the WAVE regulatory complex that helps control actin assembly and cell adhesion. ([ABI1 abl interactor 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/10006)). Reduced ABI1 protein expression was reported in higher-grade human prostate carcinomas. Experimental ABI1 depletion in prostate epithelial cells disrupted adhesion and promoted noncanonical WNT signaling. ([PMID 31530281](https://pubmed.ncbi.nlm.nih.gov/31530281/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -108,6 +116,14 @@ ACVR2A encodes activin receptor type-2A, a serine/threonine kinase. It participa
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## ADAMTS9
+
+Pathologist review needed — LLM-generated summary/review.
+
+ADAMTS9 is a secreted metalloprotease involved in remodeling extracellular proteoglycans. ([ADAMTS9 ADAM metallopeptidase with thrombospondin type 1 motif 9 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/56999)). ADAMTS9 promoter methylation occurs in gastric carcinoma. Restoration of ADAMTS9 suppressed gastric cancer cell growth and AKT–mTOR signaling in experimental models. ([PMID 22907434](https://pubmed.ncbi.nlm.nih.gov/22907434/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## ADGRA2
 
 Pathologist review needed — LLM-generated summary/review.
@@ -182,6 +198,14 @@ AHRR encodes aryl hydrocarbon receptor repressor. It mediates dioxin toxicity an
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## AIM2
+
+Pathologist review needed — LLM-generated summary/review.
+
+AIM2 is a cytosolic double-stranded DNA sensor that can assemble an inflammasome. ([AIM2 absent in melanoma 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/9447)). Reduced AIM2 expression has been reported in colorectal carcinoma. In experimental models, Aim2 limited intestinal stem-cell proliferation and colon tumorigenesis. ([PMID 28802238](https://pubmed.ncbi.nlm.nih.gov/28802238/), [PMID 26095253](https://pubmed.ncbi.nlm.nih.gov/26095253/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## AIP
 
 Pathologist review needed — LLM-generated summary/review.
@@ -239,6 +263,14 @@ Pathologist review needed — LLM-generated summary/review.
 ALOX12B encodes arachidonate 12-lipoxygenase, 12R-type. It catalyzes the regio and stereo-specific incorporation of a single molecule of dioxygen into free and esterified polyunsaturated fatty acids generating lipid hydroperoxides that can be further reduced to the corresponding hydroxy species. Therefore plays a crucial role in the synthesis of corneocytes lipid envelope and the establishment of the skin barrier to water loss. May also play a role in the regulation of the expression of airway mucins. ([NCBI Gene 242](https://www.ncbi.nlm.nih.gov/gene/242), [UniProt O75342](https://www.uniprot.org/uniprotkb/O75342/entry)). Pathogenic germline variants are associated with autosomal recessive congenital ichthyosis 2 (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download)).
 
 Curation note (outside report text): somatic_association_requires_curation.
+
+## ALOX15B
+
+Pathologist review needed — LLM-generated summary/review.
+
+ALOX15B is an arachidonate lipoxygenase that produces oxidized lipid mediators. ([ALOX15B arachidonate 15-lipoxygenase type B [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/247)). Reduced ALOX15B expression was reported in KRAS-mutant pancreatic ductal adenocarcinoma. Oncogenic KRAS reduced ALOX15B protein stability and lipid peroxidation in experimental pancreatic cancer models. ([PMID 40569151](https://pubmed.ncbi.nlm.nih.gov/40569151/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## ALPK1
 
@@ -365,6 +397,14 @@ ARHGAP35 encodes rho GTPase-activating protein 35. Based in part on similarity, 
 Pathologist review needed — LLM-generated summary/review.
 
 ARHGAP6 encodes rho GTPase-activating protein 6. It is a GTPase activator for the Rho-type GTPases by converting them to an inactive GDP-bound state. It promotes continuous elongation of cytoplasmic processes during cell motility and simultaneous retraction of the cell body changing the cell morphology. ARHGAP6 also promotes remodeling of the actin cytoskeleton. ([NCBI Gene 395](https://www.ncbi.nlm.nih.gov/gene/395), [UniProt O43182](https://www.uniprot.org/uniprotkb/O43182/entry)). Somatic alterations involving ARHGAP6 have been reported in gastric adenocarcinoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## ARHGEF10
+
+Pathologist review needed — LLM-generated summary/review.
+
+ARHGEF10 is a guanine nucleotide exchange factor for Rho-family GTPases. ([ARHGEF10 Rho guanine nucleotide exchange factor 10 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/9639)). ARHGEF10 copy-number loss has been documented in pancreatic ductal adenocarcinoma patient-derived xenografts. Experimental ARHGEF10 loss increased growth and invasion in pancreatic cancer models. ([PMID 31477830](https://pubmed.ncbi.nlm.nih.gov/31477830/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -526,6 +566,14 @@ ATG2B encodes autophagy-related protein 2 homolog B. Based in part on similarity
 
 Curation note (outside report text): somatic_association_requires_curation.
 
+## ATG5
+
+Pathologist review needed — LLM-generated summary/review.
+
+ATG5 forms part of the ATG12–ATG5–ATG16L1 complex required for autophagosome formation. ([ATG5 autophagy related 5 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/9474)). Loss of ATG5 expression was found in a subset of human prostate carcinomas. Experimental ATG5 loss promoted prostate tumor growth through accumulation of the autophagy substrate p62. ([PMID 40625641](https://pubmed.ncbi.nlm.nih.gov/40625641/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## ATL2
 
 Pathologist review needed — LLM-generated summary/review.
@@ -539,6 +587,22 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 ATM encodes a checkpoint kinase that coordinates responses to DNA damage and helps maintain genome stability. It regulates several downstream proteins by phosphorylation, including p53, BRCA1, CHEK2, RAD17, RAD9, and NBS1. This places ATM upstream of multiple effectors of cell-cycle control and DNA repair, allowing a damage signal to influence several protective responses rather than a single repair reaction. ([NCBI Gene 472](https://www.ncbi.nlm.nih.gov/gene/472)). Pathogenic germline variants are associated with ATM-related cancer predisposition (autosomal dominant); ataxia telangiectasia (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving ATM have been reported in mantle cell lymphoma, prostate adenocarcinoma, and t-cell prolymphocytic leukemia. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+## ATMIN
+
+Pathologist review needed — LLM-generated summary/review.
+
+ATMIN interacts with ATM and participates in stress signaling and the maintenance of genome stability. ([ATMIN ATM interactor [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/23300)). ATMIN alterations have been described in lung adenocarcinoma. In a KRAS-driven mouse model, Atmin deficiency accelerated lung tumor development. ([PMID 31481498](https://pubmed.ncbi.nlm.nih.gov/31481498/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## ATP1A1
+
+Pathologist review needed — LLM-generated summary/review.
+
+ATP1A1 encodes the alpha-1 catalytic subunit of the sodium–potassium pump, which maintains cellular ion gradients. ([ATP1A1 ATPase Na+/K+ transporting subunit alpha 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/476)). Reduced ATP1A1 expression has been reported in clear cell renal cell carcinoma. Experimental ATP1A1 reduction promoted renal cancer cell growth. ([PMID 28484360](https://pubmed.ncbi.nlm.nih.gov/28484360/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## ATP1B1
 
@@ -766,6 +830,14 @@ BCL7A is a component of mammalian SWI/SNF chromatin-remodeling complexes and par
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## BCL9L
+
+Pathologist review needed — LLM-generated summary/review.
+
+BCL9L is a transcriptional cofactor that binds beta-catenin and contributes to WNT-responsive gene expression. ([BCL9L BCL9 like [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/283149)). Loss-of-function BCL9L mutations have been reported in colorectal carcinoma. Experimental BCL9L deficiency reduced caspase-2 expression and allowed survival after chromosome missegregation. ([PMID 28073006](https://pubmed.ncbi.nlm.nih.gov/28073006/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## BCOR
 
 Pathologist review needed — LLM-generated summary/review.
@@ -908,11 +980,27 @@ Pathologist review needed — LLM-generated summary/review.
 
 BRIP1 encodes Fanconi anemia group J protein. It is a DNA-dependent ATPase and 5'-3' DNA helicase required for the maintenance of chromosomal stability. It acts late in the Fanconi anemia pathway, after FANCD2 ubiquitination. It participates in the repair of DNA double-strand breaks by homologous recombination in a manner that depends on its association with BRCA1. ([NCBI Gene 83990](https://www.ncbi.nlm.nih.gov/gene/83990), [UniProt Q9BX63](https://www.uniprot.org/uniprotkb/Q9BX63/entry)). Germline disease associations include Fanconi anemia complementation group J (autosomal recessive); familial ovarian cancer (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 16116423](https://pubmed.ncbi.nlm.nih.gov/16116423/)). Somatic BRIP1 loss-of-function mutations have been documented in ovarian carcinoma. ([PMID 24240112](https://pubmed.ncbi.nlm.nih.gov/24240112/)).
 
+## BRSK1
+
+Pathologist review needed — LLM-generated summary/review.
+
+BRSK1 is a serine/threonine kinase in the AMPK-related kinase family that participates in cell polarity and signaling. ([BRSK1 BR serine/threonine kinase 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/84446)). Reduced cytoplasmic BRSK1 expression was reported in human breast carcinoma. Experimental BRSK1 re-expression inhibited growth and altered JAB1 stability and PI3K–AKT signaling in breast cancer cells. ([PMID 25036402](https://pubmed.ncbi.nlm.nih.gov/25036402/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## BTG1
 
 Pathologist review needed — LLM-generated summary/review.
 
 BTG1 encodes protein BTG1. It participates in regulation of DNA-templated transcription and cell migration. Functional annotations also associate the protein with transcription coregulator activity and kinase binding. ([NCBI Gene 694](https://www.ncbi.nlm.nih.gov/gene/694), [UniProt P62324](https://www.uniprot.org/uniprotkb/P62324/entry)). BTG1 has been involved in chromosomal rearrangements reported in B-cell chronic lymphocytic leukemia. ([NCBI Gene 694](https://www.ncbi.nlm.nih.gov/gene/694)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## BTG2
+
+Pathologist review needed — LLM-generated summary/review.
+
+BTG2 is an antiproliferative protein that interacts with components of the CCR4–NOT RNA deadenylation complex. ([BTG2 BTG anti-proliferation factor 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7832)). BTG2 protein downregulation was documented in human prostatic intraepithelial neoplasia and prostate carcinoma. The study found evidence of post-transcriptional regulation. ([PMID 11470758](https://pubmed.ncbi.nlm.nih.gov/11470758/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -1015,6 +1103,28 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 CASP8 encodes caspase-8. Based in part on similarity, it cleaves and activates effector caspases CASP3, CASP4, CASP6, CASP7, CASP9 and CASP10. The resulting aggregates, named death-inducing signaling complexes (DISCs), perform CASP8 proteolytic activation. ([NCBI Gene 841](https://www.ncbi.nlm.nih.gov/gene/841), [UniProt Q14790](https://www.uniprot.org/uniprotkb/Q14790/entry)). Pathogenic germline variants are associated with autoimmune lymphoproliferative syndrome type 2B (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 25814141](https://pubmed.ncbi.nlm.nih.gov/25814141/)). Somatic alterations involving CASP8 have been reported in basal cell carcinoma, non-Hodgkin lymphoma, and stomach adenocarcinoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+## CASR
+
+Pathologist review needed — LLM-generated summary/review.
+
+CASR is a G protein-coupled receptor that senses extracellular calcium and regulates calcium homeostasis. ([CASR calcium sensing receptor [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/846)). Heterozygous inactivating constitutional CASR variants cause familial hypocalciuric hypercalcemia type 1. ([Approach to Hypercalcemia](https://www.ncbi.nlm.nih.gov/books/NBK279129/)). CASR expression can be reduced in colorectal carcinoma in association with promoter methylation and altered histone acetylation. ([PMID 24691920](https://pubmed.ncbi.nlm.nih.gov/24691920/)).
+
+## CASZ1
+
+Pathologist review needed — LLM-generated summary/review.
+
+CASZ1 is a zinc-finger transcription factor involved in differentiation and developmental gene regulation. ([CASZ1 castor zinc finger 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/54897)). Reduced CASZ1 activity has been linked to altered lineage transcription in neuroblastoma. Restoring CASZ1 curtailed tumor growth in experimental neuroblastoma models. ([PMID 36243768](https://pubmed.ncbi.nlm.nih.gov/36243768/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## CAV1
+
+Pathologist review needed — LLM-generated summary/review.
+
+CAV1 is a membrane scaffolding protein that helps form caveolae and organize membrane signaling. ([CAV1 caveolin 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/857)). Reduced caveolin-1 expression was reported in ovarian carcinoma. Re-expression limited growth in ovarian carcinoma cell models, supporting a context-dependent suppressive effect. ([PMID 11696424](https://pubmed.ncbi.nlm.nih.gov/11696424/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## CBFA2T3
 
@@ -1236,6 +1346,14 @@ Pathologist review needed — LLM-generated summary/review.
 
 CDH1 encodes E-cadherin, a calcium-dependent protein that mediates adhesion between neighboring cells. The mature protein spans the cell membrane and contains extracellular cadherin repeats and a conserved cytoplasmic tail. Its extracellular region supports cell attachment, while the intracellular region connects adhesion with cellular responses. Loss of E-cadherin function can contribute to tumor progression through changes in proliferation, invasion, and metastatic behavior. ([NCBI Gene 999](https://www.ncbi.nlm.nih.gov/gene/999), [UniProt P12830](https://www.uniprot.org/uniprotkb/P12830/entry)). Pathogenic germline variants are associated with CDH1-related diffuse gastric and lobular breast cancer syndrome (autosomal dominant); blepharocheilodontic syndrome 1 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 15831593](https://pubmed.ncbi.nlm.nih.gov/15831593/)). Somatic alterations involving CDH1 have been reported in gastric adenocarcinoma, invasive lobular carcinoma of breast, and stomach adenocarcinoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 25583476](https://pubmed.ncbi.nlm.nih.gov/25583476/)).
 
+## CDH10
+
+Pathologist review needed — LLM-generated summary/review.
+
+CDH10 encodes cadherin-10, a type II classical cadherin that mediates calcium-dependent cell adhesion. ([CDH10 cadherin 10 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1008)). Loss of heterozygosity at the CDH10 region and altered cadherin-10 staining were documented in pancreatic ductal adenocarcinoma. ([PMID 28124395](https://pubmed.ncbi.nlm.nih.gov/28124395/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## CDH11
 
 Pathologist review needed — LLM-generated summary/review.
@@ -1454,11 +1572,27 @@ CHIT1 encodes chitinase 1. It degrades chitin, chitotriose and chitobiose. It ma
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## CHRDL1
+
+Pathologist review needed — LLM-generated summary/review.
+
+CHRDL1 is a secreted chordin-family protein that binds bone morphogenetic proteins and can inhibit their signaling. ([CHRDL1 chordin like 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/91851)). CHRDL1 promoter hypermethylation and reduced expression have been reported in gastric carcinoma. Experimental CHRDL1 restoration restrained growth and invasion in gastric cancer models. ([PMID 28423564](https://pubmed.ncbi.nlm.nih.gov/28423564/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## CHST12
 
 Pathologist review needed — LLM-generated summary/review.
 
 CHST12 encodes carbohydrate sulfotransferase 12. It catalyzes the transfer of sulfate to position 4 of the N-acetylgalactosamine (GalNAc) residue of chondroitin and desulfated dermatan sulfate. It does not form 4, 6-di-O-sulfated GalNAc when chondroitin sulfate C is used as an acceptor. ([NCBI Gene 55501](https://www.ncbi.nlm.nih.gov/gene/55501), [UniProt Q9NRB3](https://www.uniprot.org/uniprotkb/Q9NRB3/entry)). Somatic alterations involving CHST12 have been reported in lung adenocarcinoma and head and neck squamous cell carcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## CHUK
+
+Pathologist review needed — LLM-generated summary/review.
+
+CHUK encodes IKK-alpha, a kinase that regulates NF-kappa-B signaling and has additional roles in epithelial differentiation. ([CHUK component of inhibitor of nuclear factor kappa B kinase complex [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1147)). Inactivating mutations and deletions of CHUK have been reported in lung adenocarcinoma. Lung-specific Ikk-alpha loss accelerated KRAS-driven lung adenocarcinoma in mice. ([PMID 29311298](https://pubmed.ncbi.nlm.nih.gov/29311298/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -1599,6 +1733,14 @@ COL2A1 encodes the alpha-1 chain of type II collagen, a major structural compone
 Pathologist review needed — LLM-generated summary/review.
 
 COL6A3 encodes collagen alpha-3(VI) chain. It participates in muscle organ development and response to glucose. Functional annotations also associate the protein with serine-type endopeptidase inhibitor activity and extracellular matrix structural constituent conferring tensile strength. ([NCBI Gene 1293](https://www.ncbi.nlm.nih.gov/gene/1293), [UniProt P12111](https://www.uniprot.org/uniprotkb/P12111/entry)). Germline disease associations include collagen 6-related myopathy (autosomal dominant); collagen 6-related myopathy (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving COL6A3 have been reported in melanoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+## COL6A6
+
+Pathologist review needed — LLM-generated summary/review.
+
+COL6A6 encodes an alpha chain of type VI collagen, a component of the extracellular matrix. ([COL6A6 collagen type VI alpha 6 chain [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/131873)). Reduced COL6A6 expression was reported in non-small cell lung carcinoma. Experimental COL6A6 depletion increased cancer cell proliferation and invasion and activated JAK signaling. ([PMID 35116307](https://pubmed.ncbi.nlm.nih.gov/35116307/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## COL7A1
 
@@ -1788,6 +1930,12 @@ CTNNA1 encodes catenin alpha-1. Based in part on similarity, it associates with 
 
 Curation note (outside report text): somatic_association_requires_curation.
 
+## CTNNA2
+
+Pathologist review needed — LLM-generated summary/review.
+
+CTNNA2 encodes alpha-N-catenin, an adhesion-associated protein that connects cadherin complexes to actin regulation. ([CTNNA2 catenin alpha 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1496)). Biallelic loss-of-function CTNNA2 variants can cause a cortical migration disorder with pachygyria and developmental impairment. ([PMID 30013181](https://pubmed.ncbi.nlm.nih.gov/30013181/)). Somatic CTNNA2 mutations were identified in laryngeal squamous cell carcinoma. Experimental disruption of alpha-N-catenin increased migratory and invasive behavior in cell models. ([PMID 24100690](https://pubmed.ncbi.nlm.nih.gov/24100690/)).
+
 ## CTNNB1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -1879,6 +2027,12 @@ Pathologist review needed — LLM-generated summary/review.
 CYSLTR2 encodes cysteinyl leukotriene receptor 2. It participates in immune response and neuropeptide signaling pathway. Functional annotations also associate the protein with galanin receptor activity and leukotriene receptor activity. ([NCBI Gene 57105](https://www.ncbi.nlm.nih.gov/gene/57105), [UniProt Q9NS75](https://www.uniprot.org/uniprotkb/Q9NS75/entry)). Somatic alterations involving CYSLTR2 have been reported in uveal melanoma. The recurrent CYSLTR2 p.Leu129Gln substitution causes constitutive receptor signaling in uveal melanoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 27089179](https://pubmed.ncbi.nlm.nih.gov/27089179/)).
 
 Curation note (outside report text): germline_association_requires_curation.
+
+## D2HGDH
+
+Pathologist review needed — LLM-generated summary/review.
+
+D2HGDH is a mitochondrial dehydrogenase that converts D-2-hydroxyglutarate to alpha-ketoglutarate. ([D2HGDH D-2-hydroxyglutarate dehydrogenase [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/728294)). Biallelic pathogenic constitutional D2HGDH variants cause D-2-hydroxyglutaric aciduria type I. ([PMID 20020533](https://pubmed.ncbi.nlm.nih.gov/20020533/)). Enzymatically inactive D2HGDH variants have been identified in diffuse large B-cell lymphoma. Experimental studies linked D2HGDH activity to regulation of mitochondrial IDH2 and alpha-ketoglutarate availability. ([PMID 26178471](https://pubmed.ncbi.nlm.nih.gov/26178471/)).
 
 ## DAXX
 
@@ -2148,6 +2302,12 @@ DROSHA encodes the catalytic ribonuclease III component of the microprocessor co
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## DSP
+
+Pathologist review needed — LLM-generated summary/review.
+
+DSP encodes desmoplakin, a desmosomal protein that anchors intermediate filaments at cell–cell junctions. ([DSP desmoplakin [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1832)). Heterozygous pathogenic constitutional DSP variants can cause a cardiomyopathy characterized by myocardial fibrosis and ventricular arrhythmia. ([PMID 32372669](https://pubmed.ncbi.nlm.nih.gov/32372669/)). DSP expression can be reduced by epigenetic silencing in non-small cell lung carcinoma. Experimental desmoplakin restoration attenuated WNT–beta-catenin signaling in lung cancer cells. ([PMID 22791817](https://pubmed.ncbi.nlm.nih.gov/22791817/)).
+
 ## DTD2
 
 Pathologist review needed — LLM-generated summary/review.
@@ -2193,6 +2353,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 DUSP4 encodes dual specificity protein phosphatase 4. It participates in signal transduction and dephosphorylation. Functional annotations also associate the protein with phosphatase activity and phosphoprotein phosphatase activity. DUSP4 is a dual-specificity phosphatase that can deactivate mitogen-activated protein kinases by removing phosphates from threonine and tyrosine residues. ([NCBI Gene 1846](https://www.ncbi.nlm.nih.gov/gene/1846), [UniProt Q13115](https://www.uniprot.org/uniprotkb/Q13115/entry)). Reduced DUSP4 expression has been documented in basal-like breast cancer, and experimental loss increased MAP kinase signaling. ([PMID 23966295](https://pubmed.ncbi.nlm.nih.gov/23966295/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## DUSP9
+
+Pathologist review needed — LLM-generated summary/review.
+
+DUSP9 is a dual-specificity phosphatase that regulates MAP kinase signaling. ([DUSP9 dual specificity phosphatase 9 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1852)). Promoter methylation and reduced DUSP9 expression have been described in gastric carcinoma. Experimental loss of DUSP9 increased JNK signaling and gastric cancer cell proliferation. ([PMID 25998184](https://pubmed.ncbi.nlm.nih.gov/25998184/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -2429,6 +2597,14 @@ Pathologist review needed — LLM-generated summary/review.
 EPCAM encodes epithelial cell adhesion molecule. It participates in positive regulation of transcription by RNA polymerase II and signal transduction involved in regulation of gene expression. Functional annotations also associate the protein with cadherin binding involved in cell-cell adhesion. ([NCBI Gene 4072](https://www.ncbi.nlm.nih.gov/gene/4072), [UniProt P16422](https://www.uniprot.org/uniprotkb/P16422/entry)). Germline deletions that remove the 3′ transcription termination region of EPCAM can cause Lynch syndrome. Transcription can read through into adjacent MSH2, leading to allele-specific MSH2 promoter methylation and silencing in EPCAM-expressing tissues. ([GenCC snapshot](https://thegencc.org/download), [PMID 21309036](https://pubmed.ncbi.nlm.nih.gov/21309036/), [PMID 19098912](https://pubmed.ncbi.nlm.nih.gov/19098912/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
+
+## EPHA2
+
+Pathologist review needed — LLM-generated summary/review.
+
+EPHA2 is an ephrin receptor tyrosine kinase that regulates cell adhesion and migration in response to extracellular ligands. ([EPHA2 EPH receptor A2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1969)). An inverse relationship between EphA2 and RNF5 expression was reported in breast carcinoma. Experimental stabilization of EphA2 after RNF5 inhibition reduced migration and tumor growth in HER2-negative breast cancer models. ([PMID 37816703](https://pubmed.ncbi.nlm.nih.gov/37816703/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## EPHA3
 
@@ -2748,6 +2924,14 @@ FAH encodes fumarylacetoacetase. It participates in L-phenylalanine catabolic pr
 
 Curation note (outside report text): somatic_association_requires_curation.
 
+## FAM135B
+
+Pathologist review needed — LLM-generated summary/review.
+
+FAM135B encodes a protein implicated in DNA damage signaling and regulation of inflammatory pathways. ([FAM135B family with sequence similarity 135 member B [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/51059)). Reduced FAM135B expression has been reported in glioblastoma. Experimental FAM135B depletion promoted angiogenic signaling through the NF-kappa-B–IL-6 pathway. ([PMID 42260484](https://pubmed.ncbi.nlm.nih.gov/42260484/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## FAN1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -2861,6 +3045,22 @@ FAT1 encodes protocadherin Fat 1 [Cleaved into: Protocadherin Fat 1, nuclear for
 Pathologist review needed — LLM-generated summary/review.
 
 FAT3 encodes protocadherin Fat 3. It participates in cell morphogenesis and neuron migration. Functional annotations also associate the protein with calcium ion binding. ([NCBI Gene 120114](https://www.ncbi.nlm.nih.gov/gene/120114), [UniProt Q8TDW7](https://www.uniprot.org/uniprotkb/Q8TDW7/entry)). Somatic alterations involving FAT3 have been reported in melanoma, pancreas, and angiosarcoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## FAT4
+
+Pathologist review needed — LLM-generated summary/review.
+
+FAT4 is an atypical cadherin involved in cell polarity, tissue organization, and growth signaling. ([FAT4 FAT atypical cadherin 4 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/79633)). Deleterious FAT4 mutations have been identified in hepatitis B virus-associated hepatocellular carcinoma. Experimental FAT4 loss promoted liver tumorigenesis and a shift toward noncanonical WNT signaling. ([PMID 31395065](https://pubmed.ncbi.nlm.nih.gov/31395065/), [PMID 38055646](https://pubmed.ncbi.nlm.nih.gov/38055646/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## FBLN2
+
+Pathologist review needed — LLM-generated summary/review.
+
+FBLN2 encodes fibulin-2, an extracellular matrix glycoprotein that interacts with basement membrane and elastic fiber components. ([FBLN2 fibulin 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/2199)). The short FBLN2 isoform was downregulated in nasopharyngeal carcinoma. Re-expression of this isoform reduced invasion and angiogenesis in experimental models. ([PMID 21743496](https://pubmed.ncbi.nlm.nih.gov/21743496/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -3076,6 +3276,14 @@ Pathologist review needed — LLM-generated summary/review.
 
 FLT4 encodes vascular endothelial growth factor receptor 3 (VEGFR3). It is a tyrosine-protein kinase that acts as a cell-surface receptor for VEGFC and VEGFD, and plays an essential role in adult lymphangiogenesis and in the development of the vascular network and the cardiovascular system during embryonic development. It promotes proliferation, survival and migration of endothelial cells, and regulates angiogenic sprouting. It modulates KDR signaling by forming heterodimers. ([NCBI Gene 2324](https://www.ncbi.nlm.nih.gov/gene/2324), [UniProt P35916](https://www.uniprot.org/uniprotkb/P35916/entry)). Pathogenic germline variants are associated with congenital heart defects, multiple types, 7 (autosomal dominant); lymphatic malformation 1 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving FLT4 have been reported in angiosarcoma, neuroblastoma, and lung adenocarcinoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 32649874](https://pubmed.ncbi.nlm.nih.gov/32649874/)).
 
+## FMN2
+
+Pathologist review needed — LLM-generated summary/review.
+
+FMN2 is a formin that regulates actin filament assembly and cytoskeletal organization. ([FMN2 formin 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/56776)). FMN2 promoter hypermethylation and reduced expression have been documented in colorectal carcinoma, including early-stage tumors. ([PMID 30510376](https://pubmed.ncbi.nlm.nih.gov/30510376/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## FN1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -3119,6 +3327,14 @@ Curation note (outside report text): germline_association_requires_curation, som
 Pathologist review needed — LLM-generated summary/review.
 
 FOXA1 encodes hepatocyte nuclear factor 3-alpha. Based in part on similarity, it is a transcription factor that is involved in embryonic development, establishment of tissue-specific gene expression and regulation of gene expression in differentiated tissues. It is thought to act as a 'pioneer' factor opening the compacted chromatin for other proteins through interactions with nucleosomal core histones and thereby replacing linker histones at target enhancer and/or promoter sites. Proposed to play a role in translating the epigenetic signatures into cell type-specific enhancer-driven transcriptional programs. FOXA1 also modulates transcriptional responses mediated by nuclear hormone receptors. ([NCBI Gene 3169](https://www.ncbi.nlm.nih.gov/gene/3169), [UniProt P55317](https://www.uniprot.org/uniprotkb/P55317/entry)). Somatic alterations involving FOXA1 have been reported in prostate adenocarcinoma, neuroendocrine tumor of breast, and invasive lobular carcinoma of breast. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 22610119](https://pubmed.ncbi.nlm.nih.gov/22610119/), [PMID 29610475](https://pubmed.ncbi.nlm.nih.gov/29610475/), [PMID 23622249](https://pubmed.ncbi.nlm.nih.gov/23622249/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## FOXA2
+
+Pathologist review needed — LLM-generated summary/review.
+
+FOXA2 is a forkhead transcription factor that binds chromatin and regulates lineage-specific enhancer activity. ([FOXA2 forkhead box A2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/3170)). Inactivating FOXA2 variants occur in endometrioid endometrial carcinoma. Experimental Foxa2 loss cooperated with activated PI3K signaling to promote endometrial tumor formation. ([PMID 27538367](https://pubmed.ncbi.nlm.nih.gov/27538367/), [PMID 35703180](https://pubmed.ncbi.nlm.nih.gov/35703180/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -3241,6 +3457,14 @@ Curation note (outside report text): germline_association_requires_curation, som
 Pathologist review needed — LLM-generated summary/review.
 
 FZD10 encodes frizzled class receptor 10. Based in part on similarity, it functions in the canonical Wnt/beta-catenin signaling pathway. The canonical Wnt/beta-catenin signaling pathway leads to the activation of disheveled proteins, inhibition of GSK-3 kinase, nuclear accumulation of beta-catenin and activation of Wnt target genes. ([NCBI Gene 11211](https://www.ncbi.nlm.nih.gov/gene/11211), [UniProt Q9ULW2](https://www.uniprot.org/uniprotkb/Q9ULW2/entry)). Somatic alterations involving FZD10 have been reported in lung adenocarcinoma, prostate adenocarcinoma, and adrenocortical carcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## FZR1
+
+Pathologist review needed — LLM-generated summary/review.
+
+FZR1 encodes CDH1, a coactivator of the anaphase-promoting complex that controls degradation of cell-cycle proteins. ([FZR1 fizzy and cell division cycle 20 related 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/51343)). Low FZR1 protein expression has been observed in B-cell acute lymphoblastic leukemia. Experimental Fzr1 deficiency promoted B-lineage leukemia and altered DNA damage responses in mice. ([PMID 28143883](https://pubmed.ncbi.nlm.nih.gov/28143883/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -3430,6 +3654,14 @@ GPC3 encodes glypican-3. Based in part on similarity, it negatively regulates th
 
 Curation note (outside report text): somatic_association_requires_curation.
 
+## GPC5
+
+Pathologist review needed — LLM-generated summary/review.
+
+GPC5 encodes a cell-surface heparan sulfate proteoglycan that can modulate extracellular growth-factor signaling. ([GPC5 glypican 5 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/2262)). GPC5 promoter hypermethylation and reduced expression have been documented in lung adenocarcinoma. Experimental GPC5 restoration attenuated WNT–beta-catenin signaling and tumor growth. ([PMID 27157618](https://pubmed.ncbi.nlm.nih.gov/27157618/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## GPNMB
 
 Pathologist review needed — LLM-generated summary/review.
@@ -3515,6 +3747,14 @@ Pathologist review needed — LLM-generated summary/review.
 GSKIP encodes GSK3B-interacting protein. It participates in negative regulation of protein kinase activity and regulation of Wnt signaling pathway. Functional annotations also associate the protein with kinase regulator activity and protein kinase inhibitor activity. ([NCBI Gene 51527](https://www.ncbi.nlm.nih.gov/gene/51527), [UniProt Q9P0R6](https://www.uniprot.org/uniprotkb/Q9P0R6/entry)). A constitutional duplication spanning GSKIP and ATG2B segregated with predisposition to myeloid malignancies, including myeloproliferative neoplasms, in related families. ([PMID 26280900](https://pubmed.ncbi.nlm.nih.gov/26280900/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
+
+## GSTP1
+
+Pathologist review needed — LLM-generated summary/review.
+
+GSTP1 encodes a glutathione S-transferase that conjugates glutathione to electrophilic compounds. ([GSTP1 glutathione S-transferase pi 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/2950)). GSTP1 CpG island hypermethylation is a documented mechanism of gene silencing in prostate carcinoma. Demethylation restored GSTP1 expression in a prostate cancer cell model. ([PMID 9788592](https://pubmed.ncbi.nlm.nih.gov/9788592/), [PMID 11696442](https://pubmed.ncbi.nlm.nih.gov/11696442/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## GTF2I
 
@@ -3742,9 +3982,9 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-H3C3 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8352](https://www.ncbi.nlm.nih.gov/gene/8352), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)).
+H3C3 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8352](https://www.ncbi.nlm.nih.gov/gene/8352), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)). The H3C3 p.Lys28Met substitution, conventionally called H3.1 K27M, was documented in diffuse midline glioma together with an H3C3 G34R substitution on the same sequencing reads. ([PMID 39815339](https://pmc.ncbi.nlm.nih.gov/articles/PMC11737243/)).
 
-Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+Curation note (outside report text): germline_association_requires_curation.
 
 ## H3C4
 
@@ -3862,6 +4102,14 @@ HIF1A encodes hypoxia-inducible factor 1-alpha. Based in part on similarity, it 
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## HIRA
+
+Pathologist review needed — LLM-generated summary/review.
+
+HIRA is a histone chaperone that deposits histone H3.3 independently of DNA replication. ([HIRA histone cell cycle regulator [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7290)). HIRA protein loss was found in a subset of human fumarate hydratase-deficient renal cell carcinomas. Experimental HIRA depletion enhanced proliferation and invasion of FH-deficient cells. ([PMID 42638137](https://pubmed.ncbi.nlm.nih.gov/42638137/), [PMID 36269833](https://pubmed.ncbi.nlm.nih.gov/36269833/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## HLA-A
 
 Pathologist review needed — LLM-generated summary/review.
@@ -3952,6 +4200,14 @@ HOOK2 encodes hook microtubule tethering protein 2. It forms part of the FTS/Hoo
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## HOXA11
+
+Pathologist review needed — LLM-generated summary/review.
+
+HOXA11 is a homeobox transcription factor that regulates developmental gene expression. ([HOXA11 homeobox A11 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/3207)). HOXA11 methylation and reduced expression have been described in gastric carcinoma. Experimental restoration curtailed gastric cancer cell growth. ([PMID 25590359](https://pubmed.ncbi.nlm.nih.gov/25590359/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## HOXA9
 
 Pathologist review needed — LLM-generated summary/review.
@@ -3990,6 +4246,14 @@ HSD11B1 encodes an NADP(H)-dependent enzyme that interconverts active and inacti
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## HSD17B2
+
+Pathologist review needed — LLM-generated summary/review.
+
+HSD17B2 is a steroid oxidoreductase that converts active sex steroids, including testosterone and estradiol, to less active metabolites. ([HSD17B2 hydroxysteroid 17-beta dehydrogenase 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/3294)). Reduced HSD17B2 expression has been reported in prostate carcinoma. Experimental HSD17B2 inactivation increased androgen availability and promoted growth of prostate cancer models. ([PMID 30228209](https://pubmed.ncbi.nlm.nih.gov/30228209/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## HSD3B1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -4005,6 +4269,14 @@ Pathologist review needed — LLM-generated summary/review.
 HSP90AA1 encodes heat shock protein HSP 90-alpha. It undergoes a functional cycle that is linked to its ATPase activity which is essential for its chaperone activity. This cycle probably induces conformational changes in the client proteins, thereby causing their activation. It interacts dynamically with various co-chaperones that modulate its substrate recognition, ATPase cycle and chaperone function. ([NCBI Gene 3320](https://www.ncbi.nlm.nih.gov/gene/3320), [UniProt P07900](https://www.uniprot.org/uniprotkb/P07900/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## HTATIP2
+
+Pathologist review needed — LLM-generated summary/review.
+
+HTATIP2, also called TIP30, is involved in regulation of intracellular transport and transcription. ([HTATIP2 HIV-1 Tat interactive protein 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/10553)). Promoter methylation and reduced HTATIP2 expression have been reported in glioma. Experimental silencing in glioblastoma models increased nuclear localization of the DNA repair enzyme MPG. ([PMID 37491696](https://pubmed.ncbi.nlm.nih.gov/37491696/), [PMID 25617528](https://pubmed.ncbi.nlm.nih.gov/25617528/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## HTRA1
 
@@ -4262,6 +4534,14 @@ INTS12 encodes integrator complex subunit 12. It forms part of the integrator co
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## INTS6
+
+Pathologist review needed — LLM-generated summary/review.
+
+INTS6 is a component of the Integrator complex, which participates in RNA processing and transcriptional regulation. ([INTS6 integrator complex subunit 6 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/26512)). Reduced INTS6 expression has been reported in hepatocellular carcinoma. Restoring INTS6 suppressed cell growth and WNT signaling in experimental models. ([PMID 28899352](https://pubmed.ncbi.nlm.nih.gov/28899352/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## IRF1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -4406,6 +4686,14 @@ Pathologist review needed — LLM-generated summary/review.
 
 KAT6B encodes histone acetyltransferase KAT6B. It participates in regulation of DNA-templated transcription and negative regulation of DNA-templated transcription. Functional annotations also associate the protein with transcription coactivator activity and transcription coregulator activity. KAT6B supports RUNX2-dependent transcription and has been implicated in brain development. ([NCBI Gene 23522](https://www.ncbi.nlm.nih.gov/gene/23522), [UniProt Q8WYB5](https://www.uniprot.org/uniprotkb/Q8WYB5/entry)). Germline disease associations include KAT6B-related multiple congenital anomalies syndrome (autosomal dominant); blepharophimosis - intellectual disability syndrome, SBBYS type (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). KAT6B–CREBBP rearrangements have been described in acute myeloid leukemia. ([NCBI Gene 23522](https://www.ncbi.nlm.nih.gov/gene/23522)).
 
+## KAT7
+
+Pathologist review needed — LLM-generated summary/review.
+
+KAT7 is a histone acetyltransferase involved in chromatin regulation and DNA replication. ([KAT7 lysine acetyltransferase 7 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/11143)). Reduced KAT7 expression was reported in clear cell renal cell carcinoma datasets. Experimental KAT7 restoration suppressed proliferation and altered ferroptosis sensitivity in renal cancer cells. ([PMID 38960363](https://pubmed.ncbi.nlm.nih.gov/38960363/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## KAT8
 
 Pathologist review needed — LLM-generated summary/review.
@@ -4467,6 +4755,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 KDM5C encodes lysine demethylase 5C. Based in part on similarity, it is a histone demethylase that specifically demethylates 'Lys-4' of histone H3, thereby playing a central role in histone code. It does not demethylate histone H3 'Lys-9', H3 'Lys-27', H3 'Lys-36', H3 'Lys-79' or H4 'Lys-20'. It participates in transcriptional repression of neuronal genes by recruiting histone deacetylases and REST at neuron-restrictive silencer elements. ([NCBI Gene 8242](https://www.ncbi.nlm.nih.gov/gene/8242), [UniProt P41229](https://www.uniprot.org/uniprotkb/P41229/entry)). Pathogenic germline variants are associated with X-linked complex neurodevelopmental disorder (x-linked); intellectual developmental disorder, X-linked, syndromic, Claes-Jensen type (x-linked). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving KDM5C have been reported in lung adenocarcinoma, renal cell carcinoma, and renal clear cell carcinoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+## KDM5D
+
+Pathologist review needed — LLM-generated summary/review.
+
+KDM5D is a Y-linked histone demethylase that removes methyl marks from histone H3 lysine 4. ([KDM5D lysine demethylase 5D [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/8284)). Loss or reduction of KDM5D has been documented in aggressive prostate carcinoma. Experimental KDM5D depletion increased invasive behavior or replication stress in prostate cancer models. ([PMID 29863497](https://pubmed.ncbi.nlm.nih.gov/29863497/), [PMID 26747897](https://pubmed.ncbi.nlm.nih.gov/26747897/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## KDM6A
 
@@ -4569,6 +4865,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 KLF5 encodes krueppel-like factor 5, a transcription factor. It participates in regulation of transcription by RNA polymerase II and positive regulation of transcription by RNA polymerase II. Functional annotations also associate the protein with DNA-binding transcription activator activity, RNA polymerase II-specific and DNA-binding transcription factor activity, RNA polymerase II-specific. ([NCBI Gene 688](https://www.ncbi.nlm.nih.gov/gene/688), [UniProt Q13887](https://www.uniprot.org/uniprotkb/Q13887/entry)). Somatic alterations involving KLF5 have been reported in bladder urothelial carcinoma, lung squamous cell carcinoma, and cervical squamous cell carcinoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## KLF6
+
+Pathologist review needed — LLM-generated summary/review.
+
+KLF6 is a zinc-finger transcription factor that regulates genes involved in differentiation, proliferation, and tissue repair. ([KLF6 KLF transcription factor 6 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/1316)). Somatic KLF6 mutations and reduced expression have been described in hepatocellular carcinoma. The tumor findings support loss of KLF6 activity in this setting. ([PMID 16972326](https://pubmed.ncbi.nlm.nih.gov/16972326/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -4706,6 +5010,14 @@ LCK encodes tyrosine-protein kinase Lck. It is a non-receptor tyrosine-protein k
 
 Curation note (outside report text): somatic_association_requires_curation.
 
+## LEF1
+
+Pathologist review needed — LLM-generated summary/review.
+
+LEF1 is a DNA-binding transcription factor involved in lymphocyte development and beta-catenin-dependent WNT signaling. ([LEF1 lymphoid enhancer binding factor 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/51176)). Focal deletions and inactivating LEF1 mutations have been documented in T-cell acute lymphoblastic leukemia. ([PMID 20124220](https://pubmed.ncbi.nlm.nih.gov/20124220/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## LENG8
 
 Pathologist review needed — LLM-generated summary/review.
@@ -4765,6 +5077,14 @@ Pathologist review needed — LLM-generated summary/review.
 LPL encodes lipoprotein lipase. It is a key enzyme in triglyceride metabolism. It catalyzes the hydrolysis of triglycerides from circulating chylomicrons and very low density lipoproteins (VLDL), and thereby plays an important role in lipid clearance from the blood stream, lipid utilization and storage. Although it has both phospholipase and triglyceride lipase activities it is primarily a triglyceride lipase with low but detectable phospholipase activity. ([NCBI Gene 4023](https://www.ncbi.nlm.nih.gov/gene/4023), [UniProt P06858](https://www.uniprot.org/uniprotkb/P06858/entry)). Pathogenic germline variants are associated with familial lipoprotein lipase deficiency (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 1752947](https://pubmed.ncbi.nlm.nih.gov/1752947/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
+
+## LRIG3
+
+Pathologist review needed — LLM-generated summary/review.
+
+LRIG3 is a transmembrane protein with extracellular leucine-rich repeats and immunoglobulin-like domains that modulates receptor signaling. ([LRIG3 leucine rich repeats and immunoglobulin like domains 3 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/121227)). Reduced LRIG3 expression has been reported in colorectal carcinoma. Experimental LRIG3 expression restrained cell motility through effects on ERK signaling and SLUG expression. ([PMID 32107843](https://pubmed.ncbi.nlm.nih.gov/32107843/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## LRP1
 
@@ -4847,6 +5167,14 @@ Curation note (outside report text): somatic_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 LZTR1 encodes leucine-zipper-like transcriptional regulator 1. It is a substrate-specific adapter of a BCR (BTB-CUL3-RBX1) E3 ubiquitin-protein ligase complex that mediates ubiquitination of Ras GTPases (M-Ras/MRAS, K-Ras/KRAS, N-Ras/NRAS and H-Ras/HRAS) and Ras-like protein RIT1. It functions as a negative regulator of RAS-MAPK signaling by controlling Ras levels and decreasing Ras association with membranes. ([NCBI Gene 8216](https://www.ncbi.nlm.nih.gov/gene/8216), [UniProt Q8N653](https://www.uniprot.org/uniprotkb/Q8N653/entry)). Heterozygous germline loss-of-function LZTR1 variants predispose to schwannomatosis. Pathogenic germline LZTR1 variants are also associated with Noonan syndrome. ([GenCC snapshot](https://thegencc.org/download), [PMID 24362817](https://pubmed.ncbi.nlm.nih.gov/24362817/)). Somatic alterations involving LZTR1 have been reported in endometrial carcinoma, glioblastoma multiforme, and prostate adenocarcinoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip)).
+
+## LZTS1
+
+Pathologist review needed — LLM-generated summary/review.
+
+LZTS1 is a leucine zipper protein involved in regulation of cell-cycle progression and mitosis. ([LZTS1 leucine zipper tumor suppressor 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/11178)). Chromosome 8p22 deletions in prostate carcinoma have implicated the LZTS1 region. Experimental LZTS1 expression suppressed colony formation in some prostate cancer cell models. ([PMID 11464283](https://pubmed.ncbi.nlm.nih.gov/11464283/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## MAD2L2
 
@@ -5126,6 +5454,14 @@ Pathologist review needed — LLM-generated summary/review.
 
 MED12 encodes mediator of RNA polymerase II transcription subunit 12. It forms part of the Mediator complex, a coactivator involved in the regulated transcription of nearly all RNA polymerase II-dependent genes. Mediator is recruited to promoters by direct interactions with regulatory proteins and serves as a scaffold for the assembly of a functional pre-initiation complex with RNA polymerase II and the general transcription factors. This subunit may specifically regulate transcription of targets of the Wnt signaling pathway and SHH signaling pathway. ([NCBI Gene 9968](https://www.ncbi.nlm.nih.gov/gene/9968), [UniProt Q93074](https://www.uniprot.org/uniprotkb/Q93074/entry)). Pathogenic germline variants are associated with MED12-related intellectual disability syndrome (x-linked); FG syndrome 1 (x-linked). ([GenCC snapshot](https://thegencc.org/download), [PMID 18973276](https://pubmed.ncbi.nlm.nih.gov/18973276/)). Somatic alterations involving MED12 have been reported in malignant phyllodes tumor, prostate, and endometrial carcinoma. Recurrent MED12 exon 2 mutations have been identified in uterine leiomyomas. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 23443020](https://pubmed.ncbi.nlm.nih.gov/23443020/)).
 
+## MED23
+
+Pathologist review needed — LLM-generated summary/review.
+
+MED23 is a component of the Mediator complex that links transcription factors to the RNA polymerase II machinery. ([MED23 mediator complex subunit 23 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/9439)). Reduced MED23 expression has been documented in esophageal squamous cell carcinoma. Experimental MED23 depletion increased tumorigenicity in esophageal squamous carcinoma models. ([PMID 23625751](https://pubmed.ncbi.nlm.nih.gov/23625751/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## MED28
 
 Pathologist review needed — LLM-generated summary/review.
@@ -5223,6 +5559,14 @@ Pathologist review needed — LLM-generated summary/review.
 MIB1 encodes an E3 ubiquitin ligase that promotes Delta-mediated NOTCH signaling. It ubiquitinates Delta-family ligands, facilitating their endocytosis and the signaling interaction with NOTCH. The distinction between ligand and receptor is important to this mechanism: the normal functional description concerns modification of the ligand-bearing signaling partner. ([NCBI Gene 57534](https://www.ncbi.nlm.nih.gov/gene/57534), [UniProt Q86YT6](https://www.uniprot.org/uniprotkb/Q86YT6/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## MIB2
+
+Pathologist review needed — LLM-generated summary/review.
+
+MIB2, also known as skeletrophin, encodes a RING-domain E3 ubiquitin ligase that binds actin. ([MIB2 MIB E3 ubiquitin protein ligase 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/142678)). Loss of MIB2 protein expression was observed in a subset of primary cutaneous melanomas. Demethylating treatment restored expression in an experimental melanoma cell line. ([PMID 14507647](https://pubmed.ncbi.nlm.nih.gov/14507647/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## MICA
 
@@ -5652,6 +5996,12 @@ NAP1L3 encodes nucleosome assembly protein 1 like 3. Its functions include chrom
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## NBEA
+
+Pathologist review needed — LLM-generated summary/review.
+
+NBEA encodes neurobeachin, a BEACH-domain scaffold involved in intracellular protein trafficking. ([NBEA neurobeachin [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/26960)). Heterozygous pathogenic constitutional NBEA variants have been associated with developmental impairment and early-onset generalized epilepsy. ([PMID 30269351](https://pubmed.ncbi.nlm.nih.gov/30269351/)). Recurrent interstitial deletions of chromosome 13q13 encompassing NBEA have been documented in plasma cell myeloma and monoclonal gammopathy of undetermined significance. ([PMID 19135901](https://pubmed.ncbi.nlm.nih.gov/19135901/)).
+
 ## NBN
 
 Pathologist review needed — LLM-generated summary/review.
@@ -5842,6 +6192,14 @@ NFKBIZ encodes NF-kappa-B inhibitor zeta. Based in part on similarity, it partic
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## NHERF1
+
+Pathologist review needed — LLM-generated summary/review.
+
+NHERF1 is a PDZ-domain scaffold that organizes membrane transporters, receptors, and cytoskeletal proteins. ([NHERF1 NHERF family PDZ scaffold protein 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/9368)). Somatic NHERF1 mutations and loss of heterozygosity at its locus have been reported in breast carcinoma. Selected tumor-derived variants interfered with regulatory interactions and growth factor signaling in cell models. ([PMID 15467753](https://pubmed.ncbi.nlm.nih.gov/15467753/), [PMID 24012959](https://pubmed.ncbi.nlm.nih.gov/24012959/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## NHS
 
 Pathologist review needed — LLM-generated summary/review.
@@ -5925,6 +6283,12 @@ Pathologist review needed — LLM-generated summary/review.
 NPM3 encodes nucleoplasmin-3. It contributes to the regulation of diverse cellular processes such as ribosome biogenesis, chromatin remodeling or protein chaperoning. It modulates the histone chaperone function and the RNA-binding activity of nucleolar phosphoprotein B23/NPM. ([NCBI Gene 10360](https://www.ncbi.nlm.nih.gov/gene/10360), [UniProt O75607](https://www.uniprot.org/uniprotkb/O75607/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## NPRL2
+
+Pathologist review needed — LLM-generated summary/review.
+
+NPRL2 is a component of the GATOR1 complex, which restrains amino acid-dependent mTORC1 activation. ([NPRL2 NPR2 like, GATOR1 complex subunit [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/10641)). Heterozygous pathogenic constitutional NPRL2 variants can cause focal epilepsy, sometimes with cortical malformation. ([PMID 30093711](https://pubmed.ncbi.nlm.nih.gov/30093711/)). Reduced NPRL2 expression has been documented in human gliomas. Experimental NPRL2 restoration slowed glioma growth and reduced PDK1–AKT signaling. ([PMID 26455908](https://pubmed.ncbi.nlm.nih.gov/26455908/)).
 
 ## NR0B1
 
@@ -6430,6 +6794,14 @@ PDZRN3 encodes E3 ubiquitin-protein ligase PDZRN3. It participates in protein ub
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## PEG3
+
+Pathologist review needed — LLM-generated summary/review.
+
+PEG3 is an imprinted zinc-finger transcriptional regulator that is normally expressed predominantly from the paternal allele. ([PEG3 paternally expressed 3 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/5178)). Reduced PEG3 expression has been reported in clear cell renal cell carcinoma. Experimental reactivation of PEG3 inhibited malignant phenotypes in renal cancer models. ([PMID 37001595](https://pubmed.ncbi.nlm.nih.gov/37001595/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## PGBD5
 
 Pathologist review needed — LLM-generated summary/review.
@@ -6668,6 +7040,14 @@ PLK2 encodes serine/threonine-protein kinase PLK2. It phosphorylates CPAP, NPM1,
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## PLXNC1
+
+Pathologist review needed — LLM-generated summary/review.
+
+PLXNC1 encodes plexin C1, a semaphorin receptor that regulates cell adhesion and cytoskeletal remodeling. ([PLXNC1 plexin C1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/10154)). Plexin C1 expression was reduced in metastatic melanoma relative to primary lesions in human specimens. Experimental restoration reduced migration and proliferation in melanoma cells. ([PMID 19318806](https://pubmed.ncbi.nlm.nih.gov/19318806/), [PMID 23160370](https://pubmed.ncbi.nlm.nih.gov/23160370/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## PMAIP1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -6868,6 +7248,14 @@ PRDM14 encodes PR domain zinc finger protein 14. Based in part on similarity, it
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## PRDM2
+
+Pathologist review needed — LLM-generated summary/review.
+
+PRDM2 encodes a chromatin-associated regulator with an isoform capable of histone H3 lysine 9 methylation. ([PRDM2 PR/SET domain 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7799)). An inactivating PRDM2 frameshift has been documented in microsatellite-unstable colorectal carcinoma. Correcting the mutation in a colorectal cancer model restored histone methylation and reduced tumor growth. ([PMID 29228717](https://pubmed.ncbi.nlm.nih.gov/29228717/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## PRDM6
 
 Pathologist review needed — LLM-generated summary/review.
@@ -6984,6 +7372,12 @@ PROCR encodes protein C receptor. Its functions include signaling receptor activ
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## PRPF8
+
+Pathologist review needed — LLM-generated summary/review.
+
+PRPF8 is a core U5 small nuclear ribonucleoprotein component that participates directly in pre-messenger RNA splicing. ([PRPF8 pre-mRNA processing factor 8 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/10594)). Heterozygous pathogenic constitutional PRPF8 variants can cause autosomal dominant retinitis pigmentosa. ([PMID 22039234](https://pubmed.ncbi.nlm.nih.gov/22039234/)). Somatic PRPF8 mutations and reduced gene dosage have been documented in myeloid neoplasms, including myelodysplastic neoplasms. Mutant and depleted models showed abnormal splice-site usage. ([PMID 24781015](https://pubmed.ncbi.nlm.nih.gov/24781015/)).
+
 ## PRSS1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -7007,6 +7401,14 @@ Pathologist review needed — LLM-generated summary/review.
 PRSS8 encodes prostasin [Cleaved into: Prostasin light chain; Prostasin heavy chain]. It participates in protein processing and positive regulation of sodium ion transport. Functional annotations also associate the protein with serine-type endopeptidase activity and serine-type peptidase activity. ([NCBI Gene 5652](https://www.ncbi.nlm.nih.gov/gene/5652), [UniProt Q16651](https://www.uniprot.org/uniprotkb/Q16651/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## PRUNE2
+
+Pathologist review needed — LLM-generated summary/review.
+
+PRUNE2 encodes a protein containing a BCH domain and is involved in regulation of cellular signaling and proliferation. ([PRUNE2 prune homolog 2 with BCH domain [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/158471)). PRUNE2 downregulation by the intronic long noncoding RNA PCA3 has been demonstrated in human prostate carcinoma. Experimental PRUNE2 expression restrained prostate cancer growth. ([PMID 26080435](https://pubmed.ncbi.nlm.nih.gov/26080435/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## PSG4
 
@@ -7066,6 +7468,14 @@ Pathologist review needed — LLM-generated summary/review.
 
 PTPN11 encodes tyrosine-protein phosphatase non-receptor type 11 (SHP2). Based in part on similarity, it acts downstream of various receptor and cytoplasmic protein tyrosine kinases to participate in the signal transduction from the cell surface to the nucleus. It positively regulates MAPK signal transduction pathway. It dephosphorylates GAB1, ARHGAP35 and EGFR. ([NCBI Gene 5781](https://www.ncbi.nlm.nih.gov/gene/5781), [UniProt Q06124](https://www.uniprot.org/uniprotkb/Q06124/entry)). Germline disease associations include Noonan syndrome (autosomal dominant); Noonan syndrome with multiple lentigines (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving PTPN11 have been reported in chronic myelomonocytic leukemia, juvenile myelomonocytic leukemia, and neuroblastoma / ganglioneuroblastoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/)).
 
+## PTPN13
+
+Pathologist review needed — LLM-generated summary/review.
+
+PTPN13 is a nonreceptor protein tyrosine phosphatase with PDZ domains that help organize signaling complexes. ([PTPN13 protein tyrosine phosphatase non-receptor type 13 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/5783)). Deletions, sequence mutations, and loss of PTPN13 expression have been documented in non-small cell lung carcinoma. Experimental restoration restrained growth and reduced growth factor receptor signaling in lung cancer models. ([PMID 22245727](https://pubmed.ncbi.nlm.nih.gov/22245727/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## PTPN14
 
 Pathologist review needed — LLM-generated summary/review.
@@ -7101,6 +7511,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 PTPRD encodes receptor-type tyrosine-protein phosphatase delta. It participates in signal transduction and neuron differentiation. Functional annotations also associate the protein with protein tyrosine phosphatase activity and transmembrane receptor protein tyrosine phosphatase activity. ([NCBI Gene 5789](https://www.ncbi.nlm.nih.gov/gene/5789), [UniProt P23468](https://www.uniprot.org/uniprotkb/P23468/entry)). Somatic alterations involving PTPRD have been reported in non-Hodgkin lymphoma, ovarian epithelial tumor, and esophageal adenocarcinoma. Somatic PTPRD deletions and mutations have been documented in glioblastoma. ([IntOGen 20240920](https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip), [PMID 19478061](https://pubmed.ncbi.nlm.nih.gov/19478061/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## PTPRK
+
+Pathologist review needed — LLM-generated summary/review.
+
+PTPRK is a receptor-type protein tyrosine phosphatase that participates in cell adhesion and signaling. ([PTPRK protein tyrosine phosphatase receptor type K [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/5796)). Deletion and epigenetic silencing of PTPRK have been documented in extranodal NK/T-cell lymphoma. Experimental re-expression reduced STAT3 activation and tumor growth. ([PMID 25612622](https://pubmed.ncbi.nlm.nih.gov/25612622/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -7294,6 +7712,14 @@ RBM15 encodes RNA-binding protein 15. Based in part on similarity, it is an RNA-
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## RBM38
+
+Pathologist review needed — LLM-generated summary/review.
+
+RBM38 is an RNA-binding protein that regulates messenger RNA stability and translation. ([RBM38 RNA binding motif protein 38 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/55544)). Reduced RBM38 expression was documented in hepatocellular carcinoma. Experimental RBM38 restoration destabilized MDM2 messenger RNA and reduced tumorigenicity. ([PMID 30176896](https://pubmed.ncbi.nlm.nih.gov/30176896/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## RBM39
 
 Pathologist review needed — LLM-generated summary/review.
@@ -7460,11 +7886,25 @@ Pathologist review needed — LLM-generated summary/review.
 
 RIT1 encodes GTP-binding protein Rit1. It contributes to coupling nerve growth factor (NGF) stimulation to the activation of both EPHB2 and MAPK14 signaling pathways and in NGF-dependent neuronal differentiation. It participates in ELK1 transactivation through the Ras-MAPK signaling cascade that mediates a wide variety of cellular functions, including cell proliferation, survival, and differentiation. ([NCBI Gene 6016](https://www.ncbi.nlm.nih.gov/gene/6016), [UniProt Q92963](https://www.uniprot.org/uniprotkb/Q92963/entry)). Pathogenic germline variants are associated with Noonan syndrome (autosomal dominant); Noonan syndrome 8 (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download), [PMID 25959749](https://pubmed.ncbi.nlm.nih.gov/25959749/)). Somatic alterations involving RIT1 have been reported in lung adenocarcinoma. Activating RIT1 variants have been identified in lung adenocarcinoma and promote transformation in experimental models. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [PMID 40644578](https://pubmed.ncbi.nlm.nih.gov/40644578/)).
 
+## RNASEH2B
+
+Pathologist review needed — LLM-generated summary/review.
+
+RNASEH2B is a noncatalytic component of RNase H2, which helps remove embedded ribonucleotides from genomic DNA. ([RNASEH2B ribonuclease H2 subunit B [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/79621)). Biallelic pathogenic constitutional RNASEH2B variants cause Aicardi–Goutières syndrome. ([Aicardi-Goutières Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1475/)). Homozygous RNASEH2B deletion was documented in a subset of uterine leiomyosarcomas. Loss of RNase H2 immunostaining and RNASEH2B homozygous deletion showed incomplete concordance. ([PMID 38561019](https://pubmed.ncbi.nlm.nih.gov/38561019/)).
+
 ## RNF43
 
 Pathologist review needed — LLM-generated summary/review.
 
 RNF43 encodes E3 ubiquitin-protein ligase RNF43. Based in part on similarity, it is an E3 ubiquitin-protein ligase that acts as a negative regulator of the Wnt signaling pathway by mediating the ubiquitination, endocytosis and subsequent degradation of Wnt receptor complex components Frizzled. It acts on both canonical and non-canonical Wnt signaling pathway. ([NCBI Gene 54894](https://www.ncbi.nlm.nih.gov/gene/54894), [UniProt Q68DV7](https://www.uniprot.org/uniprotkb/Q68DV7/entry)). Pathogenic germline variants are associated with sessile serrated polyposis cancer syndrome (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving RNF43 have been reported in gastric adenocarcinoma, mucinous carcinoma of ovary, and pancreatic ductal adenocarcinoma. Inactivating RNF43 mutations have been reported in pancreatic intraductal papillary mucinous neoplasms. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/), [PMID 22158988](https://pubmed.ncbi.nlm.nih.gov/22158988/)).
+
+## RNF6
+
+Pathologist review needed — LLM-generated summary/review.
+
+RNF6 is a RING-domain E3 ubiquitin ligase that regulates the stability or activity of protein substrates. ([RNF6 ring finger protein 6 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6049)). Somatic RNF6 sequence mutations were documented in a series of primary esophageal squamous cell carcinomas. ([PMID 12154016](https://pubmed.ncbi.nlm.nih.gov/12154016/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## RNF8
 
@@ -7481,6 +7921,14 @@ Pathologist review needed — LLM-generated summary/review.
 ROBO1 encodes roundabout homolog 1. Based in part on similarity, it is a receptor for SLIT1 and SLIT2 that mediates cellular responses to molecular guidance cues in cellular migration, including axonal navigation at the ventral midline of the neural tube and projection of axons to different regions during neuronal development. It may be required for lung development. ([NCBI Gene 6091](https://www.ncbi.nlm.nih.gov/gene/6091), [UniProt Q9Y6N7](https://www.uniprot.org/uniprotkb/Q9Y6N7/entry)). Pathogenic germline variants are associated with neurooculorenal syndrome (autosomal recessive). ([GenCC snapshot](https://thegencc.org/download), [PMID 35227688](https://pubmed.ncbi.nlm.nih.gov/35227688/), [PMID 29194579](https://pubmed.ncbi.nlm.nih.gov/29194579/)).
 
 Curation note (outside report text): somatic_association_requires_curation.
+
+## ROBO2
+
+Pathologist review needed — LLM-generated summary/review.
+
+ROBO2 is a transmembrane receptor for SLIT ligands that participates in cell guidance and migration. ([ROBO2 roundabout guidance receptor 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6092)). Reduced ROBO2 expression has been reported in pancreatic ductal adenocarcinoma. Experimental restoration restrained migratory and invasive behavior in pancreatic cancer models. ([PMID 34148491](https://pubmed.ncbi.nlm.nih.gov/34148491/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## ROS1
 
@@ -7503,6 +7951,14 @@ Curation note (outside report text): somatic_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 RPL10L encodes ribosomal protein L10 like. Based in part on similarity, it compensates for the inactivated X-linked RPL10 paralog during spermatogenesis. The ribosome is a large ribonucleoprotein complex responsible for the synthesis of proteins in the cell. The male germ cell-specific ribosome displays a ribosomal polypeptide exit tunnel of distinct size and charge states compared with the classical ribosome. ([NCBI Gene 140801](https://www.ncbi.nlm.nih.gov/gene/140801), [UniProt Q96L21](https://www.uniprot.org/uniprotkb/Q96L21/entry)). Somatic alterations involving RPL10L have been reported in lung adenocarcinoma, colorectal carcinoma, and esophageal carcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## RPL22
+
+Pathologist review needed — LLM-generated summary/review.
+
+RPL22 is a component of the 60S ribosomal subunit that also regulates splicing of selected transcripts. ([RPL22 ribosomal protein L22 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6146)). Recurrent RPL22 frameshift mutations occur in microsatellite-unstable cancers, including colorectal carcinoma. Experimental RPL22 loss altered MDM4 splicing and increased cell proliferation. ([PMID 39146182](https://pubmed.ncbi.nlm.nih.gov/39146182/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -7948,6 +8404,22 @@ SFPQ encodes splicing factor, proline- and glutamine-rich. Based in part on simi
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## SFRP1
+
+Pathologist review needed — LLM-generated summary/review.
+
+SFRP1 is a secreted frizzled-related protein that can antagonize WNT signaling. ([SFRP1 secreted frizzled related protein 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6422)). Truncating SFRP1 mutations and promoter methylation have been documented in colorectal neoplasia. Re-expression of SFRP family members attenuated WNT signaling in colorectal cancer models. ([PMID 14871816](https://pubmed.ncbi.nlm.nih.gov/14871816/), [PMID 15034581](https://pubmed.ncbi.nlm.nih.gov/15034581/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## SFRP2
+
+Pathologist review needed — LLM-generated summary/review.
+
+SFRP2 is a secreted frizzled-related protein that modulates WNT signaling and extracellular matrix responses. ([SFRP2 secreted frizzled related protein 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6423)). SFRP2 promoter hypermethylation has been documented in primary breast carcinoma and is associated with reduced expression. ([PMID 18990230](https://pubmed.ncbi.nlm.nih.gov/18990230/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## SGK1
 
 Pathologist review needed — LLM-generated summary/review.
@@ -8013,6 +8485,14 @@ Curation note (outside report text): somatic_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 SHROOM1 encodes shroom family member 1. Its functions include actin filament binding and myosin II binding. ([NCBI Gene 134549](https://www.ncbi.nlm.nih.gov/gene/134549), [UniProt Q2M3G4](https://www.uniprot.org/uniprotkb/Q2M3G4/entry)). Somatic alterations involving SHROOM1 have been reported in adrenocortical carcinoma, hepatocellular carcinoma, and papillary renal cell carcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## SIN3A
+
+Pathologist review needed — LLM-generated summary/review.
+
+SIN3A is a transcriptional corepressor scaffold that recruits histone deacetylase-containing complexes. ([SIN3A SIN3 transcription regulator family member A [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/25942)). Reduced SIN3A expression was reported in non-small cell lung carcinoma, including tumors with allelic loss involving the chromosome 15q23 region. ([PMID 17854949](https://pubmed.ncbi.nlm.nih.gov/17854949/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 
@@ -8113,6 +8593,14 @@ Pathologist review needed — LLM-generated summary/review.
 SLIT2 encodes slit homolog 2 protein. It may be implicated in spinal cord midline post-crossing axon repulsion. It seems to play a role in branching and arborization of CNS sensory axons, and in neuronal cell migration. It seems to be involved in regulating leukocyte migration. ([NCBI Gene 9353](https://www.ncbi.nlm.nih.gov/gene/9353), [UniProt O94813](https://www.uniprot.org/uniprotkb/O94813/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## SLIT3
+
+Pathologist review needed — LLM-generated summary/review.
+
+SLIT3 is a secreted extracellular guidance cue that can signal through ROBO receptors. ([SLIT3 slit guidance ligand 3 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/6586)). SLIT3 promoter hypermethylation has been documented in colorectal carcinomas. Demethylation restored expression in selected cancer cell lines. ([PMID 15534609](https://pubmed.ncbi.nlm.nih.gov/15534609/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## SLMAP
 
@@ -8351,6 +8839,14 @@ SOX17 encodes transcription factor SOX-17. It participates in regulation of DNA-
 Pathologist review needed — LLM-generated summary/review.
 
 SOX2 encodes transcription factor SOX-2. Based in part on similarity, it is a transcription factor that forms a trimeric complex with OCT4 on DNA and controls the expression of a number of genes involved in embryonic development such as YES1, FGF4, UTF1 and ZFP206. It binds to the proximal enhancer region of NANOG. It keeps neural cells undifferentiated by counteracting the activity of proneural proteins and suppresses neuronal differentiation. ([NCBI Gene 6657](https://www.ncbi.nlm.nih.gov/gene/6657), [UniProt P48431](https://www.uniprot.org/uniprotkb/P48431/entry)). Pathogenic germline variants are associated with anophthalmia/microphthalmia-esophageal atresia syndrome (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Somatic alterations involving SOX2 have been reported in lung squamous cell carcinoma and esophageal squamous cell carcinoma. ([Tumor Driver Atlas](https://mikexiong2.github.io/molecular-tumor-drivers/)).
+
+## SOX21
+
+Pathologist review needed — LLM-generated summary/review.
+
+SOX21 is a high-mobility-group transcription factor involved in regulation of lineage differentiation. ([SOX21 SRY-box transcription factor 21 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/11166)). Epigenetic suppression of SOX21 has been described in gastric carcinoma. In experimental models, restoring SOX21 repressed CKS2 transcription and restrained tumor cell growth. ([PMID 40676553](https://pubmed.ncbi.nlm.nih.gov/40676553/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## SOX9
 
@@ -8864,6 +9360,14 @@ TEX12 encodes testis-expressed protein 12. Based in part on similarity, it forms
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## TFAP4
+
+Pathologist review needed — LLM-generated summary/review.
+
+TFAP4 is a basic helix-loop-helix leucine zipper transcription factor that regulates cellular proliferation and differentiation. ([TFAP4 transcription factor AP-4 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7023)). Somatic TFAP4 mutations have been reported in Burkitt lymphoma. Experimental TFAP4 deficiency accelerated MYC-driven B-cell transformation in mice. ([PMID 34283887](https://pubmed.ncbi.nlm.nih.gov/34283887/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## TFCP2
 
 Pathologist review needed — LLM-generated summary/review.
@@ -8927,6 +9431,12 @@ Pathologist review needed — LLM-generated summary/review.
 TGFBRAP1 encodes transforming growth factor beta receptor associated protein 1. It contributes to the TGF-beta/activin signaling pathway. It associates with inactive heteromeric TGF-beta and activin receptor complexes, mainly through the type II receptor, and is released upon activation of signaling. The CORVET complex is proposed to function as a Rab5 effector to mediate early endosome fusion probably in specific endosome subpopulations. ([NCBI Gene 9392](https://www.ncbi.nlm.nih.gov/gene/9392), [UniProt Q8WUH2](https://www.uniprot.org/uniprotkb/Q8WUH2/entry)). Somatic alterations involving TGFBRAP1 have been reported in cutaneous melanoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
 
 Curation note (outside report text): germline_association_requires_curation.
+
+## TGIF1
+
+Pathologist review needed — LLM-generated summary/review.
+
+TGIF1 is a homeodomain transcriptional corepressor that regulates TGF-beta-responsive and other transcriptional programs. ([TGIF1 TGFB induced factor homeobox 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7050)). Heterozygous pathogenic constitutional TGIF1 variants can cause holoprosencephaly with variable expression. ([PMID 10835638](https://pubmed.ncbi.nlm.nih.gov/10835638/)). Functional suppression of TGIF1 through KRAS–MAPK-dependent phosphorylation has been described in pancreatic ductal adenocarcinoma. Experimental Tgif1 inactivation promoted progression in KRAS-driven mouse tumors. ([PMID 31268604](https://pubmed.ncbi.nlm.nih.gov/31268604/)).
 
 ## THBD
 
@@ -9402,6 +9912,14 @@ USP6 encodes ubiquitin carboxyl-terminal hydrolase 6. It promotes plasma membran
 
 Curation note (outside report text): germline_association_requires_curation.
 
+## USP7
+
+Pathologist review needed — LLM-generated summary/review.
+
+USP7 is a deubiquitinase that regulates protein stability and transcriptional signaling. ([USP7 ubiquitin specific peptidase 7 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/7874)). Somatic heterozygous loss-of-function USP7 variants were reported in pediatric T-cell acute lymphoblastic leukemia, particularly with aberrant TAL1 activation. Experimental partial USP7 loss reduced E-protein activity and increased cell growth in this setting. ([PMID 33664368](https://pubmed.ncbi.nlm.nih.gov/33664368/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## USP8
 
 Pathologist review needed — LLM-generated summary/review.
@@ -9511,6 +10029,22 @@ Pathologist review needed — LLM-generated summary/review.
 WHR1 encodes winged helix repair factor 1. It is a DNA-binding protein which is required for efficient transcription-coupled nucleotide excision repair (TC-NER). It functions as part of a TC-NER complex which assembles and interacts with RNA polymerase II (RNAPII) when it stalls at DNA lesions. TC-NER complex subunit UVSSA binds to the GTF2H1/p62 subunit of the TFIIH transcription factor complex, tethering TFIIH to the TC-NER complex. ([NCBI Gene 8859](https://www.ncbi.nlm.nih.gov/gene/8859), [UniProt P49842](https://www.uniprot.org/uniprotkb/P49842/entry)).
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+
+## WIF1
+
+Pathologist review needed — LLM-generated summary/review.
+
+WIF1 is a secreted WNT inhibitory factor that binds extracellular WNT ligands. ([WIF1 Wnt inhibitory factor 1 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/11197)). Reduced WIF1 expression has been described in human osteosarcoma. Experimental Wif1 disruption accelerated osteosarcoma development in mice. ([PMID 19307728](https://pubmed.ncbi.nlm.nih.gov/19307728/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## WNK2
+
+Pathologist review needed — LLM-generated summary/review.
+
+WNK2 is a serine/threonine kinase involved in regulation of signaling and cellular ion transport. ([WNK2 WNK lysine deficient protein kinase 2 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/65268)). Promoter methylation and reduced WNK2 expression have been documented in subsets of gliomas. Experimental WNK2 re-expression suppressed colony formation in glioma cells. ([PMID 17578925](https://pubmed.ncbi.nlm.nih.gov/17578925/), [PMID 19001526](https://pubmed.ncbi.nlm.nih.gov/19001526/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## WRN
 
@@ -9682,6 +10216,14 @@ ZBTB2 encodes zinc finger and BTB domain-containing protein 2. It participates i
 
 Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
 
+## ZBTB20
+
+Pathologist review needed — LLM-generated summary/review.
+
+ZBTB20 is a BTB zinc-finger transcription factor that regulates developmental and metabolic gene expression. ([ZBTB20 zinc finger and BTB domain containing 20 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/26137)). A comparison of human glioma expression datasets found lower ZBTB20 expression in glioblastoma relative to lower-grade gliomas. Experimental ZBTB20 restoration reduced glioblastoma cell proliferation. ([PMID 38881713](https://pubmed.ncbi.nlm.nih.gov/38881713/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
 ## ZBTB46
 
 Pathologist review needed — LLM-generated summary/review.
@@ -9695,6 +10237,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 ZBTB7A encodes zinc finger and BTB domain-containing protein 7A. Based in part on similarity, it is a transcription factor that represses the transcription of a wide range of genes involved in cell proliferation and differentiation. It negatively regulates SMAD4 transcriptional activity in the TGF-beta signaling pathway through these two mechanisms. It collaborates with transcription factors like RELA to modify the accessibility of gene transcription regulatory regions to secondary transcription factors. ([NCBI Gene 51341](https://www.ncbi.nlm.nih.gov/gene/51341), [UniProt O95365](https://www.uniprot.org/uniprotkb/O95365/entry)). Pathogenic germline variants are associated with macrocephaly, neurodevelopmental delay, lymphoid hyperplasia, and persistent fetal hemoglobin (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). Recurrent somatic ZBTB7A mutations have been reported in acute myeloid leukemia with t(8;21). ([PMID 30610028](https://pubmed.ncbi.nlm.nih.gov/30610028/)).
+
+## ZBTB7B
+
+Pathologist review needed — LLM-generated summary/review.
+
+ZBTB7B is a BTB zinc-finger transcription factor that regulates lineage differentiation and immune cell programs. ([ZBTB7B zinc finger and BTB domain containing 7B [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/51043)). Reduced ZBTB7B protein expression was documented in a human glioma tissue series. Experimental ZBTB7B restoration restrained glioma growth and increased signaling through GPR17 and CXCL10. ([PMID 41294275](https://pubmed.ncbi.nlm.nih.gov/41294275/)).
+
+Curation note (outside report text): germline_association_requires_curation.
 
 ## ZC3H7B
 
@@ -9813,6 +10363,14 @@ Curation note (outside report text): germline_association_requires_curation.
 Pathologist review needed — LLM-generated summary/review.
 
 ZNF516 encodes zinc finger protein 516. Based in part on similarity, may also play a role in the cellular response to replication stress. ([NCBI Gene 9658](https://www.ncbi.nlm.nih.gov/gene/9658), [UniProt Q92618](https://www.uniprot.org/uniprotkb/Q92618/entry)). Somatic alterations involving ZNF516 have been reported in adrenocortical carcinoma, papillary renal cell carcinoma, and clear cell renal cell carcinoma. ([PMID 26619011](https://pubmed.ncbi.nlm.nih.gov/26619011/)).
+
+Curation note (outside report text): germline_association_requires_curation.
+
+## ZNF521
+
+Pathologist review needed — LLM-generated summary/review.
+
+ZNF521 is a zinc-finger transcriptional regulator that contributes to differentiation and cell fate. ([ZNF521 zinc finger protein 521 [Homo sapiens]](https://www.ncbi.nlm.nih.gov/gene/25925)). Reduced ZNF521 expression was reported in hepatocellular carcinoma. Experimental ZNF521 restoration restrained liver cancer cell growth through regulation of RUNX2 and AKT signaling. ([PMID 32913476](https://pubmed.ncbi.nlm.nih.gov/32913476/)).
 
 Curation note (outside report text): germline_association_requires_curation.
 

@@ -1,0 +1,43 @@
+{
+  "id": "mtor-l2209v-pnet",
+  "gene_id": "HGNC:3942",
+  "label": "MTOR L2209V",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_004958.4",
+    "hgvs_c": "c.6625C>G",
+    "hgvs_p": "p.Leu2209Val",
+    "aliases": [
+      "L2209V",
+      "p.L2209V",
+      "MTOR p.Leu2209Val"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-core-mtor-pnet",
+      "sara-core-mtor-refseq"
+    ]
+  },
+  "disease_id": "atlas-v-pancreatic-neuroendocrine-tumor",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "MTOR p.Leu2209Val was identified in one metastatic pancreatic neuroendocrine tumor in a whole-genome sequencing study. The exact substitution had transforming activity in a separate focus-formation model.",
+    "source_ids": [
+      "sara-core-mtor-pnet",
+      "primary-pmid-26432419"
+    ]
+  },
+  "applicability_notes": [
+    "The functional study does not establish response to an mTOR inhibitor in this disease."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

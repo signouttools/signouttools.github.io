@@ -1,0 +1,80 @@
+{
+  "id": "HGNC:9347",
+  "symbol": "PRDM2",
+  "name": "PR/SET domain 2",
+  "ncbi_gene_id": "7799",
+  "aliases": [
+    "HUMHOXY1",
+    "KMT8",
+    "KMT8A",
+    "MTB-ZF",
+    "RIZ",
+    "RIZ1",
+    "RIZ2"
+  ],
+  "roles": [
+    "tumor_suppressor"
+  ],
+  "pathways": [],
+  "summary": {
+    "function": {
+      "text": "PRDM2 encodes a chromatin-associated regulator with an isoform capable of histone H3 lysine 9 methylation.",
+      "source_ids": [
+        "ncbi-gene-7799"
+      ]
+    },
+    "germline": {
+      "text": "Germline disease scope is pending curation.",
+      "source_ids": [
+        "ncbi-gene-7799"
+      ]
+    },
+    "somatic": {
+      "text": "An inactivating PRDM2 frameshift has been documented in microsatellite-unstable colorectal carcinoma. Correcting the mutation in a colorectal cancer model restored histone methylation and reduced tumor growth.",
+      "source_ids": [
+        "primary-pmid-29228717"
+      ]
+    }
+  },
+  "germline_status": "uncertain",
+  "germline_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "colorectal",
+      "mechanism": "An inactivating PRDM2 frameshift has been documented in microsatellite-unstable colorectal carcinoma. Correcting the mutation in a colorectal cancer model restored histone methylation and reduced tumor growth.",
+      "source_ids": [
+        "primary-pmid-29228717"
+      ]
+    }
+  ],
+  "mosaic_associations": [],
+  "panel_memberships": [],
+  "selection_reason": "SARA tumor suppressor evidence review.",
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after primary-literature review of the remaining SARA candidates.",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "report_summary": {
+    "function": {
+      "text": "PRDM2 encodes a chromatin-associated regulator with an isoform capable of histone H3 lysine 9 methylation.",
+      "source_ids": [
+        "ncbi-gene-7799"
+      ]
+    },
+    "somatic": {
+      "text": "An inactivating PRDM2 frameshift has been documented in microsatellite-unstable colorectal carcinoma. Correcting the mutation in a colorectal cancer model restored histone methylation and reduced tumor growth.",
+      "source_ids": [
+        "primary-pmid-29228717"
+      ]
+    }
+  },
+  "report_gaps": [
+    "germline_association_requires_curation"
+  ]
+}

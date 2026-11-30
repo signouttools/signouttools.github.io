@@ -1,0 +1,43 @@
+{
+  "id": "notch1-r1598p-tall",
+  "gene_id": "HGNC:7881",
+  "label": "NOTCH1 R1598P",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_017617.5",
+    "hgvs_c": "c.4793G>C",
+    "hgvs_p": "p.Arg1598Pro",
+    "aliases": [
+      "R1598P",
+      "p.R1598P",
+      "NOTCH1 p.Arg1598Pro"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-core-notch1-r1598p",
+      "sara-core-notch1-refseq"
+    ]
+  },
+  "disease_id": "atlas-h-tall",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "NOTCH1 p.Arg1598Pro affects the heterodimerization domain and has been documented in T-cell acute lymphoblastic leukemia. The substitution increased NOTCH1 signaling in reporter assays.",
+    "source_ids": [
+      "sara-core-notch1-r1598p",
+      "sara-core-notch1-hd"
+    ]
+  },
+  "applicability_notes": [
+    "Reporter activity is experimental evidence. Interpret with the other leukemia findings."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

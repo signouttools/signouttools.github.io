@@ -1,14 +1,26 @@
 """Check evidence boundaries, source decisions, disclaimers, and the stage-two hold."""
 import json,re
+from collections import Counter
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 r=load(root/'data/evidence-curation.json');genes=load(root/'data/gene-index.json');by={g['symbol']:g for g in genes};sources={s['id']:s for s in load(root/'data/sources.json')};diseases={d['id']:d for d in load(root/'data/diseases.json')};baseline=load(root/'curation/baseline.json')
 supplement=load(root/'data/hotspot-import.json') if (root/'data/hotspot-import.json').exists() else {'added_genes':[]}
 sara_review=load(root/'curation/sara-tumor-suppressor-review.json')
-sara_additions={d['gene_id'] for d in sara_review['decisions'] if d['disposition']=='added'}
+initial_sara_additions={d['gene_id'] for d in sara_review['decisions'] if d['disposition']=='added'}
+followup=sara_review['followup']
+followup_rows=followup['decisions']
+followup_ids={d['gene_id'] for d in followup_rows}
+assert len(followup_ids)==len(followup_rows)==followup['reviewed_candidates']
+assert len(followup_ids)+len(initial_sara_additions)==sara_review['discovery']['either_source_missing']
+assert not followup_ids & initial_sara_additions
+assert Counter(d['disposition'] for d in followup_rows)==followup['disposition_counts']
+assert all(d['reason'] for d in followup_rows)
+followup_additions=[d for d in followup_rows if d['disposition']=='added']
+assert Counter(role for d in followup_additions for role in d['roles'])==followup['added_role_counts']
+sara_additions=initial_sara_additions|{d['gene_id'] for d in followup_additions}
 assert sara_additions=={g['id'] for g in genes if g['selection_reason']=='SARA tumor suppressor evidence review.'}
-for d in sara_review['decisions']:
+for d in sara_review['decisions']+followup_additions:
  g=by[d['symbol']]
  assert g['id']==d['gene_id'] and set(d['roles'])<=set(g['roles'])
  assert set(d['disease_ids'])<={a['disease_id'] for a in g['somatic_associations']}

@@ -1,0 +1,41 @@
+{
+  "id": "h3c3-k28m-dmg",
+  "gene_id": "HGNC:4768",
+  "label": "H3C3 K28M",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_003531.3",
+    "hgvs_c": "c.83A>T",
+    "hgvs_p": "p.Lys28Met",
+    "aliases": [
+      "K28M",
+      "p.K28M",
+      "H3C3 p.Lys28Met"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-selector-clinvar-4530461"
+    ]
+  },
+  "disease_id": "atlas-nm-dmg",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "H3C3 p.Lys28Met, conventionally called H3.1 K27M, was documented in diffuse midline glioma. In the cited case it occurred with H3.1 G34R on the same sequencing reads.",
+    "source_ids": [
+      "sara-core-h3c3-k28m"
+    ]
+  },
+  "applicability_notes": [
+    "Interpret the exact histone gene and alteration with the midline location and histopathology."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

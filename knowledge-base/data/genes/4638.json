@@ -1,0 +1,79 @@
+{
+  "id": "HGNC:4638",
+  "symbol": "GSTP1",
+  "name": "glutathione S-transferase pi 1",
+  "ncbi_gene_id": "2950",
+  "aliases": [
+    "FAEES3",
+    "GST3",
+    "GSTP"
+  ],
+  "roles": [
+    "other"
+  ],
+  "pathways": [],
+  "summary": {
+    "function": {
+      "text": "GSTP1 encodes a glutathione S-transferase that conjugates glutathione to electrophilic compounds.",
+      "source_ids": [
+        "ncbi-gene-2950"
+      ]
+    },
+    "germline": {
+      "text": "Germline disease scope is pending curation.",
+      "source_ids": [
+        "ncbi-gene-2950"
+      ]
+    },
+    "somatic": {
+      "text": "GSTP1 CpG island hypermethylation is a documented mechanism of gene silencing in prostate carcinoma. Demethylation restored GSTP1 expression in a prostate cancer cell model.",
+      "source_ids": [
+        "primary-pmid-9788592",
+        "primary-pmid-11696442"
+      ]
+    }
+  },
+  "germline_status": "uncertain",
+  "germline_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-e-prad",
+      "mechanism": "GSTP1 CpG island hypermethylation is a documented mechanism of gene silencing in prostate carcinoma. Demethylation restored GSTP1 expression in a prostate cancer cell model.",
+      "source_ids": [
+        "primary-pmid-9788592",
+        "primary-pmid-11696442"
+      ]
+    }
+  ],
+  "mosaic_associations": [],
+  "panel_memberships": [],
+  "selection_reason": "SARA tumor suppressor evidence review.",
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after primary-literature review of the remaining SARA candidates.",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  },
+  "report_summary": {
+    "function": {
+      "text": "GSTP1 encodes a glutathione S-transferase that conjugates glutathione to electrophilic compounds.",
+      "source_ids": [
+        "ncbi-gene-2950"
+      ]
+    },
+    "somatic": {
+      "text": "GSTP1 CpG island hypermethylation is a documented mechanism of gene silencing in prostate carcinoma. Demethylation restored GSTP1 expression in a prostate cancer cell model.",
+      "source_ids": [
+        "primary-pmid-9788592",
+        "primary-pmid-11696442"
+      ]
+    }
+  },
+  "report_gaps": [
+    "germline_association_requires_curation"
+  ]
+}
