@@ -1,0 +1,47 @@
+{
+  "id": "nf1-intragenic-loss-jmml",
+  "gene_id": "HGNC:7765",
+  "label": "NF1 intragenic deletion in JMML",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "NF1 intragenic loss",
+      "NF1 deletion",
+      "NF1 loss of function"
+    ],
+    "definition": "Pathogenic intragenic NF1 deletion that disrupts gene function.",
+    "source_ids": [
+      "nci-pdq-jmml"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Exon-level DNA copy-number analysis",
+      "criterion": "Loss of an NF1 coding interval with evidence that the deletion disrupts gene function.",
+      "baseline": "Interpret using validated normalization, tumor fraction and ploidy."
+    }
+  },
+  "disease_id": "atlas-h-jmml",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "NF1 encodes neurofibromin, a negative regulator of RAS signaling. NF1 inactivation is a mechanism of RAS pathway activation in juvenile myelomonocytic leukemia (JMML). JMML may arise in individuals with constitutional NF1 variants following loss of the remaining functional allele; somatic biallelic NF1 alterations also occur. An intragenic deletion alone does not establish biallelic loss.",
+    "source_ids": [
+      "nci-pdq-jmml"
+    ]
+  },
+  "applicability_notes": [
+    "Interpret the functional effect and allelic configuration of the deletion; tumor testing alone does not establish whether an NF1 alteration is constitutional."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Initial alteration draft."
+  }
+}
