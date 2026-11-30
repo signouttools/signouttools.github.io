@@ -11,7 +11,7 @@
     "KMT3A"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [
     "mismatch repair",
@@ -79,9 +79,10 @@
     },
     {
       "disease_id": "atlas-e-ccrcc",
-      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating SETD2 sequence alterations can affect the retained allele after chromosome 3p loss in clear cell renal cell carcinoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-29656891"
       ]
     },
     {
@@ -318,9 +319,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -344,5 +345,11 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "review_notes": {
+    "text": "Inactivating SETD2 sequence alterations can affect the retained allele after chromosome 3p loss in clear cell renal cell carcinoma.",
+    "source_ids": [
+      "primary-pmid-29656891"
+    ]
+  }
 }

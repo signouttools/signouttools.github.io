@@ -15,7 +15,7 @@
     "hSNF2b"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [],
   "summary": {
@@ -101,9 +101,10 @@
     },
     {
       "disease_id": "atlas-e-scco",
-      "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review. Inactivating SMARCA4 mutations are recurrent in small cell carcinoma of the ovary, hypercalcemic type.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-24658004"
       ]
     },
     {
@@ -347,9 +348,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -376,5 +377,11 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "review_notes": {
+    "text": "Inactivating SMARCA4 mutations are recurrent in small cell carcinoma of the ovary, hypercalcemic type.",
+    "source_ids": [
+      "primary-pmid-24658004"
+    ]
+  }
 }

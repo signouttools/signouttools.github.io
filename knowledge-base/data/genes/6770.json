@@ -8,7 +8,7 @@
     "MADH4"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [],
   "summary": {
@@ -102,9 +102,10 @@
     },
     {
       "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
-      "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review. Homozygous SMAD4 deletion can inactivate TGF-beta signaling in pancreatic ductal adenocarcinoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-28720843"
       ]
     },
     {
@@ -300,14 +301,15 @@
     "reviewer": null,
     "reviewed_on": null,
     "sources_checked_on": "2026-11-30",
-    "revision": 4,
-    "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+    "revision": 5,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "review_notes": {
-    "text": "pulmonary arterial hypertension: disputed evidence (ClinGen); not presented as an established association. Separately supported conditions remain listed. Pathologist review needed — LLM-generated summary/review.",
+    "text": "pulmonary arterial hypertension: disputed evidence (ClinGen); not presented as an established association. Separately supported conditions remain listed. Pathologist review needed — LLM-generated summary/review. Homozygous SMAD4 deletion can inactivate TGF-beta signaling in pancreatic ductal adenocarcinoma.",
     "source_ids": [
-      "gencc-SGC-105392.4"
+      "gencc-SGC-105392.4",
+      "primary-pmid-28720843"
     ]
   },
   "report_summary": {

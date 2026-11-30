@@ -9,7 +9,7 @@
     "SCC3B"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [
     "mitotic spindle assembly",
@@ -64,9 +64,10 @@
     },
     {
       "disease_id": "atlas-h-mds",
-      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent somatic STAG2 mutations disrupt a component of the cohesin complex in myeloid neoplasms, including myelodysplastic neoplasms.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-23955599"
       ]
     },
     {
@@ -191,9 +192,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 2,
-    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 3,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -222,5 +223,11 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "review_notes": {
+    "text": "Recurrent somatic STAG2 mutations disrupt a component of the cohesin complex in myeloid neoplasms, including myelodysplastic neoplasms.",
+    "source_ids": [
+      "primary-pmid-23955599"
+    ]
+  }
 }

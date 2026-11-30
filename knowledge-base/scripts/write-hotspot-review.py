@@ -4,8 +4,11 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads(p.read_text())
 r=load(root/'data/hotspot-import.json');f=load(root/'data/fda-review.json');genes=load(root/'data/gene-index.json');sites=load(root/'data/hotspots.json');ds=load(root/'data/disruption-comments.json');sources={s['id']:s for s in load(root/'data/sources.json')};by={g['id']:g for g in genes}
-intake_count=sum(g['selection_reason']=='Requested alteration intake.' for g in genes)
-intake_note=f', and {intake_count} alteration-intake genes' if intake_count else ''
+supplements=[]
+for reason,label in [('Requested alteration intake.','alteration-intake'),('SARA tumor suppressor evidence review.','SARA review')]:
+ count=sum(g['selection_reason']==reason for g in genes)
+ if count:supplements.append(f'{count} {label} genes')
+intake_note=', '+', '.join(supplements[:-1])+(', ' if len(supplements)>1 else '')+'and '+supplements[-1] if supplements else ''
 def cited(section):
  return section['text']+' ('+', '.join('['+('PMID '+str(sources[s]['pmid']) if sources[s].get('pmid') else sources[s]['citation_label'])+']('+sources[s]['url']+')' for s in section['source_ids'])+').'
 text=['# Gene paragraph drafts','',r['disclaimer'],'',f'All {len(genes):,} entries remain drafts. Includes the original 1,133-gene roster, {len(r["added_genes"])} hotspot supplement genes{intake_note}. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.','']
@@ -20,5 +23,40 @@ text += ['- '+s for s in f['limitations']]
 text += ['','**Current-label check (2026-11-28).** Every row was matched to the current NDA/BLA label in DailyMed and its biomarker text was searched in Indications and Usage, the FDA-listed labeling sections, or the full label; unconfirmed rows were reviewed manually ([curation/fda-label-check.json](curation/fda-label-check.json)). Results: '+', '.join(f'{v} {k.replace("_"," ")}' for k,v in f['label_check_counts'].items())+'. Two false gene links were removed (BCR = biochemical recurrence; KIT = HEPZATO KIT product name).','','**Still not adjudicated:** row-level eligibility (tumor type, line of therapy, combinations, age, germline/somatic restriction and exact allele). A biomarker present in a label may be an exclusion or study-population descriptor. This remains a reference index, not an indication database.','','FDA sources: [companion diagnostics](https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools), [labeling biomarkers](https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling), [oncology notifications](https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications), and [current labels at Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/).','','## Added gene drafts','','| HGNC ID | Approved symbol | Source releases |','| --- | --- | --- |']
 text += [f'| {g["id"]} | [{g["symbol"]}](?q={g["symbol"]}&gene={g["id"].replace(":","%3A")}) | {", ".join(g["releases"])} |' for g in sorted(r['added_genes'],key=lambda x:x['symbol'])]
 text += ['','## Conditional disruption genes','',', '.join(d['symbol'] for d in ds)+'.','','## Files and reproducibility','','- `data/hotspots.json`: source-preserving site records, original row provenance, statistical fields and contexts, cited drafts.','- `data/hotspot-alleles.json`: all observed allele annotations and cited recurrence drafts.','- `data/hotspot-import.json`: coverage, aliases, original-file receipts, and added genes.','- `data/hotspot-index.json` / `data/hotspot-genes/`: generated compact search index and per-gene browser shards.','- `data/disruption-comments.json`: conditional loss-of-function comments.','- `data/fda-references.json` / `data/fda-review.json`: complete source-row index and unresolved label-review status.','','```sh','python3 "knowledge-base/scripts/fetch-hotspot-sources.py" /path/to/hotspot-cache','# Read-only spreadsheet import requires xlrd and openpyxl; FDA parsing requires lxml.','python3 "knowledge-base/scripts/import-hotspots.py" /path/to/hotspot-cache /path/to/draft-cache /path/to/hgnc-cache','python3 "knowledge-base/scripts/import-fda-references.py" /path/to/hotspot-cache','python3 "knowledge-base/scripts/draft-disruptions.py"','python3 "knowledge-base/scripts/link-hotspot-fda.py"','python3 "knowledge-base/scripts/prepare-report-comments.py"','python3 "knowledge-base/scripts/build-hotspot-browser.py"','python3 "knowledge-base/scripts/build-browser-data.py"','python3 "knowledge-base/scripts/write-hotspot-review.py"','node "knowledge-base/scripts/validate.mjs"','python3 "knowledge-base/scripts/validate-curation.py"','python3 "knowledge-base/scripts/validate-hotspots.py" /path/to/hotspot-cache','```','','Initial new-gene drafting additionally requires NCBI Gene ESummary JSON batches named `ncbi-extra-*.json` in the hotspot cache, the HGNC complete TSV, and the existing GenCC/UniProt source snapshots. Source-specific artifacts are not substitutes for clinical review.','','Cancer Hotspots-derived database portions are made available under [ODbL 1.0](hotspots/LICENSE-ODbL-1.0.txt), with [attribution](hotspots/ATTRIBUTION.md). Other source licenses continue to apply to their respective material.']
+sara_path = root / 'curation/sara-hotspot-review.json'
+if sara_path.exists():
+    sara = load(sara_path)
+    comparison = sara['comparison']
+    accepted = sara['accepted_records']
+    selected_genes = len({record['gene'] for record in accepted})
+    clinvar_matches = sum(bool(record['sara_clinvar_exact_rows']) for record in accepted)
+    label_counts = comparison['clinvar_label_counts']
+    oncogenic_rows = label_counts['Oncogenic'] + label_counts['Likely_oncogenic']
+    clinical_impact_rows = label_counts['Tier_I_-_Strong'] + label_counts['Tier_II_-_Potential']
+    sara_section = [
+        '## SARA hotspot review',
+        '',
+        f'SARA’s bundled hotspot tiers supplied candidates for {len(accepted)} new exact-variant comments across {selected_genes} genes. Primary studies support the individual substitution and tumor context. The comments appear under **Variant comments** with versioned RefSeq notation and the scope of the evidence. [Source locations and decisions](curation/sara-hotspot-review.json).',
+        '',
+        '| SARA tier | Input rows | Unique gene–residue pairs | Cancer Hotspots point matches | Any Cancer Hotspots position overlap | Outside imported positions |',
+        '| --- | ---: | ---: | ---: | ---: | ---: |',
+        *[
+            f'| {tier["tier"]} | {tier["input_rows"]:,} | {tier["unique_canonicalized_loci"]:,} | '
+            f'{tier["cancer_hotspots_point_matches"]:,} | {tier["cancer_hotspots_any_position_overlap"]:,} | '
+            f'{tier["no_position_overlap"]:,} |'
+            for tier in comparison['tiers']
+        ],
+        '',
+        'The tiers are nested. The comparison resolves gene symbols and unambiguous aliases. Position overlap includes splice annotations and indel intervals and does not establish an equivalent allele or transcript.',
+        '',
+        f'The GRCh37 ClinVar table contains {comparison["clinvar_rows"]:,} rows, including {oncogenic_rows:,} labeled Oncogenic or Likely oncogenic and {clinical_impact_rows:,} carrying Tier I or Tier II clinical-impact labels. SARA uses the same browser review flag for exact ClinVar matches and positions within its chosen hotspot window. Its local ClinVar rows omit condition accessions. The review matched {clinvar_matches} selected substitutions to offline rows and used the cited literature for each tumor claim. [ClinVar classification types](https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/).',
+        '',
+        'Examples include CSF3R T618I in chronic neutrophilic leukemia, FGFR4 N535K in rhabdomyosarcoma, POLE A456P and S459F in endometrial carcinoma, and EGFR G724S and C797S in the setting of osimertinib resistance. The two verified nucleotide routes to EGFR C797S have their own selectors. Lab findings are identified by model, and the resistance observations are tied to the reported inhibitor and setting.',
+        '',
+        'Residue entries without verifiable allele or tumor evidence remain candidate leads. SARA’s tumor suppressor lists contain gene symbols, and its COSMIC matrices describe mutational signatures. The ClinGen somatic oncogenicity framework distinguishes biological classification from clinical impact. [ClinGen somatic oncogenicity recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9081216/).',
+        '',
+    ]
+    fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
+    text[fda_heading:fda_heading] = sara_section
 (root/'HOTSPOT-REVIEW.md').write_text('\n'.join(text)+'\n')
 print('Wrote review report and',len(genes),'gene paragraphs')

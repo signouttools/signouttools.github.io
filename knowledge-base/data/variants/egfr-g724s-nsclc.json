@@ -1,0 +1,41 @@
+{
+  "id": "egfr-g724s-nsclc",
+  "gene_id": "HGNC:3236",
+  "label": "EGFR G724S",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_005228.5",
+    "hgvs_c": "c.2170G>A",
+    "hgvs_p": "p.Gly724Ser",
+    "aliases": [
+      "G724S",
+      "p.G724S",
+      "EGFR p.Gly724Ser"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-selector-clinvar-001861477"
+    ]
+  },
+  "disease_id": "curation-intogen-NSCLC",
+  "includes_descendants": false,
+  "interpretation_scope": "resistance_observation",
+  "comment": {
+    "text": "EGFR p.Gly724Ser has been observed after osimertinib in EGFR-mutant NSCLC. In experimental models it reduced osimertinib sensitivity in the setting of an exon 19 deletion, while the tested L858R background retained sensitivity.",
+    "source_ids": [
+      "sara-egfr-brown-2019"
+    ]
+  },
+  "applicability_notes": [
+    "When available, record the accompanying EGFR driver and prior inhibitor exposure."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Source-verified variant and disease context from the SARA hotspot review."
+  }
+}

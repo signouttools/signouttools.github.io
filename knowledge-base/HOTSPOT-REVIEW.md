@@ -6,7 +6,7 @@ Updated 2026-11-26. The user authorized stage-two drafting while unresolved stag
 
 ## Coverage
 
-- **1,308 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, and 3 alteration-intake genes.
+- **1,326 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 18 SARA review genes.
 - **432 distinct HGNC genes** from 433 submitted symbols across all three original release workbooks. **Zero unrepresented genes.**
 - **1,633 residue/indel-region records** and **4,468 source allele annotations**, each with a cited recurrence draft.
 - **112 conditional disruption/truncation comments** for genes selected for loss-of-function review. These do not classify every truncation as pathogenic.
@@ -36,6 +36,24 @@ Hotspot-site comments describe statistical recurrence. Allele comments document 
 New gene drafts use HGNC identity, NCBI/RefSeq references, reviewed UniProt/GO function, and conservative relationship-specific GenCC selection. Strong/definitive assertions require ClinGen support or agreement of two independent submitters; opposed disease/inheritance relationships are excluded from retained assertions pending review. Original assertions are retained in `data/hotspot-gene-evidence.json`.
 
 Conditional disruption comments require a relevant transcript, credible loss of function, gene/disease mechanism, and allelic-state review. Exceptions are stated for genes such as DICER1, EZH2, NOTCH1/2, RUNX1, DNMT3A, MUTYH, and TP53. Terminal neomorphic truncation mechanisms such as ASXL1 and PPM1D are excluded from this generic set. The set is an editorial selection, not an exhaustive tumor-suppressor catalog.
+
+## SARA hotspot review
+
+SARA’s bundled hotspot tiers supplied candidates for 23 new exact-variant comments across 16 genes. Primary studies support the individual substitution and tumor context. The comments appear under **Variant comments** with versioned RefSeq notation and the scope of the evidence. [Source locations and decisions](curation/sara-hotspot-review.json).
+
+| SARA tier | Input rows | Unique gene–residue pairs | Cancer Hotspots point matches | Any Cancer Hotspots position overlap | Outside imported positions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Core | 2,599 | 2,599 | 1,470 | 2,019 | 580 |
+| Broad | 6,018 | 6,018 | 1,470 | 2,020 | 3,998 |
+| Maximal | 80,140 | 80,136 | 1,470 | 2,028 | 78,108 |
+
+The tiers are nested. The comparison resolves gene symbols and unambiguous aliases. Position overlap includes splice annotations and indel intervals and does not establish an equivalent allele or transcript.
+
+The GRCh37 ClinVar table contains 348,000 rows, including 753 labeled Oncogenic or Likely oncogenic and 692 carrying Tier I or Tier II clinical-impact labels. SARA uses the same browser review flag for exact ClinVar matches and positions within its chosen hotspot window. Its local ClinVar rows omit condition accessions. The review matched 18 selected substitutions to offline rows and used the cited literature for each tumor claim. [ClinVar classification types](https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/).
+
+Examples include CSF3R T618I in chronic neutrophilic leukemia, FGFR4 N535K in rhabdomyosarcoma, POLE A456P and S459F in endometrial carcinoma, and EGFR G724S and C797S in the setting of osimertinib resistance. The two verified nucleotide routes to EGFR C797S have their own selectors. Lab findings are identified by model, and the resistance observations are tied to the reported inhibitor and setting.
+
+Residue entries without verifiable allele or tumor evidence remain candidate leads. SARA’s tumor suppressor lists contain gene symbols, and its COSMIC matrices describe mutational signatures. The ClinGen somatic oncogenicity framework distinguishes biological classification from clinical impact. [ClinGen somatic oncogenicity recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9081216/).
 
 ## FDA evidence: source index complete; current labels checked; eligibility not adjudicated
 

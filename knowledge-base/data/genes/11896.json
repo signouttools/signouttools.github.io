@@ -8,7 +8,7 @@
     "OTUD7C"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [
     "negative regulation of canonical NF-kappaB signal transduction",
@@ -55,9 +55,10 @@
     },
     {
       "disease_id": "atlas-h-dlbcl",
-      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating TNFAIP3 alterations can relieve A20-mediated inhibition of NF-kappa-B signaling in diffuse large B-cell lymphoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-19608751"
       ]
     },
     {
@@ -154,9 +155,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 2,
-    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 3,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -181,5 +182,11 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "review_notes": {
+    "text": "Inactivating TNFAIP3 alterations can relieve A20-mediated inhibition of NF-kappa-B signaling in diffuse large B-cell lymphoma.",
+    "source_ids": [
+      "primary-pmid-19608751"
+    ]
+  }
 }

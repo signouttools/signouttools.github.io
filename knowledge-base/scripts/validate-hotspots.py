@@ -33,7 +33,8 @@ for kind,records in [('site',sites),('allele',alleles),('disruption',disruptions
  for item in records:shape(item,schema['$defs'][kind],kind+':'+item['id'])
 assert len(by_site)==len(sites)==r['site_count'];assert len(by_allele)==len(alleles)==r['allele_count']
 assert len({x['gene_id'] for x in sites})==r['canonical_hotspot_gene_count']
-assert sum(g['selection_reason']!='Requested alteration intake.' for g in genes)==1133+len(r['added_genes'])
+sara_additions={d['gene_id'] for d in load(root/'curation/sara-tumor-suppressor-review.json')['decisions'] if d['disposition']=='added'}
+assert sum(g['selection_reason']!='Requested alteration intake.' and g['id'] not in sara_additions for g in genes)==1133+len(r['added_genes'])
 assert r['unrepresented_genes']==[]
 assert all(m['gene_id'] in geneids for m in r['symbol_mapping'].values())
 for receipt in r['original_files']:

@@ -9,7 +9,7 @@
     "SMARCH1"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [
     "regulation of transcription by RNA polymerase II",
@@ -55,9 +55,10 @@
     },
     {
       "disease_id": "atlas-e-ccrcc",
-      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent truncating PBRM1 mutations affect the PBAF chromatin-remodeling complex in clear cell renal cell carcinoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-21248752"
       ]
     },
     {
@@ -232,8 +233,8 @@
     "reviewer": null,
     "reviewed_on": null,
     "sources_checked_on": "2026-11-30",
-    "revision": 2,
-    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
+    "revision": 3,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -254,5 +255,11 @@
   },
   "report_gaps": [
     "germline_association_requires_curation"
-  ]
+  ],
+  "review_notes": {
+    "text": "Recurrent truncating PBRM1 mutations affect the PBAF chromatin-remodeling complex in clear cell renal cell carcinoma.",
+    "source_ids": [
+      "primary-pmid-21248752"
+    ]
+  }
 }

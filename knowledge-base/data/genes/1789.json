@@ -8,7 +8,7 @@
     "p18"
   ],
   "roles": [
-    "other"
+    "tumor_suppressor"
   ],
   "pathways": [
     "oligodendrocyte differentiation",
@@ -54,7 +54,7 @@
     },
     {
       "disease_id": "atlas-h-myeloma",
-      "mechanism": "CDKN2C deletion has been documented in multiple myeloma, including biallelic loss in a subset of tumors.",
+      "mechanism": "CDKN2C deletion has been documented in multiple myeloma, including biallelic loss in a subset of tumors. Deletion involving CDKN2C, including biallelic deletion, has been reported in plasma cell myeloma.",
       "source_ids": [
         "primary-pmid-18829482"
       ]
@@ -133,8 +133,8 @@
     "reviewer": null,
     "reviewed_on": null,
     "sources_checked_on": "2026-11-30",
-    "revision": 4,
-    "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+    "revision": 5,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -155,5 +155,11 @@
   },
   "report_gaps": [
     "germline_association_requires_curation"
-  ]
+  ],
+  "review_notes": {
+    "text": "Deletion involving CDKN2C, including biallelic deletion, has been reported in plasma cell myeloma.",
+    "source_ids": [
+      "primary-pmid-18829482"
+    ]
+  }
 }

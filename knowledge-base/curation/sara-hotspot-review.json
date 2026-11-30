@@ -1,0 +1,900 @@
+{
+  "reviewed_on": "2026-11-30",
+  "source_repository_commit": "1e979989a8579a989735926a676ead4731b02440",
+  "source_files": [
+    {
+      "path": "data/v2/core_hotspots.txt",
+      "sha256": "6abdf073179f2ee290f3bd1a22015fe3df21bb060eb64166c4d98176c8209ae1"
+    },
+    {
+      "path": "data/v2/broad_hotspots.txt",
+      "sha256": "95426fced9352558b6b4bd4297fdb3bf1297e97370764665895f0e77f7aa3b91"
+    },
+    {
+      "path": "data/v2/maximal_hotspots.txt",
+      "sha256": "628ac85dc4681ffa1fd09696f50ed3c6e667cab3aaeea89d3dca60e09bba0080"
+    },
+    {
+      "path": "data/v2/clinvar_pathogenic_hg19.tsv",
+      "sha256": "339119a305fba565e5f0eb05a3f7ab905f5d1fcec2ab0feda08b67eae569887e"
+    },
+    {
+      "path": "data/v2/core_tsg.txt",
+      "sha256": "bbe2a6c85a81e721529ac03b7484df4a7b4c4fc051517a9be2d5cd870fa107de"
+    },
+    {
+      "path": "data/v2/broad_tsg.txt",
+      "sha256": "3cbebe1fe5851ae9ef36e78893a2387e7da23b4b8bb06cca8948d77ac238f943"
+    },
+    {
+      "path": "data/v2/maximal_tsg.txt",
+      "sha256": "baf6b37e6c56dc915d297778e8f9bddf8b757ee10424d7037375581bdb65b9ae"
+    }
+  ],
+  "scope": "All three residue lists were compared with the existing Cancer Hotspots import. The bundled ClinVar rows were screened by their supplied labels. A focused set of exact alleles and relevant tumor contexts was then verified in primary studies. Report counts and limits are in HOTSPOT-REVIEW.md.",
+  "comparison": {
+    "method": "Case-insensitive current KB symbol mapping, followed by unambiguous KB aliases. Match gene plus residue for amino acid points. Broader position overlap includes splice annotations and residue numbers within reported indel intervals. These are comparisons without transcript validation.",
+    "tiers": [
+      {
+        "tier": "Core",
+        "input_rows": 2599,
+        "input_symbols": 482,
+        "unique_canonicalized_loci": 2599,
+        "cancer_hotspots_point_matches": 1470,
+        "cancer_hotspots_any_position_overlap": 2019,
+        "no_position_overlap": 580,
+        "no_overlap_at_known_kb_gene": 567
+      },
+      {
+        "tier": "Broad",
+        "input_rows": 6018,
+        "input_symbols": 939,
+        "unique_canonicalized_loci": 6018,
+        "cancer_hotspots_point_matches": 1470,
+        "cancer_hotspots_any_position_overlap": 2020,
+        "no_position_overlap": 3998,
+        "no_overlap_at_known_kb_gene": 1727
+      },
+      {
+        "tier": "Maximal",
+        "input_rows": 80140,
+        "input_symbols": 5246,
+        "unique_canonicalized_loci": 80136,
+        "cancer_hotspots_point_matches": 1470,
+        "cancer_hotspots_any_position_overlap": 2028,
+        "no_position_overlap": 78108,
+        "no_overlap_at_known_kb_gene": 19796
+      }
+    ],
+    "clinvar_rows": 348000,
+    "clinvar_label_counts": {
+      "Oncogenic": 122,
+      "Likely_oncogenic": 631,
+      "Tier_I_-_Strong": 388,
+      "Tier_II_-_Potential": 304
+    },
+    "other_clinvar_label_rows": 346555,
+    "limitations": [
+      "The three residue files do not identify reference transcripts, individual alleles, study populations, evidence citations or calls of oncogenicity. Gene and numeric position alone may conflate isoforms.",
+      "The bundled ClinVar file omits variation and condition accessions and assertion-level context. The SARA browser embeds only allele keys, with clinical and germline class flattened into the same review flag.",
+      "The TSG files list gene symbols. The COSMIC signature matrices are mutational profiles. Neither provides labeled hotspot alleles.",
+      "Screening these files and selected candidate literature does not exhaustively adjudicate every uncatalogued position or clinical database assertion."
+    ],
+    "hold_examples": [
+      {
+        "lead": "TERT residue 228 (Broad)",
+        "disposition": "Unresolved residue identity. The unannotated row cannot be equated to the noncoding C228T promoter allele."
+      },
+      {
+        "lead": "H3 histone residues 27/28",
+        "disposition": "Require gene, reference sequence and exact substitution. Histone conventional numbering can omit the initiator methionine."
+      },
+      {
+        "lead": "Existing ALK R1275Q and ACVR1 R258G literature comments",
+        "disposition": "Already have allele-specific literature notes in the matching tumor context. No duplicate comment was added."
+      }
+    ]
+  },
+  "reference_sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/",
+      "scope": "Separate germline, somatic oncogenicity and somatic clinical impact classifications."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9081216/",
+      "scope": "ClinGen/CGC/VICC somatic oncogenicity recommendations."
+    },
+    {
+      "url": "https://genome.ucsc.edu/cgi-bin/hgTables?db=hg19&hgta_group=genes&hgta_track=refGene&hgta_table=refGene",
+      "scope": "RefSeq coding positions on GRCh37, used for the selected-allele offline cross-reference."
+    }
+  ],
+  "clinvar_cross_reference": "Where a single version-matched GRCh37 RefSeq coding placement was available in the UCSC refGene snapshot, selected substitutions were compared by chromosome, position, reference and alternate against SARA’s local file. An empty list denotes no verified match by this cross-reference. The classifications recorded here are SARA snapshot values.",
+  "accepted_records": [
+    {
+      "gene": "ACVR1",
+      "protein_shorthand": "G356D",
+      "protein_hgvs": "p.Gly356Asp",
+      "transcript": "NM_001105.5",
+      "coding_hgvs": "c.1067G>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "acvr1-g356d-dmg",
+      "disease_id": "atlas-nm-dmg",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Primary abstract, exact amino acid substitution and somatic tumor cohort."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "2",
+          "pos": "158617589",
+          "ref": "C",
+          "alt": "T",
+          "classification": "Pathogenic",
+          "review_status": "criteria_provided,_multiple_submitters,_no_conflicts"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-24705252"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-18310"
+      ]
+    },
+    {
+      "gene": "ALK",
+      "protein_shorthand": "I1171T",
+      "protein_hgvs": "p.Ile1171Thr",
+      "transcript": "NM_004304.5",
+      "coding_hgvs": "c.3512T>C",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "alk-i1171t-nsclc",
+      "disease_id": "curation-intogen-NSCLC",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Results and Figures 2–3, paired clinical specimens and mutant cell assays."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "2",
+          "pos": "29445213",
+          "ref": "A",
+          "alt": "G",
+          "classification": "Pathogenic",
+          "review_status": "no_assertion_criteria_provided"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-alk-katayama-2014"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-545115"
+      ]
+    },
+    {
+      "gene": "ALK",
+      "protein_shorthand": "V1180L",
+      "protein_hgvs": "p.Val1180Leu",
+      "transcript": "NM_004304.5",
+      "coding_hgvs": "c.3538G>C",
+      "sara_tiers": [
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "alk-v1180l-nsclc",
+      "disease_id": "curation-intogen-NSCLC",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Results and Figures 1 and 3, in vitro selection and mutant cell assays. FDA analytical table for the allele identifier."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "2",
+          "pos": "29443679",
+          "ref": "C",
+          "alt": "G",
+          "classification": "Likely_pathogenic",
+          "review_status": "no_assertion_criteria_provided"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-alk-katayama-2014"
+      ],
+      "identity_source_ids": [
+        "sara-fda-alk-v1180l-hgvs"
+      ]
+    },
+    {
+      "gene": "CD79B",
+      "protein_shorthand": "Y196H",
+      "protein_hgvs": "p.Tyr196His",
+      "transcript": "NM_000626.4",
+      "coding_hgvs": "c.586T>C",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "cd79b-y196h-dlbcl",
+      "disease_id": "atlas-h-dlbcl",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Results and Figure 3, TMD8 Y196H, CD79B reconstitution and surface IgM."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "17",
+          "pos": "62006799",
+          "ref": "A",
+          "alt": "G",
+          "classification": "Likely_pathogenic",
+          "review_status": "no_assertion_criteria_provided"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-20054396"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-2573989"
+      ]
+    },
+    {
+      "gene": "CSF3R",
+      "protein_shorthand": "T618I",
+      "protein_hgvs": "p.Thr618Ile",
+      "transcript": "NM_000760.4",
+      "coding_hgvs": "c.1853C>T",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "csf3r-t618i-cnl",
+      "disease_id": "atlas-h-cnl",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Primary abstract and Figures 1–2, exact allele in CNL and Ba/F3 transformation."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "1",
+          "pos": "36933434",
+          "ref": "G",
+          "alt": "A",
+          "classification": "Pathogenic/Likely_pathogenic",
+          "review_status": "criteria_provided,_multiple_submitters,_no_conflicts"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-23656643"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-208339"
+      ]
+    },
+    {
+      "gene": "EGFR",
+      "protein_shorthand": "G724S",
+      "protein_hgvs": "p.Gly724Ser",
+      "transcript": "NM_005228.5",
+      "coding_hgvs": "c.2170G>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "egfr-g724s-nsclc",
+      "disease_id": "curation-intogen-NSCLC",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Results and Figures 2–3, exon 19 deletion and L858R model comparison and patient samples."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "7",
+          "pos": "55241722",
+          "ref": "G",
+          "alt": "A",
+          "classification": "Tier_I_-_Strong",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-egfr-brown-2019"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-001861477"
+      ]
+    },
+    {
+      "gene": "EGFR",
+      "protein_shorthand": "C797S",
+      "protein_hgvs": "p.Cys797Ser",
+      "transcript": "NM_005228.5",
+      "coding_hgvs": "c.2389T>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "egfr-c797s-2389-nsclc",
+      "disease_id": "curation-intogen-NSCLC",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Thress et al., clinical and functional results. Liquid biopsy cohort, Figure 2B and results for each nucleotide substitution."
+      ],
+      "sara_clinvar_exact_rows": [],
+      "primary_evidence_source_ids": [
+        "primary-pmid-25939061",
+        "sara-egfr-liquid-2021"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-376342"
+      ]
+    },
+    {
+      "gene": "EGFR",
+      "protein_shorthand": "C797S",
+      "protein_hgvs": "p.Cys797Ser",
+      "transcript": "NM_005228.5",
+      "coding_hgvs": "c.2390G>C",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "egfr-c797s-2390-nsclc",
+      "disease_id": "curation-intogen-NSCLC",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Thress et al., clinical and functional results. Liquid biopsy cohort, Figure 2B and results for each nucleotide substitution."
+      ],
+      "sara_clinvar_exact_rows": [],
+      "primary_evidence_source_ids": [
+        "primary-pmid-25939061",
+        "sara-egfr-liquid-2021"
+      ],
+      "identity_source_ids": [
+        "sara-egfr-liquid-2021",
+        "sara-selector-clinvar-3257908"
+      ]
+    },
+    {
+      "gene": "ERBB2",
+      "protein_shorthand": "L755S",
+      "protein_hgvs": "p.Leu755Ser",
+      "transcript": "NM_004448.4",
+      "coding_hgvs": "c.2264T>C",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "erbb2-l755s-breast",
+      "disease_id": "curation-intogen-BRCA",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Primary abstract, mutant-specific lapatinib resistance and functional characterization."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "17",
+          "pos": "37880220",
+          "ref": "T",
+          "alt": "C",
+          "classification": "Oncogenic",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-23220880"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-376035"
+      ]
+    },
+    {
+      "gene": "FGFR1",
+      "protein_shorthand": "N546K",
+      "protein_hgvs": "p.Asn546Lys",
+      "transcript": "NM_023110.3",
+      "coding_hgvs": "c.1638C>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "fgfr1-n546k-plgg",
+      "disease_id": "kb-pediatric-low-grade-glial-glioneuronal",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Results, Figure 1 and Supplementary Data S2, exact FGFR1 kinase-domain variants in the pediatric cohort."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "8",
+          "pos": "38274849",
+          "ref": "G",
+          "alt": "T",
+          "classification": "Pathogenic",
+          "review_status": "criteria_provided,_multiple_submitters,_no_conflicts"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-fgfr1-plgg-2025"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-004668850"
+      ]
+    },
+    {
+      "gene": "FGFR1",
+      "protein_shorthand": "K656E",
+      "protein_hgvs": "p.Lys656Glu",
+      "transcript": "NM_023110.3",
+      "coding_hgvs": "c.1966A>G",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "fgfr1-k656e-plgg",
+      "disease_id": "kb-pediatric-low-grade-glial-glioneuronal",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Results, Figure 1 and Supplementary Data S2, exact FGFR1 kinase-domain variants in the pediatric cohort."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "8",
+          "pos": "38272308",
+          "ref": "T",
+          "alt": "C",
+          "classification": "Pathogenic",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-fgfr1-plgg-2025"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-006253904"
+      ]
+    },
+    {
+      "gene": "FGFR4",
+      "protein_shorthand": "N535K",
+      "protein_hgvs": "p.Asn535Lys",
+      "transcript": "NM_213647.3",
+      "coding_hgvs": "c.1605C>G",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "fgfr4-n535k-rms",
+      "disease_id": "atlas-nm-rms",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Results, Table 2 and Figures 4–6, exact mutant in tumors and experimental assays."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "5",
+          "pos": "176522416",
+          "ref": "C",
+          "alt": "G",
+          "classification": "Oncogenic",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-19809159"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000419077"
+      ]
+    },
+    {
+      "gene": "JAK2",
+      "protein_shorthand": "V617F",
+      "protein_hgvs": "p.Val617Phe",
+      "transcript": "NM_004972.4",
+      "coding_hgvs": "c.1849G>T",
+      "sara_tiers": [
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "jak2-v617f-pv",
+      "disease_id": "atlas-h-pv",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Levine et al., Results, V617F in polycythemia vera. Lu et al., Figures 1–3, cytokine receptor-dependent transformation in Ba/F3 cells."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "9",
+          "pos": "5073770",
+          "ref": "G",
+          "alt": "T",
+          "classification": "Pathogenic/Likely_pathogenic",
+          "review_status": "criteria_provided,_multiple_submitters,_no_conflicts"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-15837627",
+        "sara-jak2-v617f-receptor-model"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000015769"
+      ]
+    },
+    {
+      "gene": "JAK2",
+      "protein_shorthand": "R683G",
+      "protein_hgvs": "p.Arg683Gly",
+      "transcript": "NM_004972.4",
+      "coding_hgvs": "c.2047A>G",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "jak2-r683g-down-syndrome-ball",
+      "disease_id": "atlas-h-ball",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Primary abstract, Down syndrome ALL cohort and functional studies of the R683G allele."
+      ],
+      "sara_clinvar_exact_rows": [],
+      "primary_evidence_source_ids": [
+        "primary-pmid-18927438"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000443966"
+      ]
+    },
+    {
+      "gene": "KIT",
+      "protein_shorthand": "T670I",
+      "protein_hgvs": "p.Thr670Ile",
+      "transcript": "NM_000222.3",
+      "coding_hgvs": "c.2009C>T",
+      "sara_tiers": [
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "kit-t670i-gist",
+      "disease_id": "atlas-s-gist",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Results and secondary KIT mutation data in progressing GIST specimens."
+      ],
+      "sara_clinvar_exact_rows": [],
+      "primary_evidence_source_ids": [
+        "sara-kit-antonescu-2005"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-376058"
+      ]
+    },
+    {
+      "gene": "NSD2",
+      "protein_shorthand": "E1099K",
+      "protein_hgvs": "p.Glu1099Lys",
+      "transcript": "NM_001042424.3",
+      "coding_hgvs": "c.3295G>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "nsd2-e1099k-pediatric-all",
+      "disease_id": "refseq-tumor-3c15c755a555",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Results and Figure 1, paired pediatric ALL specimens and variant functional data. The independent selector source supplies the versioned allele notation."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "4",
+          "pos": "1962801",
+          "ref": "G",
+          "alt": "A",
+          "classification": "Tier_II_-_Potential",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-32332049"
+      ],
+      "identity_source_ids": [
+        "sara-nsd2-e1099k-notation"
+      ]
+    },
+    {
+      "gene": "POLE",
+      "protein_shorthand": "A456P",
+      "protein_hgvs": "p.Ala456Pro",
+      "transcript": "NM_006231.4",
+      "coding_hgvs": "c.1366G>C",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "pole-a456p-endometrial",
+      "disease_id": "refseq-tumor-c266a271d920",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Table 1, exact substitutions, coding notation, cohort observations and POLE mutational signature."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "12",
+          "pos": "133249857",
+          "ref": "C",
+          "alt": "G",
+          "classification": "Tier_I_-_Strong",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-pole-leon-castillo-2020"
+      ],
+      "identity_source_ids": [
+        "sara-pole-leon-castillo-2020",
+        "sara-pole-refseq"
+      ]
+    },
+    {
+      "gene": "POLE",
+      "protein_shorthand": "S459F",
+      "protein_hgvs": "p.Ser459Phe",
+      "transcript": "NM_006231.4",
+      "coding_hgvs": "c.1376C>T",
+      "sara_tiers": [
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "pole-s459f-endometrial",
+      "disease_id": "refseq-tumor-c266a271d920",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Table 1, exact substitutions, coding notation, cohort observations and POLE mutational signature."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "12",
+          "pos": "133249847",
+          "ref": "G",
+          "alt": "A",
+          "classification": "Pathogenic",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-pole-leon-castillo-2020"
+      ],
+      "identity_source_ids": [
+        "sara-pole-leon-castillo-2020",
+        "sara-pole-refseq"
+      ]
+    },
+    {
+      "gene": "SMO",
+      "protein_shorthand": "D473H",
+      "protein_hgvs": "p.Asp473His",
+      "transcript": "NM_005631.5",
+      "coding_hgvs": "c.1417G>C",
+      "sara_tiers": [
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "smo-d473h-medulloblastoma",
+      "disease_id": "atlas-nm-mb",
+      "evidence_type": "resistance_observation",
+      "source_locations": [
+        "Figures 1–3 and Results, paired tumor sampling and functional studies."
+      ],
+      "sara_clinvar_exact_rows": [],
+      "primary_evidence_source_ids": [
+        "primary-pmid-19726788"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000431122"
+      ]
+    },
+    {
+      "gene": "PTPN11",
+      "protein_shorthand": "D61Y",
+      "protein_hgvs": "p.Asp61Tyr",
+      "transcript": "NM_002834.5",
+      "coding_hgvs": "c.181G>T",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "ptpn11-d61y-jmml",
+      "disease_id": "atlas-h-jmml",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Results and mutation spectrum figure, exact substitution in the JMML cohort."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "12",
+          "pos": "112888165",
+          "ref": "G",
+          "alt": "T",
+          "classification": "Tier_I_-_Strong",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-ptpn11-tartaglia-2006"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000215649"
+      ]
+    },
+    {
+      "gene": "PTPN11",
+      "protein_shorthand": "E76K",
+      "protein_hgvs": "p.Glu76Lys",
+      "transcript": "NM_002834.5",
+      "coding_hgvs": "c.226G>A",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": true,
+      "prior_cancer_hotspots_allele_match": true,
+      "record_id": "ptpn11-e76k-jmml",
+      "disease_id": "atlas-h-jmml",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Results and mutation spectrum figure, exact substitution in the JMML cohort."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "12",
+          "pos": "112888210",
+          "ref": "G",
+          "alt": "A",
+          "classification": "Oncogenic",
+          "review_status": "criteria_provided,_single_submitter"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-ptpn11-tartaglia-2006"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-000014264"
+      ]
+    },
+    {
+      "gene": "STAT6",
+      "protein_shorthand": "D419G",
+      "protein_hgvs": "p.Asp419Gly",
+      "transcript": "NM_003153.5",
+      "coding_hgvs": "c.1256A>G",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "stat6-d419g-fl",
+      "disease_id": "atlas-h-fl",
+      "evidence_type": "biological",
+      "source_locations": [
+        "Results and reporter assays, exact D419G substitution and IL-4-induced activity."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "12",
+          "pos": "57496661",
+          "ref": "T",
+          "alt": "C",
+          "classification": "Pathogenic",
+          "review_status": "no_assertion_criteria_provided"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "primary-pmid-25428220"
+      ],
+      "identity_source_ids": [
+        "sara-selector-clinvar-2582687"
+      ]
+    },
+    {
+      "gene": "STAT5B",
+      "protein_shorthand": "Y665F",
+      "protein_hgvs": "p.Tyr665Phe",
+      "transcript": "NM_012448.4",
+      "coding_hgvs": "c.1994A>T",
+      "sara_tiers": [
+        "core",
+        "broad",
+        "maximal"
+      ],
+      "prior_cancer_hotspots_point_match": false,
+      "prior_cancer_hotspots_allele_match": false,
+      "record_id": "stat5b-y665f-tpll",
+      "disease_id": "atlas-h-tpll",
+      "evidence_type": "observation",
+      "source_locations": [
+        "Tables 1–2, two confirmed somatic Y665F cases. Separate variant table supplies coding notation."
+      ],
+      "sara_clinvar_exact_rows": [
+        {
+          "chrom": "17",
+          "pos": "40359659",
+          "ref": "T",
+          "alt": "A",
+          "classification": "Tier_II_-_Potential",
+          "review_status": "no_assertion_criteria_provided"
+        }
+      ],
+      "primary_evidence_source_ids": [
+        "sara-stat5b-tpll-2014"
+      ],
+      "identity_source_ids": [
+        "sara-stat5b-y665f-notation",
+        "sara-stat5b-refseq"
+      ]
+    }
+  ]
+}

@@ -2743,6 +2743,84 @@
     ]
   },
   {
+    "id": "HGNC:20250",
+    "symbol": "AJUBA",
+    "name": "ajuba LIM protein",
+    "ncbi_gene_id": "84962",
+    "aliases": [
+      "JUB",
+      "MGC15563"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "AJUBA is a LIM-domain scaffold that links cell adhesion with signal transduction and contributes to cell-cycle regulation.",
+        "source_ids": [
+          "ncbi-gene-84962"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-84962"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating AJUBA alterations occur in head and neck squamous cell carcinoma, with loss of AJUBA protein documented in mutant experimental models.",
+        "source_ids": [
+          "primary-pmid-25631445",
+          "primary-pmid-28126323"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-intogen-HNSC",
+        "mechanism": "Recurrent inactivating AJUBA alterations occur in head and neck squamous cell carcinoma, with loss of AJUBA protein documented in mutant experimental models.",
+        "source_ids": [
+          "primary-pmid-25631445",
+          "primary-pmid-28126323"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "AJUBA is a LIM-domain scaffold that links cell adhesion with signal transduction and contributes to cell-cycle regulation.",
+        "source_ids": [
+          "ncbi-gene-84962"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating AJUBA alterations occur in head and neck squamous cell carcinoma, with loss of AJUBA protein documented in mutant experimental models.",
+        "source_ids": [
+          "primary-pmid-25631445",
+          "primary-pmid-28126323"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:391",
     "symbol": "AKT1",
     "name": "AKT serine/threonine kinase 1",
@@ -6317,7 +6395,7 @@
       "SMARCF1"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "transcription initiation-coupled chromatin remodeling",
@@ -6385,9 +6463,10 @@
       },
       {
         "disease_id": "atlas-e-ovclear",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating ARID1A mutations disrupt the BAF chromatin-remodeling complex in ovarian clear cell carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-20826764"
         ]
       },
       {
@@ -6809,8 +6888,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 3,
-      "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+      "revision": 4,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -6836,7 +6915,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating ARID1A mutations disrupt the BAF chromatin-remodeling complex in ovarian clear cell carcinoma.",
+      "source_ids": [
+        "primary-pmid-20826764"
+      ]
+    }
   },
   {
     "id": "HGNC:18040",
@@ -7130,7 +7215,7 @@
       "p200"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "regulation of transcription by RNA polymerase II",
@@ -7177,10 +7262,11 @@
     "somatic_associations": [
       {
         "disease_id": "atlas-v-hepatocellular-carcinoma",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent inactivating ARID2 mutations affect the PBAF chromatin-remodeling complex in hepatocellular carcinoma.",
         "source_ids": [
           "atlas-draft",
-          "intogen-20240920"
+          "intogen-20240920",
+          "primary-pmid-21822264"
         ]
       },
       {
@@ -7361,9 +7447,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -7388,7 +7474,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Recurrent inactivating ARID2 mutations affect the PBAF chromatin-remodeling complex in hepatocellular carcinoma.",
+      "source_ids": [
+        "primary-pmid-21822264"
+      ]
+    }
   },
   {
     "id": "HGNC:3031",
@@ -13252,6 +13344,81 @@
         "source_ids": [
           "atlas-draft",
           "primary-pmid-16896311"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
+    "id": "HGNC:1004",
+    "symbol": "BCL7A",
+    "name": "BAF chromatin remodeling complex subunit BCL7A",
+    "ncbi_gene_id": "605",
+    "aliases": [
+      "BCL7",
+      "SMARCJ1"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "BCL7A is a component of mammalian SWI/SNF chromatin-remodeling complexes and participates in their interaction with nucleosomes.",
+        "source_ids": [
+          "ncbi-gene-605"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-605"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent amino-terminal BCL7A mutations in diffuse large B-cell lymphoma impair association with the SWI/SNF chromatin-remodeling complex and diminish its growth-suppressive activity in experimental models.",
+        "source_ids": [
+          "primary-pmid-32576963"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-dlbcl",
+        "mechanism": "Recurrent amino-terminal BCL7A mutations in diffuse large B-cell lymphoma impair association with the SWI/SNF chromatin-remodeling complex and diminish its growth-suppressive activity in experimental models.",
+        "source_ids": [
+          "primary-pmid-32576963"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "BCL7A is a component of mammalian SWI/SNF chromatin-remodeling complexes and participates in their interaction with nucleosomes.",
+        "source_ids": [
+          "ncbi-gene-605"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent amino-terminal BCL7A mutations in diffuse large B-cell lymphoma impair association with the SWI/SNF chromatin-remodeling complex and diminish its growth-suppressive activity in experimental models.",
+        "source_ids": [
+          "primary-pmid-32576963"
         ]
       }
     },
@@ -21285,7 +21452,7 @@
       "uvomorulin"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "positive regulation of DNA-templated transcription",
@@ -21332,9 +21499,10 @@
     "somatic_associations": [
       {
         "disease_id": "atlas-v-gastric-adenocarcinoma",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating CDH1 alterations affect E-cadherin-mediated adhesion in gastric adenocarcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-25583476"
         ]
       },
       {
@@ -21453,8 +21621,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 2,
-      "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -21481,7 +21649,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating CDH1 alterations affect E-cadherin-mediated adhesion in gastric adenocarcinoma.",
+      "source_ids": [
+        "primary-pmid-25583476"
+      ]
+    }
   },
   {
     "id": "HGNC:1750",
@@ -23957,7 +24131,7 @@
       "p18"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "oligodendrocyte differentiation",
@@ -24003,7 +24177,7 @@
       },
       {
         "disease_id": "atlas-h-myeloma",
-        "mechanism": "CDKN2C deletion has been documented in multiple myeloma, including biallelic loss in a subset of tumors.",
+        "mechanism": "CDKN2C deletion has been documented in multiple myeloma, including biallelic loss in a subset of tumors. Deletion involving CDKN2C, including biallelic deletion, has been reported in plasma cell myeloma.",
         "source_ids": [
           "primary-pmid-18829482"
         ]
@@ -24082,8 +24256,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 4,
-      "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+      "revision": 5,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -24104,7 +24278,13 @@
     },
     "report_gaps": [
       "germline_association_requires_curation"
-    ]
+    ],
+    "review_notes": {
+      "text": "Deletion involving CDKN2C, including biallelic deletion, has been reported in plasma cell myeloma.",
+      "source_ids": [
+        "primary-pmid-18829482"
+      ]
+    }
   },
   {
     "id": "HGNC:1806",
@@ -27850,6 +28030,94 @@
     ]
   },
   {
+    "id": "HGNC:2200",
+    "symbol": "COL2A1",
+    "name": "collagen type II alpha 1 chain",
+    "ncbi_gene_id": "1280",
+    "aliases": [
+      "AOM",
+      "SEDC",
+      "STL1"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "COL2A1 encodes the alpha-1 chain of type II collagen, a major structural component of cartilage and the vitreous.",
+        "source_ids": [
+          "ncbi-gene-1280"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional COL2A1 variants cause a spectrum of type II collagen disorders, including COL2A1-related Stickler syndrome and spondyloepiphyseal dysplasia congenita.",
+        "source_ids": [
+          "genereviews-type-ii-collagen"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent somatic COL2A1 sequence and structural alterations affect type II collagen in chondrosarcoma.",
+        "source_ids": [
+          "primary-pmid-23770606"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "kb-col2a1-disorders",
+        "mechanism": "Pathogenic constitutional COL2A1 variants cause a spectrum of type II collagen disorders, including COL2A1-related Stickler syndrome and spondyloepiphyseal dysplasia congenita.",
+        "source_ids": [
+          "genereviews-type-ii-collagen"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-nm-chondro",
+        "mechanism": "Recurrent somatic COL2A1 sequence and structural alterations affect type II collagen in chondrosarcoma.",
+        "source_ids": [
+          "primary-pmid-23770606"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "COL2A1 encodes the alpha-1 chain of type II collagen, a major structural component of cartilage and the vitreous.",
+        "source_ids": [
+          "ncbi-gene-1280"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional COL2A1 variants cause a spectrum of type II collagen disorders, including COL2A1-related Stickler syndrome and spondyloepiphyseal dysplasia congenita.",
+        "source_ids": [
+          "genereviews-type-ii-collagen"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent somatic COL2A1 sequence and structural alterations affect type II collagen in chondrosarcoma.",
+        "source_ids": [
+          "primary-pmid-23770606"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
     "id": "HGNC:2213",
     "symbol": "COL6A3",
     "name": "collagen type VI alpha 3 chain",
@@ -30651,6 +30919,82 @@
     "report_gaps": []
   },
   {
+    "id": "HGNC:19085",
+    "symbol": "CTDNEP1",
+    "name": "CTD nuclear envelope phosphatase 1",
+    "ncbi_gene_id": "23399",
+    "aliases": [
+      "DULLARD",
+      "HSA011916",
+      "NET56"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "CTDNEP1 is a nuclear-envelope phosphatase that acts with NEP1R1 to regulate lipin phosphorylation and lipid metabolism.",
+        "source_ids": [
+          "ncbi-gene-23399"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-23399"
+        ]
+      },
+      "somatic": {
+        "text": "Inactivating CTDNEP1 alterations occur in a subset of group 3 medulloblastomas. CTDNEP1 loss promoted genomic instability and MYC amplification in experimental models.",
+        "source_ids": [
+          "primary-pmid-36765089"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-nm-mb",
+        "mechanism": "Inactivating CTDNEP1 alterations occur in a subset of group 3 medulloblastomas. CTDNEP1 loss promoted genomic instability and MYC amplification in experimental models.",
+        "source_ids": [
+          "primary-pmid-36765089"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "CTDNEP1 is a nuclear-envelope phosphatase that acts with NEP1R1 to regulate lipin phosphorylation and lipid metabolism.",
+        "source_ids": [
+          "ncbi-gene-23399"
+        ]
+      },
+      "somatic": {
+        "text": "Inactivating CTDNEP1 alterations occur in a subset of group 3 medulloblastomas. CTDNEP1 loss promoted genomic instability and MYC amplification in experimental models.",
+        "source_ids": [
+          "primary-pmid-36765089"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:2505",
     "symbol": "CTLA4",
     "name": "cytotoxic T-lymphocyte associated protein 4",
@@ -32989,6 +33333,96 @@
     "report_gaps": [
       "germline_association_requires_curation"
     ]
+  },
+  {
+    "id": "HGNC:2701",
+    "symbol": "DCC",
+    "name": "DCC netrin 1 receptor",
+    "ncbi_gene_id": "1630",
+    "aliases": [
+      "IGDCC1",
+      "NTN1R1"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "DCC is a receptor for netrin-1 that guides axons and can promote apoptosis in the absence of ligand.",
+        "source_ids": [
+          "ncbi-gene-1630"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional DCC variants can cause congenital mirror movements.",
+        "source_ids": [
+          "genereviews-mirror-movements"
+        ]
+      },
+      "somatic": {
+        "text": "DCC loss and disruption have been documented in colorectal carcinoma. Experimental impairment of DCC-dependent apoptosis promoted intestinal tumor progression in mice.",
+        "source_ids": [
+          "primary-pmid-2294591",
+          "primary-pmid-22158121"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "gencc-MONDO-0013790",
+        "mechanism": "Heterozygous pathogenic constitutional DCC variants can cause congenital mirror movements.",
+        "source_ids": [
+          "genereviews-mirror-movements"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "colorectal",
+        "mechanism": "DCC loss and disruption have been documented in colorectal carcinoma. Experimental impairment of DCC-dependent apoptosis promoted intestinal tumor progression in mice.",
+        "source_ids": [
+          "primary-pmid-2294591",
+          "primary-pmid-22158121"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "DCC is a receptor for netrin-1 that guides axons and can promote apoptosis in the absence of ligand.",
+        "source_ids": [
+          "ncbi-gene-1630"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional DCC variants can cause congenital mirror movements.",
+        "source_ids": [
+          "genereviews-mirror-movements"
+        ]
+      },
+      "somatic": {
+        "text": "DCC loss and disruption have been documented in colorectal carcinoma. Experimental impairment of DCC-dependent apoptosis promoted intestinal tumor progression in mice.",
+        "source_ids": [
+          "primary-pmid-2294591",
+          "primary-pmid-22158121"
+        ]
+      }
+    },
+    "report_gaps": []
   },
   {
     "id": "HGNC:17642",
@@ -37449,6 +37883,82 @@
         "text": "Somatic alterations involving E2F3 have been reported in urothelial carcinoma.",
         "source_ids": [
           "atlas-draft"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
+    "id": "HGNC:3126",
+    "symbol": "EBF1",
+    "name": "EBF transcription factor 1",
+    "ncbi_gene_id": "1879",
+    "aliases": [
+      "COE1",
+      "EBF",
+      "OLF1"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "EBF1 is a transcription factor that establishes and maintains B-cell identity by regulating genes required for B-cell differentiation.",
+        "source_ids": [
+          "ncbi-gene-1879"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-1879"
+        ]
+      },
+      "somatic": {
+        "text": "Somatic EBF1 deletions have been documented in B-cell acute lymphoblastic leukemia, where they can disrupt a transcriptional program needed for B-cell differentiation.",
+        "source_ids": [
+          "primary-pmid-17344859"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-ball",
+        "mechanism": "Somatic EBF1 deletions have been documented in B-cell acute lymphoblastic leukemia, where they can disrupt a transcriptional program needed for B-cell differentiation.",
+        "source_ids": [
+          "primary-pmid-17344859"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "EBF1 is a transcription factor that establishes and maintains B-cell identity by regulating genes required for B-cell differentiation.",
+        "source_ids": [
+          "ncbi-gene-1879"
+        ]
+      },
+      "somatic": {
+        "text": "Somatic EBF1 deletions have been documented in B-cell acute lymphoblastic leukemia, where they can disrupt a transcriptional program needed for B-cell differentiation.",
+        "source_ids": [
+          "primary-pmid-17344859"
         ]
       }
     },
@@ -45420,7 +45930,8 @@
       "KMT6A"
     ],
     "roles": [
-      "other"
+      "oncogene",
+      "tumor_suppressor"
     ],
     "pathways": [],
     "summary": {
@@ -45470,9 +45981,10 @@
       },
       {
         "disease_id": "atlas-h-fl",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent activating substitutions of EZH2 occur in follicular lymphoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-20081860"
         ]
       },
       {
@@ -45522,6 +46034,13 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-h-mds",
+        "mechanism": "Inactivating EZH2 mutations occur in myeloid neoplasms.",
+        "source_ids": [
+          "primary-pmid-20601953"
         ]
       }
     ],
@@ -45591,8 +46110,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 2,
-      "change_note": "Integrated distinct, source-supported claims from the final submitted-description review.",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -45618,7 +46137,14 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating EZH2 mutations occur in myeloid neoplasms. Recurrent activating substitutions of EZH2 occur in follicular lymphoma.",
+      "source_ids": [
+        "primary-pmid-20601953",
+        "primary-pmid-20081860"
+      ]
+    }
   },
   {
     "id": "HGNC:33738",
@@ -48437,7 +48963,7 @@
       "SEL10"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "lipid homeostasis",
@@ -48506,9 +49032,10 @@
       },
       {
         "disease_id": "atlas-h-tall",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating FBXW7 mutations have been reported in T-cell acute lymphoblastic leukemia.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-19245433"
         ]
       },
       {
@@ -48718,8 +49245,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 2,
-      "change_note": "Integrated distinct, source-supported claims from the final submitted-description review.",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -48746,7 +49273,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating FBXW7 mutations have been reported in T-cell acute lymphoblastic leukemia.",
+      "source_ids": [
+        "primary-pmid-19245433"
+      ]
+    }
   },
   {
     "id": "HGNC:18562",
@@ -50985,6 +51518,13 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-nm-rms",
+        "mechanism": "Activating FGFR4 kinase-domain substitutions were identified and functionally studied in rhabdomyosarcoma.",
+        "source_ids": [
+          "primary-pmid-19809159"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -51251,6 +51791,81 @@
       }
     },
     "report_gaps": []
+  },
+  {
+    "id": "HGNC:3701",
+    "symbol": "FHIT",
+    "name": "fragile histidine triad diadenosine triphosphatase",
+    "ncbi_gene_id": "2272",
+    "aliases": [
+      "AP3Aase",
+      "FRA3B"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "FHIT encodes a histidine-triad nucleotide hydrolase. The gene spans the common fragile site FRA3B on chromosome 3p14.2.",
+        "source_ids": [
+          "ncbi-gene-2272"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-2272"
+        ]
+      },
+      "somatic": {
+        "text": "FHIT protein loss has been documented in non-small cell lung carcinoma and preinvasive bronchial lesions. The gene lies in a region prone to structural breakage.",
+        "source_ids": [
+          "primary-pmid-9823304"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-intogen-NSCLC",
+        "mechanism": "FHIT protein loss has been documented in non-small cell lung carcinoma and preinvasive bronchial lesions. The gene lies in a region prone to structural breakage.",
+        "source_ids": [
+          "primary-pmid-9823304"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "FHIT encodes a histidine-triad nucleotide hydrolase. The gene spans the common fragile site FRA3B on chromosome 3p14.2.",
+        "source_ids": [
+          "ncbi-gene-2272"
+        ]
+      },
+      "somatic": {
+        "text": "FHIT protein loss has been documented in non-small cell lung carcinoma and preinvasive bronchial lesions. The gene lies in a region prone to structural breakage.",
+        "source_ids": [
+          "primary-pmid-9823304"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
   },
   {
     "id": "HGNC:3703",
@@ -53888,7 +54503,7 @@
       "FUBP"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "regulation of transcription by RNA polymerase II",
@@ -53920,9 +54535,10 @@
     "somatic_associations": [
       {
         "disease_id": "atlas-nm-oligo",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating FUBP1 mutations have been reported in oligodendroglioma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-21817013"
         ]
       },
       {
@@ -53995,8 +54611,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 2,
-      "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -54018,7 +54634,13 @@
     },
     "report_gaps": [
       "germline_association_requires_curation"
-    ]
+    ],
+    "review_notes": {
+      "text": "Inactivating FUBP1 mutations have been reported in oligodendroglioma.",
+      "source_ids": [
+        "primary-pmid-21817013"
+      ]
+    }
   },
   {
     "id": "HGNC:8568",
@@ -72752,7 +73374,7 @@
       "MGC9454"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "negative regulation of transcription by RNA polymerase II",
@@ -72821,9 +73443,10 @@
       },
       {
         "disease_id": "curation-intogen-NSCLC",
-        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
+        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele. Inactivating KEAP1 alterations can impair NRF2 turnover and increase NRF2 pathway activity in non-small cell lung carcinoma.",
         "source_ids": [
-          "intogen-20240920"
+          "intogen-20240920",
+          "primary-pmid-17020408"
         ]
       }
     ],
@@ -72892,9 +73515,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -72916,7 +73539,13 @@
     },
     "report_gaps": [
       "germline_association_requires_curation"
-    ]
+    ],
+    "review_notes": {
+      "text": "Inactivating KEAP1 alterations can impair NRF2 turnover and increase NRF2 pathway activity in non-small cell lung carcinoma.",
+      "source_ids": [
+        "primary-pmid-17020408"
+      ]
+    }
   },
   {
     "id": "HGNC:6308",
@@ -96005,7 +96634,8 @@
       "TAN1"
     ],
     "roles": [
-      "other"
+      "oncogene",
+      "tumor_suppressor"
     ],
     "pathways": [],
     "summary": {
@@ -96126,9 +96756,10 @@
       },
       {
         "disease_id": "atlas-h-tall",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Activating NOTCH1 mutations occur in T-cell acute lymphoblastic leukemia.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-15472075"
         ]
       },
       {
@@ -96175,9 +96806,10 @@
       },
       {
         "disease_id": "curation-intogen-HNSC",
-        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
+        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele. Inactivating NOTCH1 mutations occur in head and neck squamous cell carcinoma.",
         "source_ids": [
-          "intogen-20240920"
+          "intogen-20240920",
+          "primary-pmid-21798897"
         ]
       },
       {
@@ -96310,9 +96942,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -96337,7 +96969,14 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating NOTCH1 mutations occur in head and neck squamous cell carcinoma. Activating NOTCH1 mutations occur in T-cell acute lymphoblastic leukemia.",
+      "source_ids": [
+        "primary-pmid-21798897",
+        "primary-pmid-15472075"
+      ]
+    }
   },
   {
     "id": "HGNC:7882",
@@ -102791,7 +103430,7 @@
       "SMARCH1"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "regulation of transcription by RNA polymerase II",
@@ -102837,9 +103476,10 @@
       },
       {
         "disease_id": "atlas-e-ccrcc",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent truncating PBRM1 mutations affect the PBAF chromatin-remodeling complex in clear cell renal cell carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-21248752"
         ]
       },
       {
@@ -103014,8 +103654,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 2,
-      "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -103036,7 +103676,13 @@
     },
     "report_gaps": [
       "germline_association_requires_curation"
-    ]
+    ],
+    "review_notes": {
+      "text": "Recurrent truncating PBRM1 mutations affect the PBAF chromatin-remodeling complex in clear cell renal cell carcinoma.",
+      "source_ids": [
+        "primary-pmid-21248752"
+      ]
+    }
   },
   {
     "id": "HGNC:8632",
@@ -105755,6 +106401,84 @@
     },
     "report_gaps": [
       "somatic_association_requires_curation"
+    ]
+  },
+  {
+    "id": "HGNC:20610",
+    "symbol": "PHLPP1",
+    "name": "PH domain and leucine rich repeat protein phosphatase 1",
+    "ncbi_gene_id": "23239",
+    "aliases": [
+      "KIAA0606",
+      "PHLPP",
+      "PLEKHE1",
+      "PPM3A",
+      "SCOP"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "PHLPP1 is a serine/threonine phosphatase that can directly dephosphorylate AKT and reduce AKT signaling.",
+        "source_ids": [
+          "ncbi-gene-23239"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-23239"
+        ]
+      },
+      "somatic": {
+        "text": "PHLPP1 loss has been documented in prostate carcinoma. In experimental models, PHLPP1 deficiency cooperated with PTEN loss to promote prostate tumor progression.",
+        "source_ids": [
+          "primary-pmid-21840483"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "PHLPP1 loss has been documented in prostate carcinoma. In experimental models, PHLPP1 deficiency cooperated with PTEN loss to promote prostate tumor progression.",
+        "source_ids": [
+          "primary-pmid-21840483"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "PHLPP1 is a serine/threonine phosphatase that can directly dephosphorylate AKT and reduce AKT signaling.",
+        "source_ids": [
+          "ncbi-gene-23239"
+        ]
+      },
+      "somatic": {
+        "text": "PHLPP1 loss has been documented in prostate carcinoma. In experimental models, PHLPP1 deficiency cooperated with PTEN loss to promote prostate tumor progression.",
+        "source_ids": [
+          "primary-pmid-21840483"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
     ]
   },
   {
@@ -110477,6 +111201,13 @@
         "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
         "source_ids": [
           "atlas-draft"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "Recurrent pathogenic POLE exonuclease-domain substitutions are associated with an ultramutated subset of endometrial carcinomas.",
+        "source_ids": [
+          "sara-pole-leon-castillo-2020"
         ]
       }
     ],
@@ -116171,6 +116902,84 @@
     ]
   },
   {
+    "id": "HGNC:9658",
+    "symbol": "PTPN6",
+    "name": "protein tyrosine phosphatase non-receptor type 6",
+    "ncbi_gene_id": "5777",
+    "aliases": [
+      "HCP",
+      "HCPH",
+      "PTP-1C",
+      "SHP-1",
+      "SHP1"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "PTPN6 encodes SHP-1, a protein tyrosine phosphatase that attenuates signaling downstream of several hematopoietic receptors.",
+        "source_ids": [
+          "ncbi-gene-5777"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-5777"
+        ]
+      },
+      "somatic": {
+        "text": "PTPN6 expression can be suppressed in diffuse large B-cell lymphoma. Promoter methylation and repressive chromatin marks have been implicated in this silencing.",
+        "source_ids": [
+          "primary-pmid-23979523"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-dlbcl",
+        "mechanism": "PTPN6 expression can be suppressed in diffuse large B-cell lymphoma. Promoter methylation and repressive chromatin marks have been implicated in this silencing.",
+        "source_ids": [
+          "primary-pmid-23979523"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "PTPN6 encodes SHP-1, a protein tyrosine phosphatase that attenuates signaling downstream of several hematopoietic receptors.",
+        "source_ids": [
+          "ncbi-gene-5777"
+        ]
+      },
+      "somatic": {
+        "text": "PTPN6 expression can be suppressed in diffuse large B-cell lymphoma. Promoter methylation and repressive chromatin marks have been implicated in this silencing.",
+        "source_ids": [
+          "primary-pmid-23979523"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:9665",
     "symbol": "PTPRB",
     "name": "protein tyrosine phosphatase receptor type B",
@@ -116283,7 +117092,7 @@
       "PTPD"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "signal transduction",
@@ -116375,6 +117184,13 @@
         "source_ids": [
           "primary-pmid-29089486"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-GB",
+        "mechanism": "Glioblastomas studied before modern IDH classification showed focal PTPRD deletions and inactivating variants.",
+        "source_ids": [
+          "primary-pmid-19478061"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -116421,8 +117237,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 4,
-      "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+      "revision": 5,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -116443,7 +117259,13 @@
     },
     "report_gaps": [
       "germline_association_requires_curation"
-    ]
+    ],
+    "review_notes": {
+      "text": "Glioblastomas studied before modern IDH classification showed focal PTPRD deletions and inactivating variants.",
+      "source_ids": [
+        "primary-pmid-19478061"
+      ]
+    }
   },
   {
     "id": "HGNC:9681",
@@ -119160,6 +119982,80 @@
     "report_gaps": []
   },
   {
+    "id": "HGNC:9872",
+    "symbol": "RASA2",
+    "name": "RAS p21 protein activator 2",
+    "ncbi_gene_id": "5922",
+    "aliases": [
+      "GAP1M"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "RASA2 encodes a RAS GTPase-activating protein that promotes conversion of active GTP-bound RAS to its GDP-bound form.",
+        "source_ids": [
+          "ncbi-gene-5922"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-5922"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating RASA2 mutations have been documented in melanoma. Mutant RASA2 proteins showed impaired suppression of RAS signaling in experimental models.",
+        "source_ids": [
+          "primary-pmid-26502337"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "Recurrent inactivating RASA2 mutations have been documented in melanoma. Mutant RASA2 proteins showed impaired suppression of RAS signaling in experimental models.",
+        "source_ids": [
+          "primary-pmid-26502337"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "RASA2 encodes a RAS GTPase-activating protein that promotes conversion of active GTP-bound RAS to its GDP-bound form.",
+        "source_ids": [
+          "ncbi-gene-5922"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating RASA2 mutations have been documented in melanoma. Mutant RASA2 proteins showed impaired suppression of RAS signaling in experimental models.",
+        "source_ids": [
+          "primary-pmid-26502337"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:9884",
     "symbol": "RB1",
     "name": "RB transcriptional corepressor 1",
@@ -119805,7 +120701,7 @@
       "ZRANB5"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "negative regulation of ribosomal large subunit export from nucleus"
@@ -119865,9 +120761,10 @@
       },
       {
         "disease_id": "atlas-v-lung-adenocarcinoma",
-        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
+        "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele. Inactivating RBM10 alterations occur in lung adenocarcinoma, and experimental RBM10 loss promoted EGFR-driven lung tumorigenesis.",
         "source_ids": [
-          "intogen-20240920"
+          "intogen-20240920",
+          "primary-pmid-36853175"
         ]
       },
       {
@@ -119940,8 +120837,8 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 3,
-      "change_note": "Integrated distinct, source-supported claims from the final submitted-description review.",
+      "revision": 4,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -119968,7 +120865,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating RBM10 alterations occur in lung adenocarcinoma, and experimental RBM10 loss promoted EGFR-driven lung tumorigenesis.",
+      "source_ids": [
+        "primary-pmid-36853175"
+      ]
+    }
   },
   {
     "id": "HGNC:14959",
@@ -123385,6 +124288,94 @@
     ]
   },
   {
+    "id": "HGNC:10360",
+    "symbol": "RPL5",
+    "name": "ribosomal protein L5",
+    "ncbi_gene_id": "6125",
+    "aliases": [
+      "L5",
+      "PPP1R135",
+      "uL18"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "RPL5 is a component of the 60S ribosomal subunit and associates with 5S ribosomal RNA during ribosome assembly.",
+        "source_ids": [
+          "ncbi-gene-6125"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional RPL5 variants cause Diamond-Blackfan anemia and may be associated with craniofacial or thumb anomalies.",
+        "source_ids": [
+          "primary-pmid-19061985"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent 1p22.1 deletions involving both RPL5 and EVI5 have been documented in plasma cell myeloma. The deleted interval has been associated with lower RPL5 expression.",
+        "source_ids": [
+          "primary-pmid-27909306"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "gencc-MONDO-0015253",
+        "mechanism": "Heterozygous pathogenic constitutional RPL5 variants cause Diamond-Blackfan anemia and may be associated with craniofacial or thumb anomalies.",
+        "source_ids": [
+          "primary-pmid-19061985"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-myeloma",
+        "mechanism": "Recurrent 1p22.1 deletions involving both RPL5 and EVI5 have been documented in plasma cell myeloma. The deleted interval has been associated with lower RPL5 expression.",
+        "source_ids": [
+          "primary-pmid-27909306"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "RPL5 is a component of the 60S ribosomal subunit and associates with 5S ribosomal RNA during ribosome assembly.",
+        "source_ids": [
+          "ncbi-gene-6125"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional RPL5 variants cause Diamond-Blackfan anemia and may be associated with craniofacial or thumb anomalies.",
+        "source_ids": [
+          "primary-pmid-19061985"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent 1p22.1 deletions involving both RPL5 and EVI5 have been documented in plasma cell myeloma. The deleted interval has been associated with lower RPL5 expression.",
+        "source_ids": [
+          "primary-pmid-27909306"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
     "id": "HGNC:10388",
     "symbol": "RPS15",
     "name": "ribosomal protein S15",
@@ -123672,6 +124663,95 @@
     "report_gaps": [
       "somatic_association_requires_curation"
     ]
+  },
+  {
+    "id": "HGNC:10432",
+    "symbol": "RPS6KA3",
+    "name": "ribosomal protein S6 kinase A3",
+    "ncbi_gene_id": "6197",
+    "aliases": [
+      "CLS",
+      "HU-3",
+      "MRX19",
+      "RSK2"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "RPS6KA3 encodes RSK2, a serine/threonine kinase activated by ERK that phosphorylates proteins involved in growth and transcription.",
+        "source_ids": [
+          "ncbi-gene-6197"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional RPS6KA3 variants cause X-linked RPS6KA3-related intellectual disability, including the Coffin-Lowry phenotype.",
+        "source_ids": [
+          "genereviews-rps6ka3"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating RPS6KA3 mutations occur in hepatocellular carcinoma. Experimental RSK2 inactivation increased MAPK signaling and supported cholesterol metabolism.",
+        "source_ids": [
+          "primary-pmid-32918955"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "kb-rps6ka3-related-intellectual-disability",
+        "mechanism": "Pathogenic constitutional RPS6KA3 variants cause X-linked RPS6KA3-related intellectual disability, including the Coffin-Lowry phenotype.",
+        "source_ids": [
+          "genereviews-rps6ka3"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-v-hepatocellular-carcinoma",
+        "mechanism": "Recurrent inactivating RPS6KA3 mutations occur in hepatocellular carcinoma. Experimental RSK2 inactivation increased MAPK signaling and supported cholesterol metabolism.",
+        "source_ids": [
+          "primary-pmid-32918955"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "RPS6KA3 encodes RSK2, a serine/threonine kinase activated by ERK that phosphorylates proteins involved in growth and transcription.",
+        "source_ids": [
+          "ncbi-gene-6197"
+        ]
+      },
+      "germline": {
+        "text": "Pathogenic constitutional RPS6KA3 variants cause X-linked RPS6KA3-related intellectual disability, including the Coffin-Lowry phenotype.",
+        "source_ids": [
+          "genereviews-rps6ka3"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating RPS6KA3 mutations occur in hepatocellular carcinoma. Experimental RSK2 inactivation increased MAPK signaling and supported cholesterol metabolism.",
+        "source_ids": [
+          "primary-pmid-32918955"
+        ]
+      }
+    },
+    "report_gaps": []
   },
   {
     "id": "HGNC:10433",
@@ -128526,7 +129606,7 @@
       "KMT3A"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "mismatch repair",
@@ -128594,9 +129674,10 @@
       },
       {
         "disease_id": "atlas-e-ccrcc",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating SETD2 sequence alterations can affect the retained allele after chromosome 3p loss in clear cell renal cell carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-29656891"
         ]
       },
       {
@@ -128833,9 +129914,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -128859,7 +129940,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating SETD2 sequence alterations can affect the retained allele after chromosome 3p loss in clear cell renal cell carcinoma.",
+      "source_ids": [
+        "primary-pmid-29656891"
+      ]
+    }
   },
   {
     "id": "HGNC:20493",
@@ -132690,7 +133777,7 @@
       "MADH4"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [],
     "summary": {
@@ -132784,9 +133871,10 @@
       },
       {
         "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
-        "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review. Homozygous SMAD4 deletion can inactivate TGF-beta signaling in pancreatic ductal adenocarcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-28720843"
         ]
       },
       {
@@ -132982,14 +134070,15 @@
       "reviewer": null,
       "reviewed_on": null,
       "sources_checked_on": "2026-11-30",
-      "revision": 4,
-      "change_note": "Added source-linked somatic disease associations for the copy-number loss review.",
+      "revision": 5,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "review_notes": {
-      "text": "pulmonary arterial hypertension: disputed evidence (ClinGen); not presented as an established association. Separately supported conditions remain listed. Pathologist review needed — LLM-generated summary/review.",
+      "text": "pulmonary arterial hypertension: disputed evidence (ClinGen); not presented as an established association. Separately supported conditions remain listed. Pathologist review needed — LLM-generated summary/review. Homozygous SMAD4 deletion can inactivate TGF-beta signaling in pancreatic ductal adenocarcinoma.",
       "source_ids": [
-        "gencc-SGC-105392.4"
+        "gencc-SGC-105392.4",
+        "primary-pmid-28720843"
       ]
     },
     "report_summary": {
@@ -133338,7 +134427,7 @@
       "hSNF2b"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [],
     "summary": {
@@ -133424,9 +134513,10 @@
       },
       {
         "disease_id": "atlas-e-scco",
-        "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports copy-number alteration context; exact allele and disease applicability require review. Inactivating SMARCA4 mutations are recurrent in small cell carcinoma of the ovary, hypercalcemic type.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-24658004"
         ]
       },
       {
@@ -133670,9 +134760,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -133699,7 +134789,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating SMARCA4 mutations are recurrent in small cell carcinoma of the ovary, hypercalcemic type.",
+      "source_ids": [
+        "primary-pmid-24658004"
+      ]
+    }
   },
   {
     "id": "HGNC:11103",
@@ -138850,7 +139946,7 @@
       "SCC3B"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "mitotic spindle assembly",
@@ -138905,9 +140001,10 @@
       },
       {
         "disease_id": "atlas-h-mds",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Recurrent somatic STAG2 mutations disrupt a component of the cohesin complex in myeloid neoplasms, including myelodysplastic neoplasms.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-23955599"
         ]
       },
       {
@@ -139032,9 +140129,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-29",
-      "revision": 2,
-      "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -139063,7 +140160,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Recurrent somatic STAG2 mutations disrupt a component of the cohesin complex in myeloid neoplasms, including myelodysplastic neoplasms.",
+      "source_ids": [
+        "primary-pmid-23955599"
+      ]
+    }
   },
   {
     "id": "HGNC:11364",
@@ -139789,6 +140892,13 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-h-fl",
+        "mechanism": "Recurrent STAT6 DNA-binding-domain substitutions were observed and functionally studied in follicular lymphoma.",
+        "source_ids": [
+          "primary-pmid-25428220"
         ]
       }
     ],
@@ -142503,6 +143613,96 @@
     "report_gaps": []
   },
   {
+    "id": "HGNC:11623",
+    "symbol": "TCF12",
+    "name": "transcription factor 12",
+    "ncbi_gene_id": "6938",
+    "aliases": [
+      "HEB",
+      "HTF4",
+      "HsT17266",
+      "bHLHb20",
+      "p64"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "TCF12 encodes a basic helix-loop-helix transcription factor that dimerizes with other transcription factors, including TWIST1.",
+        "source_ids": [
+          "ncbi-gene-6938"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional TCF12 variants cause craniosynostosis, predominantly involving the coronal sutures, with variable penetrance.",
+        "source_ids": [
+          "primary-pmid-23354436"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent TCF12 variants have been detected in IDH-mutant, 1p/19q-codeleted oligodendrogliomas studied under the historical anaplastic classification. Variants involving or truncating the basic helix-loop-helix domain can impair transcriptional activity.",
+        "source_ids": [
+          "primary-pmid-26068201"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "gencc-MONDO-0015469",
+        "mechanism": "Heterozygous pathogenic constitutional TCF12 variants cause craniosynostosis, predominantly involving the coronal sutures, with variable penetrance.",
+        "source_ids": [
+          "primary-pmid-23354436"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "Recurrent TCF12 variants have been detected in IDH-mutant, 1p/19q-codeleted oligodendrogliomas studied under the historical anaplastic classification. Variants involving or truncating the basic helix-loop-helix domain can impair transcriptional activity.",
+        "source_ids": [
+          "primary-pmid-26068201"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "TCF12 encodes a basic helix-loop-helix transcription factor that dimerizes with other transcription factors, including TWIST1.",
+        "source_ids": [
+          "ncbi-gene-6938"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous pathogenic constitutional TCF12 variants cause craniosynostosis, predominantly involving the coronal sutures, with variable penetrance.",
+        "source_ids": [
+          "primary-pmid-23354436"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent TCF12 variants have been detected in IDH-mutant, 1p/19q-codeleted oligodendrogliomas studied under the historical anaplastic classification. Variants involving or truncating the basic helix-loop-helix domain can impair transcriptional activity.",
+        "source_ids": [
+          "primary-pmid-26068201"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
     "id": "HGNC:11631",
     "symbol": "TCF20",
     "name": "transcription factor 20",
@@ -144256,7 +145456,7 @@
       "KIAA1546"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [],
     "summary": {
@@ -144306,9 +145506,10 @@
       },
       {
         "disease_id": "atlas-h-cmml",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Acquired TET2 inactivation has been documented in chronic myelomonocytic leukemia and other myeloid neoplasms.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-19420352"
         ]
       },
       {
@@ -144461,9 +145662,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-29",
-      "revision": 2,
-      "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -144489,7 +145690,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Acquired TET2 inactivation has been documented in chronic myelomonocytic leukemia and other myeloid neoplasms.",
+      "source_ids": [
+        "primary-pmid-19420352"
+      ]
+    }
   },
   {
     "id": "HGNC:28313",
@@ -146842,7 +148049,7 @@
       "OTUD7C"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "negative regulation of canonical NF-kappaB signal transduction",
@@ -146889,9 +148096,10 @@
       },
       {
         "disease_id": "atlas-h-dlbcl",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Inactivating TNFAIP3 alterations can relieve A20-mediated inhibition of NF-kappa-B signaling in diffuse large B-cell lymphoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-19608751"
         ]
       },
       {
@@ -146988,9 +148196,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-29",
-      "revision": 2,
-      "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 3,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -147015,7 +148223,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Inactivating TNFAIP3 alterations can relieve A20-mediated inhibition of NF-kappa-B signaling in diffuse large B-cell lymphoma.",
+      "source_ids": [
+        "primary-pmid-19608751"
+      ]
+    }
   },
   {
     "id": "HGNC:11912",
@@ -150567,7 +151781,7 @@
       "hamartin"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "activation of GTPase activity",
@@ -150607,9 +151821,10 @@
     "somatic_associations": [
       {
         "disease_id": "atlas-e-esc",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Biallelic inactivation of TSC1 has been documented in eosinophilic solid and cystic renal cell carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-29941307"
         ]
       },
       {
@@ -150755,9 +151970,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -150783,7 +151998,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Biallelic inactivation of TSC1 has been documented in eosinophilic solid and cystic renal cell carcinoma.",
+      "source_ids": [
+        "primary-pmid-29941307"
+      ]
+    }
   },
   {
     "id": "HGNC:12363",
@@ -150797,7 +152018,7 @@
       "tuberin"
     ],
     "roles": [
-      "other"
+      "tumor_suppressor"
     ],
     "pathways": [
       "small GTPase-mediated signal transduction",
@@ -150837,9 +152058,10 @@
     "somatic_associations": [
       {
         "disease_id": "atlas-e-esc",
-        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+        "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Biallelic inactivation of TSC2 has been documented in eosinophilic solid and cystic renal cell carcinoma.",
         "source_ids": [
-          "atlas-draft"
+          "atlas-draft",
+          "primary-pmid-29941307"
         ]
       },
       {
@@ -150957,9 +152179,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-30",
+      "revision": 2,
+      "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -150983,7 +152205,13 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "review_notes": {
+      "text": "Biallelic inactivation of TSC2 has been documented in eosinophilic solid and cystic renal cell carcinoma.",
+      "source_ids": [
+        "primary-pmid-29941307"
+      ]
+    }
   },
   {
     "id": "HGNC:29095",
@@ -153245,6 +154473,95 @@
     ]
   },
   {
+    "id": "HGNC:12632",
+    "symbol": "USP9X",
+    "name": "ubiquitin specific peptidase 9 X-linked",
+    "ncbi_gene_id": "8239",
+    "aliases": [
+      "DFFRX",
+      "FAF",
+      "FAF-X",
+      "MRX99"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "USP9X is a deubiquitinase that regulates the stability and signaling functions of protein substrates by removing ubiquitin.",
+        "source_ids": [
+          "ncbi-gene-8239"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous loss-of-function USP9X variants can cause developmental delay and congenital malformations in females.",
+        "source_ids": [
+          "primary-pmid-26833328"
+        ]
+      },
+      "somatic": {
+        "text": "Reduced USP9X expression has been reported in human pancreatic ductal adenocarcinoma. Experimental Usp9x loss cooperated with oncogenic Kras and promoted pancreatic tumor formation in mice.",
+        "source_ids": [
+          "primary-pmid-22699621"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "kb-usp9x-neurodevelopmental-disorder",
+        "mechanism": "Heterozygous loss-of-function USP9X variants can cause developmental delay and congenital malformations in females.",
+        "source_ids": [
+          "primary-pmid-26833328"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
+        "mechanism": "Reduced USP9X expression has been reported in human pancreatic ductal adenocarcinoma. Experimental Usp9x loss cooperated with oncogenic Kras and promoted pancreatic tumor formation in mice.",
+        "source_ids": [
+          "primary-pmid-22699621"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "USP9X is a deubiquitinase that regulates the stability and signaling functions of protein substrates by removing ubiquitin.",
+        "source_ids": [
+          "ncbi-gene-8239"
+        ]
+      },
+      "germline": {
+        "text": "Heterozygous loss-of-function USP9X variants can cause developmental delay and congenital malformations in females.",
+        "source_ids": [
+          "primary-pmid-26833328"
+        ]
+      },
+      "somatic": {
+        "text": "Reduced USP9X expression has been reported in human pancreatic ductal adenocarcinoma. Experimental Usp9x loss cooperated with oncogenic Kras and promoted pancreatic tumor formation in mice.",
+        "source_ids": [
+          "primary-pmid-22699621"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
     "id": "HGNC:12657",
     "symbol": "VAV1",
     "name": "vav guanine nucleotide exchange factor 1",
@@ -154844,6 +156161,94 @@
         "source_ids": [
           "atlas-draft",
           "intogen-20240920"
+        ]
+      }
+    },
+    "report_gaps": []
+  },
+  {
+    "id": "HGNC:12799",
+    "symbol": "WWOX",
+    "name": "WW domain containing oxidoreductase",
+    "ncbi_gene_id": "51741",
+    "aliases": [
+      "FOR",
+      "SDR41C1",
+      "WOX1"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "WWOX is a WW-domain-containing oxidoreductase. Its gene spans the common fragile site FRA16D.",
+        "source_ids": [
+          "ncbi-gene-51741"
+        ]
+      },
+      "germline": {
+        "text": "Biallelic pathogenic constitutional WWOX variants can cause severe developmental and epileptic encephalopathy.",
+        "source_ids": [
+          "primary-pmid-40875931"
+        ]
+      },
+      "somatic": {
+        "text": "Loss or reduction of WWOX expression has been documented in non-small cell lung carcinoma. Restoring wild-type WWOX suppressed growth in experimental lung cancer models.",
+        "source_ids": [
+          "primary-pmid-21892104"
+        ]
+      }
+    },
+    "germline_status": "established",
+    "germline_associations": [
+      {
+        "disease_id": "kb-wwox-developmental-epileptic-encephalopathy",
+        "mechanism": "Biallelic pathogenic constitutional WWOX variants can cause severe developmental and epileptic encephalopathy.",
+        "source_ids": [
+          "primary-pmid-40875931"
+        ]
+      }
+    ],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-intogen-NSCLC",
+        "mechanism": "Loss or reduction of WWOX expression has been documented in non-small cell lung carcinoma. Restoring wild-type WWOX suppressed growth in experimental lung cancer models.",
+        "source_ids": [
+          "primary-pmid-21892104"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "WWOX is a WW-domain-containing oxidoreductase. Its gene spans the common fragile site FRA16D.",
+        "source_ids": [
+          "ncbi-gene-51741"
+        ]
+      },
+      "germline": {
+        "text": "Biallelic pathogenic constitutional WWOX variants can cause severe developmental and epileptic encephalopathy.",
+        "source_ids": [
+          "primary-pmid-40875931"
+        ]
+      },
+      "somatic": {
+        "text": "Loss or reduction of WWOX expression has been documented in non-small cell lung carcinoma. Restoring wild-type WWOX suppressed growth in experimental lung cancer models.",
+        "source_ids": [
+          "primary-pmid-21892104"
         ]
       }
     },
@@ -157488,6 +158893,160 @@
     ]
   },
   {
+    "id": "HGNC:1107",
+    "symbol": "ZFP36L1",
+    "name": "ZFP36 like 1 zinc finger CCCH-type",
+    "ncbi_gene_id": "677",
+    "aliases": [
+      "BRF1",
+      "Berg36",
+      "ERF1",
+      "TIS11B",
+      "cMG1"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "ZFP36L1 is a zinc-finger RNA-binding protein that promotes degradation of messenger RNAs containing AU-rich elements.",
+        "source_ids": [
+          "ncbi-gene-677"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-677"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent disruptive ZFP36L1 mutations have been identified in upper tract urothelial carcinoma. Experimental reduction of ZFP36L1 increased migration in a urothelial cancer model.",
+        "source_ids": [
+          "primary-pmid-33397444"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "Recurrent disruptive ZFP36L1 mutations have been identified in upper tract urothelial carcinoma. Experimental reduction of ZFP36L1 increased migration in a urothelial cancer model.",
+        "source_ids": [
+          "primary-pmid-33397444"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "ZFP36L1 is a zinc-finger RNA-binding protein that promotes degradation of messenger RNAs containing AU-rich elements.",
+        "source_ids": [
+          "ncbi-gene-677"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent disruptive ZFP36L1 mutations have been identified in upper tract urothelial carcinoma. Experimental reduction of ZFP36L1 increased migration in a urothelial cancer model.",
+        "source_ids": [
+          "primary-pmid-33397444"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
+    "id": "HGNC:1108",
+    "symbol": "ZFP36L2",
+    "name": "ZFP36 like 2 zinc finger CCCH-type",
+    "ncbi_gene_id": "678",
+    "aliases": [
+      "BRF2",
+      "ERF2",
+      "TIS11D"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "ZFP36L2 is a zinc-finger RNA-binding protein that reduces the stability of transcripts with AU-rich elements and contributes to lymphoid development.",
+        "source_ids": [
+          "ncbi-gene-678"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-678"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent insertion of T-cell receptor excision circle DNA at ZFP36L2 has been documented in T-lymphoblastic leukemia and lymphoma.",
+        "source_ids": [
+          "primary-pmid-37430263"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-h-tall",
+        "mechanism": "Recurrent insertion of T-cell receptor excision circle DNA at ZFP36L2 has been documented in T-lymphoblastic leukemia and lymphoma.",
+        "source_ids": [
+          "primary-pmid-37430263"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "ZFP36L2 is a zinc-finger RNA-binding protein that reduces the stability of transcripts with AU-rich elements and contributes to lymphoid development.",
+        "source_ids": [
+          "ncbi-gene-678"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent insertion of T-cell receptor excision circle DNA at ZFP36L2 has been documented in T-lymphoblastic leukemia and lymphoma.",
+        "source_ids": [
+          "primary-pmid-37430263"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
     "id": "HGNC:28449",
     "symbol": "ZFTA",
     "name": "zinc finger translocation associated",
@@ -158658,6 +160217,84 @@
         "text": "ZNF703 amplification at 8p12 occurs in a subset of breast cancers and is enriched in luminal B tumors.",
         "source_ids": [
           "primary-pmid-21328542"
+        ]
+      }
+    },
+    "report_gaps": [
+      "germline_association_requires_curation"
+    ]
+  },
+  {
+    "id": "HGNC:25843",
+    "symbol": "ZNF750",
+    "name": "zinc finger protein 750",
+    "ncbi_gene_id": "79755",
+    "aliases": [
+      "FLJ13841",
+      "Zfp750"
+    ],
+    "roles": [
+      "tumor_suppressor"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "ZNF750 is a zinc-finger transcription factor that promotes terminal differentiation of stratified squamous epithelium.",
+        "source_ids": [
+          "ncbi-gene-79755"
+        ]
+      },
+      "germline": {
+        "text": "Germline disease scope is pending curation.",
+        "source_ids": [
+          "ncbi-gene-79755"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating ZNF750 alterations occur in esophageal squamous cell carcinoma. Restoring wild-type ZNF750 suppressed malignant phenotypes in experimental squamous carcinoma models.",
+        "source_ids": [
+          "primary-pmid-27819679",
+          "primary-pmid-24686850"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-v-esophageal-squamous-cell-carcinoma",
+        "mechanism": "Recurrent inactivating ZNF750 alterations occur in esophageal squamous cell carcinoma. Restoring wild-type ZNF750 suppressed malignant phenotypes in experimental squamous carcinoma models.",
+        "source_ids": [
+          "primary-pmid-27819679",
+          "primary-pmid-24686850"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA tumor suppressor evidence review.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added after review of the SARA core tier and primary tumor evidence.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    },
+    "report_summary": {
+      "function": {
+        "text": "ZNF750 is a zinc-finger transcription factor that promotes terminal differentiation of stratified squamous epithelium.",
+        "source_ids": [
+          "ncbi-gene-79755"
+        ]
+      },
+      "somatic": {
+        "text": "Recurrent inactivating ZNF750 alterations occur in esophageal squamous cell carcinoma. Restoring wild-type ZNF750 suppressed malignant phenotypes in experimental squamous carcinoma models.",
+        "source_ids": [
+          "primary-pmid-27819679",
+          "primary-pmid-24686850"
         ]
       }
     },

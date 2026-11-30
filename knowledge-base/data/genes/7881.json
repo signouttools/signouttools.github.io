@@ -7,7 +7,8 @@
     "TAN1"
   ],
   "roles": [
-    "other"
+    "oncogene",
+    "tumor_suppressor"
   ],
   "pathways": [],
   "summary": {
@@ -128,9 +129,10 @@
     },
     {
       "disease_id": "atlas-h-tall",
-      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
+      "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review. Activating NOTCH1 mutations occur in T-cell acute lymphoblastic leukemia.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-15472075"
       ]
     },
     {
@@ -177,9 +179,10 @@
     },
     {
       "disease_id": "curation-intogen-HNSC",
-      "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
+      "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele. Inactivating NOTCH1 mutations occur in head and neck squamous cell carcinoma.",
       "source_ids": [
-        "intogen-20240920"
+        "intogen-20240920",
+        "primary-pmid-21798897"
       ]
     },
     {
@@ -312,9 +315,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Added tumor-specific evidence for the biological role after comparison with SARA.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -339,5 +342,12 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "review_notes": {
+    "text": "Inactivating NOTCH1 mutations occur in head and neck squamous cell carcinoma. Activating NOTCH1 mutations occur in T-cell acute lymphoblastic leukemia.",
+    "source_ids": [
+      "primary-pmid-21798897",
+      "primary-pmid-15472075"
+    ]
+  }
 }

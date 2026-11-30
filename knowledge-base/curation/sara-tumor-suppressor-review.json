@@ -1,0 +1,634 @@
+{
+  "reviewed_on": "2026-11-30",
+  "repository_commit": "1e979989a8579a989735926a676ead4731b02440",
+  "tier_counts": {
+    "core": {
+      "symbols": 1489,
+      "approved_genes": 1489,
+      "already_present": 533,
+      "missed_before_review": 956,
+      "external_screen_matches": 592,
+      "external_screen_matches_missing": 169,
+      "file_sha256": "bbe2a6c85a81e721529ac03b7484df4a7b4c4fc051517a9be2d5cd870fa107de"
+    },
+    "broad": {
+      "symbols": 4842,
+      "approved_genes": 4842,
+      "already_present": 791,
+      "missed_before_review": 4051,
+      "external_screen_matches": 621,
+      "external_screen_matches_missing": 174,
+      "file_sha256": "3cbebe1fe5851ae9ef36e78893a2387e7da23b4b8bb06cca8948d77ac238f943"
+    },
+    "maximal": {
+      "symbols": 7040,
+      "approved_genes": 7040,
+      "already_present": 945,
+      "missed_before_review": 6095,
+      "external_screen_matches": 645,
+      "external_screen_matches_missing": 181,
+      "file_sha256": "baf6b37e6c56dc915d297778e8f9bddf8b757ee10424d7037375581bdb65b9ae"
+    }
+  },
+  "discovery": {
+    "sara_union": 7040,
+    "oncokb_tsg_or_dual": 409,
+    "intogen_loss_of_function": 421,
+    "either_source": 645,
+    "either_source_missing": 181,
+    "normalization": "Matched approved HGNC symbols first, followed by unique historical symbols or aliases. Each tier resolved without ambiguous symbols or duplicate HGNC IDs.",
+    "scope": "Discovery comparison only. Primary human tumor evidence was reviewed for selected candidates. Experimental studies are identified in the selected records. The other screen hits remain candidate leads.",
+    "sources": [
+      "https://www.genenames.org/download/",
+      "https://www.oncokb.org/cancerGenes",
+      "https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip"
+    ],
+    "exclusion_examples": [
+      "SARA includes ABL1 and KRAS. Their established activating cancer mechanisms preclude treating tier membership as evidence of tumor suppression.",
+      "PRPF8 has human myeloid neoplasm evidence for spliceosome dysfunction. The reviewed study does not establish a general tumor suppressor mechanism. PMID 24781015.",
+      "MIDEAS was nominated from homozygous deletion patterns. The reviewed study presents a candidate role. PMID 29089486."
+    ]
+  },
+  "decisions": [
+    {
+      "symbol": "AJUBA",
+      "gene_id": "HGNC:20250",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-HNSC"
+      ],
+      "source_ids": [
+        "primary-pmid-25631445",
+        "primary-pmid-28126323"
+      ]
+    },
+    {
+      "symbol": "ARID1A",
+      "gene_id": "HGNC:11110",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-ovclear"
+      ],
+      "source_ids": [
+        "primary-pmid-20826764"
+      ]
+    },
+    {
+      "symbol": "ARID2",
+      "gene_id": "HGNC:18037",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-hepatocellular-carcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-21822264"
+      ]
+    },
+    {
+      "symbol": "BCL7A",
+      "gene_id": "HGNC:1004",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-dlbcl"
+      ],
+      "source_ids": [
+        "primary-pmid-32576963"
+      ]
+    },
+    {
+      "symbol": "CDH1",
+      "gene_id": "HGNC:1748",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-gastric-adenocarcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-25583476"
+      ]
+    },
+    {
+      "symbol": "CDKN2C",
+      "gene_id": "HGNC:1789",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-myeloma"
+      ],
+      "source_ids": [
+        "primary-pmid-18829482"
+      ]
+    },
+    {
+      "symbol": "COL2A1",
+      "gene_id": "HGNC:2200",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "other"
+      ],
+      "disease_ids": [
+        "atlas-nm-chondro"
+      ],
+      "source_ids": [
+        "primary-pmid-23770606"
+      ]
+    },
+    {
+      "symbol": "CTDNEP1",
+      "gene_id": "HGNC:19085",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-nm-mb"
+      ],
+      "source_ids": [
+        "primary-pmid-36765089"
+      ]
+    },
+    {
+      "symbol": "DCC",
+      "gene_id": "HGNC:2701",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "colorectal"
+      ],
+      "source_ids": [
+        "primary-pmid-2294591",
+        "primary-pmid-22158121"
+      ]
+    },
+    {
+      "symbol": "EBF1",
+      "gene_id": "HGNC:3126",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-ball"
+      ],
+      "source_ids": [
+        "primary-pmid-17344859"
+      ]
+    },
+    {
+      "symbol": "EZH2",
+      "gene_id": "HGNC:3527",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "oncogene",
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-mds",
+        "atlas-h-fl"
+      ],
+      "source_ids": [
+        "primary-pmid-20601953",
+        "primary-pmid-20081860"
+      ]
+    },
+    {
+      "symbol": "FBXW7",
+      "gene_id": "HGNC:16712",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-tall"
+      ],
+      "source_ids": [
+        "primary-pmid-19245433"
+      ]
+    },
+    {
+      "symbol": "FHIT",
+      "gene_id": "HGNC:3701",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-NSCLC"
+      ],
+      "source_ids": [
+        "primary-pmid-9823304"
+      ]
+    },
+    {
+      "symbol": "FUBP1",
+      "gene_id": "HGNC:4004",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-nm-oligo"
+      ],
+      "source_ids": [
+        "primary-pmid-21817013"
+      ]
+    },
+    {
+      "symbol": "KEAP1",
+      "gene_id": "HGNC:23177",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-NSCLC"
+      ],
+      "source_ids": [
+        "primary-pmid-17020408"
+      ]
+    },
+    {
+      "symbol": "NOTCH1",
+      "gene_id": "HGNC:7881",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "oncogene",
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-HNSC",
+        "atlas-h-tall"
+      ],
+      "source_ids": [
+        "primary-pmid-21798897",
+        "primary-pmid-15472075"
+      ]
+    },
+    {
+      "symbol": "PBRM1",
+      "gene_id": "HGNC:30064",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-ccrcc"
+      ],
+      "source_ids": [
+        "primary-pmid-21248752"
+      ]
+    },
+    {
+      "symbol": "PHLPP1",
+      "gene_id": "HGNC:20610",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-prad"
+      ],
+      "source_ids": [
+        "primary-pmid-21840483"
+      ]
+    },
+    {
+      "symbol": "PTPN6",
+      "gene_id": "HGNC:9658",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "other"
+      ],
+      "disease_ids": [
+        "atlas-h-dlbcl"
+      ],
+      "source_ids": [
+        "primary-pmid-23979523"
+      ]
+    },
+    {
+      "symbol": "PTPRD",
+      "gene_id": "HGNC:9668",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-GB"
+      ],
+      "source_ids": [
+        "primary-pmid-19478061"
+      ]
+    },
+    {
+      "symbol": "RASA2",
+      "gene_id": "HGNC:9872",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-melanoma"
+      ],
+      "source_ids": [
+        "primary-pmid-26502337"
+      ]
+    },
+    {
+      "symbol": "RBM10",
+      "gene_id": "HGNC:9896",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-lung-adenocarcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-36853175"
+      ]
+    },
+    {
+      "symbol": "RPL5",
+      "gene_id": "HGNC:10360",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "other"
+      ],
+      "disease_ids": [
+        "atlas-h-myeloma"
+      ],
+      "source_ids": [
+        "primary-pmid-27909306"
+      ]
+    },
+    {
+      "symbol": "RPS6KA3",
+      "gene_id": "HGNC:10432",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-hepatocellular-carcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-32918955"
+      ]
+    },
+    {
+      "symbol": "SETD2",
+      "gene_id": "HGNC:18420",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-ccrcc"
+      ],
+      "source_ids": [
+        "primary-pmid-29656891"
+      ]
+    },
+    {
+      "symbol": "SMAD4",
+      "gene_id": "HGNC:6770",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-pancreatic-ductal-adenocarcinoma"
+      ],
+      "source_ids": [
+        "gencc-SGC-105392.4",
+        "primary-pmid-28720843"
+      ]
+    },
+    {
+      "symbol": "SMARCA4",
+      "gene_id": "HGNC:11100",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-scco"
+      ],
+      "source_ids": [
+        "primary-pmid-24658004"
+      ]
+    },
+    {
+      "symbol": "STAG2",
+      "gene_id": "HGNC:11355",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-mds"
+      ],
+      "source_ids": [
+        "primary-pmid-23955599"
+      ]
+    },
+    {
+      "symbol": "TCF12",
+      "gene_id": "HGNC:11623",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-nm-oligo"
+      ],
+      "source_ids": [
+        "primary-pmid-26068201"
+      ]
+    },
+    {
+      "symbol": "TET2",
+      "gene_id": "HGNC:25941",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-cmml"
+      ],
+      "source_ids": [
+        "primary-pmid-19420352"
+      ]
+    },
+    {
+      "symbol": "TNFAIP3",
+      "gene_id": "HGNC:11896",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-dlbcl"
+      ],
+      "source_ids": [
+        "primary-pmid-19608751"
+      ]
+    },
+    {
+      "symbol": "TSC1",
+      "gene_id": "HGNC:12362",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-esc"
+      ],
+      "source_ids": [
+        "primary-pmid-29941307"
+      ]
+    },
+    {
+      "symbol": "TSC2",
+      "gene_id": "HGNC:12363",
+      "sara_tier": "core",
+      "disposition": "role_updated",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-e-esc"
+      ],
+      "source_ids": [
+        "primary-pmid-29941307"
+      ]
+    },
+    {
+      "symbol": "USP9X",
+      "gene_id": "HGNC:12632",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-pancreatic-ductal-adenocarcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-22699621"
+      ]
+    },
+    {
+      "symbol": "WWOX",
+      "gene_id": "HGNC:12799",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-NSCLC"
+      ],
+      "source_ids": [
+        "primary-pmid-21892104"
+      ]
+    },
+    {
+      "symbol": "ZFP36L1",
+      "gene_id": "HGNC:1107",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "curation-intogen-UTUC"
+      ],
+      "source_ids": [
+        "primary-pmid-33397444"
+      ]
+    },
+    {
+      "symbol": "ZFP36L2",
+      "gene_id": "HGNC:1108",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-h-tall"
+      ],
+      "source_ids": [
+        "primary-pmid-37430263"
+      ]
+    },
+    {
+      "symbol": "ZNF750",
+      "gene_id": "HGNC:25843",
+      "sara_tier": "core",
+      "disposition": "added",
+      "roles": [
+        "tumor_suppressor"
+      ],
+      "disease_ids": [
+        "atlas-v-esophageal-squamous-cell-carcinoma"
+      ],
+      "source_ids": [
+        "primary-pmid-27819679",
+        "primary-pmid-24686850"
+      ]
+    }
+  ]
+}
