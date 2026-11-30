@@ -6,6 +6,8 @@
 
 [Browse verified treatment evidence](index.html?mode=fusions&evidence=clinically_established) · [Browse unproven observations](index.html?mode=fusions&evidence=observation_only) · [All 560 decisions and evidence receipts](curation/fusions/clinical-treatment-audit.json) · [Published machine-readable audit](data/fusion-clinical-audit.json)
 
+The November 29 report update added transcript details to ACIN1::NUTM1 and ACTB::FOSB. ACIN1::NUTM1 moved from cohort observation to other supported evidence.
+
 ## Evidence classes
 
 | Class | Entries | Meaning |
@@ -13,8 +15,8 @@
 | Clinically proven treatment evidence | 34 | Exact directed-pair multi-patient clinical evidence plus an established treatment indication in the listed setting. |
 | Limited clinical evidence | 19 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
 | Indication context only | 31 | A class- or histology-based indication is documented; exact-pair clinical response linkage is unverified. |
-| Other supported evidence | 247 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
-| Unproven observations | 229 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
+| Other supported evidence | 248 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
+| Unproven observations | 228 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
 
 “Treatment threshold not met” includes all four non-established classes. An established diagnostic fusion such as RUNX1::RUNX1T1 is not mislabeled as a detection-only observation merely because it lacks a fusion-selected treatment claim in this audit.
 

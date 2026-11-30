@@ -43,7 +43,7 @@ for r,listing in zip(records,index['records']):
         else:check(re.fullmatch(r'HGNC:\d+',p['hgnc_id'] or ''),label+' invalid HGNC ID')
     for s in r['sections']:
         check(s['source_ids'] and set(s['source_ids'])<=source_map.keys(),label+' dangling citation')
-        check(s['fulltext_audit_status'] in ['primary_fulltext_supported','official_regulatory_supported','reference_supported'],label+' unaudited claim in runtime')
+        check(s['fulltext_audit_status'] in ['primary_fulltext_supported','primary_abstract_supported','official_regulatory_supported','reference_supported'],label+' unaudited claim in runtime')
         check(s.get('evidence_review_status',s['fulltext_audit_status'])==s['fulltext_audit_status'],label+' conflicting legacy evidence status')
         check(s['claim_sha256']==hashlib.sha256(s['text'].encode()).hexdigest(),label+' stale claim hash')
         check(s.get('audit_evidence') and all(e.get('location') and e.get('url') for e in s['audit_evidence']),label+' missing exact evidence location')
@@ -52,6 +52,7 @@ for r,listing in zip(records,index['records']):
             check(any(source_map[i]['kind'] not in ['gene_reference','identity_reference'] for i in s['source_ids']),label+' fusion claim supported only by gene identity/function')
             check((label,s['kind'],s['text']) in approved_claims,label+' changed text bypassed source audit')
             if s['fulltext_audit_status']=='primary_fulltext_supported':check(any(e['access_level']=='primary_fulltext' for e in s['audit_evidence']),label+' primary status without primary-body evidence')
+            if s['fulltext_audit_status']=='primary_abstract_supported':check(any(e['access_level']=='primary_abstract' for e in s['audit_evidence']),label+' abstract status without primary-abstract evidence')
         claims.append((r['id'],s['kind'],s['claim_sha256']))
     text=' '.join(s['text'] for s in r['sections'])
     check(r['report_comment']['text']==text,label+' report projection mismatch')

@@ -74,7 +74,10 @@ assert(context.records.find(f=>f.label==='PTPRZ1::MET').clinical_assessment.sett
 assert(context.records.find(f=>f.label==='DNAJB1::PRKACA').tumor_contexts.includes('Pancreatic intraductal oncocytic papillary neoplasm'));
 for (const label of ['ALK::BIRC6','KMT2A::ABI1','KMT2A::AFF1','AGK::BRAF','EGFR::RAD51','FAM131B::BRAF','GKAP1::NTRK2']) assert(!result().includes(label),label+' must not inherit treatment proof');
 fields['fusion-evidence'].value='not_established';assert.equal(result().length,526);
-fields['fusion-evidence'].value='observation_only';assert.equal(result().length,229);
+fields['fusion-evidence'].value='observation_only';assert.equal(result().length,228);
+assert(!result().includes('ACIN1::NUTM1'),'transcript evidence moves the fusion beyond detection only');
+fields['fusion-evidence'].value='other_supported';assert(result().includes('ACIN1::NUTM1'));
+assert(context.records.find(f=>f.label==='ACIN1::NUTM1').sections.some(s=>s.fulltext_audit_status==='primary_abstract_supported'));
 fields['fusion-evidence'].value='clinically_established';fields.tumor.value='atlas-v-lung-adenocarcinoma';
 assert(!result().includes('ATP1B1::NRG1'),'pancreatic response cannot become lung proof');
 assert(!result().includes('NCOA4::RET'),'non-lung cohort cannot become exact lung proof');

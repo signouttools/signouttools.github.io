@@ -207,9 +207,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Added focused evidence from the report comparison.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -233,5 +233,29 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "literature_variant_observations": [
+    {
+      "labels": [
+        "F1174L",
+        "p.Phe1174Leu"
+      ],
+      "text": "ALK p.Phe1174Leu is an activating kinase-domain substitution studied in neuroblastoma. Its increased ATP affinity relative to p.Arg1275Gln contributed to reduced crizotinib sensitivity in the experimental models.",
+      "source_ids": [
+        "alk-nbl-differential-kinase"
+      ],
+      "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+    },
+    {
+      "labels": [
+        "R1275Q",
+        "p.Arg1275Gln"
+      ],
+      "text": "ALK p.Arg1275Gln is an activating kinase-domain substitution studied in neuroblastoma. It showed greater crizotinib sensitivity than p.Phe1174Leu in the experimental models.",
+      "source_ids": [
+        "alk-nbl-differential-kinase"
+      ],
+      "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+    }
+  ]
 }

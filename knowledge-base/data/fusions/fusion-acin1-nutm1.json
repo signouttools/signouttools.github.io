@@ -87,49 +87,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
+      "source_ids": [
+        "acin1-nutm1-infant-all"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "66e70cde3f3b07b339b1ddb8449d518bf673c1fa3db108ddf05623945b20e8db",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "acin1-nutm1-infant-all",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31515871/",
+          "location": "Primary abstract: two cases, two RNA isoforms and retained ACIN1 SAP domain.",
+          "scope": "Named directed pair and reported transcript in the stated disease.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ACIN1 encodes apoptotic chromatin condensation inducer 1. NUTM1 encodes NUT family member 1. ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "ACIN1 encodes apoptotic chromatin condensation inducer 1. NUTM1 encodes NUT family member 1. ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
     "source_ids": [
       "hgnc",
       "ncbi-256646",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "acin1-nutm1-infant-all"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-29",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-29",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "78d213c98f78dc229c2a8210185a4dab817a062594659c711ab642bb9cd65f91",
+  "text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
   "clinical_assessment": {
     "label": "ACIN1::NUTM1",
-    "record_text_sha256": "78d213c98f78dc229c2a8210185a4dab817a062594659c711ab642bb9cd65f91",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
+    "reviewed_on": "2026-11-29",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "acin1-nutm1-infant-all"
     ],
     "retained_evidence_types": [
+      "predicted_architecture",
       "tumor_relevance"
     ],
     "specialist_approved": false,

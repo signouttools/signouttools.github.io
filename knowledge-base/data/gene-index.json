@@ -71,9 +71,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -85,9 +85,10 @@
         ]
       },
       "germline": {
-        "text": "Pathogenic germline variants are associated with progressive familial intrahepatic cholestasis type 2 (autosomal recessive).",
+        "text": "Biallelic pathogenic ABCB11 variants cause bile salt export pump deficiency, including progressive familial intrahepatic cholestasis type 2. Hepatocellular carcinoma and cholangiocarcinoma have been reported in patients with severe deficiency.",
         "source_ids": [
-          "gencc-snapshot"
+          "gencc-snapshot",
+          "primary-pmid-18395098"
         ]
       }
     },
@@ -1349,9 +1350,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -1376,7 +1377,53 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "literature_variant_observations": [
+      {
+        "labels": [
+          "R206H",
+          "p.Arg206His"
+        ],
+        "text": "ACVR1 p.Arg206His was found as a somatic alteration in the cited diffuse intrinsic pontine glioma cohort. p.Arg206His lies in the glycine/serine-rich regulatory domain. Expression of this mutant increased SMAD1/5/8 phosphorylation in an experimental glioma model.",
+        "source_ids": [
+          "primary-pmid-24705252"
+        ],
+        "classification": "Variant-specific functional evidence and tumor observation"
+      },
+      {
+        "labels": [
+          "G328E",
+          "p.Gly328Glu"
+        ],
+        "text": "ACVR1 p.Gly328Glu was found as a somatic alteration in the cited diffuse intrinsic pontine glioma cohort. p.Gly328Glu lies in the kinase domain. Expression of this mutant increased SMAD1/5/8 phosphorylation in an experimental glioma model.",
+        "source_ids": [
+          "primary-pmid-24705252"
+        ],
+        "classification": "Variant-specific functional evidence and tumor observation"
+      },
+      {
+        "labels": [
+          "G328V",
+          "p.Gly328Val"
+        ],
+        "text": "ACVR1 p.Gly328Val was found as a somatic alteration in the cited diffuse intrinsic pontine glioma cohort. p.Gly328Val affects the kinase domain and was detected in two tumors in the initial sequencing cohort.",
+        "source_ids": [
+          "primary-pmid-24705252"
+        ],
+        "classification": "Exact substitution observed in a tumor cohort"
+      },
+      {
+        "labels": [
+          "R258G",
+          "p.Arg258Gly"
+        ],
+        "text": "ACVR1 p.Arg258Gly was found as a somatic alteration in the cited diffuse intrinsic pontine glioma cohort. p.Arg258Gly affects the kinase domain and was detected in one tumor in the initial sequencing cohort.",
+        "source_ids": [
+          "primary-pmid-24705252"
+        ],
+        "classification": "Exact substitution observed in a tumor cohort"
+      }
+    ]
   },
   {
     "id": "HGNC:172",
@@ -3485,9 +3532,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -3511,7 +3558,31 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "literature_variant_observations": [
+      {
+        "labels": [
+          "F1174L",
+          "p.Phe1174Leu"
+        ],
+        "text": "ALK p.Phe1174Leu is an activating kinase-domain substitution studied in neuroblastoma. Its increased ATP affinity relative to p.Arg1275Gln contributed to reduced crizotinib sensitivity in the experimental models.",
+        "source_ids": [
+          "alk-nbl-differential-kinase"
+        ],
+        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+      },
+      {
+        "labels": [
+          "R1275Q",
+          "p.Arg1275Gln"
+        ],
+        "text": "ALK p.Arg1275Gln is an activating kinase-domain substitution studied in neuroblastoma. It showed greater crizotinib sensitivity than p.Phe1174Leu in the experimental models.",
+        "source_ids": [
+          "alk-nbl-differential-kinase"
+        ],
+        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+      }
+    ]
   },
   {
     "id": "HGNC:430",
@@ -14715,6 +14786,13 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
+        "source_ids": [
+          "primary-pmid-31519698"
+        ],
+        "mechanism": "In-frame kinase-domain deletion p.Asn486_Pro490del in a pancreatic adenocarcinoma case."
       }
     ],
     "mosaic_associations": [],
@@ -14783,9 +14861,9 @@
       "author": "Codex — source-linked pilot draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 2,
-      "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 3,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "review_notes": {
@@ -33452,9 +33530,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 2,
-      "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 3,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -33473,9 +33551,10 @@
         ]
       },
       "somatic": {
-        "text": "Acquired DDX41 mutations occur in myeloid neoplasms, including myelodysplastic neoplasms and acute myeloid leukemia, and may coexist with an inherited predisposing allele.",
+        "text": "Acquired DDX41 variants occur in myelodysplastic neoplasms and acute myeloid leukemia. p.Arg525His is a recurrent acquired variant that can affect the remaining DDX41 allele in individuals with an inherited predisposing variant.",
         "source_ids": [
-          "pmid-25920683"
+          "pmid-25920683",
+          "nci-pdq-ddx41"
         ]
       }
     },
@@ -39993,9 +40072,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 2,
-      "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 3,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "review_notes": {
@@ -40013,7 +40092,7 @@
         ]
       },
       "germline": {
-        "text": "Germline disease associations include Lynch syndrome (autosomal dominant); Lynch syndrome 8 (autosomal dominant). Deletions involving the 3′ end of EPCAM can cause Lynch syndrome through epigenetic silencing of the adjacent MSH2 gene.",
+        "text": "Germline deletions that remove the 3′ transcription termination region of EPCAM can cause Lynch syndrome. Transcription can read through into adjacent MSH2, leading to allele-specific MSH2 promoter methylation and silencing in EPCAM-expressing tissues.",
         "source_ids": [
           "gencc-snapshot",
           "primary-pmid-21309036",
@@ -114028,9 +114107,9 @@
       "author": "Codex — source-grounded annotation draft",
       "reviewer": null,
       "reviewed_on": null,
-      "sources_checked_on": "2026-11-26",
-      "revision": 1,
-      "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+      "sources_checked_on": "2026-11-29",
+      "revision": 2,
+      "change_note": "Added focused evidence from the report comparison.",
       "disclaimer": "Pathologist review needed — LLM-generated summary/review."
     },
     "report_summary": {
@@ -114056,7 +114135,20 @@
         ]
       }
     },
-    "report_gaps": []
+    "report_gaps": [],
+    "literature_variant_observations": [
+      {
+        "labels": [
+          "G129E",
+          "p.Gly129Glu"
+        ],
+        "text": "In biochemical assays, PTEN p.Gly129Glu lost activity toward inositol phospholipids while retaining activity toward the tested protein substrate. The variant was also observed in two families with Cowden syndrome.",
+        "source_ids": [
+          "primary-pmid-9811831"
+        ],
+        "classification": "Variant-specific functional evidence and a separate germline observation"
+      }
+    ]
   },
   {
     "id": "HGNC:9612",

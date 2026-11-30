@@ -1,0 +1,46 @@
+{
+  "id": "pten-homozygous-loss-prostate",
+  "gene_id": "HGNC:9588",
+  "label": "PTEN homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PTEN copy-number loss",
+      "PTEN homozygous loss"
+    ],
+    "definition": "Validated deletion of both functional tumor copies across the specified interval.",
+    "source_ids": [
+      "primary-pmid-29029453"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
+      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-e-prad",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "Homozygous PTEN deletion occurs in prostate adenocarcinoma and supports biallelic genomic inactivation. Prostatectomy cohorts show a strong association with PTEN protein loss by immunohistochemistry, with some discordant results.",
+    "source_ids": [
+      "primary-pmid-29029453"
+    ]
+  },
+  "applicability_notes": [
+    "Report a DNA copy-number result and any immunohistochemistry result as separate observations."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Report-prompted evidence update."
+  }
+}

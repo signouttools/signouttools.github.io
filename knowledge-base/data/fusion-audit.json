@@ -1,7 +1,7 @@
 {
-  "audited_on": "2026-11-28",
+  "audited_on": "2026-11-29",
   "status": "claim_review_applied_with_access_limits",
-  "method": "Explicit inspection of primary body/results or designated regulatory/guideline evidence; no term matching or abstract-only verification.",
+  "method": "Claim-specific review of primary results, directly supporting primary abstracts, or designated reference and regulatory evidence. Each claim records the source location and access level.",
   "original_claim_count": 305,
   "decisions": [
     {
@@ -16512,11 +16512,50 @@
       ],
       "rationale": "Independently inspected primary Results or explicitly designated regulatory evidence; external report used only to identify leads.",
       "label": "YAP1::MAML2"
+    },
+    {
+      "label": "ACIN1::NUTM1",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
+      "original_text_sha256": "66e70cde3f3b07b339b1ddb8449d518bf673c1fa3db108ddf05623945b20e8db",
+      "replacement_text": "In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-29",
+      "evidence": [
+        {
+          "source_id": "acin1-nutm1-infant-all",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31515871/",
+          "location": "Primary abstract: two cases, two RNA isoforms and retained ACIN1 SAP domain.",
+          "scope": "Named directed pair and reported transcript in the stated disease.",
+          "access_level": "primary_abstract"
+        }
+      ],
+      "rationale": "The cited study directly supports the reported junction or the qualified interpretation."
+    },
+    {
+      "label": "ACTB::FOSB",
+      "section_kind": "fusion_mechanism",
+      "original_text": "In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression.",
+      "original_text_sha256": "f4deee824bc12ce554c5d9c8b0ce83b4312b60612516870c486cb59f79450eaf",
+      "replacement_text": "In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression.",
+      "decision": "retain",
+      "reviewed_on": "2026-11-29",
+      "evidence": [
+        {
+          "source_id": "agaraman-actb-fosb-phe",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608746/",
+          "location": "Results and Figure 4: Case 2 RNA junction. Discussion: proposed promoter swapping.",
+          "scope": "Named directed pair and reported transcript in the stated disease.",
+          "access_level": "primary_fulltext"
+        }
+      ],
+      "rationale": "The cited study directly supports the reported junction or the qualified interpretation."
     }
   ],
   "held_entries": [],
   "limitations": [
     "Normal partner descriptions use gene/identity references, not a primary full-text audit.",
+    "Primary abstract support is recorded at claim level and does not confer full-text or established treatment status.",
     "Retained guideline/reference-only disease associations are distinguished from primary-supported claims.",
     "Regulatory eligibility statements are checked against official sources, not labeled primary biological evidence.",
     "Some primary full texts were inaccessible; these are not certified and unsupported language is excluded."
@@ -16648,6 +16687,12 @@
       "entry_count": 4,
       "claim_count": 5,
       "reviewed_on": "2026-11-28"
+    },
+    {
+      "file": "review-cohort-zzzz-report-findings.json",
+      "entry_count": 2,
+      "claim_count": 2,
+      "reviewed_on": "2026-11-29"
     }
   ],
   "partner_audit": {

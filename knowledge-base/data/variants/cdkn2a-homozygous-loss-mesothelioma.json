@@ -1,0 +1,46 @@
+{
+  "id": "cdkn2a-homozygous-loss-mesothelioma",
+  "gene_id": "HGNC:1787",
+  "label": "CDKN2A homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2A copy-number loss",
+      "CDKN2A homozygous loss"
+    ],
+    "definition": "Validated deletion of both functional tumor copies across the specified interval.",
+    "source_ids": [
+      "iccr-mesothelioma-15106"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
+      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-mesothelioma",
+  "includes_descendants": false,
+  "interpretation_scope": "diagnostic",
+  "comment": {
+    "text": "Homozygous CDKN2A deletion supports malignancy in a proliferation of established mesothelial lineage. The finding complements morphology and lineage markers.",
+    "source_ids": [
+      "iccr-mesothelioma-15106"
+    ]
+  },
+  "applicability_notes": [
+    "The evidence applies to homozygous deletion. The finding alone cannot establish mesothelial lineage."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Report-prompted evidence update."
+  }
+}

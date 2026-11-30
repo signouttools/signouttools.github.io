@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "built_on": "2026-11-28",
+  "built_on": "2026-11-29",
   "status": "audited_drafts_integrated",
   "records": [
     {
@@ -15598,34 +15598,36 @@
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "ACTB::FOSB",
-        "record_text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "f164305737f3dad844d061cd4a1fbc88ff3e29dc4a1cecfd87e80cf0e18c7ede",
+        "reviewed_on": "2026-11-29",
         "classification": "other_supported",
         "meets_clinical_threshold": false,
         "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "report140-pmc6486453"
+          "report140-pmc6486453",
+          "agaraman-actb-fosb-phe"
         ],
         "retained_evidence_types": [
-          "diagnostic_association"
+          "diagnostic_association",
+          "predicted_architecture"
         ],
         "specialist_approved": false
       },
       "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-28",
-        "source_checked_on": "2026-11-28",
+        "source_checked_on": "2026-11-29",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-29",
         "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
@@ -22192,17 +22194,19 @@
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "ACIN1::NUTM1",
-        "record_text_sha256": "78d213c98f78dc229c2a8210185a4dab817a062594659c711ab642bb9cd65f91",
-        "reviewed_on": "2026-11-28",
-        "classification": "observation_only",
+        "record_text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
+        "reviewed_on": "2026-11-29",
+        "classification": "other_supported",
         "meets_clinical_threshold": false,
-        "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+        "reason": "Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "liu-2023-pediatric-cohort"
+          "liu-2023-pediatric-cohort",
+          "acin1-nutm1-infant-all"
         ],
         "retained_evidence_types": [
+          "predicted_architecture",
           "tumor_relevance"
         ],
         "specialist_approved": false,
@@ -22211,20 +22215,20 @@
           "finding": "Chemotherapy-sensitive infant ALL cases and a cell-line drug assay do not establish a fusion-selected treatment indication. No qualifying targeted clinical response cohort verified."
         }
       },
-      "evidence_scope": "cohort_observation",
+      "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-29",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+        "audited_on": "2026-11-29",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {

@@ -342,7 +342,7 @@ function renderFusionDetail(fusion, sources) {
   audit.append(el('p', {}, fusion.audit?.summary || 'Source review recorded; specialist approval remains pending.'));
   const decisions = el('ul');
   for (const s of sections) {
-    const label = s.kind.replaceAll('_', ' '), status = ({primary_fulltext_supported: 'primary results checked', official_regulatory_supported: 'official regulatory evidence checked', reference_supported: 'gene, identity or authoritative reference checked'})[s.fulltext_audit_status] || 'review pending';
+    const label = s.kind.replaceAll('_', ' '), status = ({primary_fulltext_supported: 'primary results checked', primary_abstract_supported: 'primary abstract checked', official_regulatory_supported: 'official regulatory evidence checked', reference_supported: 'gene, identity or authoritative reference checked'})[s.fulltext_audit_status] || 'review pending';
     const item = el('li', {}, `${label}: ${status}.${s.evidence_type ? ' Evidence type: ' + s.evidence_type.replaceAll('_', ' ') + '.' : ''}${s.tumor_contexts?.length ? ' Scope: ' + s.tumor_contexts.join('; ') + '.' : ''}`);
     for (const evidence of s.audit_evidence || []) {
       item.append(document.createTextNode(' '), el('a', {href: evidence.url, target: '_blank', rel: 'noopener noreferrer'}, evidence.location || 'Evidence location'));

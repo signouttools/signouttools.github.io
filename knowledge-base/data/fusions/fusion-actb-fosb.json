@@ -84,13 +84,36 @@
           "document_sha256": "74c684b17540c378739c798310bdcd1105057da1999b85ca485c5d9f3ab73c68"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression.",
+      "source_ids": [
+        "agaraman-actb-fosb-phe"
+      ],
+      "tumor_contexts": [
+        "Pseudomyogenic hemangioendothelioma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "f4deee824bc12ce554c5d9c8b0ce83b4312b60612516870c486cb59f79450eaf",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "agaraman-actb-fosb-phe",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608746/",
+          "location": "Results and Figure 4: Case 2 RNA junction. Discussion: proposed promoter swapping.",
+          "scope": "Named directed pair and reported transcript in the stated disease.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ACTB encodes actin beta. FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation.",
+    "text": "ACTB encodes actin beta. FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation. In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression.",
     "source_ids": [
       "hgnc",
-      "report140-pmc6486453"
+      "report140-pmc6486453",
+      "agaraman-actb-fosb-phe"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-29",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-29",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
+  "text_sha256": "f164305737f3dad844d061cd4a1fbc88ff3e29dc4a1cecfd87e80cf0e18c7ede",
   "clinical_assessment": {
     "label": "ACTB::FOSB",
-    "record_text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "f164305737f3dad844d061cd4a1fbc88ff3e29dc4a1cecfd87e80cf0e18c7ede",
+    "reviewed_on": "2026-11-29",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6486453"
+      "report140-pmc6486453",
+      "agaraman-actb-fosb-phe"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

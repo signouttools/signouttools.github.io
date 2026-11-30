@@ -2,10 +2,10 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-Evidence audit 2026-11-28. **560 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
+Evidence audit 2026-11-29. **560 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
 **Clinical treatment audit:** 34 entries have exact-pair multi-patient clinical evidence and an established indication in a listed setting; 526 do not meet that evidence threshold in this audit. Diagnostic validity, biological evidence and editorial approval are separate. See [clinical classification audit](FUSION-CLINICAL-AUDIT.md).
 
-The library contains **331 interpretive drafts** and **229 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
+The library contains **332 interpretive drafts** and **228 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
 
 
 [Evidence audit and coverage](FUSION-REVIEW.md) · [Browse fusions](index.html?mode=fusions)
@@ -2568,7 +2568,7 @@ FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — N
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation. ([Diagnosis of known sarcoma fusions and novel fusion partners by targeted RNA sequencing with identification of a recurrent ACTB-FOSB fusion in pseudomyogenic hemangioendothelioma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486453/)).
+ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FOSB encodes FosB proto-oncogene, AP-1 transcription factor subunit. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::FOSB was identified by targeted RNA sequencing in two pseudomyogenic hemangioendotheliomas. One RNA-positive case had negative FOSB break-apart FISH, illustrating a documented assay limitation. ([Diagnosis of known sarcoma fusions and novel fusion partners by targeted RNA sequencing with identification of a recurrent ACTB-FOSB fusion in pseudomyogenic hemangioendothelioma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486453/)). In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression. ([Recurrent ACTB–FOSB gene fusions in pseudomyogenic hemangioendothelioma](https://pmc.ncbi.nlm.nih.gov/articles/PMC6608746/)).
 
 ## ACTB::GLI1
 
@@ -3716,11 +3716,11 @@ PTPRK encodes protein tyrosine phosphatase receptor type K. ([HGNC identity snap
 
 **Tumor scope:** Pediatric B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.
 
-ACIN1 encodes apoptotic chromatin condensation inducer 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ACIN1 encodes apoptotic chromatin condensation inducer 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain. ([Cryptic recurrent ACIN1–NUTM1 fusions in non-KMT2A-rearranged infant acute lymphoblastic leukemia](https://pubmed.ncbi.nlm.nih.gov/31515871/)).
 
 ## AFAP1::NTRK2
 

@@ -15572,15 +15572,43 @@
             ],
             "rationale": "Primary body/table supports the exact-pair occurrence or explicitly named experimental finding; no partner-family clinical extrapolation."
           }
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "In one pseudomyogenic hemangioendothelioma, RNA sequencing joined ACTB exon 3 to FOSB exon 2. The authors proposed that ACTB regulatory sequences drive FOSB expression.",
+          "source_ids": [
+            "agaraman-actb-fosb-phe"
+          ],
+          "tumor_contexts": [
+            "Pseudomyogenic hemangioendothelioma"
+          ],
+          "evidence_type": "predicted_architecture",
+          "audit": {
+            "status": "primary_fulltext_supported",
+            "audited_on": "2026-11-29",
+            "claim_sha256": "f4deee824bc12ce554c5d9c8b0ce83b4312b60612516870c486cb59f79450eaf",
+            "decision": "retain",
+            "evidence": [
+              {
+                "source_id": "agaraman-actb-fosb-phe",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608746/",
+                "location": "Results and Figure 4: Case 2 RNA junction. Discussion: proposed promoter swapping.",
+                "scope": "Named directed pair and reported transcript in the stated disease.",
+                "access_level": "primary_fulltext"
+              }
+            ],
+            "rationale": "The cited study directly supports the reported junction or the qualified interpretation."
+          }
         }
       ],
       "curation_notes": [
         "External report is a lead source only. Only the independently checked primary setting is retained; diagnostic/experimental evidence is separate from established treatment indications."
       ],
+      "reviewed_on": "2026-11-29",
       "integration_status": "eligible",
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-29",
         "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
@@ -21679,7 +21707,7 @@
       "tumor_contexts": [
         "Pediatric B-lymphoblastic leukemia"
       ],
-      "evidence_scope": "cohort_observation",
+      "evidence_scope": "pair_specific_review",
       "sections": [
         {
           "kind": "tumor_relevance",
@@ -21708,17 +21736,45 @@
             ],
             "rationale": "Exact directed pair and specimen labels extracted from the final cohort table; report text limited to the tabulated observation."
           }
+        },
+        {
+          "kind": "fusion_mechanism",
+          "text": "In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
+          "source_ids": [
+            "acin1-nutm1-infant-all"
+          ],
+          "tumor_contexts": [
+            "Pediatric B-lymphoblastic leukemia"
+          ],
+          "evidence_type": "predicted_architecture",
+          "audit": {
+            "status": "primary_abstract_supported",
+            "audited_on": "2026-11-29",
+            "claim_sha256": "66e70cde3f3b07b339b1ddb8449d518bf673c1fa3db108ddf05623945b20e8db",
+            "decision": "retain",
+            "evidence": [
+              {
+                "source_id": "acin1-nutm1-infant-all",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31515871/",
+                "location": "Primary abstract: two cases, two RNA isoforms and retained ACIN1 SAP domain.",
+                "scope": "Named directed pair and reported transcript in the stated disease.",
+                "access_level": "primary_abstract"
+              }
+            ],
+            "rationale": "The cited study directly supports the reported junction or the qualified interpretation."
+          }
         }
       ],
       "curation_notes": [
         "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
         "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
       ],
+      "reviewed_on": "2026-11-29",
       "integration_status": "eligible",
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
-        "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+        "audited_on": "2026-11-29",
+        "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
     {

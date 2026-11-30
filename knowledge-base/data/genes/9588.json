@@ -494,9 +494,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Added focused evidence from the report comparison.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -522,5 +522,18 @@
       ]
     }
   },
-  "report_gaps": []
+  "report_gaps": [],
+  "literature_variant_observations": [
+    {
+      "labels": [
+        "G129E",
+        "p.Gly129Glu"
+      ],
+      "text": "In biochemical assays, PTEN p.Gly129Glu lost activity toward inositol phospholipids while retaining activity toward the tested protein substrate. The variant was also observed in two families with Cowden syndrome.",
+      "source_ids": [
+        "primary-pmid-9811831"
+      ],
+      "classification": "Variant-specific functional evidence and a separate germline observation"
+    }
+  ]
 }

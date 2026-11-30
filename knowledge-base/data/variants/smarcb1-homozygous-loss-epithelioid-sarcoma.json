@@ -1,0 +1,46 @@
+{
+  "id": "smarcb1-homozygous-loss-epithelioid-sarcoma",
+  "gene_id": "HGNC:11103",
+  "label": "SMARCB1 homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "SMARCB1 copy-number loss",
+      "SMARCB1 homozygous loss"
+    ],
+    "definition": "Validated deletion of both functional tumor copies across the specified interval.",
+    "source_ids": [
+      "smarcb1-epithelioid-sarcoma-fish"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
+      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-nm-episarc",
+  "includes_descendants": false,
+  "interpretation_scope": "diagnostic",
+  "comment": {
+    "text": "Homozygous SMARCB1 deletion has been reported in epithelioid sarcoma and supports a genomic basis for INI1 loss in a compatible tumor. This finding also occurs in other SMARCB1-deficient neoplasms.",
+    "source_ids": [
+      "smarcb1-epithelioid-sarcoma-fish"
+    ]
+  },
+  "applicability_notes": [
+    "Use morphology and immunophenotype for the differential diagnosis."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Report-prompted evidence update."
+  }
+}

@@ -81,7 +81,12 @@ for path in sorted(CUR.glob('review-cohort-*.json')):
         decisions+=assigned
     significance_reviews.append({'file':path.name,'entry_count':len(fragment['patches']),'claim_count':len(fragment['decisions']),'reviewed_on':fragment['reviewed_on']})
     reviewed_on=max(reviewed_on,fragment['reviewed_on'])
-accepted_access={'primary_fulltext','official_regulatory','guideline','gene_reference','identity_reference','authoritative_reference'}
+accepted_access={'primary_fulltext','primary_abstract','official_regulatory','guideline','gene_reference','identity_reference','authoritative_reference'}
+evidence_status={
+    'primary_fulltext': 'primary_fulltext_supported',
+    'official_regulatory': 'official_regulatory_supported',
+    'primary_abstract': 'primary_abstract_supported',
+}
 for label,e in revised.items():
     retained=[]
     for s in e['sections']:
@@ -91,7 +96,7 @@ for label,e in revised.items():
         if not evidence:raise ValueError('Retained claim lacks inspected evidence '+label)
         if any(i not in source_map for i in s['source_ids']):raise ValueError('Unknown retained source '+label)
         levels={a['access_level'] for a in evidence}
-        status='primary_fulltext_supported' if 'primary_fulltext' in levels else 'official_regulatory_supported' if 'official_regulatory' in levels else 'reference_supported'
+        status=next((status for level,status in evidence_status.items() if level in levels),'reference_supported')
         if 'evidence_review_status' in s:s['evidence_review_status']=status
         s['audit']={'status':status,'audited_on':d.get('reviewed_on','2026-11-27'),'claim_sha256':digest(s['text']),'decision':d['decision'],'evidence':evidence,'rationale':d['rationale']}
         retained.append(s)
@@ -111,7 +116,7 @@ base['entries']=[revised[e['label']] for e in base['entries']]
 base['entries'] += [revised[label] for label in revised if label not in original]
 base['audit_status']='claim_review_applied_with_explicit_primary_access_gaps'
 save(CUR/'draft-content.json',base);save(CUR/'sources.json',list(source_map.values()))
-result={'audited_on':'2026-11-27','status':'claim_review_applied_with_access_limits','method':'Explicit inspection of primary body/results or designated regulatory/guideline evidence; no term matching or abstract-only verification.','original_claim_count':len(original_claims),'decisions':decisions,'held_entries':held,'limitations':['Normal partner descriptions use gene/identity references, not a primary full-text audit.','Retained guideline/reference-only disease associations are distinguished from primary-supported claims.','Regulatory eligibility statements are checked against official sources, not labeled primary biological evidence.','Some primary full texts were inaccessible; these are not certified and unsupported language is excluded.']}
+result={'audited_on':'2026-11-27','status':'claim_review_applied_with_access_limits','method':'Claim-specific review of primary results, directly supporting primary abstracts, or designated reference and regulatory evidence. Each claim records the source location and access level.','original_claim_count':len(original_claims),'decisions':decisions,'held_entries':held,'limitations':['Normal partner descriptions use gene/identity references, not a primary full-text audit.','Primary abstract support is recorded at claim level and does not confer full-text or established treatment status.','Retained guideline/reference-only disease associations are distinguished from primary-supported claims.','Regulatory eligibility statements are checked against official sources, not labeled primary biological evidence.','Some primary full texts were inaccessible; these are not certified and unsupported language is excluded.']}
 result['followup_passes']=followup_passes
 result['expansion_batches']=expansion_batches
 result['audited_on']=reviewed_on

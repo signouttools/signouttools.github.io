@@ -15,10 +15,10 @@
   },
   "classification_counts": {
     "clinically_established": 34,
-    "other_supported": 247,
+    "other_supported": 248,
     "indication_only": 31,
     "limited_clinical": 19,
-    "observation_only": 229
+    "observation_only": 228
   },
   "entry_count": 560,
   "added_sources": [
@@ -5441,18 +5441,20 @@
     },
     {
       "label": "ACTB::FOSB",
-      "record_text_sha256": "fae20b09a0a66dcf98ad330d02c20571829b6eb40abdfb75bac5bd8561c36ac0",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "f164305737f3dad844d061cd4a1fbc88ff3e29dc4a1cecfd87e80cf0e18c7ede",
+      "reviewed_on": "2026-11-29",
       "classification": "other_supported",
       "meets_clinical_threshold": false,
       "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "report140-pmc6486453"
+        "report140-pmc6486453",
+        "agaraman-actb-fosb-phe"
       ],
       "retained_evidence_types": [
-        "diagnostic_association"
+        "diagnostic_association",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
@@ -7420,17 +7422,19 @@
     },
     {
       "label": "ACIN1::NUTM1",
-      "record_text_sha256": "78d213c98f78dc229c2a8210185a4dab817a062594659c711ab642bb9cd65f91",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
+      "reviewed_on": "2026-11-29",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "acin1-nutm1-infant-all"
       ],
       "retained_evidence_types": [
+        "predicted_architecture",
         "tumor_relevance"
       ],
       "specialist_approved": false,

@@ -1,0 +1,46 @@
+{
+  "id": "pten-single-copy-loss-prostate",
+  "gene_id": "HGNC:9588",
+  "label": "PTEN single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PTEN copy-number loss",
+      "PTEN single-copy loss"
+    ],
+    "definition": "Validated loss of one copy from a diploid local baseline with one tumor copy retained.",
+    "source_ids": [
+      "primary-pmid-29029453"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of one copy from a diploid local baseline with one tumor copy retained.",
+      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-e-prad",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "Single-copy PTEN deletion occurs in prostate adenocarcinoma. One genomic copy is retained, and PTEN protein expression can be preserved or lost.",
+    "source_ids": [
+      "primary-pmid-29029453"
+    ]
+  },
+  "applicability_notes": [
+    "Use the applicable assay result for any protein-expression or treatment biomarker assessment."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-29",
+    "revision": 1,
+    "change_note": "Report-prompted evidence update."
+  }
+}
