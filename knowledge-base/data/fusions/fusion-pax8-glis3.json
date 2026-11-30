@@ -84,13 +84,36 @@
           "document_sha256": "2e03c5dab7cdc3dc149da056050d0d1fc4349761d3c67e1fe7e5b62ba8767303"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "GLIS fusion-positive hyalinizing trabecular tumors showed increased GLIS expression, extracellular matrix gene expression and collagen deposition in the discovery study. PAX8::GLIS3 predominated among the GLIS fusions.",
+      "source_ids": [
+        "interpretation-30648929"
+      ],
+      "tumor_contexts": [
+        "Hyalinizing trabecular tumor of the thyroid"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "0b24120232dd634c837b6be3a558342f841902ee108c9e8759fbe5d818aaa3c2",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-30648929",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30648929",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX8 encodes paired box 8. GLIS3 encodes GLIS family zinc finger 3. PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication.",
+    "text": "PAX8 encodes paired box 8. GLIS3 encodes GLIS family zinc finger 3. PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication. GLIS fusion-positive hyalinizing trabecular tumors showed increased GLIS expression, extracellular matrix gene expression and collagen deposition in the discovery study. PAX8::GLIS3 predominated among the GLIS fusions.",
     "source_ids": [
       "hgnc",
-      "report140-pmc7442035"
+      "report140-pmc7442035",
+      "interpretation-30648929"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,30 +122,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "bf85204542186c807c3c350969b96507f1050f86f383b28e53d9cb8231fc8d7b",
+  "text_sha256": "2e840e276e78c88ddff4d6e3a19bbc8c3fe8efeb5418a4a70297267d35de8255",
   "clinical_assessment": {
     "label": "PAX8::GLIS3",
-    "record_text_sha256": "bf85204542186c807c3c350969b96507f1050f86f383b28e53d9cb8231fc8d7b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "2e840e276e78c88ddff4d6e3a19bbc8c3fe8efeb5418a4a70297267d35de8255",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc7442035"
+      "report140-pmc7442035",
+      "interpretation-30648929"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

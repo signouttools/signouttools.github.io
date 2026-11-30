@@ -84,13 +84,36 @@
           "document_sha256": "0bff357dd0d93673c585ac40013e8626527a86a9ebdbc03882cff88e4be7ba82"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An additional series found ACTB::GLI1 in 15 of 16 GLI1 fusion-positive mesenchymal tumors. The series described predominantly uniform ovoid-to-epithelioid cells, delicate vasculature and frequent myxoid stroma, with variable S100 expression.",
+      "source_ids": [
+        "interpretation-37992966"
+      ],
+      "tumor_contexts": [
+        "GLI1-rearranged mesenchymal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "a2a520ef73c2f6e983aabe50e02da39b01afb2386dca83454ac5b342a9b3f5a1",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-37992966",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37992966",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ACTB encodes actin beta. GLI1 encodes GLI family zinc finger 1. ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior.",
+    "text": "ACTB encodes actin beta. GLI1 encodes GLI family zinc finger 1. ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior. An additional series found ACTB::GLI1 in 15 of 16 GLI1 fusion-positive mesenchymal tumors. The series described predominantly uniform ovoid-to-epithelioid cells, delicate vasculature and frequent myxoid stroma, with variable S100 expression.",
     "source_ids": [
       "hgnc",
-      "report140-pmc6851481"
+      "report140-pmc6851481",
+      "interpretation-37992966"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,30 +122,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "687f4d4dbc4254edf938c1c4a6d8d5740e3c5f2575acd9b1992d93b277156c08",
+  "text_sha256": "327a6f43cb9f80fe868fe76f8a99742fa84c09620a27ba3899ca411bff695e05",
   "clinical_assessment": {
     "label": "ACTB::GLI1",
-    "record_text_sha256": "687f4d4dbc4254edf938c1c4a6d8d5740e3c5f2575acd9b1992d93b277156c08",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "327a6f43cb9f80fe868fe76f8a99742fa84c09620a27ba3899ca411bff695e05",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6851481"
+      "report140-pmc6851481",
+      "interpretation-37992966"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

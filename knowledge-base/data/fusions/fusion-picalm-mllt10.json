@@ -19,11 +19,13 @@
   ],
   "tumor_contexts": [
     "T-lymphoblastic leukemia",
-    "AML"
+    "AML",
+    "Pediatric acute myeloid leukemia"
   ],
   "disease_ids": [
     "fusion-context-f1367cb5be80",
-    "aml"
+    "aml",
+    "fusion-context-e365fd0b9b83"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "PICALM::MLLT10 was identified in 13 of 127 pediatric AML patients with MLLT10 rearrangements. The source reports pediatric AML separately from lymphoblastic leukemia.",
+      "source_ids": [
+        "interpretation-38306602"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "a6aebab4c533de581444abf2182f25b0ab92a4896f6e542301a832b0372207ce",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-38306602",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38306602",
+          "location": "Primary abstract, MLLT10 cohort and exact-partner counts.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PICALM encodes a clathrin-associated adaptor involved in endocytosis. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. PICALM::MLLT10 occurs in AML, T-lymphoblastic leukemia/lymphoma and rare acute leukemias of ambiguous lineage, as demonstrated in a pediatric and young-adult genomic cohort.",
+    "text": "PICALM encodes a clathrin-associated adaptor involved in endocytosis. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. PICALM::MLLT10 occurs in AML, T-lymphoblastic leukemia/lymphoma and rare acute leukemias of ambiguous lineage, as demonstrated in a pediatric and young-adult genomic cohort. PICALM::MLLT10 was identified in 13 of 127 pediatric AML patients with MLLT10 rearrangements. The source reports pediatric AML separately from lymphoblastic leukemia.",
     "source_ids": [
       "ncbi-8301",
       "ncbi-8028",
-      "picalm-cohort-primary"
+      "picalm-cohort-primary",
+      "interpretation-38306602"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -100,32 +125,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "7ad22281ca86381fb56a0fbe170b57499b57ed719aff29321fa5bd801df3b195",
+  "text_sha256": "bf2510786bc32ded11575790d9114920ca0b7989ab047225a8cc426e147aa436",
   "clinical_assessment": {
     "label": "PICALM::MLLT10",
-    "record_text_sha256": "7ad22281ca86381fb56a0fbe170b57499b57ed719aff29321fa5bd801df3b195",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "bf2510786bc32ded11575790d9114920ca0b7989ab047225a8cc426e147aa436",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "picalm-cohort-primary"
+      "picalm-cohort-primary",
+      "interpretation-38306602"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "fusion_mechanism"
     ],
     "specialist_approved": false

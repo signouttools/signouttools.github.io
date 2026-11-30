@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Myositis ossificans-like soft tissue aneurysmal bone cyst"
+    "Myositis ossificans-like soft tissue aneurysmal bone cyst",
+    "Aneurysmal bone cyst"
   ],
   "disease_ids": [
-    "fusion-context-cb0e980df754"
+    "fusion-context-cb0e980df754",
+    "curation-b0add023f61a"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "e7ee35c7da98b57e31abb86e37f8b669644e65c71f5a31bd609176a6a13ca3d2"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An intraosseous aneurysmal bone cyst with t(17;17) carried COL1A1::USP6. The reported rearrangement placed the intact USP6 coding region downstream of COL1A1 regulatory sequences.",
+      "source_ids": [
+        "interpretation-18068538"
+      ],
+      "tumor_contexts": [
+        "Aneurysmal bone cyst"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "9da657fb1b4c097ac44d8df57a5fe8e3546c3b7263c2d92aa4c06dcb299b2ce4",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-18068538",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18068538",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "COL1A1 encodes the alpha-1 chain of type I collagen. USP6 encodes ubiquitin specific peptidase 6. COL1A1::USP6 was identified in six of seven myositis ossificans-like soft tissue aneurysmal bone cysts. The reported rearrangement places the USP6 coding sequence under the partner promoter; the seventh case had a different partner.",
+    "text": "COL1A1 encodes the alpha-1 chain of type I collagen. USP6 encodes ubiquitin specific peptidase 6. COL1A1::USP6 was identified in six of seven myositis ossificans-like soft tissue aneurysmal bone cysts. The reported rearrangement places the USP6 coding sequence under the partner promoter; the seventh case had a different partner. An intraosseous aneurysmal bone cyst with t(17;17) carried COL1A1::USP6. The reported rearrangement placed the intact USP6 coding region downstream of COL1A1 regulatory sequences.",
     "source_ids": [
       "ncbi-1277",
       "hgnc",
-      "report140-pmc8292969"
+      "report140-pmc8292969",
+      "interpretation-18068538"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "01bc136630e434e33d0b4c9552112c930c075c694c2d7d9e3f5979b6015eead6",
+  "text_sha256": "7755e55acff839f4582dba616e5a24216a894f3d9e3bafa572aa8d011d07370f",
   "clinical_assessment": {
     "label": "COL1A1::USP6",
-    "record_text_sha256": "01bc136630e434e33d0b4c9552112c930c075c694c2d7d9e3f5979b6015eead6",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "7755e55acff839f4582dba616e5a24216a894f3d9e3bafa572aa8d011d07370f",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc8292969"
+      "report140-pmc8292969",
+      "interpretation-18068538"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

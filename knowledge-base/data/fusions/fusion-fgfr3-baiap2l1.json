@@ -18,10 +18,12 @@
     "ACH::BAIAP2L1"
   ],
   "tumor_contexts": [
-    "Bladder urothelial carcinoma"
+    "Bladder urothelial carcinoma",
+    "Lung carcinoma"
   ],
   "disease_ids": [
-    "curation-intogen-BLCA"
+    "curation-intogen-BLCA",
+    "lung"
   ],
   "sections": [
     {
@@ -86,14 +88,38 @@
           "document_sha256": "337c2cc80cb77ffa08c933633d39f48ee7a2ce6cd381328d13f62d33e920656a"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "A PCR and FISH screening series detected FGFR3::BAIAP2L1 in four bladder cancers and two lung cancers. The independent Rat-2 fusion model showed transforming activity and sensitivity to an experimental FGFR inhibitor.",
+      "source_ids": [
+        "interpretation-25589496"
+      ],
+      "tumor_contexts": [
+        "Bladder urothelial carcinoma",
+        "Lung carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "872c83b930ee2cbc444929457cf2305c4f69b10fa67f4820061da25fed662e0a",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-25589496",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25589496",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1.",
+    "text": "FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1. A PCR and FISH screening series detected FGFR3::BAIAP2L1 in four bladder cancers and two lung cancers. The independent Rat-2 fusion model showed transforming activity and sensitivity to an experimental FGFR inhibitor.",
     "source_ids": [
       "ncbi-2261",
       "hgnc",
-      "adult-fgfr3-bai"
+      "adult-fgfr3-bai",
+      "interpretation-25589496"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -102,32 +128,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "e1d436ee855194d4845aa7b0345c7cf0a3abbd421c5a2d64eb575181e309c343",
+  "text_sha256": "60e2df37060aa63a69d28cbc0c84b21fcf81a789a29347623229424fd22f21bd",
   "clinical_assessment": {
     "label": "FGFR3::BAIAP2L1",
-    "record_text_sha256": "e1d436ee855194d4845aa7b0345c7cf0a3abbd421c5a2d64eb575181e309c343",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "60e2df37060aa63a69d28cbc0c84b21fcf81a789a29347623229424fd22f21bd",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-fgfr3-bai"
+      "adult-fgfr3-bai",
+      "interpretation-25589496"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "experimental_function"
     ],
     "specialist_approved": false

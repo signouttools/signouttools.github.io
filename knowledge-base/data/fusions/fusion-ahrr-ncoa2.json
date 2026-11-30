@@ -84,14 +84,37 @@
           "document_sha256": "f734e820f943ff0b0f75c4fb8cd0f0f65d5814fd9d4f1ef386f6ad6ca70d31e9"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "Four cytogenetically profiled soft-tissue angiofibromas had in-frame AHRR::NCOA2 transcripts. The predicted fusion replaces the AHRR repressor region with NCOA2 activation domains. Tumor expression profiling showed upregulation of CYP1A1 and other aryl hydrocarbon receptor pathway targets.",
+      "source_ids": [
+        "interpretation-22337624"
+      ],
+      "tumor_contexts": [
+        "Angiofibroma of soft tissue"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "5f9c7ce9b3f8b35f8bfc06677b3fa0bd2d321cb760cf27814f827d0bc0327b4e",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-22337624",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22337624",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "AHRR encodes aryl hydrocarbon receptor repressor. NCOA2 encodes a nuclear-receptor transcriptional coactivator. AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation.",
+    "text": "AHRR encodes aryl hydrocarbon receptor repressor. NCOA2 encodes a nuclear-receptor transcriptional coactivator. AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation. Four cytogenetically profiled soft-tissue angiofibromas had in-frame AHRR::NCOA2 transcripts. The predicted fusion replaces the AHRR repressor region with NCOA2 activation domains. Tumor expression profiling showed upregulation of CYP1A1 and other aryl hydrocarbon receptor pathway targets.",
     "source_ids": [
       "hgnc",
       "ncbi-10499",
-      "report140-pmc5055197"
+      "report140-pmc5055197",
+      "interpretation-22337624"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +123,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "b4910f36d65c16cb6a08b200b5172683a91bc367e74a05a14a3db01befd2331b",
+  "text_sha256": "3766d611d273647baa9d59a809391de0daec5a902cc214a7af82cd0fa6034bed",
   "clinical_assessment": {
     "label": "AHRR::NCOA2",
-    "record_text_sha256": "b4910f36d65c16cb6a08b200b5172683a91bc367e74a05a14a3db01befd2331b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "3766d611d273647baa9d59a809391de0daec5a902cc214a7af82cd0fa6034bed",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc5055197"
+      "report140-pmc5055197",
+      "interpretation-22337624"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

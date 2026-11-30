@@ -18,10 +18,12 @@
     "MYB::GF1"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Acute basophilic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "fusion-context-acute-basophilic-leukemia"
   ],
   "sections": [
     {
@@ -89,49 +91,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "MYB::GATA1 was reported in acute basophilic leukemia with t(X;6)(p11;q23) in male infants. Experimental work on the fusion supported perturbed basophil development and leukemia-associated signaling.",
+      "source_ids": [
+        "interpretation-myb-gata1-basophilic"
+      ],
+      "tumor_contexts": [
+        "Acute basophilic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "f30161a3d5fb97b35d89f6b72c4f7d98fe4e1409c78f398e2424b949e857c732",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-myb-gata1-basophilic",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28418072/",
+          "location": "Primary abstract, prior human cases and functional results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. GATA1 encodes GATA binding protein 1. MYB::GATA1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. GATA1 encodes GATA binding protein 1. MYB::GATA1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. MYB::GATA1 was reported in acute basophilic leukemia with t(X;6)(p11;q23) in male infants. Experimental work on the fusion supported perturbed basophil development and leukemia-associated signaling.",
     "source_ids": [
       "ncbi-4602",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-myb-gata1-basophilic"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "f8daceaf35367026fa66cc81c9f89ed67520ef5bcdaf4f45e7fb2b9b2a2d24df",
+  "text_sha256": "61dcf4b902e3edd61f03cde5a9cd5170db38c6a651c8a38d0f4ea7ef14ed2223",
   "clinical_assessment": {
     "label": "MYB::GATA1",
-    "record_text_sha256": "f8daceaf35367026fa66cc81c9f89ed67520ef5bcdaf4f45e7fb2b9b2a2d24df",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "61dcf4b902e3edd61f03cde5a9cd5170db38c6a651c8a38d0f4ea7ef14ed2223",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-myb-gata1-basophilic"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Inflammatory myofibroblastic tumor"
+    "Inflammatory myofibroblastic tumor",
+    "ALK-positive large B-cell lymphoma"
   ],
   "disease_ids": [
-    "fusion-context-9f98d303a12b"
+    "fusion-context-9f98d303a12b",
+    "atlas-h-alkb"
   ],
   "sections": [
     {
@@ -99,38 +101,61 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "CLTC::ALK was identified in three ALK-positive large B-cell lymphomas with CD20-negative, CD138-positive plasmablast-like cells and granular cytoplasmic ALK staining.",
+      "source_ids": [
+        "interpretation-12750159"
+      ],
+      "tumor_contexts": [
+        "ALK-positive large B-cell lymphoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "342f0733f12bc9d804ea49225de49465847e0c2270deb4656476ca1315ccd40f",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-12750159",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12750159",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular transport. ALK encodes a receptor tyrosine kinase involved in neural development. CLTC::ALK is a documented ALK fusion in inflammatory myofibroblastic tumor. The rearrangement joins an amino-terminal partner to the carboxy-terminal ALK kinase region. Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year.",
+    "text": "CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular transport. ALK encodes a receptor tyrosine kinase involved in neural development. CLTC::ALK is a documented ALK fusion in inflammatory myofibroblastic tumor. The rearrangement joins an amino-terminal partner to the carboxy-terminal ALK kinase region. Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. CLTC::ALK was identified in three ALK-positive large B-cell lymphomas with CD20-negative, CD138-positive plasmablast-like cells and granular cytoplasmic ALK staining.",
     "source_ids": [
       "ncbi-1213",
       "ncbi-238",
       "imt-kinases",
-      "fda-criz"
+      "fda-criz",
+      "interpretation-12750159"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "e646e184ccac7c7cef224432d4102ec41c5e001c64fa6b00b94ddab2f35b00ab",
+  "text_sha256": "6712fc9139c750f56d0c119716c058849bc2334e6e48470fded67df9ca46376b",
   "clinical_assessment": {
     "label": "CLTC::ALK",
-    "record_text_sha256": "e646e184ccac7c7cef224432d4102ec41c5e001c64fa6b00b94ddab2f35b00ab",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6712fc9139c750f56d0c119716c058849bc2334e6e48470fded67df9ca46376b",
+    "reviewed_on": "2026-11-30",
     "classification": "indication_only",
     "meets_clinical_threshold": false,
     "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
@@ -138,9 +163,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "imt-kinases",
-      "fda-criz"
+      "fda-criz",
+      "interpretation-12750159"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism",
       "therapeutics"
     ],

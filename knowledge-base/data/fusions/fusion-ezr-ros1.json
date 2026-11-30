@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Lung adenocarcinoma"
+    "Lung adenocarcinoma",
+    "Unclassified renal cell carcinoma"
   ],
   "disease_ids": [
-    "atlas-v-lung-adenocarcinoma"
+    "atlas-v-lung-adenocarcinoma",
+    "fusion-context-unclassified-renal-cell-carcinoma"
   ],
   "sections": [
     {
@@ -108,39 +110,62 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "An unclassified renal cell carcinoma with solid and tubular architecture carried EZR::ROS1. PAX8 and CK7 immunoreactivity supported renal differentiation in a lesion initially resembling urothelial carcinoma.",
+      "source_ids": [
+        "interpretation-34128116"
+      ],
+      "tumor_contexts": [
+        "Unclassified renal cell carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "b7c01e276895f50798667980f9d72276c2b6f1a99cdf82a9a40e309df5e5a5be",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-34128116",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34128116",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EZR encodes ezrin. ROS1 encodes a transmembrane receptor tyrosine kinase. EZR::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner.",
+    "text": "EZR encodes ezrin. ROS1 encodes a transmembrane receptor tyrosine kinase. EZR::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner. An unclassified renal cell carcinoma with solid and tubular architecture carried EZR::ROS1. PAX8 and CK7 immunoreactivity supported renal differentiation in a lesion initially resembling urothelial carcinoma.",
     "source_ids": [
       "hgnc",
       "ncbi-6098",
       "ros1",
       "fda-repotrectinib",
-      "fda-ros1"
+      "fda-ros1",
+      "interpretation-34128116"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "33e121e4bd61aebb9928c0ebaf2ed177fa2fab483971304f5967bf2b44c29f84",
+  "text_sha256": "6fb1db103ea3d436b8cb675bbad6f86157c835a1a26aa1832236bb88e0491fc9",
   "clinical_assessment": {
     "label": "EZR::ROS1",
-    "record_text_sha256": "33e121e4bd61aebb9928c0ebaf2ed177fa2fab483971304f5967bf2b44c29f84",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6fb1db103ea3d436b8cb675bbad6f86157c835a1a26aa1832236bb88e0491fc9",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -176,9 +201,11 @@
     "retained_claim_source_ids": [
       "ros1",
       "fda-repotrectinib",
-      "fda-ros1"
+      "fda-ros1",
+      "interpretation-34128116"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism",
       "therapeutics"
     ],

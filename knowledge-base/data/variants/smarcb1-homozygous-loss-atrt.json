@@ -13,13 +13,14 @@
     ],
     "definition": "Validated deletion of both functional tumor copies across the specified interval.",
     "source_ids": [
-      "atrt-integrated-genomics"
+      "atrt-integrated-genomics",
+      "acmg-neoplastic-cna-ngs-2026"
     ],
     "copy_number": {
       "extent": "gene",
       "assay": "Validated DNA copy-number assay",
       "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
-      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
     }
   },
   "disease_id": "atlas-nm-atrt",
@@ -28,19 +29,21 @@
   "comment": {
     "text": "Homozygous SMARCB1 deletion supports biallelic inactivation of the gene encoding INI1. SMARCB1 inactivation is characteristic of atypical teratoid/rhabdoid tumor in the appropriate CNS tumor setting.",
     "source_ids": [
-      "atrt-integrated-genomics"
+      "atrt-integrated-genomics",
+      "nci-pdq-rhabdoid-smarcb1"
     ]
   },
   "applicability_notes": [
-    "Correlate with tumor morphology and nuclear INI1 expression."
+    "Correlate with tumor morphology and nuclear INI1 expression.",
+    "Interpret INI1 immunohistochemistry with the integrated CNS tumor findings. Constitutional status requires separate assessment when indicated."
   ],
   "editorial": {
     "status": "draft",
     "author": "Codex — source-linked draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 1,
-    "change_note": "Report-prompted evidence update."
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Refined copy-state interpretation using the submitted templates and claim-specific sources."
   }
 }

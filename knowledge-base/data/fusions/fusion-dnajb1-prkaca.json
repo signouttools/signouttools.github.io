@@ -105,15 +105,38 @@
           "document_sha256": "27a3f10518436933802c2bd24fdd689a7da19d03c1386ffe6333417ac964099e"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "Fibrolamellar carcinoma models linked DNAJB1::PRKACA to inhibition of salt-inducible kinases, deregulation of CRTC2 and p300, and increased histone acetylation. These findings define a mechanism in the demonstrated liver tumor setting.",
+      "source_ids": [
+        "interpretation-39326063"
+      ],
+      "tumor_contexts": [
+        "Fibrolamellar carcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "9804d8fee25178d19193915965722669af51c069295ae65cbe2760f3a72ffe0f",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39326063",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39326063",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology.",
+    "text": "DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology. Fibrolamellar carcinoma models linked DNAJB1::PRKACA to inhibition of salt-inducible kinases, deregulation of CRTC2 and p300, and increased histone acetylation. These findings define a mechanism in the demonstrated liver tumor setting.",
     "source_ids": [
       "ncbi-3337",
       "ncbi-5566",
       "prkaca",
-      "report-iopn"
+      "report-iopn",
+      "interpretation-39326063"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -124,21 +147,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
+  "text_sha256": "bcf72f9b930dbbdea0f065bcf3137c48d1bbf6aa40b4439e2ff82af76ad439b8",
   "clinical_assessment": {
     "label": "DNAJB1::PRKACA",
-    "record_text_sha256": "70f52d8a2f4fb071675a8d8860a274763e91ac54d0957a46effb0ad642a92fcf",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "bcf72f9b930dbbdea0f065bcf3137c48d1bbf6aa40b4439e2ff82af76ad439b8",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
@@ -146,10 +169,12 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "prkaca",
-      "report-iopn"
+      "report-iopn",
+      "interpretation-39326063"
     ],
     "retained_evidence_types": [
       "diagnostic_association",
+      "experimental_function",
       "fusion_mechanism"
     ],
     "specialist_approved": false

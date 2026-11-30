@@ -84,13 +84,36 @@
           "document_sha256": "840e9a893047fcec984fc35985d473343cbee655eed166ae5ebbd7a7cf8f918f"
         }
       ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "In a series of cutaneous clear cell tumors with melanocytic differentiation carrying ACTB::MITF or ACTG1::MITF, the reported fusions preserved MITF dimerization and transcriptional activation domains. The inferred proteins may alter MITF activity.",
+      "source_ids": [
+        "interpretation-33264137"
+      ],
+      "tumor_contexts": [
+        "MITF-rearranged cutaneous mesenchymal neoplasm"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "5e03a294c7b6da05023ec845c7707d76ca8d52db820b48273a5bd47730fa4ac0",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33264137",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33264137",
+          "location": "Primary abstract, sequenced junction and predicted architecture.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ACTB encodes actin beta. MITF encodes melanocyte inducing transcription factor. ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment.",
+    "text": "ACTB encodes actin beta. MITF encodes melanocyte inducing transcription factor. ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment. In a series of cutaneous clear cell tumors with melanocytic differentiation carrying ACTB::MITF or ACTG1::MITF, the reported fusions preserved MITF dimerization and transcriptional activation domains. The inferred proteins may alter MITF activity.",
     "source_ids": [
       "hgnc",
-      "report140-pmc13442851"
+      "report140-pmc13442851",
+      "interpretation-33264137"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "e3f0ae5cb96f04ba818c4fae746d23f4a1210718cde8f8f924796c167f04a8ea",
+  "text_sha256": "ab90ae6036789a745a58578b85bfd3f80893a166e82c2f40e3eac3f1469b7a77",
   "clinical_assessment": {
     "label": "ACTB::MITF",
-    "record_text_sha256": "e3f0ae5cb96f04ba818c4fae746d23f4a1210718cde8f8f924796c167f04a8ea",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "ab90ae6036789a745a58578b85bfd3f80893a166e82c2f40e3eac3f1469b7a77",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc13442851"
+      "report140-pmc13442851",
+      "interpretation-33264137"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

@@ -17,11 +17,13 @@
   "aliases": [],
   "tumor_contexts": [
     "Pediatric low-grade glioma",
-    "Lower-grade glioma (TCGA study category)"
+    "Lower-grade glioma (TCGA study category)",
+    "Glioma"
   ],
   "disease_ids": [
     "fusion-context-15fb253dea61",
-    "fusion-context-06d87617e81e"
+    "fusion-context-06d87617e81e",
+    "glioma"
   ],
   "sections": [
     {
@@ -113,15 +115,38 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "additional_occurrence",
+      "text": "A Canadian diagnostic series reported AFAP1::NTRK2 in a glioma that also carried BRAF p.V600E. The co-occurring alteration is case-specific.",
+      "source_ids": [
+        "interpretation-36194351"
+      ],
+      "tumor_contexts": [
+        "Glioma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "7e8c1504631374d1c158eb3643d75dcb0489d93bbfdd62907cbaa12e5820ce07",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-36194351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36194351",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "AFAP1 encodes actin filament associated protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "AFAP1 encodes actin filament associated protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. A Canadian diagnostic series reported AFAP1::NTRK2 in a glioma that also carried BRAF p.V600E. The co-occurring alteration is case-specific.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
       "liu-2023-pediatric-cohort",
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "interpretation-36194351"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -133,21 +158,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "47fd8b405617a240c72768c720ff1a869f2a9a72ce1af3f312afaed8bfd8fee2",
+  "text_sha256": "16db2d760361a84e54032820c46de7bda0f2c925b59c0cfb07a5c41382d91a70",
   "clinical_assessment": {
     "label": "AFAP1::NTRK2",
-    "record_text_sha256": "47fd8b405617a240c72768c720ff1a869f2a9a72ce1af3f312afaed8bfd8fee2",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "16db2d760361a84e54032820c46de7bda0f2c925b59c0cfb07a5c41382d91a70",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -155,7 +180,8 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "interpretation-36194351"
     ],
     "retained_evidence_types": [
       "cohort_detection",

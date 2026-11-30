@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Sclerosing epithelioid fibrosarcoma"
+    "Sclerosing epithelioid fibrosarcoma",
+    "Small cell osteosarcoma"
   ],
   "disease_ids": [
-    "atlas-nm-sef"
+    "atlas-nm-sef",
+    "fusion-context-small-cell-osteosarcoma"
   ],
   "sections": [
     {
@@ -87,15 +89,38 @@
           "access_level": "guideline"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "An in-frame EWSR1::CREB3L1 transcript was reported in a case diagnosed as small cell osteosarcoma. The reported tumor was osteogenic, providing a separate disease association from sclerosing epithelioid fibrosarcoma.",
+      "source_ids": [
+        "interpretation-21987447"
+      ],
+      "tumor_contexts": [
+        "Small cell osteosarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "ddc94dd226a40006af76202d540d76f8e90c745be17642e0ff47f15e7aba4f93",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-21987447",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21987447",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. CREB3L1 encodes an endoplasmic-reticulum-associated bZIP transcription factor activated by proteolysis. EWSR1::CREB3L1 is a recognized fusion in sclerosing epithelioid fibrosarcoma.",
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. CREB3L1 encodes an endoplasmic-reticulum-associated bZIP transcription factor activated by proteolysis. EWSR1::CREB3L1 is a recognized fusion in sclerosing epithelioid fibrosarcoma. An in-frame EWSR1::CREB3L1 transcript was reported in a case diagnosed as small cell osteosarcoma. The reported tumor was osteogenic, providing a separate disease association from sclerosing epithelioid fibrosarcoma.",
     "source_ids": [
       "ncbi-2130",
       "ncbi-90993",
       "audit-sarcoma-lgfms",
-      "audit-sarcoma-nci-sts"
+      "audit-sarcoma-nci-sts",
+      "interpretation-21987447"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
@@ -105,23 +130,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "d0614e06d68ad1a05f9f97689444a91e0ecf21a2deecfccf5f2b20b96cfbbf58",
+  "text_sha256": "490e574a6ed87ab59a87541df3eec1cd0f8f6026aa239f9a6f277a1675c53545",
   "clinical_assessment": {
     "label": "EWSR1::CREB3L1",
-    "record_text_sha256": "d0614e06d68ad1a05f9f97689444a91e0ecf21a2deecfccf5f2b20b96cfbbf58",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "490e574a6ed87ab59a87541df3eec1cd0f8f6026aa239f9a6f277a1675c53545",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
@@ -129,9 +154,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "audit-sarcoma-lgfms",
-      "audit-sarcoma-nci-sts"
+      "audit-sarcoma-nci-sts",
+      "interpretation-21987447"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism"
     ],
     "specialist_approved": false

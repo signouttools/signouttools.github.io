@@ -19,10 +19,12 @@
     "PAX5::C20orf113"
   ],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-214d146d359b"
   ],
   "sections": [
     {
@@ -92,14 +94,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A population-based B-ALL series documented a PAX5::NOL4L case with dic(9;20).",
+      "source_ids": [
+        "interpretation-33781217"
+      ],
+      "tumor_contexts": [
+        "B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "019aba7a0e6dd40e678a3946507866faf15e7fe788bf0ddd1980b3b08e6edf88",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33781217",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339",
+          "location": "Results, Other pathogenic alterations in B-ALL, corresponding PAX5 case.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. NOL4L encodes nucleolar protein 4 like. PAX5::NOL4L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. NOL4L encodes nucleolar protein 4 like. PAX5::NOL4L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. A population-based B-ALL series documented a PAX5::NOL4L case with dic(9;20).",
     "source_ids": [
       "ncbi-5079",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -109,32 +134,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "495e3809ff66338053fd2d74b82744442524ff022a3b75da24aaab42280eed2e",
+  "text_sha256": "060e2932a868b9968ac1c079ec45c67bae71f4d6826efdf7653e212ce5ed6cf5",
   "clinical_assessment": {
     "label": "PAX5::NOL4L",
-    "record_text_sha256": "495e3809ff66338053fd2d74b82744442524ff022a3b75da24aaab42280eed2e",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "060e2932a868b9968ac1c079ec45c67bae71f4d6826efdf7653e212ce5ed6cf5",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

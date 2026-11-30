@@ -110,39 +110,62 @@
           "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "In mucoepidermoid carcinoma models, CRTC1::MAML2 induced the PGC-1α4 splice variant and activated a PPARγ-dependent IGF-1 circuit. Targeting that circuit inhibited growth in fusion-positive experimental systems.",
+      "source_ids": [
+        "interpretation-33626346"
+      ],
+      "tumor_contexts": [
+        "Mucoepidermoid carcinoma of salivary gland"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "daf9d9990c0317302eb1519f35754915a445a1c3e9c76e943a4123aef9d9758b",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33626346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33626346",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CRTC1 encodes a coactivator of CREB-dependent transcription. MAML2 encodes a transcriptional coactivator in Notch signaling. The fusion links a CRTC CREB-binding region to the MAML2 activation domain, causing constitutive recruitment of CBP/p300 and abnormal CREB-dependent transcription. It is a recurrent driver of mucoepidermoid carcinoma. In a153-patient salivary mucoepidermoid carcinoma cohort, CRTC1/3::MAML2 fusion positivity was associated with better overall survival in the total and advanced-stage groups, with no observed disease-free-survival benefit.",
+    "text": "CRTC1 encodes a coactivator of CREB-dependent transcription. MAML2 encodes a transcriptional coactivator in Notch signaling. The fusion links a CRTC CREB-binding region to the MAML2 activation domain, causing constitutive recruitment of CBP/p300 and abnormal CREB-dependent transcription. It is a recurrent driver of mucoepidermoid carcinoma. In a153-patient salivary mucoepidermoid carcinoma cohort, CRTC1/3::MAML2 fusion positivity was associated with better overall survival in the total and advanced-stage groups, with no observed disease-free-survival benefit. In mucoepidermoid carcinoma models, CRTC1::MAML2 induced the PGC-1α4 splice variant and activated a PPARγ-dependent IGF-1 circuit. Targeting that circuit inhibited growth in fusion-positive experimental systems.",
     "source_ids": [
       "ncbi-23373",
       "ncbi-84441",
       "maml2-mech",
       "salivary",
-      "maml2-outcome"
+      "maml2-outcome",
+      "interpretation-33626346"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "39df560dd6ceb0d028b099c5fd8d4c3c8696437c3dacff80874f79ee605478dd",
+  "text_sha256": "acbeeb7c346534fedcff36a8717e94b5c700509e48f33fe3b1c5024dbd0579fc",
   "clinical_assessment": {
     "label": "CRTC1::MAML2",
-    "record_text_sha256": "39df560dd6ceb0d028b099c5fd8d4c3c8696437c3dacff80874f79ee605478dd",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "acbeeb7c346534fedcff36a8717e94b5c700509e48f33fe3b1c5024dbd0579fc",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
@@ -151,9 +174,11 @@
     "retained_claim_source_ids": [
       "maml2-mech",
       "salivary",
-      "maml2-outcome"
+      "maml2-outcome",
+      "interpretation-33626346"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "prognosis"
     ],

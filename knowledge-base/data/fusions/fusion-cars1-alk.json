@@ -101,48 +101,73 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "One adult with metastatic CARS1::ALK-positive inflammatory myofibroblastic tumor experienced tumor regression on alectinib after chemotherapy failure. Clinical benefit was ongoing at 19 months in the report.",
+      "source_ids": [
+        "interpretation-39701088"
+      ],
+      "tumor_contexts": [
+        "Inflammatory myofibroblastic tumor"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "6d1634bf2c71c8c5494468cdab7c264c548149b47eb0e6fbf0f284e91209216d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39701088",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39701088",
+          "location": "Primary abstract, exact-fusion patient and treatment outcome.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CARS1 encodes cytoplasmic cysteinyl-tRNA synthetase. ALK encodes a receptor tyrosine kinase involved in neural development. CARS1::ALK was identified in primary and metastatic lesions of an inflammatory myofibroblastic tumor by fusion transcript analysis. The reported junction retains the carboxy-terminal ALK catalytic region. Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year.",
+    "text": "CARS1 encodes cytoplasmic cysteinyl-tRNA synthetase. ALK encodes a receptor tyrosine kinase involved in neural development. CARS1::ALK was identified in primary and metastatic lesions of an inflammatory myofibroblastic tumor by fusion transcript analysis. The reported junction retains the carboxy-terminal ALK catalytic region. Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. One adult with metastatic CARS1::ALK-positive inflammatory myofibroblastic tumor experienced tumor regression on alectinib after chemotherapy failure. Clinical benefit was ongoing at 19 months in the report.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
       "cars-alk",
-      "fda-criz"
+      "fda-criz",
+      "interpretation-39701088"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "5d5ee6a8fe15e461d671eec910856fa4beeac32f37dc897f50741c2e4b79e82e",
+  "text_sha256": "8816c4aba72c89b4f22ad86b94167aed816066d68aa24297c7b922d30c86a898",
   "clinical_assessment": {
     "label": "CARS1::ALK",
-    "record_text_sha256": "5d5ee6a8fe15e461d671eec910856fa4beeac32f37dc897f50741c2e4b79e82e",
-    "reviewed_on": "2026-11-28",
-    "classification": "indication_only",
+    "record_text_sha256": "8816c4aba72c89b4f22ad86b94167aed816066d68aa24297c7b922d30c86a898",
+    "reviewed_on": "2026-11-30",
+    "classification": "limited_clinical",
     "meets_clinical_threshold": false,
-    "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
+    "reason": "An exact-pair response was reported in a single patient in the stated disease. This is limited clinical evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
       "cars-alk",
-      "fda-criz"
+      "fda-criz",
+      "interpretation-39701088"
     ],
     "retained_evidence_types": [
+      "case_response",
       "fusion_mechanism",
       "therapeutics"
     ],

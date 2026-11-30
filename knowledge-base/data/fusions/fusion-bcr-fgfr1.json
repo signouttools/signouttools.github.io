@@ -99,15 +99,38 @@
           "access_level": "official_regulatory"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "The reported BCR exon 4 to FGFR1 exon 9 fusion drove growth-factor independent proliferation in Ba/F3 cells. An experimental FGFR inhibitor reduced fusion and ERK phosphorylation in that system.",
+      "source_ids": [
+        "interpretation-11739186"
+      ],
+      "tumor_contexts": [
+        "Myeloid/lymphoid neoplasm with FGFR1 rearrangement"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "29e0f28275a005347eb14410207394cd9e703d426699b3e5342b6f139974a824",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-11739186",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11739186",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "BCR encodes breakpoint cluster region protein. FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase. BCR::FGFR1 was a recurrent fusion identified among FGFR1-rearranged myeloid/lymphoid neoplasms in a registry cohort. Pemigatinib has a US indication for adults with relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement.",
+    "text": "BCR encodes breakpoint cluster region protein. FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase. BCR::FGFR1 was a recurrent fusion identified among FGFR1-rearranged myeloid/lymphoid neoplasms in a registry cohort. Pemigatinib has a US indication for adults with relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement. The reported BCR exon 4 to FGFR1 exon 9 fusion drove growth-factor independent proliferation in Ba/F3 cells. An experimental FGFR inhibitor reduced fusion and ERK phosphorylation in that system.",
     "source_ids": [
       "ncbi-613",
       "ncbi-2260",
       "mln-registry-primary",
-      "fda-fgfr1"
+      "fda-fgfr1",
+      "interpretation-11739186"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -116,23 +139,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "e06aef82464d2f7b6dc6abf00c3b118cdc3921dcae76603f717579e4785cb2df",
+  "text_sha256": "9a6a2e0145c7da80aeafe0f74a306a9a211db114bdcf0147f8f5123ab840212d",
   "clinical_assessment": {
     "label": "BCR::FGFR1",
-    "record_text_sha256": "e06aef82464d2f7b6dc6abf00c3b118cdc3921dcae76603f717579e4785cb2df",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "9a6a2e0145c7da80aeafe0f74a306a9a211db114bdcf0147f8f5123ab840212d",
+    "reviewed_on": "2026-11-30",
     "classification": "indication_only",
     "meets_clinical_threshold": false,
     "reason": "FGFR1-rearranged MLN approval is established, but the retained evidence does not verify an exact BCR response subgroup.",
@@ -140,9 +163,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "mln-registry-primary",
-      "fda-fgfr1"
+      "fda-fgfr1",
+      "interpretation-11739186"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

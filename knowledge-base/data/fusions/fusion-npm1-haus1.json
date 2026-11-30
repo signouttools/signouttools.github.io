@@ -18,10 +18,12 @@
     "NPM1::CCDC5"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Acute myeloid leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "aml"
   ],
   "sections": [
     {
@@ -86,49 +88,99 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Transcriptome profiling in a pediatric AML cohort found one NPM1::HAUS1-positive case. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases.",
+      "source_ids": [
+        "interpretation-35899387"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "2ada8e113eb80c527c522f26d626a04188e6fe4c82d93fe4bfc209b0d6a2431b",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-35899387",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9827169",
+          "location": "Results, NPM1-rearranged specimens and gene expression.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "Two AMLs with t(5;18)(q35;q21) had NPM1::HAUS1 junctions predicted to encode the same product. The tested fusion showed cytoplasmic as well as nuclear localization, consistent with a fusion-associated change in NPM1 localization.",
+      "source_ids": [
+        "interpretation-npm1-haus1-localization"
+      ],
+      "tumor_contexts": [
+        "Acute myeloid leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "956fb44db39db65546c9bdbe3d793a889e392fb66c97bb5c095225a7c445cbe6",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-npm1-haus1-localization",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5004474/",
+          "location": "Results, NPM1::HAUS1 recurrence and Figure 2A localization.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. HAUS1 encodes HAUS augmin like complex subunit 1. NPM1::HAUS1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. HAUS1 encodes HAUS augmin like complex subunit 1. NPM1::HAUS1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. Transcriptome profiling in a pediatric AML cohort found one NPM1::HAUS1-positive case. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases. Two AMLs with t(5;18)(q35;q21) had NPM1::HAUS1 junctions predicted to encode the same product. The tested fusion showed cytoplasmic as well as nuclear localization, consistent with a fusion-associated change in NPM1 localization.",
     "source_ids": [
       "ncbi-4869",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35899387",
+      "interpretation-npm1-haus1-localization"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "c6a0d43bf88e882bbde304bcaeb6c0234b4a2348d42183f1c652ef76928b4e2a",
+  "text_sha256": "758355ede5ac4b77811633907086840c04a2adc29587c06a373706d7a44eadfa",
   "clinical_assessment": {
     "label": "NPM1::HAUS1",
-    "record_text_sha256": "c6a0d43bf88e882bbde304bcaeb6c0234b4a2348d42183f1c652ef76928b4e2a",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "758355ede5ac4b77811633907086840c04a2adc29587c06a373706d7a44eadfa",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35899387",
+      "interpretation-npm1-haus1-localization"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Colorectal carcinoma"
+    "Colorectal carcinoma",
+    "Small intestinal adenocarcinoma"
   ],
   "disease_ids": [
-    "refseq-tumor-9ec030c325ea"
+    "refseq-tumor-9ec030c325ea",
+    "atlas-v-small-intestinal-adenocarcinoma"
   ],
   "sections": [
     {
@@ -84,13 +86,36 @@
           "document_sha256": "07728cc83ddd33f80e5715a60c190e072187e50ae4d1d894ed7205796cc1736a"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "A series identified PTPRK exon 1 to RSPO3 exon 2 in five of 115 profiled small intestinal adenocarcinomas, including four jejunal and one duodenal tumor.",
+      "source_ids": [
+        "interpretation-43042555"
+      ],
+      "tumor_contexts": [
+        "Small intestinal adenocarcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "d705b3f08db4bbefb9a7a13e44221ae1fe1445017da81a875d61b0af8e655f88",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-43042555",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43042555",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PTPRK encodes protein tyrosine phosphatase receptor type K. RSPO3 encodes R-spondin 3. PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study.",
+    "text": "PTPRK encodes protein tyrosine phosphatase receptor type K. RSPO3 encodes R-spondin 3. PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study. A series identified PTPRK exon 1 to RSPO3 exon 2 in five of 115 profiled small intestinal adenocarcinomas, including four jejunal and one duodenal tumor.",
     "source_ids": [
       "hgnc",
-      "report-rspo"
+      "report-rspo",
+      "interpretation-43042555"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,32 +124,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
+  "text_sha256": "19e15196382aaf9e63fbdb9e5571ebecfb53bc3f6b2bef8f540e0e3324be6a59",
   "clinical_assessment": {
     "label": "PTPRK::RSPO3",
-    "record_text_sha256": "af45235276c8455f19c8f1068f1a8402dcf96144e975a36cb379d7f70fa921c3",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "19e15196382aaf9e63fbdb9e5571ebecfb53bc3f6b2bef8f540e0e3324be6a59",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report-rspo"
+      "report-rspo",
+      "interpretation-43042555"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "experimental_function"
     ],
     "specialist_approved": false

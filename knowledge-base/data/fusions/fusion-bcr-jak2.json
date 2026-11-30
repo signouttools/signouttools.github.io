@@ -101,14 +101,60 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "In Ba/F3 cells, BCR::JAK2 supported growth without IL-3 and activated STAT5. The tested JAK2 inhibitor suppressed fusion and STAT5 phosphorylation and induced apoptosis in these cells.",
+      "source_ids": [
+        "interpretation-22384256"
+      ],
+      "tumor_contexts": [
+        "B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "d2f796c88387abfd1bea3ce6d3b1766474810bbac7aa4da5e33f438e1b46ac5c",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-22384256",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22384256",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "A BCR::JAK2-positive myeloproliferative neoplasm progressed to lymphoblastic blast phase within one year. Paired samples showed newly detected alterations involving IKZF1, EBF1 and CDKN2A/B at transformation.",
+      "source_ids": [
+        "interpretation-26935241"
+      ],
+      "tumor_contexts": [
+        "Myeloid/lymphoid neoplasm with JAK2 rearrangement"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "56f58a72c3ab4b536a5f692bc66b339c9a631b326c241e0f5bbbf6ecc865d9dc",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-26935241",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26935241",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "BCR encodes breakpoint cluster region protein. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. BCR::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. JAK inhibition showed activity in experimental JAK2-fusion leukemia systems; this is preclinical evidence for this fusion class.",
+    "text": "BCR encodes breakpoint cluster region protein. JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. BCR::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. JAK inhibition showed activity in experimental JAK2-fusion leukemia systems; this is preclinical evidence for this fusion class. In Ba/F3 cells, BCR::JAK2 supported growth without IL-3 and activated STAT5. The tested JAK2 inhibitor suppressed fusion and STAT5 phosphorylation and induced apoptosis in these cells. A BCR::JAK2-positive myeloproliferative neoplasm progressed to lymphoblastic blast phase within one year. Paired samples showed newly detected alterations involving IKZF1, EBF1 and CDKN2A/B at transformation.",
     "source_ids": [
       "ncbi-613",
       "ncbi-3717",
-      "phlike"
+      "phlike",
+      "interpretation-22384256",
+      "interpretation-26935241"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -117,32 +163,36 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "0f1e938314f43389be67878db100ff0dc1f693fdb7bccabb67c45ac4fb44e223",
+  "text_sha256": "4650d92ce8006aa941f5a92ccda2b77ed838b5c164599591382b551bd892dec0",
   "clinical_assessment": {
     "label": "BCR::JAK2",
-    "record_text_sha256": "0f1e938314f43389be67878db100ff0dc1f693fdb7bccabb67c45ac4fb44e223",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "4650d92ce8006aa941f5a92ccda2b77ed838b5c164599591382b551bd892dec0",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "phlike"
+      "phlike",
+      "interpretation-22384256",
+      "interpretation-26935241"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

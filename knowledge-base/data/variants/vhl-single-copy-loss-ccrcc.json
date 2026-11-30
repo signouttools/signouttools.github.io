@@ -1,0 +1,45 @@
+{
+  "id": "vhl-single-copy-loss-ccrcc",
+  "gene_id": "HGNC:12687",
+  "label": "VHL single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "VHL copy-number loss"
+    ],
+    "definition": "Validated loss of one VHL copy from a diploid local baseline with one genomic copy retained.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of one VHL copy from a diploid local baseline with one genomic copy retained.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-e-ccrcc",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "VHL copy loss in clear cell renal cell carcinoma can occur as part of a broader chromosome 3p deletion. An alteration affecting the retained allele can contribute to VHL inactivation.",
+    "source_ids": [
+      "primary-pmid-23552698"
+    ]
+  },
+  "applicability_notes": [
+    "Report the deletion extent when resolved. Use separate evidence to assess the retained allele."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added from the submitted copy-number loss review."
+  }
+}

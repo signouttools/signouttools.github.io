@@ -1,0 +1,45 @@
+{
+  "id": "mtap-homozygous-loss-pleural-mesothelioma",
+  "gene_id": "HGNC:7413",
+  "label": "MTAP homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MTAP copy-number loss"
+    ],
+    "definition": "Validated homozygous deletion involving MTAP in a pleural mesothelial tumor.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated homozygous deletion involving MTAP in a pleural mesothelial tumor.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-mesothelioma",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "Homozygous MTAP deletion has been documented in pleural mesothelioma and can occur with CDKN2A deletion at 9p21.",
+    "source_ids": [
+      "primary-pmid-33387364"
+    ]
+  },
+  "applicability_notes": [
+    "This comment applies to pleural tumors. Use the measured MTAP and CDKN2A copy states and record MTAP immunohistochemistry separately."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added from the submitted copy-number loss review."
+  }
+}

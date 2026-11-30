@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-214d146d359b"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A population-based B-ALL series documented a PAX5::NCOA5 case with t(9;20).",
+      "source_ids": [
+        "interpretation-33781217"
+      ],
+      "tumor_contexts": [
+        "B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "371d92ee4cc6d57ecfa28281638d2e3d24e2ebc731f2bd1b7d2ceb387bd7ddf1",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33781217",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339",
+          "location": "Results, Other pathogenic alterations in B-ALL, corresponding PAX5 case.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. NCOA5 encodes nuclear receptor coactivator 5. PAX5::NCOA5 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. NCOA5 encodes nuclear receptor coactivator 5. PAX5::NCOA5 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. A population-based B-ALL series documented a PAX5::NCOA5 case with t(9;20).",
     "source_ids": [
       "ncbi-5079",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,32 +126,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "62c84ca6db5106a0b05a4e36b844ccb6ae53e0c0d9eb87346519e5b404dd4a29",
+  "text_sha256": "a2a9fa408b0f0802282e100528d5f75a0a8e68ee8f16dcea0ed03be6433c3fc3",
   "clinical_assessment": {
     "label": "PAX5::NCOA5",
-    "record_text_sha256": "62c84ca6db5106a0b05a4e36b844ccb6ae53e0c0d9eb87346519e5b404dd4a29",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "a2a9fa408b0f0802282e100528d5f75a0a8e68ee8f16dcea0ed03be6433c3fc3",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -80,14 +80,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "A population-based B-ALL series documented a PAX5::ETV6 case with dic(9;12).",
+      "source_ids": [
+        "interpretation-33781217"
+      ],
+      "tumor_contexts": [
+        "B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "6d375e8f971b240a71f7c71e7774401d771a965a388c0da817673c810ccec19d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33781217",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339",
+          "location": "Results, Other pathogenic alterations in B-ALL, corresponding PAX5 case.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. PAX5::ETV6 is a recurrent in-frame fusion in the PAX5-altered B-ALL subgroup, identified in 19 cases in a large genomic study.",
+    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. PAX5::ETV6 is a recurrent in-frame fusion in the PAX5-altered B-ALL subgroup, identified in 19 cases in a large genomic study. A population-based B-ALL series documented a PAX5::ETV6 case with dic(9;12).",
     "source_ids": [
       "ncbi-5079",
       "ncbi-2120",
-      "pax5-cohort-primary"
+      "pax5-cohort-primary",
+      "interpretation-33781217"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -97,32 +120,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "6ec714943c2cb434cabd7825caa99eba2793cc57c2a767937a328b536be166aa",
+  "text_sha256": "6e7748ef032be3ef8ab503f8b6c7a4f46bb8f4b4c3d50f361985cad8c04bd7f9",
   "clinical_assessment": {
     "label": "PAX5::ETV6",
-    "record_text_sha256": "6ec714943c2cb434cabd7825caa99eba2793cc57c2a767937a328b536be166aa",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6e7748ef032be3ef8ab503f8b6c7a4f46bb8f4b4c3d50f361985cad8c04bd7f9",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "pax5-cohort-primary"
+      "pax5-cohort-primary",
+      "interpretation-33781217"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "fusion_mechanism"
     ],
     "specialist_approved": false

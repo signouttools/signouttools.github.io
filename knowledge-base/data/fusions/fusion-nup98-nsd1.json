@@ -16,7 +16,8 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "AML"
+    "AML",
+    "Adult acute myeloid leukemia"
   ],
   "disease_ids": [
     "aml"
@@ -99,14 +100,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "In a cohort of 95 adults with NUP98-rearranged AML, NUP98::NSD1 was the most common fusion. Compared with other NUP98-rearranged cases, the NSD1 group had more FLT3-ITD and WT1 alterations.",
+      "source_ids": [
+        "interpretation-42120929"
+      ],
+      "tumor_contexts": [
+        "Adult acute myeloid leukemia"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "9ff3a5df3c5d182a2d06457ae32b8ab637911c7dc7aaddf6f5f20dba270b8a3d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-42120929",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42120929",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. NSD1 encodes a SET-domain chromatin regulator. NUP98::NSD1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. In the pediatric COG cohort, NUP98::NSD1 AML was associated with inferior overall and event-free survival compared with the non-NUP98 reference group.",
+    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. NSD1 encodes a SET-domain chromatin regulator. NUP98::NSD1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. In the pediatric COG cohort, NUP98::NSD1 AML was associated with inferior overall and event-free survival compared with the non-NUP98 reference group. In a cohort of 95 adults with NUP98-rearranged AML, NUP98::NSD1 was the most common fusion. Compared with other NUP98-rearranged cases, the NSD1 group had more FLT3-ITD and WT1 alterations.",
     "source_ids": [
       "ncbi-4928",
       "ncbi-64324",
-      "nup98"
+      "nup98",
+      "interpretation-42120929"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -115,32 +139,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "19209e7062a219519ca3cd1265ad8634e5d3e7dd5355cfd2e7dcb06043bfb883",
+  "text_sha256": "d57f3697127ada3bb8e3b7383996d701329350ea4f67cf7e2afdeb40dac9f1e0",
   "clinical_assessment": {
     "label": "NUP98::NSD1",
-    "record_text_sha256": "19209e7062a219519ca3cd1265ad8634e5d3e7dd5355cfd2e7dcb06043bfb883",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "d57f3697127ada3bb8e3b7383996d701329350ea4f67cf7e2afdeb40dac9f1e0",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "nup98"
+      "nup98",
+      "interpretation-42120929"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism",
       "prognosis"
     ],

@@ -12,24 +12,26 @@
       "9p21 homozygous deletion",
       "CDKN2A copy number loss"
     ],
-    "definition": "Homozygous deletion at the CDKN2A/B locus in an IDH-mutant astrocytoma.",
+    "definition": "Validated homozygous deletion involving CDKN2A and/or CDKN2B in the tumor.",
     "source_ids": [
-      "who-cns5-summary-2021"
+      "who-cns5-summary-2021",
+      "acmg-neoplastic-cna-ngs-2026"
     ],
     "copy_number": {
       "extent": "locus",
       "assay": "Validated DNA copy-number assay",
-      "criterion": "Homozygous loss at the relevant locus.",
-      "baseline": "Interpret relative to local copy number and account for tumor purity and ploidy."
+      "criterion": "Validated homozygous deletion involving CDKN2A and/or CDKN2B in the tumor.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
     }
   },
   "disease_id": "atlas-nm-astro",
   "includes_descendants": false,
   "interpretation_scope": "diagnostic",
   "comment": {
-    "text": "In astrocytoma, IDH-mutant, homozygous deletion at CDKN2A/B is a molecular criterion for CNS WHO grade 4 under WHO CNS5, even without microvascular proliferation or necrosis.",
+    "text": "In an established astrocytoma, IDH-mutant, homozygous deletion of CDKN2A and/or CDKN2B is a molecular criterion for CNS WHO grade 4, including when necrosis and microvascular proliferation are absent.",
     "source_ids": [
-      "who-cns5-summary-2021"
+      "who-cns5-summary-2021",
+      "cap-cns5-glioma-grading"
     ]
   },
   "applicability_notes": [
@@ -40,8 +42,8 @@
     "author": "Codex — source-linked draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 1,
-    "change_note": "Initial alteration draft."
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Refined copy-state interpretation using the submitted templates and claim-specific sources."
   }
 }

@@ -1,0 +1,928 @@
+{
+  "submission": "copy_number_loss_interpretations.txt",
+  "submission_sha256": "ef0dff574bd6bf314a0b5ea6cc13225a2a0967f4b13c0565a23196e46d53740a",
+  "checked_on": "2026-11-30",
+  "source_ids": [
+    "acmg-neoplastic-cna-ngs-2026"
+  ],
+  "notes": [
+    "Use a laboratory-validated call that resolves the tumor copy state and covers the relevant interval.",
+    "Interpret copy change relative to local ploidy. Purity, subclonality and assay resolution affect the measured signal.",
+    "For partial deletions, assess the breakpoints, coding exons and relevant transcript. Copy-neutral loss of heterozygosity is a different finding."
+  ],
+  "records": [
+    {
+      "gene_id": "HGNC:26837",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:583",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "APC loss of function can increase WNT/β-catenin signaling. The state of the retained APC allele matters when interpreting single-copy loss.",
+          "source_ids": [
+            "ncbi-324",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:11110",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18040",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18037",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:23805",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:795",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:886",
+      "x_linked": true,
+      "context": [
+        {
+          "text": "In pancreatic neuroendocrine tumors, alternative lengthening of telomeres has been associated with ATRX or DAXX mutation or loss of nuclear protein expression. Assess the telomere phenotype separately from the copy-number call.",
+          "source_ids": [
+            "primary-pmid-21719641",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:903",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:904",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:950",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In pleural mesothelioma, BAP1 sequence variants and 3p21 losses are documented mechanisms of inactivation. Loss of nuclear BAP1 expression is a separate protein-level finding.",
+          "source_ids": [
+            "primary-pmid-21642991",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:952",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:20893",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:25657",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1076",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1100",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Clinical homologous recombination deficiency and PARP inhibitor eligibility require tumor-specific biomarker and treatment criteria. Use the validated biomarker result for that setting.",
+          "source_ids": [
+            "esmo-hrd-ovarian-2020",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:1101",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Clinical homologous recombination deficiency and PARP inhibitor eligibility require tumor-specific biomarker and treatment criteria. Use the validated biomarker result for that setting.",
+          "source_ids": [
+            "esmo-hrd-ovarian-2020",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:20473",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1509",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1539",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1541",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:16783",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1748",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:24224",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1784",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1785",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1786",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "CDKN1C is imprinted and predominantly expressed from the maternal allele. Interpretation of single-copy loss can depend on which allele is affected.",
+          "source_ids": [
+            "genereviews-nbk1394"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:1787",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In established astrocytoma, IDH-mutant, homozygous deletion of CDKN2A and/or CDKN2B is a CNS WHO grade 4 criterion. Determine the copy state of each covered gene before applying this criterion.",
+          "source_ids": [
+            "who-cns5-summary-2021",
+            "cap-cns5-glioma-grading"
+          ]
+        },
+        {
+          "text": "The 9p21 deletion interval can include CDKN2A, CDKN2B, and MTAP. State which genes the assay actually covers and which have homozygous loss.",
+          "source_ids": [
+            "cap-cns5-glioma-grading",
+            "primary-pmid-33387364",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:1788",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In established astrocytoma, IDH-mutant, homozygous deletion of CDKN2A and/or CDKN2B is a CNS WHO grade 4 criterion. Determine the copy state of each covered gene before applying this criterion.",
+          "source_ids": [
+            "who-cns5-summary-2021",
+            "cap-cns5-glioma-grading"
+          ]
+        },
+        {
+          "text": "The 9p21 deletion interval can include CDKN2A, CDKN2B, and MTAP. State which genes the assay actually covers and which have homozygous loss.",
+          "source_ids": [
+            "cap-cns5-glioma-grading",
+            "primary-pmid-33387364",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:1789",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Both single-copy and homozygous CDKN2C losses have been reported in plasma cell myeloma. Loss may involve a broader chromosome 1p interval.",
+          "source_ids": [
+            "primary-pmid-18829482"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:16627",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:14214",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:2348",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:2553",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:2584",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18674",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:17098",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:20604",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:2978",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3188",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3373",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3527",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Inactivating EZH2 variants are documented in myeloid neoplasms, and recurrent activating substitutions occur in some germinal-center lymphomas. Interpret deletion based on the tumor and the exact alteration.",
+          "source_ids": [
+            "primary-pmid-20601953",
+            "primary-pmid-20081860"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:11920",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3595",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:16712",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3700",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:27310",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:4171",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6075",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11114",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12637",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:23177",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6514",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6515",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6742",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6844",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6848",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6913",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Published hereditary MAX-associated pheochromocytoma pedigrees suggest a parent-of-origin effect. Tumor copy number leaves constitutional and parental origin unresolved.",
+          "source_ids": [
+            "primary-pmid-21685915",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7010",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:14010",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7127",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "When mismatch repair status is relevant, use the tumor-appropriate validated mismatch repair immunohistochemistry or microsatellite instability assay. A tumor copy-number result also leaves constitutional status unresolved.",
+          "source_ids": [
+            "cap-mmr-msi-testing",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7325",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "When mismatch repair status is relevant, use the tumor-appropriate validated mismatch repair immunohistochemistry or microsatellite instability assay. A tumor copy-number result also leaves constitutional status unresolved.",
+          "source_ids": [
+            "cap-mmr-msi-testing",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7329",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "When mismatch repair status is relevant, use the tumor-appropriate validated mismatch repair immunohistochemistry or microsatellite instability assay. A tumor copy-number result also leaves constitutional status unresolved.",
+          "source_ids": [
+            "cap-mmr-msi-testing",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7527",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7652",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7765",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7773",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7881",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Activating NOTCH1 variants occur in T-cell acute lymphoblastic leukemia, and inactivating variants occur in head and neck squamous cell carcinoma. Interpret gene deletion in the specific tumor setting.",
+          "source_ids": [
+            "primary-pmid-15472075",
+            "primary-pmid-21798897"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7882",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Recurrent NOTCH2 sequence variants have been described in splenic marginal zone lymphoma. Assess a deletion independently of those sequence findings.",
+          "source_ids": [
+            "primary-pmid-22891276",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:26144",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Clinical homologous recombination deficiency and PARP inhibitor eligibility require tumor-specific biomarker and treatment criteria. Use the validated biomarker result for that setting.",
+          "source_ids": [
+            "esmo-hrd-ovarian-2020",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:30064",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18145",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9122",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "When mismatch repair status is relevant, use the tumor-appropriate validated mismatch repair immunohistochemistry or microsatellite instability assay. A tumor copy-number result also leaves constitutional status unresolved.",
+          "source_ids": [
+            "cap-mmr-msi-testing",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:9346",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9388",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9585",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9588",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In prostate adenocarcinoma, PTEN protein staining can be retained or lost with a single-copy deletion. Assess protein expression separately if it is needed for interpretation.",
+          "source_ids": [
+            "primary-pmid-29029453"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:9668",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9682",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9820",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Clinical homologous recombination deficiency and PARP inhibitor eligibility require tumor-specific biomarker and treatment criteria. Use the validated biomarker result for that setting.",
+          "source_ids": [
+            "esmo-hrd-ovarian-2020",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:9823",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Clinical homologous recombination deficiency and PARP inhibitor eligibility require tumor-specific biomarker and treatment criteria. Use the validated biomarker result for that setting.",
+          "source_ids": [
+            "esmo-hrd-ovarian-2020",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:9884",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Loss of RB1 can disrupt cell-cycle regulation. Review the retained allele and exact deletion interval when interpreting a one-copy loss.",
+          "source_ids": [
+            "ncbi-5925",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:9896",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18505",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:10471",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:10680",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:10681",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:10682",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:10683",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Hereditary SDHD-associated paraganglioma commonly shows a paternal parent-of-origin effect. Tumor copy number leaves constitutional and parental origin unresolved.",
+          "source_ids": [
+            "genereviews-nbk1548",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:18420",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6768",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6770",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11100",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In thoracic SMARCA4-deficient tumors, interpret loss of BRG1 protein with morphology and the rest of the immunophenotype.",
+          "source_ids": [
+            "primary-pmid-31751681"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:11103",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "Rhabdoid tumors commonly show biallelic SMARCB1 inactivation with loss of nuclear INI1. Interpret the genomic and protein findings with morphology and tumor site.",
+          "source_ids": [
+            "nci-pdq-rhabdoid-smarcb1"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:11109",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:19383",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11204",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:17575",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11355",
+      "x_linked": true,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11389",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:16466",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:17101",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:25941",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11896",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11998",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12362",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12363",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12687",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In clear cell renal cell carcinoma, VHL copy loss can occur as part of a broader chromosome 3p deletion. Alteration of the retained allele can contribute to VHL inactivation.",
+          "source_ids": [
+            "primary-pmid-23552698"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:12796",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:777",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18410",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:18126",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1058",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:1149",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:2681",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "In pancreatic neuroendocrine tumors, alternative lengthening of telomeres has been associated with ATRX or DAXX mutation or loss of nuclear protein expression. Assess the telomere phenotype separately from the copy-number call.",
+          "source_ids": [
+            "primary-pmid-21719641",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:3582",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3584",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:3585",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:23168",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:13590",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:13726",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7133",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6859",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:6919",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:7326",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "MSH3 has a distinct role in mismatch repair. Interpret this copy-number result independently of the four-protein mismatch repair immunohistochemistry panel.",
+          "source_ids": [
+            "ncbi-4437",
+            "cap-mmr-msi-testing"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:7413",
+      "x_linked": false,
+      "context": [
+        {
+          "text": "The 9p21 deletion interval can include CDKN2A, CDKN2B, and MTAP. State which genes the assay actually covers and which have homozygous loss.",
+          "source_ids": [
+            "cap-cns5-glioma-grading",
+            "primary-pmid-33387364",
+            "acmg-neoplastic-cna-ngs-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "gene_id": "HGNC:8028",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:17284",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9816",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:9949",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:11098",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12814",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12816",
+      "x_linked": false,
+      "context": []
+    },
+    {
+      "gene_id": "HGNC:12829",
+      "x_linked": false,
+      "context": []
+    }
+  ]
+}

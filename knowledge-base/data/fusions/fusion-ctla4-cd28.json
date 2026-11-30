@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Cutaneous T-cell lymphoma"
+    "Cutaneous T-cell lymphoma",
+    "Angioimmunoblastic T-cell lymphoma"
   ],
   "disease_ids": [
-    "fusion-context-af77d232afff"
+    "fusion-context-af77d232afff",
+    "fusion-context-angioimmunoblastic-t-cell-lymphoma"
   ],
   "sections": [
     {
@@ -84,13 +86,36 @@
           "document_sha256": "2fdb886818a1290a8db383ceff4f0341bf5871f5b4c27f5467b016723d4b82cf"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "RNA sequencing identified CTLA4::CD28 in angioimmunoblastic T-cell lymphoma. The reported fusion linked the CTLA4 extracellular region to the CD28 cytoplasmic region. Experimental expression increased AKT and ERK phosphorylation.",
+      "source_ids": [
+        "interpretation-26819049"
+      ],
+      "tumor_contexts": [
+        "Angioimmunoblastic T-cell lymphoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f1ff1909af869126c76fdc2037f94d8efb3270b16f9ed2d9a08835441f94c19b",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-26819049",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26819049",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CTLA4 encodes cytotoxic T-lymphocyte associated protein 4. CD28 encodes CD28 molecule. CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy.",
+    "text": "CTLA4 encodes cytotoxic T-lymphocyte associated protein 4. CD28 encodes CD28 molecule. CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy. RNA sequencing identified CTLA4::CD28 in angioimmunoblastic T-cell lymphoma. The reported fusion linked the CTLA4 extracellular region to the CD28 cytoplasmic region. Experimental expression increased AKT and ERK phosphorylation.",
     "source_ids": [
       "hgnc",
-      "report140-pmc6091217"
+      "report140-pmc6091217",
+      "interpretation-26819049"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,30 +124,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d0b4fa2d8b70f4b5f63a87036aaeed3edad01d91bbba2272494e677b33d67d2e",
+  "text_sha256": "77cf28b2763d665bbaeef53ceec5917faf61ef85637fd8022eee57b823a215bd",
   "clinical_assessment": {
     "label": "CTLA4::CD28",
-    "record_text_sha256": "d0b4fa2d8b70f4b5f63a87036aaeed3edad01d91bbba2272494e677b33d67d2e",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "77cf28b2763d665bbaeef53ceec5917faf61ef85637fd8022eee57b823a215bd",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6091217"
+      "report140-pmc6091217",
+      "interpretation-26819049"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

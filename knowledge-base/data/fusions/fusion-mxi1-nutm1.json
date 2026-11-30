@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "MXI1::NUTM1-rearranged abdominopelvic neoplasm"
+    "MXI1::NUTM1-rearranged abdominopelvic neoplasm",
+    "MAD::NUT fusion sarcoma"
   ],
   "disease_ids": [
-    "fusion-context-d07d331e2e97"
+    "fusion-context-d07d331e2e97",
+    "fusion-context-mad-nut-fusion-sarcoma"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "637e87779ea8a73491d508b0f676bf8f96679723c9dca2f23caa8e993262bb13"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A clinicopathologic series identified MXI1::NUTM1 in 5 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
+      "source_ids": [
+        "interpretation-39921028"
+      ],
+      "tumor_contexts": [
+        "MAD::NUT fusion sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "36ce8a94910991e8559e64b805f91804d30c2cea84b47aafc64a5b03c6108ca2",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39921028",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39921028",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MXI1 encodes MAX interactor 1, dimerization protein. NUTM1 encodes NUT family member 1. MXI1::NUTM1 was identified by sequencing in a NUT-positive abdominopelvic neoplasm despite negative NUT break-apart FISH. Its lineage classification requires the morphologic and immunophenotypic findings, rather than fusion identity alone.",
+    "text": "MXI1 encodes MAX interactor 1, dimerization protein. NUTM1 encodes NUT family member 1. MXI1::NUTM1 was identified by sequencing in a NUT-positive abdominopelvic neoplasm despite negative NUT break-apart FISH. Its lineage classification requires the morphologic and immunophenotypic findings, rather than fusion identity alone. A clinicopathologic series identified MXI1::NUTM1 in 5 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
     "source_ids": [
       "hgnc",
       "ncbi-256646",
-      "report140-pmc9890191"
+      "report140-pmc9890191",
+      "interpretation-39921028"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "e6c09fb12e5c43cb1b13b4e95f72552d304d5227e87157ead43fa40ca88df6f1",
+  "text_sha256": "862a36a497a9d0df7b6cd219ed696d179cd1a7c5fd42d74d394a994dbc01ef7d",
   "clinical_assessment": {
     "label": "MXI1::NUTM1",
-    "record_text_sha256": "e6c09fb12e5c43cb1b13b4e95f72552d304d5227e87157ead43fa40ca88df6f1",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "862a36a497a9d0df7b6cd219ed696d179cd1a7c5fd42d74d394a994dbc01ef7d",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc9890191"
+      "report140-pmc9890191",
+      "interpretation-39921028"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

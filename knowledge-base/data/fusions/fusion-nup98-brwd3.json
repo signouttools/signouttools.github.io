@@ -84,14 +84,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The pediatric AML NUP98 profiling series identified one NUP98::BRWD3-positive case.",
+      "source_ids": [
+        "interpretation-reference-266"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "1598204f3eac54fd319e8139e01f016882bcd5cdacab3e68d59a0b7a68008ea8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-266",
+          "url": "https://haematologica.org/article/download/haematol.2022.281653/75396",
+          "location": "Results, NUP98 fusion-partner distribution, Figure 1.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. BRWD3 encodes bromodomain and WD repeat domain containing 3. NUP98::BRWD3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. BRWD3 encodes bromodomain and WD repeat domain containing 3. NUP98::BRWD3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The pediatric AML NUP98 profiling series identified one NUP98::BRWD3-positive case.",
     "source_ids": [
       "ncbi-4928",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-reference-266"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,32 +124,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "cee6a1beb3e87c4445ad39f464cb1a16b4664d24b1730ca4460b50f522eaea80",
+  "text_sha256": "346a048276e7fbda1188162a6702d68376fee63cdef35da4beab42e2605925b8",
   "clinical_assessment": {
     "label": "NUP98::BRWD3",
-    "record_text_sha256": "cee6a1beb3e87c4445ad39f464cb1a16b4664d24b1730ca4460b50f522eaea80",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "346a048276e7fbda1188162a6702d68376fee63cdef35da4beab42e2605925b8",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-reference-266"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

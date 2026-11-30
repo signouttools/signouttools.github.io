@@ -18,10 +18,12 @@
     "SFPQ::BRF2"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "T-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "fusion-context-f1367cb5be80"
   ],
   "sections": [
     {
@@ -88,14 +90,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An in-frame SFPQ::ZFP36L2 transcript was identified in an adult T-ALL case with chromothripsis and a HOXA expression profile. The case provides a separate lineage context for the fusion.",
+      "source_ids": [
+        "interpretation-35974102"
+      ],
+      "tumor_contexts": [
+        "T-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "a223b4c48f309ea3a7b82785083830c85cc826e8535149db4773b6b80b4a2cfd",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-35974102",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9613476",
+          "location": "Results and Figure 1G–I, case 11.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "SFPQ encodes an RNA-binding protein involved in splicing and transcriptional regulation. ZFP36L2 encodes ZFP36 like 2 zinc finger CCCH-type. SFPQ::ZFP36L2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "SFPQ encodes an RNA-binding protein involved in splicing and transcriptional regulation. ZFP36L2 encodes ZFP36 like 2 zinc finger CCCH-type. SFPQ::ZFP36L2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. An in-frame SFPQ::ZFP36L2 transcript was identified in an adult T-ALL case with chromothripsis and a HOXA expression profile. The case provides a separate lineage context for the fusion.",
     "source_ids": [
       "ncbi-6421",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35974102"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,32 +130,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "3138855ffaf5c6b3d7a963264f12602868e11f20dd47e2c2bfc56d490741593b",
+  "text_sha256": "4d5aef5f9247069e1648d8023d3fa98d1d46f4bd4fd1630a3fc558b256cb078f",
   "clinical_assessment": {
     "label": "SFPQ::ZFP36L2",
-    "record_text_sha256": "3138855ffaf5c6b3d7a963264f12602868e11f20dd47e2c2bfc56d490741593b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "4d5aef5f9247069e1648d8023d3fa98d1d46f4bd4fd1630a3fc558b256cb078f",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35974102"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

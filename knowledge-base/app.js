@@ -5,7 +5,7 @@ const DISCLAIMER = 'Pathologist review needed — LLM-generated summary/review.'
 const state = {
   genes: [], variants: [], diseases: [], sources: [], selected: null, letter: '', tab: 'gene',
   diseaseMap: new Map(), searchMap: new Map(), hotspots: [], hotspotMap: new Map(),
-  hotspotCache: new Map(), geneDetails: new Map(), disruptions: [], fda: [], intake: [],
+  hotspotCache: new Map(), geneDetails: new Map(), disruptions: [], fda: [], intake: [], copyNumberLoss: null,
   mode: 'genes', fusions: [], fusionSearchMap: new Map(), fusionDetails: new Map(), fusionLoaded: false,
   requests: new Map()
 };
@@ -259,7 +259,7 @@ function renderPendingFusions() {
 function renderGeneSelection(row) {
   const show = ({gene, details, sources}) => {
     Object.assign(state, {sources, variants: details.variants, disruptions: details.disruptions,
-      fda: details.fda, intake: details.intake});
+      fda: details.fda, intake: details.intake, copyNumberLoss: details.copy_number_loss || null});
     renderEntry(gene);
   };
   const cached = state.geneDetails.get(row.id);
@@ -413,7 +413,9 @@ function renderEntry(gene) {
   const disruptionCount = state.disruptions.filter(d => d.gene_id === gene.id && siteInContext(d)).length;
   const relatedFusions = fusionsForGene(gene).filter(fusionInContext);
   const literatureCount = gene.literature_variant_observations?.length || 0;
-  const tabEntries = [['gene', 'Gene overview'], ['variants', `Variant comments (${variants.length + extraCount + disruptionCount + literatureCount})`], ['fusions', `Fusions (${relatedFusions.length})`]];
+  const copyNumberLoss = copyNumberLossForContext();
+  const copyNumberCount = copyNumberLoss?.drafts.length || 0;
+  const tabEntries = [['gene', 'Gene overview'], ['variants', `Variant comments (${variants.length + extraCount + disruptionCount + literatureCount + copyNumberCount})`], ['fusions', `Fusions (${relatedFusions.length})`]];
   tabEntries.forEach(([tab, label], index) => {
     const button = el('button', {type: 'button', id: `tab-${tab}`, role: 'tab', 'aria-selected': String(state.tab === tab), 'aria-controls': `panel-${tab}`, tabindex: state.tab === tab ? '0' : '-1'}, label);
     button.addEventListener('click', () => { state.tab = tab; render(); $(`tab-${tab}`).focus(); });
@@ -438,6 +440,7 @@ function renderEntry(gene) {
   }
   else {
     if (variants.length) renderVariants(panel, variants);
+    if (copyNumberLoss) renderCopyNumberLoss(panel, copyNumberLoss);
     if (state.intake.length) renderIntake(panel);
     if (gene.literature_variant_observations?.length) {
       const section = el('section', {class: 'literature-variants'});
@@ -585,7 +588,8 @@ async function renderHotspots(panel, gene) {
   const disruptions = state.disruptions.filter(d => d.gene_id === gene.id && siteInContext(d));
   disruptions.forEach(d => panel.append(draftCard(d, d.label, 'Conditional loss-of-function interpretation · gene-level disease evidence')));
   const index = state.hotspotMap.get(gene.id);
-  if (!index && !disruptions.length && !commentsFor(gene).length && !gene.literature_variant_observations?.length) panel.append(el('p', {class: 'empty'}, 'No hotspot or disruption comment is assigned to this gene in the selected context.'));
+  const copyNumberCount = copyNumberLossForContext()?.drafts.length || 0;
+  if (!index && !disruptions.length && !commentsFor(gene).length && !gene.literature_variant_observations?.length && !copyNumberCount) panel.append(el('p', {class: 'empty'}, 'No hotspot or disruption comment is assigned to this gene in the selected context.'));
   if (index) {
     const loading = el('p', {role: 'status'}, 'Loading source-linked hotspot comments…'); panel.append(loading);
     try {
@@ -597,7 +601,7 @@ async function renderHotspots(panel, gene) {
       const count = el('p', {role: 'status'}); const list = el('div');
       panel.append(label, input, count, list);
       const items = state.hotspotCache.get(gene.id).filter(siteInContext);
-      $('tab-variants').textContent = `Variant comments (${items.length + disruptions.length + commentsFor(gene).length + (gene.literature_variant_observations?.length || 0)})`;
+      $('tab-variants').textContent = `Variant comments (${items.length + disruptions.length + commentsFor(gene).length + (gene.literature_variant_observations?.length || 0) + copyNumberCount})`;
       const draw = () => {
         const q = normalize(input.value.trim());
         const filtered = items.filter(s => normalize([s.residue, ...s.alleles.filter(siteInContext).map(a => a.label)].join(' ')).includes(q));
@@ -678,6 +682,29 @@ function renderIntake(panel) {
     intake.append(fields);
   }
   panel.append(intake);
+}
+function copyNumberLossForContext() {
+  return $('tumor').value || $('category').value ? null : state.copyNumberLoss;
+}
+function renderCopyNumberLoss(panel, reference) {
+  const section = el('details', {class: 'association-group'});
+  section.append(el('summary', {}, 'General copy-number loss drafts'));
+  const notes = el('ul');
+  reference.notes.forEach(note => notes.append(el('li', {}, note)));
+  section.append(notes);
+  for (const draft of reference.drafts) {
+    const card = el('section', {class: 'variant-card'});
+    card.append(el('h4', {}, draft.label), citeText(draft, draft.source_ids, 'p'));
+    const copy = el('button', {type: 'button', class: 'quiet'}, `Copy ${draft.label.toLowerCase()} draft`);
+    copy.addEventListener('click', () => copyDraft(
+      `${draft.text} ${citationText(draft.source_ids)}`, draft.source_ids, state.sources, reference.checked_on));
+    card.append(copy);
+    section.append(card);
+  }
+  for (const note of reference.context) section.append(citeText(note, note.source_ids, 'p'));
+  const sourceIDs = [...new Set([...reference.source_ids, ...reference.context.flatMap(note => note.source_ids)])];
+  section.append(renderSources(sourceIDs));
+  panel.append(section);
 }
 function renderSources(ids, registry = state.sources) {
   const details = el('details', {class: 'source-list'});

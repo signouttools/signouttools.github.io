@@ -116,15 +116,38 @@
           "retrieval_note": "Indexed primary Results/figure text inspected; abstract alone not used."
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Molecular profiling found PPP1CB::ALK in a long-term survivor with a childhood hemispheric glioma, supporting retrospective classification as infant-type hemispheric glioma. The report concerns one patient with this fusion.",
+      "source_ids": [
+        "interpretation-reference-283"
+      ],
+      "tumor_contexts": [
+        "Infant-type hemispheric glioma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "2a6b365d5b91bc01bbb3d3fb4cf0de99d3fe33afeb3800fac6b9b45b1c15148c",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-283",
+          "url": "https://academic.oup.com/neuro-onc-peds/article/2/4/wuag061/9016693?searchresult=1",
+          "location": "Publisher, PPP1CB::ALK case and discussion of integrated diagnosis.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ALK encodes a receptor tyrosine kinase involved in neural development. PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model.",
+    "text": "PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ALK encodes a receptor tyrosine kinase involved in neural development. PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. Molecular profiling found PPP1CB::ALK in a long-term survivor with a childhood hemispheric glioma, supporting retrospective classification as infant-type hemispheric glioma. The report concerns one patient with this fusion.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
       "liu-2023-pediatric-cohort",
-      "actionable-alk-ros1-2026"
+      "actionable-alk-ros1-2026",
+      "interpretation-reference-283"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -136,21 +159,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "84e03a3e6c13e533492f8596bc79ee3108d5f5b7f443f9240baacfed2c192e32",
+  "text_sha256": "dfc76e671648a47d78824e53b971188578ca1bfdadcd0a6dd34584a5d48bc35e",
   "clinical_assessment": {
     "label": "PPP1CB::ALK",
-    "record_text_sha256": "84e03a3e6c13e533492f8596bc79ee3108d5f5b7f443f9240baacfed2c192e32",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "dfc76e671648a47d78824e53b971188578ca1bfdadcd0a6dd34584a5d48bc35e",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
@@ -158,9 +181,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "actionable-alk-ros1-2026"
+      "actionable-alk-ros1-2026",
+      "interpretation-reference-283"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "experimental_function",
       "tumor_relevance"
     ],

@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Uterine tumor resembling ovarian sex cord tumor"
+    "Uterine tumor resembling ovarian sex cord tumor",
+    "Uterine neoplasm with adenosarcoma-like morphology"
   ],
   "disease_ids": [
-    "fusion-context-0c20ca20c00e"
+    "fusion-context-0c20ca20c00e",
+    "fusion-context-uterine-neoplasm-with-adenosarcoma-like-morphology"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "05f32330f6a47ed82f76658e20f3c28bd0fa5dee501802923a389c200de78f78"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An in-frame ESR1::NCOA2 fusion was found in one of 12 uterine neoplasms with adenosarcoma-like morphology. The series described phyllodiform growth, Müllerian glands and periglandular stromal condensation as useful findings when distinguishing tumors with sex cord-like elements from conventional UTROSCT.",
+      "source_ids": [
+        "interpretation-41555057"
+      ],
+      "tumor_contexts": [
+        "Uterine neoplasm with adenosarcoma-like morphology"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "f09d4f37aa98d3af10089e33228482ccb1b0365ae45e900fcf932f762e4170a6",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-41555057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41555057",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ESR1 encodes estrogen receptor 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ESR1::NCOA2 was found in three tumors in the molecular UTROSCT cohort. This is a uterine diagnostic association, not evidence that breast-cancer endocrine treatment results apply to this pair.",
+    "text": "ESR1 encodes estrogen receptor 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ESR1::NCOA2 was found in three tumors in the molecular UTROSCT cohort. This is a uterine diagnostic association, not evidence that breast-cancer endocrine treatment results apply to this pair. An in-frame ESR1::NCOA2 fusion was found in one of 12 uterine neoplasms with adenosarcoma-like morphology. The series described phyllodiform growth, Müllerian glands and periglandular stromal condensation as useful findings when distinguishing tumors with sex cord-like elements from conventional UTROSCT.",
     "source_ids": [
       "hgnc",
       "ncbi-10499",
-      "report140-pmc8223168"
+      "report140-pmc8223168",
+      "interpretation-41555057"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "55db7a2c27fa0d8fc8b6ed5121276775ebdee0050fb93f8a86a1f0e69751613f",
+  "text_sha256": "d39690d5533df9420058ac5a5597ac55cce596fb141670ecb577be79d49e6afb",
   "clinical_assessment": {
     "label": "ESR1::NCOA2",
-    "record_text_sha256": "55db7a2c27fa0d8fc8b6ed5121276775ebdee0050fb93f8a86a1f0e69751613f",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "d39690d5533df9420058ac5a5597ac55cce596fb141670ecb577be79d49e6afb",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc8223168"
+      "report140-pmc8223168",
+      "interpretation-41555057"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

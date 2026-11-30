@@ -105,16 +105,39 @@
           "access_level": "official_regulatory"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "An analysis of six myxoid liposarcomas with cryptic DDIT3 rearrangements confirmed FUS::DDIT3 in two. The selected cases had classic morphology despite negative or atypical routine DDIT3 break-apart findings.",
+      "source_ids": [
+        "interpretation-42103615"
+      ],
+      "tumor_contexts": [
+        "Myxoid liposarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "742a05327f7cc66c5b6e43344c436e1455db9da67216747198f1bdcf9847e5f2",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-42103615",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42103615",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. FUS::DDIT3 is associated with myxoid liposarcoma. Experimental FUS::DDIT3 models demonstrate impaired adipocytic differentiation. Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion.",
+    "text": "FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. FUS::DDIT3 is associated with myxoid liposarcoma. Experimental FUS::DDIT3 models demonstrate impaired adipocytic differentiation. Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion. An analysis of six myxoid liposarcomas with cryptic DDIT3 rearrangements confirmed FUS::DDIT3 in two. The selected cases had classic morphology despite negative or atypical routine DDIT3 break-apart findings.",
     "source_ids": [
       "ncbi-2521",
       "ncbi-1649",
       "audit-sarcoma-ddit3",
       "audit-sarcoma-nci-sts",
-      "audit-sarcoma-fda-trabectedin"
+      "audit-sarcoma-fda-trabectedin",
+      "interpretation-42103615"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
@@ -123,23 +146,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "e8206f10e4c13c9db943117752fdce7b5ca9dfc2ce9a6ceb8d2e2609d7042f19",
+  "text_sha256": "6a13d34157b02ba655efa2371b4cadc2416547f0fe192d1ba61aa83e6f335677",
   "clinical_assessment": {
     "label": "FUS::DDIT3",
-    "record_text_sha256": "e8206f10e4c13c9db943117752fdce7b5ca9dfc2ce9a6ceb8d2e2609d7042f19",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6a13d34157b02ba655efa2371b4cadc2416547f0fe192d1ba61aa83e6f335677",
+    "reviewed_on": "2026-11-30",
     "classification": "indication_only",
     "meets_clinical_threshold": false,
     "reason": "Trabectedin approval is histology-based; a fusion-specific clinical response cohort was not verified in the retained evidence.",
@@ -148,9 +171,11 @@
     "retained_claim_source_ids": [
       "audit-sarcoma-ddit3",
       "audit-sarcoma-nci-sts",
-      "audit-sarcoma-fda-trabectedin"
+      "audit-sarcoma-fda-trabectedin",
+      "interpretation-42103615"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism",
       "therapeutics"
     ],

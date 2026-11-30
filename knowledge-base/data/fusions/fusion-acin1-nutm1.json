@@ -109,15 +109,38 @@
           "access_level": "primary_abstract"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "An infant ALL cell line carrying ACIN1::NUTM1 and a separate fusion-inducible ALL model both showed increased HOXA9, HOXA10, SKIDA1 and BMI1 expression. The inducible system links these transcriptional changes to the fusion.",
+      "source_ids": [
+        "interpretation-40884014"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "e3306489d973a10ca33a4cc6ef8aa9b25a72126dddc145ba47ac4ea6235b6162",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-40884014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40884014",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ACIN1 encodes apoptotic chromatin condensation inducer 1. NUTM1 encodes NUT family member 1. ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain.",
+    "text": "ACIN1 encodes apoptotic chromatin condensation inducer 1. NUTM1 encodes NUT family member 1. ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain. An infant ALL cell line carrying ACIN1::NUTM1 and a separate fusion-inducible ALL model both showed increased HOXA9, HOXA10, SKIDA1 and BMI1 expression. The inducible system links these transcriptional changes to the fusion.",
     "source_ids": [
       "hgnc",
       "ncbi-256646",
       "liu-2023-pediatric-cohort",
-      "acin1-nutm1-infant-all"
+      "acin1-nutm1-infant-all",
+      "interpretation-40884014"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -129,21 +152,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-29",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-29",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
+  "text_sha256": "309d922060035cf6996ef957a5345c14ba784ce567be0bcb4dd89738624d38b7",
   "clinical_assessment": {
     "label": "ACIN1::NUTM1",
-    "record_text_sha256": "27651c0845553f826c78d96f5864384c4411189f2f24305b8afae371435f9dd3",
-    "reviewed_on": "2026-11-29",
+    "record_text_sha256": "309d922060035cf6996ef957a5345c14ba784ce567be0bcb4dd89738624d38b7",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.",
@@ -151,9 +174,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "acin1-nutm1-infant-all"
+      "acin1-nutm1-infant-all",
+      "interpretation-40884014"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "predicted_architecture",
       "tumor_relevance"
     ],

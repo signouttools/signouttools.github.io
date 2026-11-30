@@ -84,14 +84,37 @@
           "document_sha256": "1d44eb81f10fcb39518f00c60b77e0dba771af79545020f81910e11088e1dc72"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "An ESR1 exon 6 to YAP1 fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition.",
+      "source_ids": [
+        "interpretation-30089255"
+      ],
+      "tumor_contexts": [
+        "Estrogen receptor-positive breast carcinoma and xenograft models"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "b9ded36993753f3eda79427b0a787e04519c2bd29945d9757371771ea7018191",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-30089255",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30089255",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ESR1 encodes estrogen receptor 1. YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ESR1::YAP1 was characterized in a breast-cancer-derived xenograft, with protein-level confirmation and experimental estrogen-independent growth. Model endocrine resistance is not an approved exact-pair treatment indication.",
+    "text": "ESR1 encodes estrogen receptor 1. YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ESR1::YAP1 was characterized in a breast-cancer-derived xenograft, with protein-level confirmation and experimental estrogen-independent growth. Model endocrine resistance is not an approved exact-pair treatment indication. An ESR1 exon 6 to YAP1 fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition.",
     "source_ids": [
       "hgnc",
       "ncbi-10413",
-      "report140-pmc3881975"
+      "report140-pmc3881975",
+      "interpretation-30089255"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +123,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "a7814efeb212b17edf58eeb979a10807bfb0bf5d058e15243050f95b815e3990",
+  "text_sha256": "8cd98b2a2b98a1c572b30c7513f18251d87815b419ca0892a7038444126247cf",
   "clinical_assessment": {
     "label": "ESR1::YAP1",
-    "record_text_sha256": "a7814efeb212b17edf58eeb979a10807bfb0bf5d058e15243050f95b815e3990",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "8cd98b2a2b98a1c572b30c7513f18251d87815b419ca0892a7038444126247cf",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc3881975"
+      "report140-pmc3881975",
+      "interpretation-30089255"
     ],
     "retained_evidence_types": [
       "experimental_function"

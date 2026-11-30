@@ -85,49 +85,99 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "RNA profiling in a European pediatric B-other ALL cohort identified PAX5 exons 1–5 joined to CBFA2T3 exons 2–12 in one case, with loss of the 3′ portion of PAX5.",
+      "source_ids": [
+        "interpretation-pax5-cbfa2t3-haematologica"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "41e2649cdc08fc62ca455e179069de4ec922990229923e9f7f9dcd28c194057d",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-pax5-cbfa2t3-haematologica",
+          "url": "https://haematologica.org/article/view/8970/63809",
+          "location": "Table 3, patient 2319.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "Functional assays showed PAX5::CBFA2T3 suppressing normal PAX5 transcriptional activity through both DNA-binding competition and repression mediated by CBFA2T3.",
+      "source_ids": [
+        "interpretation-pax5-cbfa2t3-febs"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "92a5876b6bdd44d11245b7ab63f53303cae5826af0532b43aee5da778449f568",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-pax5-cbfa2t3-febs",
+          "url": "https://febs.onlinelibrary.wiley.com/doi/10.1002/2211-5463.70087",
+          "location": "Primary abstract, PAX5 activity and reporter assays.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. PAX5::CBFA2T3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. PAX5::CBFA2T3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. RNA profiling in a European pediatric B-other ALL cohort identified PAX5 exons 1–5 joined to CBFA2T3 exons 2–12 in one case, with loss of the 3′ portion of PAX5. Functional assays showed PAX5::CBFA2T3 suppressing normal PAX5 transcriptional activity through both DNA-binding competition and repression mediated by CBFA2T3.",
     "source_ids": [
       "ncbi-5079",
       "ncbi-863",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-pax5-cbfa2t3-haematologica",
+      "interpretation-pax5-cbfa2t3-febs"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "f119181bdffbf4ae0976cf23551963d62680faf0116b4f24481c9e6162036b4e",
+  "text_sha256": "83065623ee7255099e5b055f1dda9626271cdc6204e9e456964d063fc826d939",
   "clinical_assessment": {
     "label": "PAX5::CBFA2T3",
-    "record_text_sha256": "f119181bdffbf4ae0976cf23551963d62680faf0116b4f24481c9e6162036b4e",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "83065623ee7255099e5b055f1dda9626271cdc6204e9e456964d063fc826d939",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-pax5-cbfa2t3-haematologica",
+      "interpretation-pax5-cbfa2t3-febs"
     ],
     "retained_evidence_types": [
+      "experimental_function",
+      "predicted_architecture",
       "tumor_relevance"
     ],
     "specialist_approved": false,

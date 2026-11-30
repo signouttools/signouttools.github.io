@@ -11,7 +11,8 @@ function node(tag, attrs = {}) {
     get options() { return this.children; }};
 }
 const fields = Object.fromEntries(['search', 'category', 'tumor'].map(id => [id, node('select')]));
-const context = vm.createContext({document: {getElementById: id => fields[id] ||= node('div'), createElement: node}, URLSearchParams});
+const context = vm.createContext({document: {getElementById: id => fields[id] ||= node('div'), createElement: node,
+  createTextNode: text => ({textContent: text})}, URLSearchParams});
 vm.runInContext(fs.readFileSync(new URL('app.js', root), 'utf8').replace(/\ninit\(\);\s*$/, '\n'), context);
 const index = read('data/browser/index.json');
 context.genes = index.genes;
@@ -99,4 +100,23 @@ context.location.search = '?mode=fusions&tumor=fusion-context-ea801e61035d';
 await run('init();');
 assert.equal(fields.tumor.value, 'fusion-context-db1c59b8f11b', 'Fusion URL alias selects the merged option');
 assert(!fields.entry, 'Fusion initialization must finish without a load error');
+
+// General loss drafts are rendered only with unfiltered tumor scope.
+const atrx = index.genes.find(g => g.symbol === 'ATRX');
+const bucket = read(`data/browser/genes-${String(atrx.bucket).padStart(2, '0')}.json`);
+context.lossReference = bucket.genes[atrx.id].copy_number_loss;
+context.lossSources = bucket.sources;
+context.lossPanel = node('section');
+run('state.copyNumberLoss = lossReference; state.sources = lossSources;');
+assert.equal(run('copyNumberLossForContext()'), null, 'Tumor filter excludes general loss drafts');
+fields.tumor.value = '';
+fields.category.value = 'cns';
+assert.equal(run('copyNumberLossForContext()'), null, 'Category filter excludes general loss drafts');
+fields.category.value = '';
+run('renderCopyNumberLoss(lossPanel, copyNumberLossForContext());');
+const cards = context.lossPanel.children[0].children.filter(child => child.class === 'variant-card');
+assert.deepEqual(cards.map(card => card.children[0].textContent), ['One-copy loss', 'Two-copy loss']);
+assert.match(cards[0].children[1].textContent, /X-chromosome baseline/);
+assert.match(cards[1].children[1].textContent, /both are absent in the tumor/);
+assert.equal(cards.filter(card => card.children.some(child => child.tag === 'button')).length, 2);
 console.log(`Passed full tumor review: ${before.length} source options → ${after.length} options; all ${context.registry.groups.length} groups retain gene, hotspot, fusion, variant, category, parent and legacy-ID matching.`);

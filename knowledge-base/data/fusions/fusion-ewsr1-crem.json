@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric brain tumor, subtype unspecified"
+    "Pediatric brain tumor, subtype unspecified",
+    "Intracranial mesenchymal tumor with FET::CREB fusion"
   ],
   "disease_ids": [
-    "fusion-context-423a9a5a9014"
+    "fusion-context-423a9a5a9014",
+    "fusion-context-b3a01b24646f"
   ],
   "sections": [
     {
@@ -84,49 +86,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An integrated intracranial mesenchymal tumor series identified EWSR1::CREM in 21 of 65 tumors with documented fusion partners. These counts describe the typed tumors in that series.",
+      "source_ids": [
+        "interpretation-41569358"
+      ],
+      "tumor_contexts": [
+        "Intracranial mesenchymal tumor with FET::CREB fusion"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "3c992ba2565b48b8163b9dfdddf741f4f541d7be7555581a99d935bf66a30d35",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-41569358",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41569358",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. CREM encodes cAMP responsive element modulator. EWSR1::CREM was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. CREM encodes cAMP responsive element modulator. EWSR1::CREM was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. An integrated intracranial mesenchymal tumor series identified EWSR1::CREM in 21 of 65 tumors with documented fusion partners. These counts describe the typed tumors in that series.",
     "source_ids": [
       "ncbi-2130",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-41569358"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "753706499124d52383d99974589e8d24e60a516bba593174c8db2d8f787ba2d3",
+  "text_sha256": "1d82d75934366b72a272abf4f43a95600aec8c71e4f5d38ab51d2ebd929f99f8",
   "clinical_assessment": {
     "label": "EWSR1::CREM",
-    "record_text_sha256": "753706499124d52383d99974589e8d24e60a516bba593174c8db2d8f787ba2d3",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "1d82d75934366b72a272abf4f43a95600aec8c71e4f5d38ab51d2ebd929f99f8",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-41569358"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

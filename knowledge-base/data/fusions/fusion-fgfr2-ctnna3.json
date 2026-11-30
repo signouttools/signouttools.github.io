@@ -21,10 +21,12 @@
     "KGFR::CTNNA3"
   ],
   "tumor_contexts": [
-    "Pediatric brain tumor, subtype unspecified"
+    "Pediatric brain tumor, subtype unspecified",
+    "Polymorphous low-grade neuroepithelial tumor of the young"
   ],
   "disease_ids": [
-    "fusion-context-423a9a5a9014"
+    "fusion-context-423a9a5a9014",
+    "fusion-context-polymorphous-low-grade-neuroepithelial-tumor-of-the-young"
   ],
   "sections": [
     {
@@ -90,49 +92,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "RNA sequencing identified an FGFR2::CTNNA3 transcript incorporating CTNNA3 exons 14–18 in a polymorphous low-grade neuroepithelial tumor of the young. The original report provides a molecularly characterized PLNTY association.",
+      "source_ids": [
+        "interpretation-horbinski-plnty"
+      ],
+      "tumor_contexts": [
+        "Polymorphous low-grade neuroepithelial tumor of the young"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "aa76edcf47b92428b13e3f4790809e1a1bfaf14b31c502a96ee2cc5039528225",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-horbinski-plnty",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/27812792/",
+          "location": "Results, FGFR2 fusion findings and Table 1.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. CTNNA3 encodes catenin alpha 3. FGFR2::CTNNA3 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. CTNNA3 encodes catenin alpha 3. FGFR2::CTNNA3 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. RNA sequencing identified an FGFR2::CTNNA3 transcript incorporating CTNNA3 exons 14–18 in a polymorphous low-grade neuroepithelial tumor of the young. The original report provides a molecularly characterized PLNTY association.",
     "source_ids": [
       "ncbi-2263",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-horbinski-plnty"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "35bbce06a0050723009064bca88b1bdcb798ca5379bba06fd4060363471a0abc",
+  "text_sha256": "6c4e1d91450edf31236a6a71712cd7d034405e11c66b00b1d618436bfbf68ed6",
   "clinical_assessment": {
     "label": "FGFR2::CTNNA3",
-    "record_text_sha256": "35bbce06a0050723009064bca88b1bdcb798ca5379bba06fd4060363471a0abc",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "6c4e1d91450edf31236a6a71712cd7d034405e11c66b00b1d618436bfbf68ed6",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-horbinski-plnty"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

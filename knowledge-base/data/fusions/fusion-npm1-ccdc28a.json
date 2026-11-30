@@ -87,14 +87,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Transcriptome profiling in a pediatric AML cohort found three NPM1::CCDC28A-positive cases. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases.",
+      "source_ids": [
+        "interpretation-35899387"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "6ca1ead739cc02e1c5e0ef108b79b96a263bc84981b9c4f5a4b86af209eb8162",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-35899387",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9827169",
+          "location": "Results, NPM1-rearranged specimens and gene expression.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. CCDC28A encodes coiled-coil domain containing 28A. NPM1::CCDC28A was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. CCDC28A encodes coiled-coil domain containing 28A. NPM1::CCDC28A was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. Transcriptome profiling in a pediatric AML cohort found three NPM1::CCDC28A-positive cases. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases.",
     "source_ids": [
       "ncbi-4869",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35899387"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -104,32 +127,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "7cbd04f85196772732b13a55ec2f581f02caf0542f6287a600ec31d30c7de4a2",
+  "text_sha256": "c1d7bbfc3244f3b2b35e89a46f88a58e6ff39940032e4b17cbabd7b3d0202f38",
   "clinical_assessment": {
     "label": "NPM1::CCDC28A",
-    "record_text_sha256": "7cbd04f85196772732b13a55ec2f581f02caf0542f6287a600ec31d30c7de4a2",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "c1d7bbfc3244f3b2b35e89a46f88a58e6ff39940032e4b17cbabd7b3d0202f38",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-35899387"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

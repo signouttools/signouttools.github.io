@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement"
+    "Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement",
+    "Juvenile myelomonocytic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-80333903dff0"
+    "fusion-context-80333903dff0",
+    "atlas-h-jmml"
   ],
   "sections": [
     {
@@ -84,14 +86,82 @@
           "document_sha256": "abf9cef4085743f5221773ee80a0f39831834633e88c7651f46b02e2c74bf4df"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "A patient-derived CCDC88C::FLT3 construct supported cytokine-independent growth in Ba/F3 cells. Sorafenib reduced growth in the fusion-expressing cells in vitro.",
+      "source_ids": [
+        "interpretation-chao-ccdc88c-flt3-jmml"
+      ],
+      "tumor_contexts": [
+        "Juvenile myelomonocytic leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "218b26b2d56b1518ab12da5526b6134766074bd3e7013e8964bcd622c72ac936",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-chao-ccdc88c-flt3-jmml",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6995757/",
+          "location": "Results and Figure 2A–B, exact-fusion model.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "One child with refractory juvenile myelomonocytic leukemia had normalization of the white count and cytogenetic remission after two weeks of sorafenib monotherapy, then proceeded to stem-cell transplantation. The report documents an individual case.",
+      "source_ids": [
+        "interpretation-chao-ccdc88c-flt3-jmml"
+      ],
+      "tumor_contexts": [
+        "Juvenile myelomonocytic leukemia"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "43d2ff8f622835ba1a931ea9989abc92eb382b1994f1a0e1e68a4420cef09181",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-chao-ccdc88c-flt3-jmml",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6995757/",
+          "location": "Case description and Figure 2C, treatment timeline and response before transplant.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "In a preprint, cell-based assays linked the retained CCDC88C coiled-coil region to pericentrosomal localization and maximal activation of the FLT3 fusion.",
+      "source_ids": [
+        "interpretation-41256517"
+      ],
+      "tumor_contexts": [
+        "Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "36ca9e44514904d8052b08e81afdcb4e1c503fcffe9905a900bb1175b821ef20",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-41256517",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41256517",
+          "location": "Preprint abstract, localization and kinase activity assays.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CCDC88C encodes coiled-coil and HOOK domain protein 88C. FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors. CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit.",
+    "text": "CCDC88C encodes coiled-coil and HOOK domain protein 88C. FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors. CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit. A patient-derived CCDC88C::FLT3 construct supported cytokine-independent growth in Ba/F3 cells. Sorafenib reduced growth in the fusion-expressing cells in vitro. One child with refractory juvenile myelomonocytic leukemia had normalization of the white count and cytogenetic remission after two weeks of sorafenib monotherapy, then proceeded to stem-cell transplantation. The report documents an individual case. In a preprint, cell-based assays linked the retained CCDC88C coiled-coil region to pericentrosomal localization and maximal activation of the FLT3 fusion.",
     "source_ids": [
       "hgnc",
       "ncbi-2322",
-      "report140-pmc8817136"
+      "report140-pmc8817136",
+      "interpretation-chao-ccdc88c-flt3-jmml",
+      "interpretation-41256517"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +170,37 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d0db493632b708e4cd80618204f39a3cbcae33fbe787eca78c8e4312efa00e45",
+  "text_sha256": "e7fba5dfc3f564d24e19432a7e070350d4d132106dc19fa5d7fb0551e867f65f",
   "clinical_assessment": {
     "label": "CCDC88C::FLT3",
-    "record_text_sha256": "d0db493632b708e4cd80618204f39a3cbcae33fbe787eca78c8e4312efa00e45",
-    "reviewed_on": "2026-11-28",
-    "classification": "other_supported",
+    "record_text_sha256": "e7fba5dfc3f564d24e19432a7e070350d4d132106dc19fa5d7fb0551e867f65f",
+    "reviewed_on": "2026-11-30",
+    "classification": "limited_clinical",
     "meets_clinical_threshold": false,
-    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "reason": "An exact-pair response was reported in a single patient in the stated disease. This is limited clinical evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc8817136"
+      "report140-pmc8817136",
+      "interpretation-chao-ccdc88c-flt3-jmml",
+      "interpretation-41256517"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "case_response",
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

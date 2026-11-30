@@ -66,11 +66,13 @@ async function readData(relative) {
 const manifest = await readData('manifest.json');
 validate(manifest, schema.$defs.manifest, 'manifest');
 if (errors.length) throw new Error(errors.join('\n'));
-const [genes, variants, diseases, sources, panels] = await Promise.all([
+const [genes, variants, diseases, sources, panels, copyNumberLoss] = await Promise.all([
   Promise.all(manifest.gene_files.map(readData)), Promise.all(manifest.variant_files.map(readData)),
-  readData(manifest.disease_file), readData(manifest.source_file), readData(manifest.panel_file)
+  readData(manifest.disease_file), readData(manifest.source_file), readData(manifest.panel_file),
+  readData('copy-number-loss.json')
 ]);
 validate({manifest, genes, variants, diseases, sources, panels}, schema, 'dataset');
+validate(copyNumberLoss, schema.$defs.copy_number_loss_reference, 'copy-number-loss');
 if (manifest.gene_index_file) {
   const index = await readData(manifest.gene_index_file);
   if (!same(index, genes)) fail('gene_index_file', 'generated index differs from authoritative gene files');
@@ -80,6 +82,9 @@ for (const [label, records] of Object.entries({genes, variants, diseases, source
   if (new Set(records.map(item => item.id)).size !== records.length) fail(label, 'duplicate record IDs');
 }
 if (new Set(genes.map(g => g.symbol)).size !== genes.length) fail('genes', 'duplicate approved symbols');
+if (new Set(copyNumberLoss.records.map(r => r.gene_id)).size !== copyNumberLoss.records.length) {
+  fail('copy-number-loss', 'duplicate gene references');
+}
 const maps = Object.fromEntries(Object.entries({genes, diseases, sources, panels}).map(([key, records]) => [key, new Map(records.map(r => [r.id, r]))]));
 function walk(value, at) {
   if (Array.isArray(value)) return value.forEach((v, i) => walk(v, `${at}[${i}]`));
@@ -97,6 +102,7 @@ function walk(value, at) {
   }
 }
 walk({genes, variants, diseases, sources, panels, manifest}, 'dataset');
+walk(copyNumberLoss, 'copy-number-loss');
 for (const d of diseases) {
   const seen = new Set([d.id]); let parent = d.parent_id;
   while (parent) {

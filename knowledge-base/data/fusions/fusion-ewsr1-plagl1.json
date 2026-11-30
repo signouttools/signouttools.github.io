@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "EWSR1::PLAGL1-rearranged intracranial tumor"
+    "EWSR1::PLAGL1-rearranged intracranial tumor",
+    "PLAGL1-fusion-positive neuroepithelial tumor"
   ],
   "disease_ids": [
-    "fusion-context-09874bd18636"
+    "fusion-context-09874bd18636",
+    "fusion-context-f12bd9f9c031"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "7ee589abe24fb7d223bf30878810d96c01a1441bacaa960e4741336877dc27b0"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "EWSR1::PLAGL1 was the most frequent fusion in a distinct supratentorial neuroepithelial methylation group, occurring in 13 of the 20 tumors assessed by RNA sequencing.",
+      "source_ids": [
+        "interpretation-34355256"
+      ],
+      "tumor_contexts": [
+        "PLAGL1-fusion-positive neuroepithelial tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "ee8d1cb74bdc12f5ebd9224f7cc8ff16b6f3b3e6a33b10b60169d705a82dbff2",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-34355256",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34355256",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. PLAGL1 encodes PLAG1 like zinc finger 1. EWSR1::PLAGL1 was confirmed by sequencing and supportive EWSR1 FISH in a recurrent intracranial tumor. The reported biphasic epithelioid features illustrate morphologic diversity within this rare category.",
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. PLAGL1 encodes PLAG1 like zinc finger 1. EWSR1::PLAGL1 was confirmed by sequencing and supportive EWSR1 FISH in a recurrent intracranial tumor. The reported biphasic epithelioid features illustrate morphologic diversity within this rare category. EWSR1::PLAGL1 was the most frequent fusion in a distinct supratentorial neuroepithelial methylation group, occurring in 13 of the 20 tumors assessed by RNA sequencing.",
     "source_ids": [
       "ncbi-2130",
       "hgnc",
-      "report140-pmc9329790"
+      "report140-pmc9329790",
+      "interpretation-34355256"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "14aa2947c6cec9208693dba4b2f6326a5ac2cd50124f35d8905763f43e021e61",
+  "text_sha256": "6080a5053359bc48db93ed0ee6587fb348cb2597cb61e79463d5b8bbbf23e554",
   "clinical_assessment": {
     "label": "EWSR1::PLAGL1",
-    "record_text_sha256": "14aa2947c6cec9208693dba4b2f6326a5ac2cd50124f35d8905763f43e021e61",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6080a5053359bc48db93ed0ee6587fb348cb2597cb61e79463d5b8bbbf23e554",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc9329790"
+      "report140-pmc9329790",
+      "interpretation-34355256"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

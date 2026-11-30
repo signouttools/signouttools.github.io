@@ -84,14 +84,37 @@
           "document_sha256": "b548c131cd1dd70bd624129d3e8507206f0c58818ef5e869ee95ee09c8e1368c"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "SRF::RELA activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The RELA partner supplied a transactivation domain.",
+      "source_ids": [
+        "interpretation-43058344"
+      ],
+      "tumor_contexts": [
+        "Cellular myofibroma/myopericytoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "fc2f5532b0e65d2cfd24ed5e89f4406a27c11d730997648fddb35623994d74db",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-43058344",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43058344",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "SRF encodes serum response factor. RELA encodes p65, a transcriptional subunit of the NF-kappaB complex. SRF::RELA was detected by RNA sequencing and validated by RT-PCR and FISH in cellular myofibroma/myopericytoma. The molecularly defined myoid tumor association is distinct from RELA-rearranged ependymoma.",
+    "text": "SRF encodes serum response factor. RELA encodes p65, a transcriptional subunit of the NF-kappaB complex. SRF::RELA was detected by RNA sequencing and validated by RT-PCR and FISH in cellular myofibroma/myopericytoma. The molecularly defined myoid tumor association is distinct from RELA-rearranged ependymoma. SRF::RELA activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The RELA partner supplied a transactivation domain.",
     "source_ids": [
       "hgnc",
       "ncbi-5970",
-      "report140-pmc5391281"
+      "report140-pmc5391281",
+      "interpretation-43058344"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +123,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "ee63d17a6f89cda77755ba762f31db701cf36a9fe6ce9bff2767a7928e59aa8b",
+  "text_sha256": "d481300ca6ed11650f2035672dc538abb1983959550bf958d1c75ceb1da6970c",
   "clinical_assessment": {
     "label": "SRF::RELA",
-    "record_text_sha256": "ee63d17a6f89cda77755ba762f31db701cf36a9fe6ce9bff2767a7928e59aa8b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "d481300ca6ed11650f2035672dc538abb1983959550bf958d1c75ceb1da6970c",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc5391281"
+      "report140-pmc5391281",
+      "interpretation-43058344"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

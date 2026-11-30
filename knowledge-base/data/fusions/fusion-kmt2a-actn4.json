@@ -19,10 +19,12 @@
     "MLL::ACTN4"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Acute lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "refseq-tumor-3c15c755a555"
   ],
   "sections": [
     {
@@ -87,14 +89,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The 2023 KMT2A recombinome documented direct KMT2A::ACTN4 in one pediatric AML and one adult ALL case.",
+      "source_ids": [
+        "mayer-kmt2a-recombinome-2023"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia",
+        "Acute lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "b39fd2c7b711554413df5de86af27d458e18c60387cb9cdbf4d2aed4d4140e76",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "mayer-kmt2a-recombinome-2023",
+          "url": "https://www.nature.com/articles/s41375-023-01877-1.pdf",
+          "location": "Table 1, direct partner row 33, ACTN4.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ACTN4 encodes actinin alpha 4. KMT2A::ACTN4 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ACTN4 encodes actinin alpha 4. KMT2A::ACTN4 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The 2023 KMT2A recombinome documented direct KMT2A::ACTN4 in one pediatric AML and one adult ALL case.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "mayer-kmt2a-recombinome-2023"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -104,32 +130,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "8ecae34cad52923038f0ad3bf7237a9160a274c7593faa4e4ab8ae140002f0a4",
+  "text_sha256": "e3ae6187be8c0d05cd5b4fd621090204d3eee44e3f210c9cad2db74809b020a8",
   "clinical_assessment": {
     "label": "KMT2A::ACTN4",
-    "record_text_sha256": "8ecae34cad52923038f0ad3bf7237a9160a274c7593faa4e4ab8ae140002f0a4",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "e3ae6187be8c0d05cd5b4fd621090204d3eee44e3f210c9cad2db74809b020a8",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "mayer-kmt2a-recombinome-2023"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

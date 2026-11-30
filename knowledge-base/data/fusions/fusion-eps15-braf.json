@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Lung adenocarcinoma"
+    "Lung adenocarcinoma",
+    "Congenital-type nevoid melanocytic tumor"
   ],
   "disease_ids": [
-    "atlas-v-lung-adenocarcinoma"
+    "atlas-v-lung-adenocarcinoma",
+    "fusion-context-congenital-type-nevoid-melanocytic-tumor"
   ],
   "sections": [
     {
@@ -84,48 +86,73 @@
           "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An EPS15::BRAF fusion was documented in a melanocytic lesion with congenital-type nevoid morphology, extending the reported histologic spectrum for the pair.",
+      "source_ids": [
+        "interpretation-40374147"
+      ],
+      "tumor_contexts": [
+        "Congenital-type nevoid melanocytic tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "40a1f474a1e83164b98ccbaafe22a4400cba13b2b2be72daaac8b56654f9c801",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-40374147",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40374147",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EPS15 encodes epidermal growth factor receptor pathway substrate 15. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. EPS15::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "text": "EPS15 encodes epidermal growth factor receptor pathway substrate 15. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. EPS15::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. An EPS15::BRAF fusion was documented in a melanocytic lesion with congenital-type nevoid morphology, extending the reported histologic spectrum for the pair.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "adult-ross-2016"
+      "adult-ross-2016",
+      "interpretation-40374147"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "65426c63d459ef2b73b04f094e07d356e9ac446fcef892ee40e00a8b859fe78d",
+  "text_sha256": "ca92887cdbc670a5580d1c1bb484d6ade0478838e80eaee521c2c47cb61f8822",
   "clinical_assessment": {
     "label": "EPS15::BRAF",
-    "record_text_sha256": "65426c63d459ef2b73b04f094e07d356e9ac446fcef892ee40e00a8b859fe78d",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "ca92887cdbc670a5580d1c1bb484d6ade0478838e80eaee521c2c47cb61f8822",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-ross-2016"
+      "adult-ross-2016",
+      "interpretation-40374147"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "predicted_architecture"
     ],
     "specialist_approved": false

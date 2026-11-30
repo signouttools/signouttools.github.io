@@ -84,14 +84,37 @@
           "document_sha256": "9f18dc4a65e5e485d0e6f5e926c2140d3d495e9f3e48badb3e9ca7aa920981c5"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "An EML1::ABL1 fusion from a T-ALL with cryptic t(9;14) activated ERK and STAT5 and supported growth-factor independence in Ba/F3 cells. Removing the EML1 coiled-coil domain impaired transformation.",
+      "source_ids": [
+        "interpretation-15713800"
+      ],
+      "tumor_contexts": [
+        "EML1::ABL1-associated T-lymphoblastic leukemia and experimental models"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "e45e1964e2a106df794543e10d8b1df674602a31c70b02e95f384ed2b15ff9bd",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-15713800",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15713800",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EML1 encodes EMAP like 1. ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. A patient-derived EML1::ABL1 construct was investigated in leukemia models, including mouse bone marrow transplantation. Constitutive kinase signaling and experimental imatinib sensitivity remain distinct from proven clinical efficacy for this exact pair.",
+    "text": "EML1 encodes EMAP like 1. ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. A patient-derived EML1::ABL1 construct was investigated in leukemia models, including mouse bone marrow transplantation. Constitutive kinase signaling and experimental imatinib sensitivity remain distinct from proven clinical efficacy for this exact pair. An EML1::ABL1 fusion from a T-ALL with cryptic t(9;14) activated ERK and STAT5 and supported growth-factor independence in Ba/F3 cells. Removing the EML1 coiled-coil domain impaired transformation.",
     "source_ids": [
       "hgnc",
       "ncbi-25",
-      "report140-pmc6745902"
+      "report140-pmc6745902",
+      "interpretation-15713800"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +123,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "bff1f350b36a292e971478e6dc32a5ac91906f2cc6eff523fa70fb6a803b4547",
+  "text_sha256": "297e2e8291018283d94b513a445d4170854671741e1b4ddd10b4b2b06f686ed2",
   "clinical_assessment": {
     "label": "EML1::ABL1",
-    "record_text_sha256": "bff1f350b36a292e971478e6dc32a5ac91906f2cc6eff523fa70fb6a803b4547",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "297e2e8291018283d94b513a445d4170854671741e1b4ddd10b4b2b06f686ed2",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6745902"
+      "report140-pmc6745902",
+      "interpretation-15713800"
     ],
     "retained_evidence_types": [
       "experimental_function"

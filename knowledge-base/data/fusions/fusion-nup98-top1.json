@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "AML"
+    "AML",
+    "Pediatric acute myeloid leukemia"
   ],
   "disease_ids": [
-    "aml"
+    "aml",
+    "fusion-context-e365fd0b9b83"
   ],
   "sections": [
     {
@@ -80,14 +82,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "The pediatric AML NUP98 profiling series identified one NUP98::TOP1-positive case.",
+      "source_ids": [
+        "interpretation-reference-266"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "ce3b2c9efd67e4a6eebac33911e3aa66a0eecb6b6567cb7f7f20b0ce5d81a97e",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-266",
+          "url": "https://haematologica.org/article/download/haematol.2022.281653/75396",
+          "location": "Results, NUP98 fusion-partner distribution, Figure 1.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. TOP1 encodes DNA topoisomerase I, which relieves DNA torsional stress. NUP98::TOP1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups.",
+    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. TOP1 encodes DNA topoisomerase I, which relieves DNA torsional stress. NUP98::TOP1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. The pediatric AML NUP98 profiling series identified one NUP98::TOP1-positive case.",
     "source_ids": [
       "ncbi-4928",
       "ncbi-7150",
-      "nup98"
+      "nup98",
+      "interpretation-reference-266"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -96,32 +121,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "aa9c864e58b3f1bb2c9f5be2659093a1994e9a1666894483021933f7d007a2ac",
+  "text_sha256": "93e11510e2d666d96eb2804f5cf19242cf3ff04ceef1ca9ea8f5f94013a23e54",
   "clinical_assessment": {
     "label": "NUP98::TOP1",
-    "record_text_sha256": "aa9c864e58b3f1bb2c9f5be2659093a1994e9a1666894483021933f7d007a2ac",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "93e11510e2d666d96eb2804f5cf19242cf3ff04ceef1ca9ea8f5f94013a23e54",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "nup98"
+      "nup98",
+      "interpretation-reference-266"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "fusion_mechanism"
     ],
     "specialist_approved": false

@@ -84,13 +84,36 @@
           "document_sha256": "5ef222b43a96ffde6986ad0736c1545675618bedec0b75591a0f8db3995a17bd"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In the thyroid fusion study, rearrangements placed IGF2BP3 under regulatory influence from THADA. The study linked increased IGF2BP3 with increased IGF2 and IGF1R pathway signaling in experimental systems.",
+      "source_ids": [
+        "interpretation-28193878"
+      ],
+      "tumor_contexts": [
+        "Follicular-patterned thyroid neoplasm"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "887af287af9260d82435dac12076fd25ef7a8fc76f1cbfd6015ab3ce2e640b10",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-28193878",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5338560",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "THADA encodes THADA armadillo repeat containing. IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. THADA/IGF2BP3 alterations were reported in thyroid nodules with follicular-patterned histology, including NIFTP and malignancy. The finding is not by itself a diagnosis of invasive carcinoma or an established treatment biomarker.",
+    "text": "THADA encodes THADA armadillo repeat containing. IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. THADA/IGF2BP3 alterations were reported in thyroid nodules with follicular-patterned histology, including NIFTP and malignancy. The finding is not by itself a diagnosis of invasive carcinoma or an established treatment biomarker. In the thyroid fusion study, rearrangements placed IGF2BP3 under regulatory influence from THADA. The study linked increased IGF2BP3 with increased IGF2 and IGF1R pathway signaling in experimental systems.",
     "source_ids": [
       "hgnc",
-      "report140-pmc10340223"
+      "report140-pmc10340223",
+      "interpretation-28193878"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "c52eee2235c9fb90a0be2efe99fa1db2928f0613acadbc1cc1bc088a5719c1db",
+  "text_sha256": "dae641435625783ac779feff881818bbf86389d505d17ebd077ec241d6b4cad3",
   "clinical_assessment": {
     "label": "THADA::IGF2BP3",
-    "record_text_sha256": "c52eee2235c9fb90a0be2efe99fa1db2928f0613acadbc1cc1bc088a5719c1db",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "dae641435625783ac779feff881818bbf86389d505d17ebd077ec241d6b4cad3",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc10340223"
+      "report140-pmc10340223",
+      "interpretation-28193878"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

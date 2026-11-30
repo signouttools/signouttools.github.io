@@ -84,14 +84,37 @@
           "document_sha256": "9e89e694f0c7f9cfdf9583776320b1d598852b6f7ec6f5c660564d6bbb4a2b16"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An additional case involved a clavicular malignant ossifying fibromyxoid tumor that initially mimicked osteosarcoma because of woven bone and SATB2 positivity. Sequencing identified CREBBP::BCORL1.",
+      "source_ids": [
+        "interpretation-37819540"
+      ],
+      "tumor_contexts": [
+        "Ossifying fibromyxoid tumor"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "268dea7d33e7f885e2cc3ec6166cc4ddcc3426286fda8a67a312be553efba0fa",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-37819540",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37819540",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase. BCORL1 encodes BCL6 corepressor like 1. CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors.",
+    "text": "CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase. BCORL1 encodes BCL6 corepressor like 1. CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors. An additional case involved a clavicular malignant ossifying fibromyxoid tumor that initially mimicked osteosarcoma because of woven bone and SATB2 positivity. Sequencing identified CREBBP::BCORL1.",
     "source_ids": [
       "ncbi-1387",
       "hgnc",
-      "report140-pmc5570549"
+      "report140-pmc5570549",
+      "interpretation-37819540"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +123,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "20bde306439e9f75ae6e60d95a3bfa547bd98e78b68c498b5d3da8b451d8a097",
+  "text_sha256": "86608d2dd3f702ea95dce42d81c4a4b114ac08b7243e318fdc944d5826aadedc",
   "clinical_assessment": {
     "label": "CREBBP::BCORL1",
-    "record_text_sha256": "20bde306439e9f75ae6e60d95a3bfa547bd98e78b68c498b5d3da8b451d8a097",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "86608d2dd3f702ea95dce42d81c4a4b114ac08b7243e318fdc944d5826aadedc",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc5570549"
+      "report140-pmc5570549",
+      "interpretation-37819540"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

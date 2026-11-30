@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Primitive spindle cell sarcoma of the kidney"
+    "Primitive spindle cell sarcoma of the kidney",
+    "MEIS1-rearranged sarcoma"
   ],
   "disease_ids": [
-    "fusion-context-b1c3e391cf48"
+    "fusion-context-b1c3e391cf48",
+    "fusion-context-meis1-rearranged-sarcoma"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "4829bf917695d427d3999c67df0a835ec6dc34a26ca232815ae849788f4926b6"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A multi-institutional MEIS1-rearranged sarcoma series identified MEIS1::NCOA2 in 16 of 20 tumors. The study evaluated outcomes by methylation and copy-number subgroup.",
+      "source_ids": [
+        "interpretation-42471200"
+      ],
+      "tumor_contexts": [
+        "MEIS1-rearranged sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "854f219a7b579a27a4d1f22da1c032fbc266505a9534beded230d6ea394fcf99",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-42471200",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0893395226000840",
+          "location": "Primary publisher article, cohort fusion partner counts and outcome grouping.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MEIS1 encodes Meis homeobox 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. MEIS1::NCOA2 was validated in primitive renal spindle cell sarcomas in the study. This renal association is separated from reports involving skeletal rhabdomyosarcoma and other NCOA2 partners.",
+    "text": "MEIS1 encodes Meis homeobox 1. NCOA2 encodes a nuclear-receptor transcriptional coactivator. MEIS1::NCOA2 was validated in primitive renal spindle cell sarcomas in the study. This renal association is separated from reports involving skeletal rhabdomyosarcoma and other NCOA2 partners. A multi-institutional MEIS1-rearranged sarcoma series identified MEIS1::NCOA2 in 16 of 20 tumors. The study evaluated outcomes by methylation and copy-number subgroup.",
     "source_ids": [
       "hgnc",
       "ncbi-10499",
-      "report140-pmc6719684"
+      "report140-pmc6719684",
+      "interpretation-42471200"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "819215a67ab063314c30f97f54e823d6f855b97807b9981cc81700025bdae386",
+  "text_sha256": "0f6f72206c4ea4459f7a2877a8ad0e3e3e8441f7cb83b2b4f00e0eddacfd8816",
   "clinical_assessment": {
     "label": "MEIS1::NCOA2",
-    "record_text_sha256": "819215a67ab063314c30f97f54e823d6f855b97807b9981cc81700025bdae386",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "0f6f72206c4ea4459f7a2877a8ad0e3e3e8441f7cb83b2b4f00e0eddacfd8816",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6719684"
+      "report140-pmc6719684",
+      "interpretation-42471200"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

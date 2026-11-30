@@ -101,38 +101,61 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "The recurrent 7q34 deletion in pilocytic astrocytomas removes the BRAF amino-terminal inhibitory regions. The tested FAM131B::BRAF product showed constitutive MAPK signaling and transforming activity.",
+      "source_ids": [
+        "interpretation-21424530"
+      ],
+      "tumor_contexts": [
+        "Pilocytic astrocytoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "bc3d1ce005379578eea8c5cd57f5593b780dc2d7de24d61fd37fc0784dc3333d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-21424530",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21424530",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FAM131B encodes family with sequence similarity 131 member B. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. FAM131B::BRAF has been confirmed by RT-PCR and sequencing in pediatric low-grade glioma with a chromosome 7q34 deletion. The fusion retains the BRAF kinase-containing region. Tovorafenib is US-approved for patients aged6months or older with relapsed or refractory pediatric low-grade glioma harboring a BRAF fusion or rearrangement.",
+    "text": "FAM131B encodes family with sequence similarity 131 member B. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. FAM131B::BRAF has been confirmed by RT-PCR and sequencing in pediatric low-grade glioma with a chromosome 7q34 deletion. The fusion retains the BRAF kinase-containing region. Tovorafenib is US-approved for patients aged6months or older with relapsed or refractory pediatric low-grade glioma harboring a BRAF fusion or rearrangement. The recurrent 7q34 deletion in pilocytic astrocytomas removes the BRAF amino-terminal inhibitory regions. The tested FAM131B::BRAF product showed constitutive MAPK signaling and transforming activity.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
       "audit-solid-fam-braf",
-      "fda-braf"
+      "fda-braf",
+      "interpretation-21424530"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "3e55daafac4b80a3a9ebce7c0f695127e3157aec8b7ee97375bd914be598785e",
+  "text_sha256": "6be45d5a83f89b7084e106d10def37f049770bc2ab69f1198e6394e00cbc611a",
   "clinical_assessment": {
     "label": "FAM131B::BRAF",
-    "record_text_sha256": "3e55daafac4b80a3a9ebce7c0f695127e3157aec8b7ee97375bd914be598785e",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "6be45d5a83f89b7084e106d10def37f049770bc2ab69f1198e6394e00cbc611a",
+    "reviewed_on": "2026-11-30",
     "classification": "indication_only",
     "meets_clinical_threshold": false,
     "reason": "The class tovorafenib indication does not supply a FAM131B-specific clinical response cohort.",
@@ -140,9 +163,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "audit-solid-fam-braf",
-      "fda-braf"
+      "fda-braf",
+      "interpretation-21424530"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

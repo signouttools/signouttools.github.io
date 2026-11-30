@@ -108,15 +108,38 @@
           "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The pediatric AML NUP98 profiling series identified two NUP98::PHF23-positive cases.",
+      "source_ids": [
+        "interpretation-reference-266"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "2a65d1afa8beac551dcf5d1e5ebb6bec1cb39bbb76d90cd47e323f62a87d59d3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-266",
+          "url": "https://haematologica.org/article/download/haematol.2022.281653/75396",
+          "location": "Results, NUP98 fusion-partner distribution, Figure 1.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. PHF23 encodes PHD finger protein 23. NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation.",
+    "text": "NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. PHF23 encodes PHD finger protein 23. NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation. The pediatric AML NUP98 profiling series identified two NUP98::PHF23-positive cases.",
     "source_ids": [
       "ncbi-4928",
       "hgnc",
       "liu-2023-pediatric-cohort",
-      "cohort-nup98-phd"
+      "cohort-nup98-phd",
+      "interpretation-reference-266"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -128,21 +151,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "09b403942deb9c39dd73e05090085f3dd79c6eadc0e42e11a26560079a23e685",
+  "text_sha256": "f4c8393cba51b98f3482e8231954bf1c5fb98cfe372e049423423390627be83c",
   "clinical_assessment": {
     "label": "NUP98::PHF23",
-    "record_text_sha256": "09b403942deb9c39dd73e05090085f3dd79c6eadc0e42e11a26560079a23e685",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "f4c8393cba51b98f3482e8231954bf1c5fb98cfe372e049423423390627be83c",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
@@ -150,9 +173,11 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "cohort-nup98-phd"
+      "cohort-nup98-phd",
+      "interpretation-reference-266"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "experimental_function",
       "tumor_relevance"
     ],

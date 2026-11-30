@@ -99,14 +99,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "In Ph-like B-ALL models, EBF1::PDGFRB impaired normal EBF1 activity while activating PDGFRB and STAT5 signaling. The fusion supported proliferation without IL-7.",
+      "source_ids": [
+        "interpretation-28555080"
+      ],
+      "tumor_contexts": [
+        "Ph-like B-ALL"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "7db8851f32f86b07ef5d40c3fd1323d5af9130cdd60a4b9b4c16264b797515b1",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-28555080",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28555080",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EBF1 encodes EBF transcription factor 1. PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. EBF1::PDGFRB is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval.",
+    "text": "EBF1 encodes EBF transcription factor 1. PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. EBF1::PDGFRB is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval. In Ph-like B-ALL models, EBF1::PDGFRB impaired normal EBF1 activity while activating PDGFRB and STAT5 signaling. The fusion supported proliferation without IL-7.",
     "source_ids": [
       "hgnc",
       "ncbi-5159",
-      "phlike"
+      "phlike",
+      "interpretation-28555080"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -116,32 +139,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "490140c6ea861a397f437462f4ca19497eb4c79ba1587cc2b1d0e09606a5dd28",
+  "text_sha256": "5671bd4bfb3f76fada6f1c6ab31f031933ab92d471c1790e026bcf7b34a87529",
   "clinical_assessment": {
     "label": "EBF1::PDGFRB",
-    "record_text_sha256": "490140c6ea861a397f437462f4ca19497eb4c79ba1587cc2b1d0e09606a5dd28",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "5671bd4bfb3f76fada6f1c6ab31f031933ab92d471c1790e026bcf7b34a87529",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "phlike"
+      "phlike",
+      "interpretation-28555080"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

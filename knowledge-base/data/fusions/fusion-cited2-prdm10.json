@@ -84,14 +84,36 @@
           "retrieval_note": "Primary Results/table body inspected through indexed publisher/PMC web text; no local document hash asserted."
         }
       ]
+    },
+    {
+      "kind": "prognosis",
+      "text": "A superficial CD34-positive fibroblastic tumor with CITED2::PRDM10 developed a rib metastasis after resection. This individual case documents metastatic potential within the reported diagnostic spectrum.",
+      "source_ids": [
+        "interpretation-41114795"
+      ],
+      "tumor_contexts": [
+        "PRDM10-rearranged fibroblastic soft tissue tumor"
+      ],
+      "claim_sha256": "b555f53f653112321b9807ded6343f422682da70208c2e25585fa9817f2675e9",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-41114795",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41114795",
+          "location": "Primary abstract, follow-up for the stated case or cohort.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CITED2 encodes a transcriptional cofactor that interacts with CBP/p300. PRDM10 encodes PR/SET domain 10. CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker.",
+    "text": "CITED2 encodes a transcriptional cofactor that interacts with CBP/p300. PRDM10 encodes PR/SET domain 10. CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker. A superficial CD34-positive fibroblastic tumor with CITED2::PRDM10 developed a rib metastasis after resection. This individual case documents metastatic potential within the reported diagnostic spectrum.",
     "source_ids": [
       "ncbi-10370",
       "hgnc",
-      "report140-prdm10-2022"
+      "report140-prdm10-2022",
+      "interpretation-41114795"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "4264727fc489ab86a3ec7fd36fa0789fe9bcc1f73ca731a222cb6a3e30f2711c",
+  "text_sha256": "d58569977ec47d3180702cb7e6e9582ffc359f0af5e20db3696c37329973fa9c",
   "clinical_assessment": {
     "label": "CITED2::PRDM10",
-    "record_text_sha256": "4264727fc489ab86a3ec7fd36fa0789fe9bcc1f73ca731a222cb6a3e30f2711c",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "d58569977ec47d3180702cb7e6e9582ffc359f0af5e20db3696c37329973fa9c",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-prdm10-2022"
+      "report140-prdm10-2022",
+      "interpretation-41114795"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "prognosis"
     ],
     "specialist_approved": false
   },

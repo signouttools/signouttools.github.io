@@ -84,14 +84,37 @@
           "document_sha256": "cceeb2afad5dbfec2fce0ba47da28ebe072f7f466f761e2fc68a2152d3f61c29"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "Reporter and transcript-start mapping experiments identified promoter activity supplied by MALAT1. The resulting truncated GLI1 localized to the nucleus and increased Hedgehog target-gene expression in the tested cells.",
+      "source_ids": [
+        "interpretation-37165307"
+      ],
+      "tumor_contexts": [
+        "GLI1-rearranged mesenchymal neoplasm"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "d42e8418266e5cd707a355639285f8c695b60b254724dc1dfe88dc3d6a597f4e",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-37165307",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37165307",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. GLI1 encodes GLI family zinc finger 1. MALAT1/GLI1 rearrangement was supported by molecular investigation of an epithelioid mesenchymal tumor. MALAT1 is a noncoding partner; the event should not automatically be described as a fusion of two protein-coding genes.",
+    "text": "MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. GLI1 encodes GLI family zinc finger 1. MALAT1/GLI1 rearrangement was supported by molecular investigation of an epithelioid mesenchymal tumor. MALAT1 is a noncoding partner; the event should not automatically be described as a fusion of two protein-coding genes. Reporter and transcript-start mapping experiments identified promoter activity supplied by MALAT1. The resulting truncated GLI1 localized to the nucleus and increased Hedgehog target-gene expression in the tested cells.",
     "source_ids": [
       "ncbi-378938",
       "hgnc",
-      "report140-pmc5844813"
+      "report140-pmc5844813",
+      "interpretation-37165307"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +123,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "06d9867d79b2fdeaa17e8c32f6ed6b21971dc2d6329337e79948018d95921685",
+  "text_sha256": "7587c9d2c1ef8beeada07b9379bdc066417da4d08f736efe2635037f4c2e12b4",
   "clinical_assessment": {
     "label": "MALAT1::GLI1",
-    "record_text_sha256": "06d9867d79b2fdeaa17e8c32f6ed6b21971dc2d6329337e79948018d95921685",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "7587c9d2c1ef8beeada07b9379bdc066417da4d08f736efe2635037f4c2e12b4",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc5844813"
+      "report140-pmc5844813",
+      "interpretation-37165307"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

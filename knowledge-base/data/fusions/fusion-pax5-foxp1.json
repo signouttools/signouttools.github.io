@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "B-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "fusion-context-214d146d359b"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A population-based B-ALL series documented a PAX5::FOXP1 case with dic(3;9).",
+      "source_ids": [
+        "interpretation-33781217"
+      ],
+      "tumor_contexts": [
+        "B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "0adf0ffc19c9d641b1a7e79ac42003d57c7092855847c7667b48dd31eff7e2f7",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33781217",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339",
+          "location": "Results, Other pathogenic alterations in B-ALL, corresponding PAX5 case.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. FOXP1 encodes forkhead box P1. PAX5::FOXP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAX5 encodes a paired-box transcription factor required for B-cell identity. FOXP1 encodes forkhead box P1. PAX5::FOXP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. A population-based B-ALL series documented a PAX5::FOXP1 case with dic(3;9).",
     "source_ids": [
       "ncbi-5079",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,32 +126,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "732dc176471c2052ad5b54165702cb3b27e85a2f72064da72143f6e0ed7d039d",
+  "text_sha256": "03e2f7712ce096e8590b23a6afcaf0466d3cb20f2e17cabc13a20082b67b3420",
   "clinical_assessment": {
     "label": "PAX5::FOXP1",
-    "record_text_sha256": "732dc176471c2052ad5b54165702cb3b27e85a2f72064da72143f6e0ed7d039d",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "03e2f7712ce096e8590b23a6afcaf0466d3cb20f2e17cabc13a20082b67b3420",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-33781217"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

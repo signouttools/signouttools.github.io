@@ -84,13 +84,36 @@
           "document_sha256": "7eeec9444f0c29e7aa634f57b765abfd28fba8d78114632e3647b48880771603"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In tenosynovial giant cell tumors, CSF1 rearrangement and expression were localized to a minority of tumor cells. Most lesional cells expressed CSF1R, supporting recruitment by the CSF1-producing component.",
+      "source_ids": [
+        "interpretation-16407111"
+      ],
+      "tumor_contexts": [
+        "Tenosynovial giant cell tumor"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "8087bcafa2a4b899e18c2324f3bca2aa90ca9b4f5b3fa508697c3019e230eed9",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-16407111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16407111",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "COL6A3 encodes collagen type VI alpha 3 chain. CSF1 encodes colony stimulating factor 1. COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner.",
+    "text": "COL6A3 encodes collagen type VI alpha 3 chain. CSF1 encodes colony stimulating factor 1. COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner. In tenosynovial giant cell tumors, CSF1 rearrangement and expression were localized to a minority of tumor cells. Most lesional cells expressed CSF1R, supporting recruitment by the CSF1-producing component.",
     "source_ids": [
       "hgnc",
-      "report140-pmc9691341"
+      "report140-pmc9691341",
+      "interpretation-16407111"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d8d6113d452844b31388472db82f460505f3793f3fcb15cbe693daf37e9e82b2",
+  "text_sha256": "3741a44bd9f32da56a4cb22bf15f8708270c11f40b94ec6fb88534ed7a9f772e",
   "clinical_assessment": {
     "label": "COL6A3::CSF1",
-    "record_text_sha256": "d8d6113d452844b31388472db82f460505f3793f3fcb15cbe693daf37e9e82b2",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "3741a44bd9f32da56a4cb22bf15f8708270c11f40b94ec6fb88534ed7a9f772e",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc9691341"
+      "report140-pmc9691341",
+      "interpretation-16407111"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

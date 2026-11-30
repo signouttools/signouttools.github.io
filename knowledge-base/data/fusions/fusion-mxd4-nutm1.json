@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Ovarian undifferentiated small round cell sarcoma"
+    "Ovarian undifferentiated small round cell sarcoma",
+    "MAD::NUT fusion sarcoma"
   ],
   "disease_ids": [
-    "fusion-context-9922732e2767"
+    "fusion-context-9922732e2767",
+    "fusion-context-mad-nut-fusion-sarcoma"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "e4b5d8f775498e84e8230ea3b383e469072f80521f401580dd3715fa4f2c8f68"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A clinicopathologic series identified MXD4::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
+      "source_ids": [
+        "interpretation-39921028"
+      ],
+      "tumor_contexts": [
+        "MAD::NUT fusion sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "121ec291c723d82f7f4aa42552b5b8a1a876581c14f84975102f7c9eb7397325",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39921028",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39921028",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MXD4 encodes MAX dimerization protein 4. NUTM1 encodes NUT family member 1. MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment.",
+    "text": "MXD4 encodes MAX dimerization protein 4. NUTM1 encodes NUT family member 1. MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment. A clinicopathologic series identified MXD4::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
     "source_ids": [
       "hgnc",
       "ncbi-256646",
-      "report140-pmc6221051"
+      "report140-pmc6221051",
+      "interpretation-39921028"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "64c13a18bf65bbc2074cdf4df779da595913b603b30ebb4f757281982beacfee",
+  "text_sha256": "f7de118b31814462c30d88a73a26eef5576bbfef6f6e0cf8d1e87909d6782376",
   "clinical_assessment": {
     "label": "MXD4::NUTM1",
-    "record_text_sha256": "64c13a18bf65bbc2074cdf4df779da595913b603b30ebb4f757281982beacfee",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "f7de118b31814462c30d88a73a26eef5576bbfef6f6e0cf8d1e87909d6782376",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6221051"
+      "report140-pmc6221051",
+      "interpretation-39921028"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

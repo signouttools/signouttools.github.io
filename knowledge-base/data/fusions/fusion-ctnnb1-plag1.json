@@ -80,46 +80,71 @@
           "retrieval_note": "Primary body/figure/table passage inspected through indexed full-text retrieval; not abstract-only."
         }
       ]
+    },
+    {
+      "kind": "tumor_relevance",
+      "text": "RT-PCR identified CTNNB1::PLAG1 in a bronchial pleomorphic adenoma with diffuse tumor-cell nuclear PLAG1 staining.",
+      "source_ids": [
+        "interpretation-32307573"
+      ],
+      "tumor_contexts": [
+        "Pleomorphic adenoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "1884266c1a12aab43e9c3593b87f1b57497eb7fb652137dfdbc2e8f00351a4b8",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-32307573",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32307573",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CTNNB1 encodes beta-catenin, which participates in cell adhesion and Wnt-dependent transcription. PLAG1 encodes a developmentally regulated zinc-finger protein. CTNNB1::PLAG1 has been detected in pleomorphic adenoma by RNA fusion analysis. Reported junctions involve partner-derived noncoding sequences and PLAG1.",
+    "text": "CTNNB1 encodes beta-catenin, which participates in cell adhesion and Wnt-dependent transcription. PLAG1 encodes a developmentally regulated zinc-finger protein. CTNNB1::PLAG1 has been detected in pleomorphic adenoma by RNA fusion analysis. Reported junctions involve partner-derived noncoding sequences and PLAG1. RT-PCR identified CTNNB1::PLAG1 in a bronchial pleomorphic adenoma with diffuse tumor-cell nuclear PLAG1 staining.",
     "source_ids": [
       "ncbi-1499",
       "ncbi-5324",
-      "salivary"
+      "salivary",
+      "interpretation-32307573"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "a0f9bc4344d0a5b27df1fdea986139538dfbb66d9b8b4ea3a6531ca913060578",
+  "text_sha256": "effdbd2db3df98baa562a4ab9277405a8c878cf9275baf100157be1a5945d93f",
   "clinical_assessment": {
     "label": "CTNNB1::PLAG1",
-    "record_text_sha256": "a0f9bc4344d0a5b27df1fdea986139538dfbb66d9b8b4ea3a6531ca913060578",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "effdbd2db3df98baa562a4ab9277405a8c878cf9275baf100157be1a5945d93f",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "salivary"
+      "salivary",
+      "interpretation-32307573"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "fusion_mechanism"
     ],
     "specialist_approved": false

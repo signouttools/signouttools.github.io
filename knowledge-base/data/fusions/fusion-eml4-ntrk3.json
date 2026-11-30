@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Thyroid carcinoma"
+    "Thyroid carcinoma",
+    "Infantile fibrosarcoma"
   ],
   "disease_ids": [
-    "thyroid"
+    "thyroid",
+    "atlas-nm-ifs"
   ],
   "sections": [
     {
@@ -99,15 +101,38 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "For the EML4::NTRK3 fusion described in infantile fibrosarcoma, stability and transforming activity in experimental cells depended on the EML4 coiled-coil region and an active NTRK3 kinase domain.",
+      "source_ids": [
+        "interpretation-39253179"
+      ],
+      "tumor_contexts": [
+        "Infantile fibrosarcoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "06952b80adfab3ea53060b5660e62418804ee52a78093596f51cecaf4d16b422",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39253179",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39253179",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EML4 encodes a microtubule-associated protein with an amino-terminal oligomerization domain. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. EML4::NTRK3 has been detected in thyroid carcinomas. The primary cohort documents the upstream partner and NTRK fusion junctions; these alterations retain a carboxy-terminal TRK-containing product. An oncogenic NTRK fusion without a known acquired TRK resistance mutation is a larotrectinib biomarker in adults and children with advanced solid tumors after progression or without satisfactory alternatives; the indication also requires metastatic disease or surgery associated with severe morbidity.",
+    "text": "EML4 encodes a microtubule-associated protein with an amino-terminal oligomerization domain. NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. EML4::NTRK3 has been detected in thyroid carcinomas. The primary cohort documents the upstream partner and NTRK fusion junctions; these alterations retain a carboxy-terminal TRK-containing product. An oncogenic NTRK fusion without a known acquired TRK resistance mutation is a larotrectinib biomarker in adults and children with advanced solid tumors after progression or without satisfactory alternatives; the indication also requires metastatic disease or surgery associated with severe morbidity. For the EML4::NTRK3 fusion described in infantile fibrosarcoma, stability and transforming activity in experimental cells depended on the EML4 coiled-coil region and an active NTRK3 kinase domain.",
     "source_ids": [
       "ncbi-27436",
       "ncbi-4916",
       "ntrk-thyroid",
-      "fda-laro"
+      "fda-laro",
+      "interpretation-39253179"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
@@ -116,23 +141,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "ee527ec434524d5095683e82e76b4d0d125f2aa9ac91296427c9d49b63267c55",
+  "text_sha256": "22cfaf87de10fc4ea25751418776fec9d20b3af7b71d3469ea27efb2cc37bfb9",
   "clinical_assessment": {
     "label": "EML4::NTRK3",
-    "record_text_sha256": "ee527ec434524d5095683e82e76b4d0d125f2aa9ac91296427c9d49b63267c55",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "22cfaf87de10fc4ea25751418776fec9d20b3af7b71d3469ea27efb2cc37bfb9",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -162,9 +187,11 @@
     ],
     "retained_claim_source_ids": [
       "ntrk-thyroid",
-      "fda-laro"
+      "fda-laro",
+      "interpretation-39253179"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

@@ -87,49 +87,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "The original infant AML report identified an in-frame KMT2A::LASP1 transcript with t(11;17)(q23;q21). The fusion did not transform myeloid progenitors in the in vitro assay used in that study.",
+      "source_ids": [
+        "interpretation-12527918"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "8e5be9e5ed4df642d743392207cd6ad54d4197e06cd3d4af93bdf4d68b003bdf",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-12527918",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12527918",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. LASP1 encodes LIM and SH3 protein 1. KMT2A::LASP1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. LASP1 encodes LIM and SH3 protein 1. KMT2A::LASP1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The original infant AML report identified an in-frame KMT2A::LASP1 transcript with t(11;17)(q23;q21). The fusion did not transform myeloid progenitors in the in vitro assay used in that study.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-12527918"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "4aead5b902d7cc7e7ea7623e45251b257ecee1ed82d9750dfb94c76f81cf9d2f",
+  "text_sha256": "c74dedc3cf96c8b7f852127168154447a4bec5b237e7225783e2d428e838586f",
   "clinical_assessment": {
     "label": "KMT2A::LASP1",
-    "record_text_sha256": "4aead5b902d7cc7e7ea7623e45251b257ecee1ed82d9750dfb94c76f81cf9d2f",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "c74dedc3cf96c8b7f852127168154447a4bec5b237e7225783e2d428e838586f",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-12527918"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

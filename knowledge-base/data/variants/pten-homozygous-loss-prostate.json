@@ -13,13 +13,14 @@
     ],
     "definition": "Validated deletion of both functional tumor copies across the specified interval.",
     "source_ids": [
-      "primary-pmid-29029453"
+      "primary-pmid-29029453",
+      "acmg-neoplastic-cna-ngs-2026"
     ],
     "copy_number": {
       "extent": "gene",
       "assay": "Validated DNA copy-number assay",
       "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
-      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
     }
   },
   "disease_id": "atlas-e-prad",
@@ -32,15 +33,16 @@
     ]
   },
   "applicability_notes": [
-    "Report a DNA copy-number result and any immunohistochemistry result as separate observations."
+    "Report a DNA copy-number result and any immunohistochemistry result as separate observations.",
+    "For partial deletions, establish whether the interval removes sequence essential to PTEN function."
   ],
   "editorial": {
     "status": "draft",
     "author": "Codex — source-linked draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 1,
-    "change_note": "Report-prompted evidence update."
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Refined copy-state interpretation using the submitted templates and claim-specific sources."
   }
 }

@@ -84,14 +84,37 @@
           "document_sha256": "cad1434dd5de75dfa44a524642a72dbabb4c25ed3d355dff413681710e93444f"
         }
       ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "The thyroid carcinoma series documented a TRIM27 exon 3 to RET exon 12 junction in case 61. The patient developed lung recurrence.",
+      "source_ids": [
+        "interpretation-reference-323"
+      ],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "29fb745d6e1a3b947dd1118e203d7ef26f72eb9965bf61dc2da507fe0792faf3",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-323",
+          "url": "https://uscap.org/wp-content/uploads/2022/09/2021_Clinicopathologic-features-of-kinase-fusion-related-thyroid-carcinomas-an-integrative-analysis-with-molecular-characterization.pdf",
+          "location": "Table 1, case 61, sequenced exon junction and follow-up.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "TRIM27 encodes tripartite motif containing 27. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. TRIM27::RET was documented in the molecular thyroid carcinoma cohort. This occurrence evidence does not establish exact-pair treatment outcomes in thyroid or salivary intraductal carcinoma.",
+    "text": "TRIM27 encodes tripartite motif containing 27. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. TRIM27::RET was documented in the molecular thyroid carcinoma cohort. This occurrence evidence does not establish exact-pair treatment outcomes in thyroid or salivary intraductal carcinoma. The thyroid carcinoma series documented a TRIM27 exon 3 to RET exon 12 junction in case 61. The patient developed lung recurrence.",
     "source_ids": [
       "hgnc",
       "ncbi-5979",
-      "report140-pmc7688509"
+      "report140-pmc7688509",
+      "interpretation-reference-323"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,33 +123,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "95e18b2c6be439bc11cc4a15e43eace57b21e5d23b30de01e6d9c156b44f7de9",
+  "text_sha256": "94b4e84e783bd7319a5c470eca46b6c0cee0e8b2b393bc7b8e3f7faa079465e6",
   "clinical_assessment": {
     "label": "TRIM27::RET",
-    "record_text_sha256": "95e18b2c6be439bc11cc4a15e43eace57b21e5d23b30de01e6d9c156b44f7de9",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "94b4e84e783bd7319a5c470eca46b6c0cee0e8b2b393bc7b8e3f7faa079465e6",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc7688509"
+      "report140-pmc7688509",
+      "interpretation-reference-323"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

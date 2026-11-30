@@ -84,14 +84,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "In relapsed pediatric AML, RNA analysis detected an in-frame EP300 exon 1 to ETV6 exon 3 transcript alongside ETV6 exon 5 to EP300 exon 2. Together the transcripts supported an insertion involving ETV6 exons 3–5.",
+      "source_ids": [
+        "interpretation-37381775"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "0aec0f374efad87e2fe7d70bb2ccee8ea463a48df9da22f4a323d3f623162da9",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-37381775",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10690910",
+          "location": "Results, case 3 and Figures 1A and 2.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. EP300::ETV6 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. EP300::ETV6 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. In relapsed pediatric AML, RNA analysis detected an in-frame EP300 exon 1 to ETV6 exon 3 transcript alongside ETV6 exon 5 to EP300 exon 2. Together the transcripts supported an insertion involving ETV6 exons 3–5.",
     "source_ids": [
       "ncbi-2033",
       "ncbi-2120",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-37381775"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,32 +124,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "4d985ed26f8dbe283eafe06e13b3b687a805622e96f302a93d70bdaa265404ee",
+  "text_sha256": "2160e55edcce39f8df7542208eabf889b230a6e8db8eee0da424a4f41c7f1b0e",
   "clinical_assessment": {
     "label": "EP300::ETV6",
-    "record_text_sha256": "4d985ed26f8dbe283eafe06e13b3b687a805622e96f302a93d70bdaa265404ee",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "2160e55edcce39f8df7542208eabf889b230a6e8db8eee0da424a4f41c7f1b0e",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-37381775"
     ],
     "retained_evidence_types": [
+      "predicted_architecture",
       "tumor_relevance"
     ],
     "specialist_approved": false,

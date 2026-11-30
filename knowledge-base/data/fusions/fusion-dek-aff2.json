@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "DEK::AFF2-rearranged thoracic carcinoma"
+    "DEK::AFF2-rearranged thoracic carcinoma",
+    "DEK::AFF2-rearranged sinonasal nonkeratinizing squamous cell carcinoma"
   ],
   "disease_ids": [
-    "fusion-context-8794f852fc67"
+    "fusion-context-8794f852fc67",
+    "fusion-context-dek-aff2-rearranged-sinonasal-nonkeratinizing-squamous-cell-carcinoma"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "1f560a481effdd269f9625f19a7021b08db6822688008304780b273f5439aee3"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A seven-case series characterized DEK::AFF2-associated nonkeratinizing squamous cell carcinoma of the sinonasal tract and adjacent head-and-neck sites.",
+      "source_ids": [
+        "interpretation-42967626"
+      ],
+      "tumor_contexts": [
+        "DEK::AFF2-rearranged sinonasal nonkeratinizing squamous cell carcinoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "bfc28f29e811e120c30c8f440c2b1778534db6fd7a8d07399eddb006ed557738",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-42967626",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42967626",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DEK encodes a chromatin-associated regulator of transcription and DNA topology. AFF2 encodes ALF transcription elongation factor 2. DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity.",
+    "text": "DEK encodes a chromatin-associated regulator of transcription and DNA topology. AFF2 encodes ALF transcription elongation factor 2. DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity. A seven-case series characterized DEK::AFF2-associated nonkeratinizing squamous cell carcinoma of the sinonasal tract and adjacent head-and-neck sites.",
     "source_ids": [
       "ncbi-7913",
       "hgnc",
-      "report140-pmc9357138"
+      "report140-pmc9357138",
+      "interpretation-42967626"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "af829f1bbe4065c615c4353b813c30dda71749ed107035a6ea62f1d4b18cdb0b",
+  "text_sha256": "f8cac808d86322c958c71daa45019c630dbce7e56f2a7b349e7caae504abbe03",
   "clinical_assessment": {
     "label": "DEK::AFF2",
-    "record_text_sha256": "af829f1bbe4065c615c4353b813c30dda71749ed107035a6ea62f1d4b18cdb0b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "f8cac808d86322c958c71daa45019c630dbce7e56f2a7b349e7caae504abbe03",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc9357138"
+      "report140-pmc9357138",
+      "interpretation-42967626"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

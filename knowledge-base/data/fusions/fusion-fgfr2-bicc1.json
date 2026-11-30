@@ -99,38 +99,61 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "In experimental cells, FGFR2::BICC1 activated MAPK signaling and promoted anchorage-independent growth. A kinase-dependence analysis and inhibition experiments supported FGFR catalytic activity as a driver in the model.",
+      "source_ids": [
+        "interpretation-24122810"
+      ],
+      "tumor_contexts": [
+        "Intrahepatic cholangiocarcinoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "429ba8fe9b46a63e82def89122d7f51bf24b808e7838f97d8efcdd555ad4b48e",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-24122810",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24122810",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. BICC1 encodes an RNA-binding protein that regulates protein translation. FGFR2::BICC1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement.",
+    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. BICC1 encodes an RNA-binding protein that regulates protein translation. FGFR2::BICC1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement. In experimental cells, FGFR2::BICC1 activated MAPK signaling and promoted anchorage-independent growth. A kinase-dependence analysis and inhibition experiments supported FGFR catalytic activity as a driver in the model.",
     "source_ids": [
       "ncbi-2263",
       "ncbi-80114",
       "fgfr2",
-      "fda-fgfr2"
+      "fda-fgfr2",
+      "interpretation-24122810"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "75e8bdb643d8fa1e0407ec565d04d244be11d386c9ff8391b9a69622d4d5c719",
+  "text_sha256": "e504ea386707cf2f5197ece2c3986207029cf910649cd96ed41ac1f6dedebab9",
   "clinical_assessment": {
     "label": "FGFR2::BICC1",
-    "record_text_sha256": "75e8bdb643d8fa1e0407ec565d04d244be11d386c9ff8391b9a69622d4d5c719",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "e504ea386707cf2f5197ece2c3986207029cf910649cd96ed41ac1f6dedebab9",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -161,9 +184,11 @@
     ],
     "retained_claim_source_ids": [
       "fgfr2",
-      "fda-fgfr2"
+      "fda-fgfr2",
+      "interpretation-24122810"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "fusion_mechanism",
       "therapeutics"
     ],

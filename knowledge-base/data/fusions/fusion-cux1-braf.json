@@ -18,10 +18,12 @@
     "CUTL1::BRAF"
   ],
   "tumor_contexts": [
-    "Cutaneous melanoma Spitzoid"
+    "Cutaneous melanoma Spitzoid",
+    "Langerhans cell histiocytosis"
   ],
   "disease_ids": [
-    "fusion-context-1ada669ca394"
+    "fusion-context-1ada669ca394",
+    "atlas-h-lch"
   ],
   "sections": [
     {
@@ -86,14 +88,37 @@
           "document_sha256": "2d714cc9c5a30bca79c381434137cba7755643e9b6dea96335a79e46400ef985"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A 2026 meeting abstract reported CUX1::BRAF in an adult with Langerhans cell histiocytosis. Paired tumor-normal DNA sequencing predicted a junction retaining the BRAF kinase domain. This is a preliminary DNA-level observation.",
+      "source_ids": [
+        "interpretation-reference-96"
+      ],
+      "tumor_contexts": [
+        "Langerhans cell histiocytosis"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "e0f0416a218737488690b4ed083226413bb5ff62f853dcb126b12998303b9796",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-96",
+          "url": "https://www.histiocytesociety.org/files/resource_library_files/Final_2026_Rotterdam_Annual_Meeting_Program_%282%29.pdf",
+          "location": "Histiocyte Society 2026 poster 91, methods and whole-genome sequencing result.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CUX1 encodes cut like homeobox 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. CUX1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain.",
+    "text": "CUX1 encodes cut like homeobox 1. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. CUX1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. A 2026 meeting abstract reported CUX1::BRAF in an adult with Langerhans cell histiocytosis. Paired tumor-normal DNA sequencing predicted a junction retaining the BRAF kinase domain. This is a preliminary DNA-level observation.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
-      "adult-ross-2016"
+      "adult-ross-2016",
+      "interpretation-reference-96"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -102,32 +127,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "cb6086b3022dfb7d5854159d157235532ed8d9874ebcd174114832941ca64f50",
+  "text_sha256": "768ae2f7435a4ce4dd04a18f52a55ee55593c7989f8c6cf73ed30816a5d73a49",
   "clinical_assessment": {
     "label": "CUX1::BRAF",
-    "record_text_sha256": "cb6086b3022dfb7d5854159d157235532ed8d9874ebcd174114832941ca64f50",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "768ae2f7435a4ce4dd04a18f52a55ee55593c7989f8c6cf73ed30816a5d73a49",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-ross-2016"
+      "adult-ross-2016",
+      "interpretation-reference-96"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "predicted_architecture"
     ],
     "specialist_approved": false

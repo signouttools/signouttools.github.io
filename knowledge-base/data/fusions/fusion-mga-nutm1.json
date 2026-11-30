@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "High-grade spindle cell sarcoma with MGA::NUTM1 fusion"
+    "High-grade spindle cell sarcoma with MGA::NUTM1 fusion",
+    "MAD::NUT fusion sarcoma"
   ],
   "disease_ids": [
-    "fusion-context-e437d2dde988"
+    "fusion-context-e437d2dde988",
+    "fusion-context-mad-nut-fusion-sarcoma"
   ],
   "sections": [
     {
@@ -84,14 +86,37 @@
           "document_sha256": "fe59243b93a48ee1fead512554c140b885d1c8eb6bec4b8f530a13d9fce73fa8"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A clinicopathologic series identified MGA::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
+      "source_ids": [
+        "interpretation-39921028"
+      ],
+      "tumor_contexts": [
+        "MAD::NUT fusion sarcoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "5c4d5ca53e23da956b7e658088b9970f0de40d4a6c4f29230d4c36bbf04bdb58",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-39921028",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39921028",
+          "location": "Primary abstract, exact-fusion case or cohort findings.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MGA encodes MAX dimerization protein MGA. NUTM1 encodes NUT family member 1. MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma.",
+    "text": "MGA encodes MAX dimerization protein MGA. NUTM1 encodes NUT family member 1. MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma. A clinicopathologic series identified MGA::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner.",
     "source_ids": [
       "hgnc",
       "ncbi-256646",
-      "report140-pmc6318763"
+      "report140-pmc6318763",
+      "interpretation-39921028"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,30 +125,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "277df6f63bec50561c0540fd1e53a5930b0c6ddbb7b870fea870850a3e5a8e59",
+  "text_sha256": "afa4cb45f62654f3657b58c5ed742aa250d80d24620c9282074d5977df8285d6",
   "clinical_assessment": {
     "label": "MGA::NUTM1",
-    "record_text_sha256": "277df6f63bec50561c0540fd1e53a5930b0c6ddbb7b870fea870850a3e5a8e59",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "afa4cb45f62654f3657b58c5ed742aa250d80d24620c9282074d5977df8285d6",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6318763"
+      "report140-pmc6318763",
+      "interpretation-39921028"
     ],
     "retained_evidence_types": [
       "diagnostic_association"

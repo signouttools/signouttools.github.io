@@ -17,11 +17,15 @@
   "aliases": [],
   "tumor_contexts": [
     "Pediatric brain tumor, subtype unspecified",
-    "Glioblastoma (trial diagnosis)"
+    "Glioblastoma (trial diagnosis)",
+    "Pilocytic astrocytoma",
+    "NTRK fusion-positive solid tumors, histology unspecified"
   ],
   "disease_ids": [
     "fusion-context-423a9a5a9014",
-    "fusion-context-fe3720fb96ba"
+    "fusion-context-fe3720fb96ba",
+    "curation-intogen-PAST",
+    "fusion-context-ntrk-fusion-positive-solid-tumors-histology-unspecified"
   ],
   "sections": [
     {
@@ -109,15 +113,61 @@
           "document_sha256": "938c28a96c6073bf980e75ef33ed648dd9536cca0b29364a783909424da700e4"
         }
       ]
+    },
+    {
+      "kind": "clinical_followup",
+      "text": "An eleven-year-old with a progressing, fusion-positive pilocytic astrocytoma had tumor growth arrest after starting larotrectinib. The report describes stabilization in this case.",
+      "source_ids": [
+        "interpretation-33820494"
+      ],
+      "tumor_contexts": [
+        "Pilocytic astrocytoma"
+      ],
+      "evidence_type": "clinical_treatment_observation",
+      "claim_sha256": "b18c29742b058cfb9c3c4b4fee2487a6b77d95e4c32750f2634ff94d9bb21de7",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-33820494",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33820494",
+          "location": "Primary abstract, patient presentation, confirmed junction and treatment course.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_cohort_evidence",
+      "text": "In the FDA larotrectinib label efficacy table, three patients with GKAP1::NTRK2 had two stable disease results and one progressive disease result. This is the reported exact-partner subgroup.",
+      "source_ids": [
+        "interpretation-reference-10"
+      ],
+      "tumor_contexts": [
+        "NTRK fusion-positive solid tumors, histology unspecified"
+      ],
+      "evidence_type": "clinical_treatment_observation",
+      "claim_sha256": "5032a9263dd5bddb801a1450cbe0234ef9f21e34bef8d6b8aba4ce8e3caed935",
+      "fulltext_audit_status": "official_regulatory_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-10",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210861s012lbl.pdf",
+          "location": "Section 14, Table 7, GKAP1–NTRK2 row.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "official_regulatory"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "GKAP1 encodes G kinase anchoring protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel.",
+    "text": "GKAP1 encodes G kinase anchoring protein 1. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel. An eleven-year-old with a progressing, fusion-positive pilocytic astrocytoma had tumor growth arrest after starting larotrectinib. The report describes stabilization in this case. In the FDA larotrectinib label efficacy table, three patients with GKAP1::NTRK2 had two stable disease results and one progressive disease result. This is the reported exact-partner subgroup.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
       "liu-2023-pediatric-cohort",
-      "actionable-startrk-ng"
+      "actionable-startrk-ng",
+      "interpretation-33820494",
+      "interpretation-reference-10"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -129,21 +179,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "1e8623b1969c8bde1236beaa10a3f0f8384df5e2e2398fbfbfb86f7e549adb40",
+  "text_sha256": "1d36d91cbb3445654050966f4867d6ea4daf24694d4e59e2a8744dc9132b0596",
   "clinical_assessment": {
     "label": "GKAP1::NTRK2",
-    "record_text_sha256": "1e8623b1969c8bde1236beaa10a3f0f8384df5e2e2398fbfbfb86f7e549adb40",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "1d36d91cbb3445654050966f4867d6ea4daf24694d4e59e2a8744dc9132b0596",
+    "reviewed_on": "2026-11-30",
     "classification": "limited_clinical",
     "meets_clinical_threshold": false,
     "reason": "A single entrectinib trial patient has a response marker; larotrectinib Table 7 instead lists two SD and one PD among three GKAP1 patients. No drug-response transfer or multi-patient responding cohort cleared.",
@@ -151,10 +201,13 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "actionable-startrk-ng"
+      "actionable-startrk-ng",
+      "interpretation-33820494",
+      "interpretation-reference-10"
     ],
     "retained_evidence_types": [
       "case_response",
+      "clinical_treatment_observation",
       "tumor_relevance"
     ],
     "specialist_approved": false

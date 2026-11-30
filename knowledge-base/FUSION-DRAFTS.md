@@ -5,7 +5,7 @@ Pathologist review needed — LLM-generated summary/review.
 Evidence audit 2026-11-30. **560 integrated draft entries**; **0 previously drafted entries held**. Primary body/results, official regulatory evidence and authoritative references are distinguished in the audit. Unsupported subclaims have been excluded. Normal partner descriptions use gene/identity references. Specialist review remains pending.
 **Clinical treatment audit:** 34 entries have exact-pair multi-patient clinical evidence and an established indication in a listed setting; 526 do not meet that evidence threshold in this audit. Diagnostic validity, biological evidence and editorial approval are separate. See [clinical classification audit](FUSION-CLINICAL-AUDIT.md).
 
-The library contains **360 interpretive drafts** and **200 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
+The library contains **374 interpretive drafts** and **186 cohort-observation drafts**. Cohort observations describe reported transcript detection only; functional and clinical significance are not adjudicated. See [expansion sources and limits](FUSION-COVERAGE.md).
 
 
 [Evidence audit and coverage](FUSION-REVIEW.md) · [Browse fusions](index.html?mode=fusions)
@@ -126,7 +126,7 @@ SDC4 encodes syndecan 4. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 ## EZR::ROS1
 
-**Tumor scope:** Lung adenocarcinoma.
+**Tumor scope:** Lung adenocarcinoma; Unclassified renal cell carcinoma.
 
 **Evidence:** Primary fusion results checked.
 
@@ -134,7 +134,7 @@ SDC4 encodes syndecan 4. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 - **Crizotinib — Adult advanced ROS1-positive NSCLC:** ORR 85.7% Adult metastatic ROS1-positive NSCLC detected by an FDA-approved test. Retrospective cohort; no transfer to ROS1-positive glioma or other drugs. Sources: [First-line crizotinib in ROS1-rearranged NSCLC: multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436549/), [FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf).
 
-EZR encodes ezrin. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). EZR::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ([ROS1 fusion detection cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC9798300/)). ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner. ([FDA repotrectinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218213s001lbl.pdf), [FDA taletrectinib approval](https://www.fda.gov/drugs/cancer-approvals/fda-approves-taletrectinib-ros1-positive-non-small-cell-lung-cancer)).
+EZR encodes ezrin. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). EZR::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ([ROS1 fusion detection cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC9798300/)). ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner. ([FDA repotrectinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218213s001lbl.pdf), [FDA taletrectinib approval](https://www.fda.gov/drugs/cancer-approvals/fda-approves-taletrectinib-ros1-positive-non-small-cell-lung-cancer)). An unclassified renal cell carcinoma with solid and tubular architecture carried EZR::ROS1. PAX8 and CK7 immunoreactivity supported renal differentiation in a lesion initially resembling urothelial carcinoma. ([EZR-ROS1 fusion renal cell carcinoma mimicking urothelial carcinoma: report of a previously undescribed gene fusion in renal cell carcinoma.](https://pubmed.ncbi.nlm.nih.gov/34128116)).
 
 ## TPM3::ROS1
 
@@ -150,13 +150,13 @@ TPM3 encodes a tropomyosin isoform that associates with actin filaments. ([TPM3 
 
 ## GOPC::ROS1
 
-**Tumor scope:** Lung adenocarcinoma.
+**Tumor scope:** Lung adenocarcinoma; Pediatric glioma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** indication only. Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.
 
-GOPC encodes a Golgi-associated protein with a PDZ domain. ([GOPC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/57120)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). GOPC::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ([ROS1 fusion detection cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC9798300/)). ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner. ([FDA repotrectinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218213s001lbl.pdf), [FDA taletrectinib approval](https://www.fda.gov/drugs/cancer-approvals/fda-approves-taletrectinib-ros1-positive-non-small-cell-lung-cancer)).
+GOPC encodes a Golgi-associated protein with a PDZ domain. ([GOPC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/57120)). ROS1 encodes a transmembrane receptor tyrosine kinase. ([ROS1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6098)). GOPC::ROS1 is a reported ROS1 rearrangement in lung cancer. The sequenced fusion structures retain the carboxy-terminal ROS1 kinase region. ([ROS1 fusion detection cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC9798300/)). ROS1-positive locally advanced or metastatic NSCLC is a US-approved indication for repotrectinib and taletrectinib in adults. These indications cover ROS1-positive NSCLC rather than a particular partner. ([FDA repotrectinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218213s001lbl.pdf), [FDA taletrectinib approval](https://www.fda.gov/drugs/cancer-approvals/fda-approves-taletrectinib-ros1-positive-non-small-cell-lung-cancer)). Three pediatric CNS tumors with GOPC::ROS1 had corresponding chromosome 6q22 microdeletions. Two showed pilocytic features and the third most closely resembled glioblastoma. Their methylation profiles did not form a single cluster. ([GOPC-ROS1 Fusion Due to Microdeletion at 6q22 Is an Oncogenic Driver in a Subset of Pediatric Gliomas and Glioneuronal Tumors.](https://pubmed.ncbi.nlm.nih.gov/31626289)).
 
 ## TPM3::NTRK1
 
@@ -208,7 +208,7 @@ SQSTM1 encodes sequestosome 1/p62. ([HGNC identity snapshot](https://www.genenam
 
 ## EML4::NTRK3
 
-**Tumor scope:** Thyroid carcinoma.
+**Tumor scope:** Thyroid carcinoma; Infantile fibrosarcoma.
 
 **Evidence:** Primary fusion results checked.
 
@@ -216,7 +216,7 @@ SQSTM1 encodes sequestosome 1/p62. ([HGNC identity snapshot](https://www.genenam
 
 - **Larotrectinib — Qualifying NTRK-fusion-positive solid tumors:** Exact-partner subgroup n=6; ORR 50%. Adult/pediatric solid tumors with NTRK fusion and no known acquired resistance mutation; metastatic or surgery likely to cause severe morbidity; no satisfactory alternatives or progression after treatment; select using an FDA-approved test. Partner outcomes are pooled across solid-tumor histologies, not an organ-specific response estimate. The 14 inferred ETV6 cases are excluded from the 102 exact-pair cases. Sources: [Larotrectinib prescribing information, April 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd&type=display).
 
-EML4 encodes a microtubule-associated protein with an amino-terminal oligomerization domain. ([EML4 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/27436)). NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. ([NTRK3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4916)). EML4::NTRK3 has been detected in thyroid carcinomas. The primary cohort documents the upstream partner and NTRK fusion junctions; these alterations retain a carboxy-terminal TRK-containing product. ([NTRK fusion thyroid carcinoma cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867807/)). An oncogenic NTRK fusion without a known acquired TRK resistance mutation is a larotrectinib biomarker in adults and children with advanced solid tumors after progression or without satisfactory alternatives; the indication also requires metastatic disease or surgery associated with severe morbidity. ([NCI larotrectinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/larotrectinibsulfate)).
+EML4 encodes a microtubule-associated protein with an amino-terminal oligomerization domain. ([EML4 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/27436)). NTRK3 encodes TRKC, a neurotrophin receptor tyrosine kinase. ([NTRK3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4916)). EML4::NTRK3 has been detected in thyroid carcinomas. The primary cohort documents the upstream partner and NTRK fusion junctions; these alterations retain a carboxy-terminal TRK-containing product. ([NTRK fusion thyroid carcinoma cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867807/)). An oncogenic NTRK fusion without a known acquired TRK resistance mutation is a larotrectinib biomarker in adults and children with advanced solid tumors after progression or without satisfactory alternatives; the indication also requires metastatic disease or surgery associated with severe morbidity. ([NCI larotrectinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/larotrectinibsulfate)). For the EML4::NTRK3 fusion described in infantile fibrosarcoma, stability and transforming activity in experimental cells depended on the EML4 coiled-coil region and an active NTRK3 kinase domain. ([The oncogenic fusion protein EML4-NTRK3 requires three salt bridges for stability and biological activity.](https://pubmed.ncbi.nlm.nih.gov/39253179)).
 
 ## SQSTM1::NTRK3
 
@@ -260,7 +260,7 @@ ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal olig
 
 - **Pemigatinib — Previously treated advanced cholangiocarcinoma:** 10 confirmed responders among 31 exact-partner cases. Adults with previously treated unresectable locally advanced/metastatic CCA and an FGFR2 fusion/rearrangement detected by an FDA-approved test. This proof is for pemigatinib in CCA; it does not turn the existing futibatinib class statement into exact-pair futibatinib evidence. Sources: [FDA pemigatinib clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213736Orig1s000MultidisciplineR.pdf), [Pemigatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4).
 
-FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). BICC1 encodes an RNA-binding protein that regulates protein translation. ([BICC1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/80114)). FGFR2::BICC1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. ([Intrahepatic cholangiocarcinoma proteogenomic cohort](https://doi.org/10.1016/j.ccell.2021.12.006)). Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement. ([NCI futibatinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/futibatinib)).
+FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). BICC1 encodes an RNA-binding protein that regulates protein translation. ([BICC1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/80114)). FGFR2::BICC1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. ([Intrahepatic cholangiocarcinoma proteogenomic cohort](https://doi.org/10.1016/j.ccell.2021.12.006)). Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement. ([NCI futibatinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/futibatinib)). In experimental cells, FGFR2::BICC1 activated MAPK signaling and promoted anchorage-independent growth. A kinase-dependence analysis and inhibition experiments supported FGFR catalytic activity as a driver in the model. ([Fibroblast growth factor receptor 2 tyrosine kinase fusions define a unique molecular subtype of cholangiocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/24122810)).
 
 ## FGFR2::AHCYL1
 
@@ -272,7 +272,7 @@ FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — N
 
 - **Pemigatinib — Previously treated advanced cholangiocarcinoma:** 2 confirmed responders among 3 exact-partner cases. Adults with previously treated unresectable locally advanced/metastatic CCA and an FGFR2 fusion/rearrangement detected by an FDA-approved test. This proof is for pemigatinib in CCA; it does not turn the existing futibatinib class statement into exact-pair futibatinib evidence. Sources: [FDA pemigatinib clinical review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213736Orig1s000MultidisciplineR.pdf), [Pemigatinib prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4).
 
-FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). AHCYL1 encodes adenosylhomocysteinase-like protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR2::AHCYL1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. ([Intrahepatic cholangiocarcinoma proteogenomic cohort](https://doi.org/10.1016/j.ccell.2021.12.006)). Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement. ([NCI futibatinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/futibatinib)).
+FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). AHCYL1 encodes adenosylhomocysteinase-like protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR2::AHCYL1 was detected in intrahepatic cholangiocarcinoma with retention of the FGFR2 kinase domain. The primary study confirmed fusion junctions by RNA sequencing and FGFR2 rearrangement by FISH. ([Intrahepatic cholangiocarcinoma proteogenomic cohort](https://doi.org/10.1016/j.ccell.2021.12.006)). Futibatinib is US-approved for adults with previously treated, unresectable locally advanced or metastatic intrahepatic cholangiocarcinoma harboring an FGFR2 fusion or rearrangement. ([NCI futibatinib approved use](https://www.cancer.gov/about-cancer/treatment/drugs/futibatinib)). In experimental cells, FGFR2::AHCYL1 activated MAPK signaling and promoted anchorage-independent growth. A kinase-dependence analysis and inhibition experiments supported FGFR catalytic activity as a driver in the model. ([Fibroblast growth factor receptor 2 tyrosine kinase fusions define a unique molecular subtype of cholangiocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/24122810)).
 
 ## FGFR2::ETV6
 
@@ -374,13 +374,13 @@ TPM4 encodes tropomyosin 4. ([HGNC identity snapshot](https://www.genenames.org/
 
 ## CLTC::ALK
 
-**Tumor scope:** Inflammatory myofibroblastic tumor.
+**Tumor scope:** Inflammatory myofibroblastic tumor; ALK-positive large B-cell lymphoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** indication only. Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.
 
-CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular transport. ([CLTC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1213)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CLTC::ALK is a documented ALK fusion in inflammatory myofibroblastic tumor. The rearrangement joins an amino-terminal partner to the carboxy-terminal ALK kinase region. ([IMT actionable kinase-fusion study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4125481/)). Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. ([FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf)).
+CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular transport. ([CLTC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1213)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CLTC::ALK is a documented ALK fusion in inflammatory myofibroblastic tumor. The rearrangement joins an amino-terminal partner to the carboxy-terminal ALK kinase region. ([IMT actionable kinase-fusion study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4125481/)). Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. ([FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf)). CLTC::ALK was identified in three ALK-positive large B-cell lymphomas with CD20-negative, CD138-positive plasmablast-like cells and granular cytoplasmic ALK staining. ([ALK activation by the CLTC-ALK fusion is a recurrent event in large B-cell lymphoma.](https://pubmed.ncbi.nlm.nih.gov/12750159)).
 
 ## RANBP2::ALK
 
@@ -398,9 +398,9 @@ RANBP2 encodes a nuclear-pore-associated protein with transport and SUMO-ligase 
 
 **Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** indication only. Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.
+**Clinical treatment classification:** limited clinical. An exact-pair response was reported in a single patient in the stated disease. This is limited clinical evidence.
 
-CARS1 encodes cytoplasmic cysteinyl-tRNA synthetase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CARS1::ALK was identified in primary and metastatic lesions of an inflammatory myofibroblastic tumor by fusion transcript analysis. The reported junction retains the carboxy-terminal ALK catalytic region. ([CARS1::ALK IMT discovery](https://www.nature.com/articles/3780715)). Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. ([FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf)).
+CARS1 encodes cytoplasmic cysteinyl-tRNA synthetase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). CARS1::ALK was identified in primary and metastatic lesions of an inflammatory myofibroblastic tumor by fusion transcript analysis. The reported junction retains the carboxy-terminal ALK catalytic region. ([CARS1::ALK IMT discovery](https://www.nature.com/articles/3780715)). Crizotinib is US-approved for ALK-positive unresectable, recurrent or refractory inflammatory myofibroblastic tumor in adults and children aged at least 1 year. ([FDA crizotinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/202570s033lbl.pdf)). One adult with metastatic CARS1::ALK-positive inflammatory myofibroblastic tumor experienced tumor regression on alectinib after chemotherapy failure. Clinical benefit was ongoing at 19 months in the report. ([ALK Inhibition in a Patient with Inflammatory Myofibroblastic Tumor Harboring CARS1-ALK Fusion.](https://pubmed.ncbi.nlm.nih.gov/39701088)).
 
 ## NPM1::ALK
 
@@ -550,13 +550,13 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 ## NUP98::NSD1
 
-**Tumor scope:** AML.
+**Tumor scope:** AML; Adult acute myeloid leukemia.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). NSD1 encodes a SET-domain chromatin regulator. ([NSD1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/64324)). NUP98::NSD1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)). In the pediatric COG cohort, NUP98::NSD1 AML was associated with inferior overall and event-free survival compared with the non-NUP98 reference group. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). NSD1 encodes a SET-domain chromatin regulator. ([NSD1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/64324)). NUP98::NSD1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)). In the pediatric COG cohort, NUP98::NSD1 AML was associated with inferior overall and event-free survival compared with the non-NUP98 reference group. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)). In a cohort of 95 adults with NUP98-rearranged AML, NUP98::NSD1 was the most common fusion. Compared with other NUP98-rearranged cases, the NSD1 group had more FLT3-ITD and WT1 alterations. ([Comprehensive mutational profiling and clinical outcome of adult acute myeloid leukemia patients with NUP98 rearrangement.](https://pubmed.ncbi.nlm.nih.gov/42120929)).
 
 ## NUP98::KDM5A
 
@@ -590,23 +590,23 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 ## NUP98::DDX10
 
-**Tumor scope:** AML.
+**Tumor scope:** AML; Pediatric acute myeloid leukemia.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). DDX10 encodes DEAD-box helicase 10. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::DDX10 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). DDX10 encodes DEAD-box helicase 10. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::DDX10 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)). The pediatric AML NUP98 profiling series identified one NUP98::DDX10-positive case. ([Comprehensive molecular and clinical characterization of NUP98 fusions in pediatric AML](https://haematologica.org/article/download/haematol.2022.281653/75396)).
 
 ## NUP98::TOP1
 
-**Tumor scope:** AML.
+**Tumor scope:** AML; Pediatric acute myeloid leukemia.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). TOP1 encodes DNA topoisomerase I, which relieves DNA torsional stress. ([TOP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7150)). NUP98::TOP1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). TOP1 encodes DNA topoisomerase I, which relieves DNA torsional stress. ([TOP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7150)). NUP98::TOP1 is a recurrent AML fusion retaining the amino-terminal NUP98 region. The cohort showed dysregulated HOX expression across NUP98 fusion groups. ([NUP98 pediatric AML cohort](https://pubmed.ncbi.nlm.nih.gov/36815378/)). The pediatric AML NUP98 profiling series identified one NUP98::TOP1-positive case. ([Comprehensive molecular and clinical characterization of NUP98 fusions in pediatric AML](https://haematologica.org/article/download/haematol.2022.281653/75396)).
 
 ## CBFA2T3::GLIS2
 
@@ -616,7 +616,7 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. ([CBFA2T3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/863)). GLIS2 encodes a zinc-finger transcriptional regulator. ([GLIS2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84662)). CBFA2T3::GLIS2 was identified in pediatric non-Down-syndrome acute megakaryoblastic leukemia by molecular screening in an international cohort. ([Recurrent abnormalities can be used for risk group stratification in pediatric AMKL: a retrospective intergroup study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5161011/)). Among 237 children with cytogenetically normal AML, 20 had CBFA2T3::GLIS2 and half of those 20 were outside the FAB M7 subgroup. Five-year event-free survival in this cohort was 27.4% in fusion-positive children versus 59.6% in the remaining children. ([Masetti et al., CBFA2T3::GLIS2 in pediatric cytogenetically normal AML](https://pubmed.ncbi.nlm.nih.gov/23407549/)).
+CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. ([CBFA2T3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/863)). GLIS2 encodes a zinc-finger transcriptional regulator. ([GLIS2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84662)). CBFA2T3::GLIS2 was identified in pediatric non-Down-syndrome acute megakaryoblastic leukemia by molecular screening in an international cohort. ([Recurrent abnormalities can be used for risk group stratification in pediatric AMKL: a retrospective intergroup study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5161011/)). Among 237 children with cytogenetically normal AML, 20 had CBFA2T3::GLIS2 and half of those 20 were outside the FAB M7 subgroup. Five-year event-free survival in this cohort was 27.4% in fusion-positive children versus 59.6% in the remaining children. ([Masetti et al., CBFA2T3::GLIS2 in pediatric cytogenetically normal AML](https://pubmed.ncbi.nlm.nih.gov/23407549/)). In megakaryoblastic leukemia models, CBFA2T3::GLIS2 bound and upregulated a transcription-factor network affecting developmental signaling. Disruption of the nervy homology region 2 impaired leukemia development in the model. ([CBFA2T3-GLIS2 mediates transcriptional regulation of developmental pathways through a gene regulatory network.](https://pubmed.ncbi.nlm.nih.gov/39384814)).
 
 ## FUS::ERG
 
@@ -640,13 +640,13 @@ RUNX1 encodes the DNA-binding alpha subunit of core-binding factor, a regulator 
 
 ## PICALM::MLLT10
 
-**Tumor scope:** T-lymphoblastic leukemia; AML.
+**Tumor scope:** T-lymphoblastic leukemia; AML; Pediatric acute myeloid leukemia.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PICALM encodes a clathrin-associated adaptor involved in endocytosis. ([PICALM — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8301)). MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. ([MLLT10 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8028)). PICALM::MLLT10 occurs in AML, T-lymphoblastic leukemia/lymphoma and rare acute leukemias of ambiguous lineage, as demonstrated in a pediatric and young-adult genomic cohort. ([Genomic and Global Gene Expression Profiling in Pediatric and Young Adult Acute Leukemia with PICALM::MLLT10 Fusion](https://pmc.ncbi.nlm.nih.gov/articles/PMC11896021/)).
+PICALM encodes a clathrin-associated adaptor involved in endocytosis. ([PICALM — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8301)). MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. ([MLLT10 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8028)). PICALM::MLLT10 occurs in AML, T-lymphoblastic leukemia/lymphoma and rare acute leukemias of ambiguous lineage, as demonstrated in a pediatric and young-adult genomic cohort. ([Genomic and Global Gene Expression Profiling in Pediatric and Young Adult Acute Leukemia with PICALM::MLLT10 Fusion](https://pmc.ncbi.nlm.nih.gov/articles/PMC11896021/)). PICALM::MLLT10 was identified in 13 of 127 pediatric AML patients with MLLT10 rearrangements. The source reports pediatric AML separately from lymphoblastic leukemia. ([Structural variants involving MLLT10 fusion are associated with adverse outcomes in pediatric acute myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/38306602)).
 
 ## SET::NUP214
 
@@ -750,7 +750,7 @@ ZMYM2 encodes a zinc-finger transcriptional coregulator. ([ZMYM2 — NCBI Gene](
 
 **Clinical treatment classification:** indication only. FGFR1-rearranged MLN approval is established, but the retained evidence does not verify an exact BCR response subgroup.
 
-BCR encodes breakpoint cluster region protein. ([BCR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/613)). FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2260)). BCR::FGFR1 was a recurrent fusion identified among FGFR1-rearranged myeloid/lymphoid neoplasms in a registry cohort. ([Myeloid/lymphoid neoplasms with eosinophilia and tyrosine kinase gene fusions: registry-based cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC10457188/)). Pemigatinib has a US indication for adults with relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement. ([FDA pemigatinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/213736s002lbl.pdf)).
+BCR encodes breakpoint cluster region protein. ([BCR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/613)). FGFR1 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2260)). BCR::FGFR1 was a recurrent fusion identified among FGFR1-rearranged myeloid/lymphoid neoplasms in a registry cohort. ([Myeloid/lymphoid neoplasms with eosinophilia and tyrosine kinase gene fusions: registry-based cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC10457188/)). Pemigatinib has a US indication for adults with relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement. ([FDA pemigatinib label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/213736s002lbl.pdf)). The reported BCR exon 4 to FGFR1 exon 9 fusion drove growth-factor independent proliferation in Ba/F3 cells. An experimental FGFR inhibitor reduced fusion and ERK phosphorylation in that system. ([The t(8;22) in chronic myeloid leukemia fuses BCR to FGFR1: transforming activity and specific inhibition of FGFR1 fusion proteins.](https://pubmed.ncbi.nlm.nih.gov/11739186)).
 
 ## PCM1::JAK2
 
@@ -770,7 +770,7 @@ PCM1 encodes a centrosomal-satellite scaffold protein. ([PCM1 — NCBI Gene](htt
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). ETV6::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Ph-like ALL kinase-activating lesion study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)).
+ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). ETV6::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Ph-like ALL kinase-activating lesion study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/)). ETV6::JAK2 has also been reported in a myeloid neoplasm with eosinophilia, a distinct clinical presentation from B-lymphoblastic leukemia. ([Myeloid neoplasm with eosinophilia and ETV6-JAK2 fusion.](https://pubmed.ncbi.nlm.nih.gov/31482743)).
 
 ## BCR::JAK2
 
@@ -780,7 +780,7 @@ ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal olig
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-BCR encodes breakpoint cluster region protein. ([BCR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/613)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). BCR::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). JAK inhibition showed activity in experimental JAK2-fusion leukemia systems; this is preclinical evidence for this fusion class. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)).
+BCR encodes breakpoint cluster region protein. ([BCR — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/613)). JAK2 encodes a nonreceptor tyrosine kinase that transduces cytokine-receptor signals. ([JAK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3717)). BCR::JAK2 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). JAK inhibition showed activity in experimental JAK2-fusion leukemia systems; this is preclinical evidence for this fusion class. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). In Ba/F3 cells, BCR::JAK2 supported growth without IL-3 and activated STAT5. The tested JAK2 inhibitor suppressed fusion and STAT5 phosphorylation and induced apoptosis in these cells. ([Transforming and tumorigenic activity of JAK2 by fusion to BCR: molecular mechanisms of action of a novel BCR-JAK2 tyrosine-kinase.](https://pubmed.ncbi.nlm.nih.gov/22384256)). A BCR::JAK2-positive myeloproliferative neoplasm progressed to lymphoblastic blast phase within one year. Paired samples showed newly detected alterations involving IKZF1, EBF1 and CDKN2A/B at transformation. ([Acquisition of genomic events leading to lymphoblastic transformation in a rare case of myeloproliferative neoplasm with BCR-JAK2 fusion transcript.](https://pubmed.ncbi.nlm.nih.gov/26935241)).
 
 ## PAX5::JAK2
 
@@ -840,7 +840,7 @@ NUP214 encodes a nuclear pore component involved in nucleocytoplasmic transport.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EBF1 encodes EBF transcription factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). EBF1::PDGFRB is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)).
+EBF1 encodes EBF transcription factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PDGFRB encodes platelet-derived growth factor receptor beta, a receptor tyrosine kinase. ([PDGFRB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5159)). EBF1::PDGFRB is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval. ([Kinase-activating fusions in high-risk ALL](https://pubmed.ncbi.nlm.nih.gov/22897847/)). In Ph-like B-ALL models, EBF1::PDGFRB impaired normal EBF1 activity while activating PDGFRB and STAT5 signaling. The fusion supported proliferation without IL-7. ([Deregulation of kinase signaling and lymphoid development in EBF1-PDGFRB ALL leukemogenesis.](https://pubmed.ncbi.nlm.nih.gov/28555080)).
 
 ## SSBP2::CSF1R
 
@@ -910,7 +910,7 @@ MEF2D encodes a MADS-box transcription factor involved in differentiation and ce
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ([EP300 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2033)). ZNF384 encodes a zinc-finger transcriptional regulator. ([ZNF384 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/171017)). EP300::ZNF384 was documented in B-ALL with weak CD10 and aberrant myeloid-marker expression in a targeted clinical cohort. The junction was confirmed by RT-PCR and sequencing. ([ZNF384-rearranged B-ALL cohort](https://pubmed.ncbi.nlm.nih.gov/33988307/)).
+EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ([EP300 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2033)). ZNF384 encodes a zinc-finger transcriptional regulator. ([ZNF384 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/171017)). EP300::ZNF384 was documented in B-ALL with weak CD10 and aberrant myeloid-marker expression in a targeted clinical cohort. The junction was confirmed by RT-PCR and sequencing. ([ZNF384-rearranged B-ALL cohort](https://pubmed.ncbi.nlm.nih.gov/33988307/)). Experimental expression of EP300::ZNF384 increased expression of SALL4 and ID2. Reporter and binding assays supported enhanced transcriptional activity and interaction with EP300. ([ZNF384-fusion proteins have high affinity for the transcriptional coactivator EP300 and aberrant transcriptional activities.](https://pubmed.ncbi.nlm.nih.gov/31234226)).
 
 ## TCF3::ZNF384
 
@@ -940,7 +940,7 @@ TAF15 encodes an RNA-binding transcriptional regulator in the FET protein family
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). PAX5::ETV6 is a recurrent in-frame fusion in the PAX5-altered B-ALL subgroup, identified in 19 cases in a large genomic study. ([PAX5-driven subtypes of B-progenitor acute lymphoblastic leukemia](https://pmc.ncbi.nlm.nih.gov/articles/PMC6525306/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). PAX5::ETV6 is a recurrent in-frame fusion in the PAX5-altered B-ALL subgroup, identified in 19 cases in a large genomic study. ([PAX5-driven subtypes of B-progenitor acute lymphoblastic leukemia](https://pmc.ncbi.nlm.nih.gov/articles/PMC6525306/)). A population-based B-ALL series documented a PAX5::ETV6 case with dic(9;12). ([Low incidence of ABL-class and JAK-STAT signaling pathway alterations in uniformly treated pediatric and adult B-cell acute lymphoblastic leukemia patients using MRD risk-directed approach - a population-based study.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339)).
 
 ## BIRC3::MALT1
 
@@ -1070,7 +1070,7 @@ EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate tr
 
 **Clinical treatment classification:** indication only. Trabectedin approval is histology-based; a fusion-specific clinical response cohort was not verified in the retained evidence.
 
-FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. ([DDIT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1649)). FUS::DDIT3 is associated with myxoid liposarcoma. Experimental FUS::DDIT3 models demonstrate impaired adipocytic differentiation. ([FUS-DDIT3 blocks adipocytic differentiation](https://pmc.ncbi.nlm.nih.gov/articles/PMC2434200/), [NCI childhood soft tissue sarcoma PDQ](https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq)). Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion. ([FDA trabectedin prescribing information (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220837Orig1s000lbl.pdf)).
+FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. ([DDIT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1649)). FUS::DDIT3 is associated with myxoid liposarcoma. Experimental FUS::DDIT3 models demonstrate impaired adipocytic differentiation. ([FUS-DDIT3 blocks adipocytic differentiation](https://pmc.ncbi.nlm.nih.gov/articles/PMC2434200/), [NCI childhood soft tissue sarcoma PDQ](https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq)). Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion. ([FDA trabectedin prescribing information (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220837Orig1s000lbl.pdf)). An analysis of six myxoid liposarcomas with cryptic DDIT3 rearrangements confirmed FUS::DDIT3 in two. The selected cases had classic morphology despite negative or atypical routine DDIT3 break-apart findings. ([[Detection of DDIT3 gene rearrangement in myxoid liposarcoma using fluorescence in situ hybridization: its clinical application and cryptic signals].](https://pubmed.ncbi.nlm.nih.gov/42103615)).
 
 ## EWSR1::DDIT3
 
@@ -1080,7 +1080,7 @@ FUS encodes an RNA-binding protein involved in RNA processing and transcriptiona
 
 **Clinical treatment classification:** indication only. Trabectedin approval is histology-based; findings for the more common FUS partner do not establish this exact pair’s clinical response.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. ([DDIT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1649)). Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion. ([FDA trabectedin prescribing information (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220837Orig1s000lbl.pdf)). EWSR1::DDIT3 is a myxoid liposarcoma fusion confirmed by RNA sequencing. A directly documented tumor had diffuse DDIT3 expression despite a negative DDIT3 break-apart FISH result. ([DDIT3 expression and cryptic EWSR1-DDIT3 in myxoid liposarcoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC7796975/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). DDIT3 encodes CHOP, a stress-responsive bZIP transcription factor. ([DDIT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1649)). Trabectedin has a US histology-based indication for adults with unresectable or metastatic liposarcoma after an anthracycline-containing regimen; DDIT3 fusion status is not the sole eligibility criterion. ([FDA trabectedin prescribing information (2026)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220837Orig1s000lbl.pdf)). EWSR1::DDIT3 is a myxoid liposarcoma fusion confirmed by RNA sequencing. A directly documented tumor had diffuse DDIT3 expression despite a negative DDIT3 break-apart FISH result. ([DDIT3 expression and cryptic EWSR1-DDIT3 in myxoid liposarcoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC7796975/)). An analysis of six myxoid liposarcomas with cryptic DDIT3 rearrangements confirmed EWSR1::DDIT3 in four. The selected cases had classic morphology despite negative or atypical routine DDIT3 break-apart findings. ([[Detection of DDIT3 gene rearrangement in myxoid liposarcoma using fluorescence in situ hybridization: its clinical application and cryptic signals].](https://pubmed.ncbi.nlm.nih.gov/42103615)).
 
 ## COL1A1::PDGFB
 
@@ -1112,7 +1112,7 @@ NAB2 encodes a transcriptional corepressor of EGR-family transcription factors. 
 
 **Clinical treatment classification:** indication only. Atezolizumab approval is for ASPS histology; exact fusion-confirmed response linkage was not verified by this audit and the indication does not extend to TFE3-rearranged renal cancer.
 
-ASPSCR1 encodes a trafficking protein involved in intracellular GLUT4 transport. ([ASPSCR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/79058)). TFE3 encodes an E-box-binding transcription factor. ([TFE3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7030)). ASPSCR1::TFE3 acts as an oncogenic transcriptional regulator in alveolar soft part sarcoma: fusion-degradation experiments alter cell-cycle, mitochondrial and angiogenic expression programs. The fusion also occurs in TFE3-rearranged renal cell carcinoma. ([ASPSCR1::TFE3 regulates ASPS transcription](https://pmc.ncbi.nlm.nih.gov/articles/PMC11250573/), [ASPSCR1-TFE3 renal carcinoma molecular cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC11200839/)). Atezolizumab is US-approved for unresectable or metastatic alveolar soft part sarcoma from age 2 years. This histology-specific indication does not extend to TFE3-rearranged renal carcinoma. ([FDA atezolizumab ASPS approval record](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=769320)).
+ASPSCR1 encodes a trafficking protein involved in intracellular GLUT4 transport. ([ASPSCR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/79058)). TFE3 encodes an E-box-binding transcription factor. ([TFE3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7030)). ASPSCR1::TFE3 acts as an oncogenic transcriptional regulator in alveolar soft part sarcoma: fusion-degradation experiments alter cell-cycle, mitochondrial and angiogenic expression programs. The fusion also occurs in TFE3-rearranged renal cell carcinoma. ([ASPSCR1::TFE3 regulates ASPS transcription](https://pmc.ncbi.nlm.nih.gov/articles/PMC11250573/), [ASPSCR1-TFE3 renal carcinoma molecular cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC11200839/)). Atezolizumab is US-approved for unresectable or metastatic alveolar soft part sarcoma from age 2 years. This histology-specific indication does not extend to TFE3-rearranged renal carcinoma. ([FDA atezolizumab ASPS approval record](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=769320)). In alveolar soft part sarcoma models, fusion depletion altered angiogenesis-associated enhancer activity and impaired tumor development in vivo. The study identified angiogenesis-related regulators including RAB27A and SYTL2 within this program. ([ASPSCR1::TFE3 orchestrates the angiogenic program of alveolar soft part sarcoma.](https://pubmed.ncbi.nlm.nih.gov/37029109)).
 
 ## EWSR1::ATF1
 
@@ -1166,13 +1166,13 @@ FUS encodes an RNA-binding protein involved in RNA processing and transcriptiona
 
 ## EWSR1::CREB3L1
 
-**Tumor scope:** Sclerosing epithelioid fibrosarcoma.
+**Tumor scope:** Sclerosing epithelioid fibrosarcoma; Small cell osteosarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). CREB3L1 encodes an endoplasmic-reticulum-associated bZIP transcription factor activated by proteolysis. ([CREB3L1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/90993)). EWSR1::CREB3L1 is a recognized fusion in sclerosing epithelioid fibrosarcoma. ([Molecular findings in LGFMS and SEF cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC13716661/), [NCI childhood soft tissue sarcoma PDQ](https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). CREB3L1 encodes an endoplasmic-reticulum-associated bZIP transcription factor activated by proteolysis. ([CREB3L1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/90993)). EWSR1::CREB3L1 is a recognized fusion in sclerosing epithelioid fibrosarcoma. ([Molecular findings in LGFMS and SEF cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC13716661/), [NCI childhood soft tissue sarcoma PDQ](https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq)). An in-frame EWSR1::CREB3L1 transcript was reported in a case diagnosed as small cell osteosarcoma. The reported tumor was osteogenic, providing a separate disease association from sclerosing epithelioid fibrosarcoma. ([A novel EWSR1-CREB3L1 fusion transcript in a case of small cell osteosarcoma.](https://pubmed.ncbi.nlm.nih.gov/21987447)).
 
 ## CIC::DUX4
 
@@ -1202,7 +1202,7 @@ BCOR encodes a BCL6-interacting transcriptional corepressor. ([BCOR — NCBI Gen
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). NFATC2 encodes a nuclear-factor-of-activated-T-cells transcription factor. ([NFATC2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4773)). EWSR1::NFATC2 joins EWSR1 to NFATC2 and is associated with an EWSR1::non-ETS mesenchymal tumor group, molecularly distinct from conventional Ewing sarcoma. ([EWSR1/FUS-NFATC2 tumor cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8140100/), [NCI Ewing sarcoma PDQ](https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). NFATC2 encodes a nuclear-factor-of-activated-T-cells transcription factor. ([NFATC2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4773)). EWSR1::NFATC2 joins EWSR1 to NFATC2 and is associated with an EWSR1::non-ETS mesenchymal tumor group, molecularly distinct from conventional Ewing sarcoma. ([EWSR1/FUS-NFATC2 tumor cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8140100/), [NCI Ewing sarcoma PDQ](https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq)). The series included 25 EWSR1::NFATC2-positive sarcomas arising in both soft tissue and bone. Six of 19 patients with available follow-up developed distant metastases. ([Sarcomas With EWSR1::NFATC2 and FUS::NFATC2 Gene Fusions Arising in Soft Tissue and Bone: A Clinicopathologic Study of 32 Cases Emphasizing Their Wide Morphologic and Clinical Spectrum.](https://pubmed.ncbi.nlm.nih.gov/42547032)).
 
 ## EWSR1::PATZ1
 
@@ -1354,7 +1354,7 @@ KIAA1549 encodes a UPF0606-family protein. ([KIAA1549 — NCBI Gene](https://www
 
 **Clinical treatment classification:** indication only. The class tovorafenib indication does not supply a FAM131B-specific clinical response cohort.
 
-FAM131B encodes family with sequence similarity 131 member B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). FAM131B::BRAF has been confirmed by RT-PCR and sequencing in pediatric low-grade glioma with a chromosome 7q34 deletion. The fusion retains the BRAF kinase-containing region. ([Chromosome7q34 deletions with KIAA1549-BRAF and FAM131B-BRAF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4282976/)). Tovorafenib is US-approved for patients aged6months or older with relapsed or refractory pediatric low-grade glioma harboring a BRAF fusion or rearrangement. ([FDA tovorafenib approval](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tovorafenib-patients-relapsed-or-refractory-braf-altered-pediatric)).
+FAM131B encodes family with sequence similarity 131 member B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). FAM131B::BRAF has been confirmed by RT-PCR and sequencing in pediatric low-grade glioma with a chromosome 7q34 deletion. The fusion retains the BRAF kinase-containing region. ([Chromosome7q34 deletions with KIAA1549-BRAF and FAM131B-BRAF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4282976/)). Tovorafenib is US-approved for patients aged6months or older with relapsed or refractory pediatric low-grade glioma harboring a BRAF fusion or rearrangement. ([FDA tovorafenib approval](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tovorafenib-patients-relapsed-or-refractory-braf-altered-pediatric)). The recurrent 7q34 deletion in pilocytic astrocytomas removes the BRAF amino-terminal inhibitory regions. The tested FAM131B::BRAF product showed constitutive MAPK signaling and transforming activity. ([Oncogenic FAM131B-BRAF fusion resulting from 7q34 deletion comprises an alternative mechanism of MAPK pathway activation in pilocytic astrocytoma.](https://pubmed.ncbi.nlm.nih.gov/21424530)).
 
 ## SRGAP3::RAF1
 
@@ -1444,7 +1444,7 @@ SLC44A1 encodes choline transporter-like protein 1. ([SLC44A1 — NCBI Gene](htt
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CRTC1 encodes a coactivator of CREB-dependent transcription. ([CRTC1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23373)). MAML2 encodes a transcriptional coactivator in Notch signaling. ([MAML2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84441)). The fusion links a CRTC CREB-binding region to the MAML2 activation domain, causing constitutive recruitment of CBP/p300 and abnormal CREB-dependent transcription. It is a recurrent driver of mucoepidermoid carcinoma. ([CRTC1/3::MAML2 transcriptional mechanism](https://pubmed.ncbi.nlm.nih.gov/26274502/), [Salivary fusion RNA-sequencing cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8753559/)). In a153-patient salivary mucoepidermoid carcinoma cohort, CRTC1/3::MAML2 fusion positivity was associated with better overall survival in the total and advanced-stage groups, with no observed disease-free-survival benefit. ([CRTC1/3::MAML2 mucoepidermoid carcinoma outcomes](https://pubmed.ncbi.nlm.nih.gov/21668476/)).
+CRTC1 encodes a coactivator of CREB-dependent transcription. ([CRTC1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23373)). MAML2 encodes a transcriptional coactivator in Notch signaling. ([MAML2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/84441)). The fusion links a CRTC CREB-binding region to the MAML2 activation domain, causing constitutive recruitment of CBP/p300 and abnormal CREB-dependent transcription. It is a recurrent driver of mucoepidermoid carcinoma. ([CRTC1/3::MAML2 transcriptional mechanism](https://pubmed.ncbi.nlm.nih.gov/26274502/), [Salivary fusion RNA-sequencing cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8753559/)). In a153-patient salivary mucoepidermoid carcinoma cohort, CRTC1/3::MAML2 fusion positivity was associated with better overall survival in the total and advanced-stage groups, with no observed disease-free-survival benefit. ([CRTC1/3::MAML2 mucoepidermoid carcinoma outcomes](https://pubmed.ncbi.nlm.nih.gov/21668476/)). In mucoepidermoid carcinoma models, CRTC1::MAML2 induced the PGC-1α4 splice variant and activated a PPARγ-dependent IGF-1 circuit. Targeting that circuit inhibited growth in fusion-positive experimental systems. ([CRTC1/MAML2 directs a PGC-1α-IGF-1 circuit that confers vulnerability to PPARγ inhibition.](https://pubmed.ncbi.nlm.nih.gov/33626346)).
 
 ## CRTC3::MAML2
 
@@ -1484,7 +1484,7 @@ MYBL1 encodes a MYB-family transcription factor. ([MYBL1 — NCBI Gene](https://
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-BRD4 encodes a bromodomain-containing chromatin-associated protein. ([BRD4 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23476)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). BRD4::NUTM1 binds large hyperacetylated chromatin megadomains. Primary chromatin experiments showed colocalization with p300 and increased transcription within these domains in NUT carcinoma cells and engineered cells. ([BRD4-NUT chromatin megadomains primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4526735/)). NUT carcinoma is clinically aggressive. In a retrospective 124-patient cohort, nonthoracic BRD4-fused tumors had worse survival than nonthoracic BRD3/NSD3-fused tumors, while thoracic disease had the poorest outcomes. ([NUT carcinoma site-and-fusion outcome study](https://pubmed.ncbi.nlm.nih.gov/32328562/)).
+BRD4 encodes a bromodomain-containing chromatin-associated protein. ([BRD4 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23476)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). BRD4::NUTM1 binds large hyperacetylated chromatin megadomains. Primary chromatin experiments showed colocalization with p300 and increased transcription within these domains in NUT carcinoma cells and engineered cells. ([BRD4-NUT chromatin megadomains primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4526735/)). NUT carcinoma is clinically aggressive. In a retrospective 124-patient cohort, nonthoracic BRD4-fused tumors had worse survival than nonthoracic BRD3/NSD3-fused tumors, while thoracic disease had the poorest outcomes. ([NUT carcinoma site-and-fusion outcome study](https://pubmed.ncbi.nlm.nih.gov/32328562/)). In a genetically engineered mouse model, BRD4::NUTM1 expression in squamous progenitor cells was sufficient to produce tumors resembling NUT carcinoma. ([The BRD4-NUT Fusion Alone Drives Malignant Transformation of NUT Carcinoma.](https://pubmed.ncbi.nlm.nih.gov/37819236)).
 
 ## BRD3::NUTM1
 
@@ -1514,7 +1514,7 @@ NSD3 encodes a chromatin regulator with isoforms that interact with transcriptio
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. ([DNAJB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3337)). PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ([PRKACA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5566)). The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. ([DNAJB1::PRKACA liver tumor model](https://pubmed.ncbi.nlm.nih.gov/28923495/)). DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology. ([Singhi et al. (2020), PRKACA/PRKACB fusions in pancreatobiliary IOPN](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/)).
+DNAJB1 encodes an HSP40-family cochaperone that regulates HSP70 activity. ([DNAJB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3337)). PRKACA encodes the alpha catalytic subunit of cyclic-AMP-dependent protein kinase A. ([PRKACA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5566)). The chromosome 19 deletion creates an in-frame DNAJB1::PRKACA fusion characteristic of fibrolamellar carcinoma. Engineering the homologous fusion in adult mouse liver produced tumors resembling fibrolamellar carcinoma. ([DNAJB1::PRKACA liver tumor model](https://pubmed.ncbi.nlm.nih.gov/28923495/)). DNAJB1::PRKACA was detected in six of 20 pancreatic intraductal oncocytic papillary neoplasms in the Singhi series. Its presence therefore is not exclusive to fibrolamellar carcinoma and must be interpreted with the tumor site and morphology. ([Singhi et al. (2020), PRKACA/PRKACB fusions in pancreatobiliary IOPN](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010554/)). Fibrolamellar carcinoma models linked DNAJB1::PRKACA to inhibition of salt-inducible kinases, deregulation of CRTC2 and p300, and increased histone acetylation. These findings define a mechanism in the demonstrated liver tumor setting. ([DNAJB1-PRKACA Fusion Drives Fibrolamellar Liver Cancer through Impaired SIK Signaling and CRTC2/p300-Mediated Transcriptional Reprogramming.](https://pubmed.ncbi.nlm.nih.gov/39326063)).
 
 ## TMPRSS2::ERG
 
@@ -1534,7 +1534,7 @@ TMPRSS2 encodes an androgen-regulated transmembrane serine protease. ([TMPRSS2 �
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CTNNB1 encodes beta-catenin, which participates in cell adhesion and Wnt-dependent transcription. ([CTNNB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1499)). PLAG1 encodes a developmentally regulated zinc-finger protein. ([PLAG1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5324)). CTNNB1::PLAG1 has been detected in pleomorphic adenoma by RNA fusion analysis. Reported junctions involve partner-derived noncoding sequences and PLAG1. ([Salivary fusion RNA-sequencing cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8753559/)).
+CTNNB1 encodes beta-catenin, which participates in cell adhesion and Wnt-dependent transcription. ([CTNNB1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1499)). PLAG1 encodes a developmentally regulated zinc-finger protein. ([PLAG1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5324)). CTNNB1::PLAG1 has been detected in pleomorphic adenoma by RNA fusion analysis. Reported junctions involve partner-derived noncoding sequences and PLAG1. ([Salivary fusion RNA-sequencing cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8753559/)). RT-PCR identified CTNNB1::PLAG1 in a bronchial pleomorphic adenoma with diffuse tumor-cell nuclear PLAG1 staining. ([Identification of CTNNB1-PLAG1 gene rearrangement in a patient with pulmonary pleomorphic adenoma.](https://pubmed.ncbi.nlm.nih.gov/32307573)).
 
 ## LIFR::PLAG1
 
@@ -1928,7 +1928,7 @@ CLTC encodes clathrin heavy chain, which forms coated vesicles for intracellular
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. ([MALAT1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/378938)). TFEB encodes a MiT/TFE-family transcription factor that regulates lysosome biogenesis and autophagy. ([TFEB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7942)). MALAT1::TFEB has been detected by RNA sequencing in translocation renal cell carcinoma. It involves the noncoding MALAT1 partner and TFEB, rather than a partner-derived receptor-kinase product. ([Primary translocation renal carcinoma genomic cohort](https://www.jci.org/articles/view/170559/files/pdf)).
+MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. ([MALAT1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/378938)). TFEB encodes a MiT/TFE-family transcription factor that regulates lysosome biogenesis and autophagy. ([TFEB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7942)). MALAT1::TFEB has been detected by RNA sequencing in translocation renal cell carcinoma. It involves the noncoding MALAT1 partner and TFEB, rather than a partner-derived receptor-kinase product. ([Primary translocation renal carcinoma genomic cohort](https://www.jci.org/articles/view/170559/files/pdf)). In a nine-case renal carcinoma series with MALAT1::TFEB, four tumors showed classic TFEB-rearranged morphology and five mimicked other renal or perivascular epithelioid neoplasms. All nine expressed TFEB by immunohistochemistry. ([[Renal cell carcinoma with t(6;11)(p21.2;q13)/MALAT1-TFEB fusion: a clinical and pathological analysis].](https://pubmed.ncbi.nlm.nih.gov/26888508)).
 
 ## AGGF1::RAF1
 
@@ -1958,7 +1958,7 @@ GTF2IRD1 encodes GTF2I repeat domain containing 1. ([HGNC identity snapshot](htt
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PPP4R3B encodes protein phosphatase 4 regulatory subunit 3B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP4R3B::ALK was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+PPP4R3B encodes protein phosphatase 4 regulatory subunit 3B. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP4R3B::ALK was reported in Rectal adenocarcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). Reanalysis of colorectal cancer RNA sequencing predicted that PPP4R3B::ALK retains the ALK MAM, transmembrane and tyrosine kinase domains. ([Pietrantonio et al., ALK, ROS1 and NTRK rearrangements in metastatic colorectal cancer](https://iris.unito.it/bitstream/2318/1660682/1/Pietrantonio_JNCI_2017_postprint_Cover.pdf)).
 
 ## TPM1::ALK
 
@@ -2068,7 +2068,7 @@ KIF5B encodes a kinesin motor protein that transports cargo along microtubules. 
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. ([TFG — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10342)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). TFG::MET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+TFG encodes TFG protein, a recurrent partner in oncogenic rearrangements. ([TFG — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10342)). MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. ([MET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4233)). TFG::MET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). A thyroid carcinoma in the molecular series carried a TFG exon 5 to MET exon 15 junction. ([Clinicopathologic features of kinase fusion-related thyroid carcinomas](https://uscap.org/wp-content/uploads/2022/09/2021_Clinicopathologic-features-of-kinase-fusion-related-thyroid-carcinomas-an-integrative-analysis-with-molecular-characterization.pdf)).
 
 ## PAN3::NTRK2
 
@@ -2182,13 +2182,13 @@ SPNS1 encodes SPNS lysolipid transporter 1, lysophospholipid. ([HGNC identity sn
 
 ## AKAP13::RET
 
-**Tumor scope:** Thyroid carcinoma.
+**Tumor scope:** Thyroid carcinoma; Non-small cell lung carcinoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-AKAP13 encodes A-kinase anchoring protein 13. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). AKAP13::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+AKAP13 encodes A-kinase anchoring protein 13. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). AKAP13::RET was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). In the RETING NSCLC cohort, RNA sequencing identified an AKAP13 exon 35 to RET exon 12 fusion. RET break-apart FISH was positive, while the targeted RT-PCR assay used in the study missed this transcript. ([RET Fusion Testing in Patients With NSCLC: The RETING Study.](https://pubmed.ncbi.nlm.nih.gov/38525319)).
 
 ## ERC1::RET
 
@@ -2282,13 +2282,13 @@ AGAP3 encodes ArfGAP with GTPase domain, ankyrin repeat and PH domain 3. ([HGNC 
 
 ## EPS15::BRAF
 
-**Tumor scope:** Lung adenocarcinoma.
+**Tumor scope:** Lung adenocarcinoma; Congenital-type nevoid melanocytic tumor.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-EPS15 encodes epidermal growth factor receptor pathway substrate 15. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). EPS15::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+EPS15 encodes epidermal growth factor receptor pathway substrate 15. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). EPS15::BRAF was identified by genomic profiling in adult cases labeled Lung adenocarcinoma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). An EPS15::BRAF fusion was documented in a melanocytic lesion with congenital-type nevoid morphology, extending the reported histologic spectrum for the pair. ([Melanocytic neoplasm with novel EPS15:BRAF fusion and congenital features.](https://pubmed.ncbi.nlm.nih.gov/40374147)).
 
 ## NUP214::BRAF
 
@@ -2382,13 +2382,13 @@ MZT1 encodes mitotic spindle organizing protein 1. ([HGNC identity snapshot](htt
 
 ## CUX1::BRAF
 
-**Tumor scope:** Cutaneous melanoma Spitzoid.
+**Tumor scope:** Cutaneous melanoma Spitzoid; Langerhans cell histiocytosis.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-CUX1 encodes cut like homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). CUX1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)).
+CUX1 encodes cut like homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). CUX1::BRAF was identified by genomic profiling in adult cases labeled Cutaneous melanoma Spitzoid in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). A 2026 meeting abstract reported CUX1::BRAF in an adult with Langerhans cell histiocytosis. Paired tumor-normal DNA sequencing predicted a junction retaining the BRAF kinase domain. This is a preliminary DNA-level observation. ([Histiocyte Society 2026 proceedings: CUX1::BRAF in Langerhans cell histiocytosis](https://www.histiocytesociety.org/files/resource_library_files/Final_2026_Rotterdam_Annual_Meeting_Program_%282%29.pdf)).
 
 ## SLC12A7::BRAF
 
@@ -2532,13 +2532,13 @@ EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https:/
 
 ## FGFR3::BAIAP2L1
 
-**Tumor scope:** Bladder urothelial carcinoma.
+**Tumor scope:** Bladder urothelial carcinoma; Lung carcinoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2261)). BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1. ([Williams et al. (2013), oncogenic FGFR3 fusions in bladder cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3554204/)).
+FGFR3 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2261)). BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR3::BAIAP2L1 was characterized in the SW780 bladder-cancer cell line. The full-length fusion was constitutively phosphorylated and promoted anchorage-independent growth in NIH3T3 cells. The tested urothelial-cell model retained ERK signaling but did not activate PLCγ1. ([Williams et al. (2013), oncogenic FGFR3 fusions in bladder cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3554204/)). A PCR and FISH screening series detected FGFR3::BAIAP2L1 in four bladder cancers and two lung cancers. The independent Rat-2 fusion model showed transforming activity and sensitivity to an experimental FGFR inhibitor. ([Mechanism of Oncogenic Signal Activation by the Novel Fusion Kinase FGFR3-BAIAP2L1.](https://pubmed.ncbi.nlm.nih.gov/25589496)).
 
 ## PAX8::PPARG
 
@@ -2578,7 +2578,7 @@ ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior. ([Pericytoma With t(7;12) and ACTB-GLI1 Fusion: Reevaluation of an Unusual Entity and its Relationship to the Spectrum of GLI1 Fusion-related Neoplasms.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851481/)).
+ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::GLI1 was documented in three additional mesenchymal tumors involving bone/adjacent soft tissue or ovary. The two bone-associated tumors metastasized; the fusion should not be interpreted as a guarantee of benign behavior. ([Pericytoma With t(7;12) and ACTB-GLI1 Fusion: Reevaluation of an Unusual Entity and its Relationship to the Spectrum of GLI1 Fusion-related Neoplasms.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851481/)). An additional series found ACTB::GLI1 in 15 of 16 GLI1 fusion-positive mesenchymal tumors. The series described predominantly uniform ovoid-to-epithelioid cells, delicate vasculature and frequent myxoid stroma, with variable S100 expression. ([GLI1-Altered Mesenchymal Tumors With ACTB or PTCH1 Fusion: A Molecular and Clinicopathologic Analysis.](https://pubmed.ncbi.nlm.nih.gov/37992966)).
 
 ## ACTB::MITF
 
@@ -2588,7 +2588,7 @@ ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MITF encodes melanocyte inducing transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment. ([MiT fusions, TSC1-TSC2 divergence, and stem-like programs reveal distinct origins and vulnerabilities in PEComa.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442851/)).
+ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MITF encodes melanocyte inducing transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ACTB::MITF was identified in a cutaneous left-leg tumor in the molecular PEComa cohort. This adds a molecularly characterized occurrence; it does not establish a fusion-specific systemic treatment. ([MiT fusions, TSC1-TSC2 divergence, and stem-like programs reveal distinct origins and vulnerabilities in PEComa.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442851/)). In a series of cutaneous clear cell tumors with melanocytic differentiation carrying ACTB::MITF or ACTG1::MITF, the reported fusions preserved MITF dimerization and transcriptional activation domains. The inferred proteins may alter MITF activity. ([Clear Cell Tumor With Melanocytic Differentiation and ACTIN-MITF Translocation: Report of 7 Cases of a Novel Entity.](https://pubmed.ncbi.nlm.nih.gov/33264137)).
 
 ## AHRR::NCOA2
 
@@ -2598,7 +2598,7 @@ ACTB encodes actin beta. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-AHRR encodes aryl hydrocarbon receptor repressor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation. ([Gene fusions AHRR-NCOA2, NCOA2-ETV4, ETV4-AHRR, P4HA2-TBCK, and TBCK-P4HA2 resulting from the translocations t(5;8;17)(p15;q13;q21) and t(4;5)(q24;q31) in a soft tissue angiofibroma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5055197/)).
+AHRR encodes aryl hydrocarbon receptor repressor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). AHRR::NCOA2 transcripts were characterized in an angiofibroma of soft tissue with a complex three-way translocation. The study identified additional coexisting rearrangements, so the molecular findings are not reduced to a single uncomplicated translocation. ([Gene fusions AHRR-NCOA2, NCOA2-ETV4, ETV4-AHRR, P4HA2-TBCK, and TBCK-P4HA2 resulting from the translocations t(5;8;17)(p15;q13;q21) and t(4;5)(q24;q31) in a soft tissue angiofibroma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5055197/)). Four cytogenetically profiled soft-tissue angiofibromas had in-frame AHRR::NCOA2 transcripts. The predicted fusion replaces the AHRR repressor region with NCOA2 activation domains. Tumor expression profiling showed upregulation of CYP1A1 and other aryl hydrocarbon receptor pathway targets. ([Fusion of the AHRR and NCOA2 genes through a recurrent translocation t(5;8)(p15;q13) in soft tissue angiofibroma results in upregulation of aryl hydrocarbon receptor target genes.](https://pubmed.ncbi.nlm.nih.gov/22337624)).
 
 ## ARID1A::PRKD1
 
@@ -2642,13 +2642,13 @@ BCOR encodes a BCL6-interacting transcriptional corepressor. ([BCOR — NCBI Gen
 
 ## CCDC88C::FLT3
 
-**Tumor scope:** Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement.
+**Tumor scope:** Myeloid/lymphoid neoplasm with eosinophilia and FLT3 rearrangement; Juvenile myelomonocytic leukemia.
 
 **Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
+**Clinical treatment classification:** limited clinical. An exact-pair response was reported in a single patient in the stated disease. This is limited clinical evidence.
 
-CCDC88C encodes coiled-coil and HOOK domain protein 88C. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors. ([FLT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2322)). CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit. ([CCDC88C-FLT3 gene fusion in CD34-positive haematopoietic stem and multilineage cells in myeloid/lymphoid neoplasm with eosinophilia.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8817136/)).
+CCDC88C encodes coiled-coil and HOOK domain protein 88C. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FLT3 encodes a receptor tyrosine kinase expressed in hematopoietic progenitors. ([FLT3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2322)). CCDC88C::FLT3 was molecularly characterized in a myeloid neoplasm with eosinophilia and T-lymphoblastic lymphoma, with the rearrangement found in stem and multilineage cells. This is distinct from a class-wide assertion of FLT3-inhibitor benefit. ([CCDC88C-FLT3 gene fusion in CD34-positive haematopoietic stem and multilineage cells in myeloid/lymphoid neoplasm with eosinophilia.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8817136/)). A patient-derived CCDC88C::FLT3 construct supported cytokine-independent growth in Ba/F3 cells. Sorafenib reduced growth in the fusion-expressing cells in vitro. ([Fusion-driven JMML: a novel CCDC88C–FLT3 fusion responsive to sorafenib](https://pmc.ncbi.nlm.nih.gov/articles/PMC6995757/)). One child with refractory juvenile myelomonocytic leukemia had normalization of the white count and cytogenetic remission after two weeks of sorafenib monotherapy, then proceeded to stem-cell transplantation. The report documents an individual case. ([Fusion-driven JMML: a novel CCDC88C–FLT3 fusion responsive to sorafenib](https://pmc.ncbi.nlm.nih.gov/articles/PMC6995757/)). In a preprint, cell-based assays linked the retained CCDC88C coiled-coil region to pericentrosomal localization and maximal activation of the FLT3 fusion. ([Daple-FLT3 (CCDC88C-FLT3) gene fusion requires the coiled-coil domain for maximal activation and pericentrosomal localization.](https://pubmed.ncbi.nlm.nih.gov/41256517)).
 
 ## CDH11::USP6
 
@@ -2668,7 +2668,7 @@ CDH11 encodes cadherin 11. ([HGNC identity snapshot](https://www.genenames.org/d
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23152)). LEUTX encodes leucine twenty homeobox. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CIC::LEUTX was detected in a recurrent pediatric CNS tumor in the targeted-fusion cohort. The finding supports a molecularly defined CNS tumor association without establishing the same prognosis or treatment as every CIC-rearranged sarcoma. ([Targeted fusion analysis can aid in the classification and treatment of pediatric glioma, ependymoma, and glioneuronal tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7560962/)).
+CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23152)). LEUTX encodes leucine twenty homeobox. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CIC::LEUTX was detected in a recurrent pediatric CNS tumor in the targeted-fusion cohort. The finding supports a molecularly defined CNS tumor association without establishing the same prognosis or treatment as every CIC-rearranged sarcoma. ([Targeted fusion analysis can aid in the classification and treatment of pediatric glioma, ependymoma, and glioneuronal tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7560962/)). Patient-informed CIC::LEUTX constructs weakly activated CIC target genes through LEUTX transactivation sequences in functional studies. ([Modeling of Capicua Family Fusion Oncoprotein-Driven Cancers Reveals Gene-Specific Functionality.](https://pubmed.ncbi.nlm.nih.gov/41575738)).
 
 ## CLDN18::ARHGAP26
 
@@ -2678,7 +2678,7 @@ CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CLDN18 encodes claudin 18. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ARHGAP26 encodes Rho GTPase activating protein 26. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CLDN18::ARHGAP26 junctions were sequenced in gastric carcinomas enriched for signet-ring differentiation. Clinical associations in the study include pooled ARHGAP26/ARHGAP6 groups and are not assigned as an exact-pair treatment-response estimate. ([Prognostic significance of frequent CLDN18-ARHGAP26/6 fusion in gastric signet-ring cell cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6026495/)).
+CLDN18 encodes claudin 18. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ARHGAP26 encodes Rho GTPase activating protein 26. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CLDN18::ARHGAP26 junctions were sequenced in gastric carcinomas enriched for signet-ring differentiation. Clinical associations in the study include pooled ARHGAP26/ARHGAP6 groups and are not assigned as an exact-pair treatment-response estimate. ([Prognostic significance of frequent CLDN18-ARHGAP26/6 fusion in gastric signet-ring cell cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6026495/)). Experimental expression of CLDN18::ARHGAP26 impaired epithelial barrier and cell adhesion, reduced RHOA activity and increased invasion in the tested cancer cells. ([Recurrent Fusion Genes in Gastric Cancer: CLDN18-ARHGAP26 Induces Loss of Epithelial Integrity.](https://pubmed.ncbi.nlm.nih.gov/26146084)).
 
 ## CLDN18::ARHGAP6
 
@@ -2702,13 +2702,13 @@ CLIP1 encodes CAP-Gly domain containing linker protein 1. ([HGNC identity snapsh
 
 ## COL1A1::USP6
 
-**Tumor scope:** Myositis ossificans-like soft tissue aneurysmal bone cyst.
+**Tumor scope:** Myositis ossificans-like soft tissue aneurysmal bone cyst; Aneurysmal bone cyst.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-COL1A1 encodes the alpha-1 chain of type I collagen. ([COL1A1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1277)). USP6 encodes ubiquitin specific peptidase 6. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). COL1A1::USP6 was identified in six of seven myositis ossificans-like soft tissue aneurysmal bone cysts. The reported rearrangement places the USP6 coding sequence under the partner promoter; the seventh case had a different partner. ([Myositis ossificans-like soft tissue aneurysmal bone cyst: a clinical, radiological, and pathological study of seven cases with COL1A1-USP6 fusion and a novel ANGPTL2-USP6 fusion.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8292969/)).
+COL1A1 encodes the alpha-1 chain of type I collagen. ([COL1A1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1277)). USP6 encodes ubiquitin specific peptidase 6. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). COL1A1::USP6 was identified in six of seven myositis ossificans-like soft tissue aneurysmal bone cysts. The reported rearrangement places the USP6 coding sequence under the partner promoter; the seventh case had a different partner. ([Myositis ossificans-like soft tissue aneurysmal bone cyst: a clinical, radiological, and pathological study of seven cases with COL1A1-USP6 fusion and a novel ANGPTL2-USP6 fusion.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8292969/)). An intraosseous aneurysmal bone cyst with t(17;17) carried COL1A1::USP6. The reported rearrangement placed the intact USP6 coding region downstream of COL1A1 regulatory sequences. ([Fusion of the COL1A1 and USP6 genes in a benign bone tumor.](https://pubmed.ncbi.nlm.nih.gov/18068538)).
 
 ## COL6A3::CSF1
 
@@ -2718,7 +2718,7 @@ COL1A1 encodes the alpha-1 chain of type I collagen. ([COL1A1 — NCBI Gene](htt
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-COL6A3 encodes collagen type VI alpha 3 chain. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CSF1 encodes colony stimulating factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner. ([Expanding the molecular spectrum of tenosynovial giant cell tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9691341/)).
+COL6A3 encodes collagen type VI alpha 3 chain. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CSF1 encodes colony stimulating factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). COL6A3::CSF1 was detected in one tumor in the RNA-sequenced tenosynovial giant cell tumor series. Its rarity in this cohort cautions against assuming that every CSF1-driven tumor carries this exact partner. ([Expanding the molecular spectrum of tenosynovial giant cell tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9691341/)). In tenosynovial giant cell tumors, CSF1 rearrangement and expression were localized to a minority of tumor cells. Most lesional cells expressed CSF1R, supporting recruitment by the CSF1-producing component. ([A landscape effect in tenosynovial giant-cell tumor from activation of CSF1 expression by a translocation in a minority of tumor cells.](https://pubmed.ncbi.nlm.nih.gov/16407111)).
 
 ## COL6A3::PDGFD
 
@@ -2738,7 +2738,7 @@ COL6A3 encodes collagen type VI alpha 3 chain. ([HGNC identity snapshot](https:/
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase. ([CREBBP — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1387)). BCORL1 encodes BCL6 corepressor like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors. ([Expanding the molecular signature of ossifying fibromyxoid tumors with two novel gene fusions: CREBBP-BCORL1 and KDM2A-WWTR1.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5570549/)).
+CREBBP encodes CBP, a transcriptional coactivator and histone acetyltransferase. ([CREBBP — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/1387)). BCORL1 encodes BCL6 corepressor like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CREBBP::BCORL1 was confirmed by RNA analysis, RT-PCR and FISH in an ossifying fibromyxoid tumor, with upregulation of downstream BCORL1 exons. This supports an OFMT association separate from reports involving CNS tumors. ([Expanding the molecular signature of ossifying fibromyxoid tumors with two novel gene fusions: CREBBP-BCORL1 and KDM2A-WWTR1.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5570549/)). An additional case involved a clavicular malignant ossifying fibromyxoid tumor that initially mimicked osteosarcoma because of woven bone and SATB2 positivity. Sequencing identified CREBBP::BCORL1. ([When molecular outsmarts morphology: Malignant ossifying fibromyxoid tumors masquerading as osteosarcomas, including a novel CREBZF::PHF1 fusion.](https://pubmed.ncbi.nlm.nih.gov/37819540)).
 
 ## CRTC1::TRIM11
 
@@ -2752,33 +2752,33 @@ CRTC1 encodes a coactivator of CREB-dependent transcription. ([CRTC1 — NCBI Ge
 
 ## CTLA4::CD28
 
-**Tumor scope:** Cutaneous T-cell lymphoma.
+**Tumor scope:** Cutaneous T-cell lymphoma; Angioimmunoblastic T-cell lymphoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CTLA4 encodes cytotoxic T-lymphocyte associated protein 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CD28 encodes CD28 molecule. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy. ([Genomic analysis of mycosis fungoides and Sézary syndrome identifies recurrent alterations in TNFR2.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6091217/)).
+CTLA4 encodes cytotoxic T-lymphocyte associated protein 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CD28 encodes CD28 molecule. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CTLA4::CD28 genomic breakpoints were validated in cutaneous T-cell lymphoma specimens, and the fusion construct enhanced proliferation in engineered T cells. These experimental results do not establish an approved fusion-selected immunotherapy. ([Genomic analysis of mycosis fungoides and Sézary syndrome identifies recurrent alterations in TNFR2.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6091217/)). RNA sequencing identified CTLA4::CD28 in angioimmunoblastic T-cell lymphoma. The reported fusion linked the CTLA4 extracellular region to the CD28 cytoplasmic region. Experimental expression increased AKT and ERK phosphorylation. ([Frequent CTLA4-CD28 gene fusion in diverse types of T-cell lymphoma.](https://pubmed.ncbi.nlm.nih.gov/26819049)).
 
 ## DEK::AFF2
 
-**Tumor scope:** DEK::AFF2-rearranged thoracic carcinoma.
+**Tumor scope:** DEK::AFF2-rearranged thoracic carcinoma; DEK::AFF2-rearranged sinonasal nonkeratinizing squamous cell carcinoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-DEK encodes a chromatin-associated regulator of transcription and DNA topology. ([DEK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7913)). AFF2 encodes ALF transcription elongation factor 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity. ([First Report of Thoracic Carcinoma With DEK::AFF2 Rearrangement: A Case Report.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9357138/)).
+DEK encodes a chromatin-associated regulator of transcription and DNA topology. ([DEK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/7913)). AFF2 encodes ALF transcription elongation factor 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). DEK::AFF2 was detected by whole-transcriptome RNA sequencing in a thoracic carcinoma. The association extends beyond the sinonasal region; this individual report does not define treatment sensitivity. ([First Report of Thoracic Carcinoma With DEK::AFF2 Rearrangement: A Case Report.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9357138/)). A seven-case series characterized DEK::AFF2-associated nonkeratinizing squamous cell carcinoma of the sinonasal tract and adjacent head-and-neck sites. ([[Clinicopathological and molecular genetic characteristics of DEK::AFF2 fusion associated nonkeratinizing squamous cell carcinoma in the nasal cavity and sinuses].](https://pubmed.ncbi.nlm.nih.gov/42967626)).
 
 ## EGFR::SEPTIN14
 
-**Tumor scope:** Gastric carcinoma.
+**Tumor scope:** Gastric carcinoma; Glioblastoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SEPTIN14 encodes septin 14. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EGFR::SEPTIN14 was reported in a gastric carcinoma in the targeted-gene fusion cohort. The source's proposed drug associations are not treated as observed patient responses or an EGFR-fusion-specific indication. ([Profiling of gene fusion involving targetable genes in Chinese gastric cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412921/)).
+EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SEPTIN14 encodes septin 14. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EGFR::SEPTIN14 was reported in a gastric carcinoma in the targeted-gene fusion cohort. The source's proposed drug associations are not treated as observed patient responses or an EGFR-fusion-specific indication. ([Profiling of gene fusion involving targetable genes in Chinese gastric cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412921/)). Glioblastoma profiling identified a transcript joining EGFR exon 24 to SEPTIN14 exon 10. In glioma models, expression promoted growth, and EGFR inhibitors reduced growth of fusion-positive xenografts. ([The integrated landscape of driver genomic alterations in glioblastoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC3799953/)).
 
 ## EML1::ABL1
 
@@ -2788,7 +2788,7 @@ EGFR encodes epidermal growth factor receptor. ([HGNC identity snapshot](https:/
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EML1 encodes EMAP like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. ([ABL1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/25)). A patient-derived EML1::ABL1 construct was investigated in leukemia models, including mouse bone marrow transplantation. Constitutive kinase signaling and experimental imatinib sensitivity remain distinct from proven clinical efficacy for this exact pair. ([EML1-ABL1 Is Activated by Coiled-Coil-Mediated Oligomerization and Induces T-Cell Acute Lymphoblastic Leukemia or Myeloproliferative Disease in a Mouse Bone Marrow Transplant Model.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745902/)).
+EML1 encodes EMAP like 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. ([ABL1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/25)). A patient-derived EML1::ABL1 construct was investigated in leukemia models, including mouse bone marrow transplantation. Constitutive kinase signaling and experimental imatinib sensitivity remain distinct from proven clinical efficacy for this exact pair. ([EML1-ABL1 Is Activated by Coiled-Coil-Mediated Oligomerization and Induces T-Cell Acute Lymphoblastic Leukemia or Myeloproliferative Disease in a Mouse Bone Marrow Transplant Model.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745902/)). An EML1::ABL1 fusion from a T-ALL with cryptic t(9;14) activated ERK and STAT5 and supported growth-factor independence in Ba/F3 cells. Removing the EML1 coiled-coil domain impaired transformation. ([Fusion of EML1 to ABL1 in T-cell acute lymphoblastic leukemia with cryptic t(9;14)(q34;q32).](https://pubmed.ncbi.nlm.nih.gov/15713800)).
 
 ## EP300::VGLL3
 
@@ -2832,23 +2832,23 @@ ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genename
 
 ## ESR1::NCOA2
 
-**Tumor scope:** Uterine tumor resembling ovarian sex cord tumor.
+**Tumor scope:** Uterine tumor resembling ovarian sex cord tumor; Uterine neoplasm with adenosarcoma-like morphology.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). ESR1::NCOA2 was found in three tumors in the molecular UTROSCT cohort. This is a uterine diagnostic association, not evidence that breast-cancer endocrine treatment results apply to this pair. ([Uterine Tumor Resembling Ovarian Sex Cord Tumor (UTROSCT): A Morphologic and Molecular Study of 26 Cases Confirms Recurrent NCOA1-3 Rearrangement.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8223168/)).
+ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). ESR1::NCOA2 was found in three tumors in the molecular UTROSCT cohort. This is a uterine diagnostic association, not evidence that breast-cancer endocrine treatment results apply to this pair. ([Uterine Tumor Resembling Ovarian Sex Cord Tumor (UTROSCT): A Morphologic and Molecular Study of 26 Cases Confirms Recurrent NCOA1-3 Rearrangement.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8223168/)). An in-frame ESR1::NCOA2 fusion was found in one of 12 uterine neoplasms with adenosarcoma-like morphology. The series described phyllodiform growth, Müllerian glands and periglandular stromal condensation as useful findings when distinguishing tumors with sex cord-like elements from conventional UTROSCT. ([ESR1::NCOA2/3 fusions in uterine neoplasms with adenosarcoma-like morphology: clinicopathologic and molecular features of 12 cases and review of the literature.](https://pubmed.ncbi.nlm.nih.gov/41555057)).
 
 ## ESR1::NCOA3
 
-**Tumor scope:** Uterine tumor resembling ovarian sex cord tumor.
+**Tumor scope:** Uterine tumor resembling ovarian sex cord tumor; Uterine neoplasm with adenosarcoma-like morphology.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA3 encodes nuclear receptor coactivator 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ESR1::NCOA3 was the most common fusion in the tested UTROSCT series, present in nine of 22 molecularly evaluable tumors. Fusion detection supports the tumor association without establishing a specific systemic therapy. ([Uterine Tumor Resembling Ovarian Sex Cord Tumor (UTROSCT): A Morphologic and Molecular Study of 26 Cases Confirms Recurrent NCOA1-3 Rearrangement.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8223168/)).
+ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA3 encodes nuclear receptor coactivator 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ESR1::NCOA3 was the most common fusion in the tested UTROSCT series, present in nine of 22 molecularly evaluable tumors. Fusion detection supports the tumor association without establishing a specific systemic therapy. ([Uterine Tumor Resembling Ovarian Sex Cord Tumor (UTROSCT): A Morphologic and Molecular Study of 26 Cases Confirms Recurrent NCOA1-3 Rearrangement.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8223168/)). An in-frame ESR1::NCOA3 fusion was found in ten of 12 uterine neoplasms with adenosarcoma-like morphology. The series described phyllodiform growth, Müllerian glands and periglandular stromal condensation as useful findings when distinguishing tumors with sex cord-like elements from conventional UTROSCT. ([ESR1::NCOA2/3 fusions in uterine neoplasms with adenosarcoma-like morphology: clinicopathologic and molecular features of 12 cases and review of the literature.](https://pubmed.ncbi.nlm.nih.gov/41555057)).
 
 ## ESR1::YAP1
 
@@ -2858,7 +2858,7 @@ ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genename
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10413)). ESR1::YAP1 was characterized in a breast-cancer-derived xenograft, with protein-level confirmation and experimental estrogen-independent growth. Model endocrine resistance is not an approved exact-pair treatment indication. ([Endocrine-therapy-resistant ESR1 variants revealed by genomic characterization of breast-cancer-derived xenografts.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3881975/)).
+ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). YAP1 encodes a transcriptional coactivator regulated by Hippo signaling. ([YAP1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10413)). ESR1::YAP1 was characterized in a breast-cancer-derived xenograft, with protein-level confirmation and experimental estrogen-independent growth. Model endocrine resistance is not an approved exact-pair treatment indication. ([Endocrine-therapy-resistant ESR1 variants revealed by genomic characterization of breast-cancer-derived xenografts.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3881975/)). An ESR1 exon 6 to YAP1 fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition. ([Functional Annotation of ESR1 Gene Fusions in Estrogen Receptor-Positive Breast Cancer.](https://pubmed.ncbi.nlm.nih.gov/30089255)).
 
 ## ETV3::NCOA2
 
@@ -2882,13 +2882,13 @@ ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal olig
 
 ## EWSR1::BEND2
 
-**Tumor scope:** Astroblastoma-like glioma with EWSR1::BEND2 fusion.
+**Tumor scope:** Astroblastoma-like glioma with EWSR1::BEND2 fusion; Fenestrating adenocarcinoma of salivary gland type.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). BEND2 encodes a BEN-domain protein implicated in transcriptional regulation. ([BEND2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/139105)). EWSR1::BEND2 was characterized by sequencing and methylation profiling in four astroblastoma-like gliomas, including brainstem and spinal tumors. These tumors lack an MN1 fusion and should not automatically be labeled MN1-altered. ([EWSR1-BEND2 fusion defines an epigenetically distinct subtype of astroblastoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8732961/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). BEND2 encodes a BEN-domain protein implicated in transcriptional regulation. ([BEND2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/139105)). EWSR1::BEND2 was characterized by sequencing and methylation profiling in four astroblastoma-like gliomas, including brainstem and spinal tumors. These tumors lack an MN1 fusion and should not automatically be labeled MN1-altered. ([EWSR1-BEND2 fusion defines an epigenetically distinct subtype of astroblastoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8732961/)). A salivary gland tumor series identified EWSR1::BEND2 in fenestrating adenocarcinomas with a predilection for the pharynx. These tumors establish an epithelial disease setting for the fusion. ([Fenestrating adenocarcinoma: a salivary gland cancer with EWSR1::BEND2](https://pubmed.ncbi.nlm.nih.gov/41128545/)).
 
 ## EWSR1::CREB3L2
 
@@ -2938,17 +2938,17 @@ EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate tr
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). PBX3 encodes PBX homeobox 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::PBX3 was identified by RNA sequencing and confirmed with RT-PCR, FISH and genomic junction testing in a myoepithelial tumor. This is a diagnostic molecular association rather than a treatment-selection biomarker. ([EWSR1-PBX3: a novel gene fusion in myoepithelial tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4268355/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). PBX3 encodes PBX homeobox 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::PBX3 was identified by RNA sequencing and confirmed with RT-PCR, FISH and genomic junction testing in a myoepithelial tumor. This is a diagnostic molecular association rather than a treatment-selection biomarker. ([EWSR1-PBX3: a novel gene fusion in myoepithelial tumors.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4268355/)). The discovery series identified EWSR1::PBX3 in three myoepithelial tumors, including two intraosseous tumors. The index tibial tumor was confirmed by RNA sequencing and RT-PCR. ([EWSR1-PBX3: a novel gene fusion in myoepithelial tumors.](https://pubmed.ncbi.nlm.nih.gov/25231231)).
 
 ## EWSR1::PLAGL1
 
-**Tumor scope:** EWSR1::PLAGL1-rearranged intracranial tumor.
+**Tumor scope:** EWSR1::PLAGL1-rearranged intracranial tumor; PLAGL1-fusion-positive neuroepithelial tumor.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). PLAGL1 encodes PLAG1 like zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::PLAGL1 was confirmed by sequencing and supportive EWSR1 FISH in a recurrent intracranial tumor. The reported biphasic epithelioid features illustrate morphologic diversity within this rare category. ([Rare Recurrent EWSR1-PLAGL1 Rearranged Intracranial Tumor With Biphasic Epithelioid Differentiation: One Case Report With Literature Review.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9329790/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). PLAGL1 encodes PLAG1 like zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::PLAGL1 was confirmed by sequencing and supportive EWSR1 FISH in a recurrent intracranial tumor. The reported biphasic epithelioid features illustrate morphologic diversity within this rare category. ([Rare Recurrent EWSR1-PLAGL1 Rearranged Intracranial Tumor With Biphasic Epithelioid Differentiation: One Case Report With Literature Review.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9329790/)). EWSR1::PLAGL1 was the most frequent fusion in a distinct supratentorial neuroepithelial methylation group, occurring in 13 of the 20 tumors assessed by RNA sequencing. ([Recurrent fusions in PLAGL1 define a distinct subset of pediatric-type supratentorial neuroepithelial tumors.](https://pubmed.ncbi.nlm.nih.gov/34355256)).
 
 ## EWSR1::SMAD3
 
@@ -2978,7 +2978,7 @@ EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate tr
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). ZNF444 encodes zinc finger protein 444. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::ZNF444 was documented as a rare fusion in the molecular myoepithelial tumor cohort. The study separates the exact partner from other EWSR1-associated myoepithelial tumor subgroups. ([EWSR1-POU5F1 fusion in soft tissue myoepithelial tumors. A molecular analysis of sixty-six cases, including soft tissue, bone, and visceral lesions, showing common involvement of the EWSR1 gene.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3540416/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). ZNF444 encodes zinc finger protein 444. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::ZNF444 was documented as a rare fusion in the molecular myoepithelial tumor cohort. The study separates the exact partner from other EWSR1-associated myoepithelial tumor subgroups. ([EWSR1-POU5F1 fusion in soft tissue myoepithelial tumors. A molecular analysis of sixty-six cases, including soft tissue, bone, and visceral lesions, showing common involvement of the EWSR1 gene.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3540416/)). The original EWSR1::ZNF444 case was a soft-tissue myoepithelial carcinoma with a sampled lung metastasis. Molecular analysis resolved EWSR1 as the 5′ partner and ZNF444 as the 3′ partner. ([t(19;22)(q13;q12) Translocation leading to the novel fusion gene EWSR1-ZNF444 in soft tissue myoepithelial carcinoma.](https://pubmed.ncbi.nlm.nih.gov/19760602)).
 
 ## FGFR1::HOOK3
 
@@ -3042,13 +3042,13 @@ FN1 encodes fibronectin, an extracellular-matrix adhesion protein. ([FN1 — NCB
 
 ## FUS::CREM
 
-**Tumor scope:** Intra-abdominal malignant epithelioid mesenchymal neoplasm.
+**Tumor scope:** Intra-abdominal malignant epithelioid mesenchymal neoplasm; Intracranial mesenchymal tumor with FET::CREB fusion.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). CREM encodes cAMP responsive element modulator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FUS::CREM was identified by targeted RNA sequencing with supportive FUS FISH in a mesenteric malignant epithelioid neoplasm. The association does not assign the tumor to every other FET::CREB-family entity. ([Intra-abdominal EWSR1/FUS-CREM-rearranged malignant epithelioid neoplasms: two cases of an emerging aggressive entity with emphasis on misleading immunophenotype.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8986664/)).
+FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). CREM encodes cAMP responsive element modulator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FUS::CREM was identified by targeted RNA sequencing with supportive FUS FISH in a mesenteric malignant epithelioid neoplasm. The association does not assign the tumor to every other FET::CREB-family entity. ([Intra-abdominal EWSR1/FUS-CREM-rearranged malignant epithelioid neoplasms: two cases of an emerging aggressive entity with emphasis on misleading immunophenotype.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8986664/)). An integrated intracranial mesenchymal tumor series identified FUS::CREM in 3 of 65 tumors with documented fusion partners. These counts describe the typed tumors in that series. ([Intracranial mesenchymal tumor, FET::CREB fusion-positive: An integrative analysis of 81 cases.](https://pubmed.ncbi.nlm.nih.gov/41569358)).
 
 ## FUS::TFCP2
 
@@ -3158,27 +3158,27 @@ KMT2D encodes lysine methyltransferase 2D. ([HGNC identity snapshot](https://www
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. ([MALAT1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/378938)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MALAT1/GLI1 rearrangement was supported by molecular investigation of an epithelioid mesenchymal tumor. MALAT1 is a noncoding partner; the event should not automatically be described as a fusion of two protein-coding genes. ([A Distinct Malignant Epithelioid Neoplasm With GLI1 Gene Rearrangements, Frequent S100 Protein Expression, and Metastatic Potential: Expanding the Spectrum of Pathologic Entities With ACTB/MALAT1/PTCH1-GLI1 Fusions.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5844813/)).
+MALAT1 produces a long noncoding RNA involved in nuclear RNA organization and gene regulation. ([MALAT1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/378938)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MALAT1/GLI1 rearrangement was supported by molecular investigation of an epithelioid mesenchymal tumor. MALAT1 is a noncoding partner; the event should not automatically be described as a fusion of two protein-coding genes. ([A Distinct Malignant Epithelioid Neoplasm With GLI1 Gene Rearrangements, Frequent S100 Protein Expression, and Metastatic Potential: Expanding the Spectrum of Pathologic Entities With ACTB/MALAT1/PTCH1-GLI1 Fusions.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5844813/)). Reporter and transcript-start mapping experiments identified promoter activity supplied by MALAT1. The resulting truncated GLI1 localized to the nucleus and increased Hedgehog target-gene expression in the tested cells. ([MALAT1 functions as a transcriptional promoter of MALAT1::GLI1 fusion for truncated GLI1 protein expression in cancer.](https://pubmed.ncbi.nlm.nih.gov/37165307)).
 
 ## MEIS1::NCOA2
 
-**Tumor scope:** Primitive spindle cell sarcoma of the kidney.
+**Tumor scope:** Primitive spindle cell sarcoma of the kidney; MEIS1-rearranged sarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MEIS1 encodes Meis homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). MEIS1::NCOA2 was validated in primitive renal spindle cell sarcomas in the study. This renal association is separated from reports involving skeletal rhabdomyosarcoma and other NCOA2 partners. ([Novel MEIS1-NCOA2 Gene Fusions Define a Distinct Primitive Spindle Cell Sarcoma of the Kidney.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6719684/)).
+MEIS1 encodes Meis homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). MEIS1::NCOA2 was validated in primitive renal spindle cell sarcomas in the study. This renal association is separated from reports involving skeletal rhabdomyosarcoma and other NCOA2 partners. ([Novel MEIS1-NCOA2 Gene Fusions Define a Distinct Primitive Spindle Cell Sarcoma of the Kidney.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6719684/)). A multi-institutional MEIS1-rearranged sarcoma series identified MEIS1::NCOA2 in 16 of 20 tumors. The study evaluated outcomes by methylation and copy-number subgroup. ([Integrated Clinicopathologic and Multiomic Profiling Reveals MEIS1-Rearranged Sarcoma as a Distinct Entity With 2 Prognostic Subgroups.](https://www.sciencedirect.com/science/article/pii/S0893395226000840)).
 
 ## MGA::NUTM1
 
-**Tumor scope:** High-grade spindle cell sarcoma with MGA::NUTM1 fusion.
+**Tumor scope:** High-grade spindle cell sarcoma with MGA::NUTM1 fusion; MAD::NUT fusion sarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MGA encodes MAX dimerization protein MGA. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma. ([A recurrent novel <i>MGA-NUTM1</i> fusion identifies a new subtype of high-grade spindle cell sarcoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6318763/)).
+MGA encodes MAX dimerization protein MGA. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MGA::NUTM1 was characterized by genomic and transcript sequencing in high-grade spindle cell sarcoma. NUTM1 rearrangement alone does not identify a tumor as conventional NUT carcinoma. ([A recurrent novel <i>MGA-NUTM1</i> fusion identifies a new subtype of high-grade spindle cell sarcoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6318763/)). A clinicopathologic series identified MGA::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner. ([MAD::NUT Fusion Sarcoma: A Sarcoma Class With NUTM1, NUTM2A, and NUTM2G Fusions and Possibly Distinctive Subtypes.](https://pubmed.ncbi.nlm.nih.gov/39921028)).
 
 ## MIR143::NOTCH2
 
@@ -3192,13 +3192,13 @@ MIR143 is the approved microRNA 143 locus. ([HGNC identity snapshot](https://www
 
 ## MXD4::NUTM1
 
-**Tumor scope:** Ovarian undifferentiated small round cell sarcoma.
+**Tumor scope:** Ovarian undifferentiated small round cell sarcoma; MAD::NUT fusion sarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MXD4 encodes MAX dimerization protein 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment. ([Novel MXD4-NUTM1 fusion transcript identified in primary ovarian undifferentiated small round cell sarcoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6221051/)).
+MXD4 encodes MAX dimerization protein 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MXD4::NUTM1 was confirmed by RT-PCR and sequencing in an ovarian undifferentiated small round cell sarcoma. The report does not establish a fusion-selected approved treatment. ([Novel MXD4-NUTM1 fusion transcript identified in primary ovarian undifferentiated small round cell sarcoma.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6221051/)). A clinicopathologic series identified MXD4::NUTM1 in 2 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner. ([MAD::NUT Fusion Sarcoma: A Sarcoma Class With NUTM1, NUTM2A, and NUTM2G Fusions and Possibly Distinctive Subtypes.](https://pubmed.ncbi.nlm.nih.gov/39921028)).
 
 ## MYH9::USP6
 
@@ -3222,13 +3222,13 @@ PHF1 encodes a Polycomb-associated protein involved in transcriptional repressio
 
 ## PTCH1::GLI1
 
-**Tumor scope:** GLI1-rearranged mesenchymal neoplasm.
+**Tumor scope:** GLI1-rearranged mesenchymal neoplasm; Renal GLI1-altered mesenchymal tumor.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PTCH1 encodes patched 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PTCH1::GLI1 was identified by targeted RNA sequencing and corroborated by FISH in a mesenchymal tumor. This is a rearrangement and is distinct from an isolated PTCH1 loss-of-function mutation. ([A Distinct Malignant Epithelioid Neoplasm With GLI1 Gene Rearrangements, Frequent S100 Protein Expression, and Metastatic Potential: Expanding the Spectrum of Pathologic Entities With ACTB/MALAT1/PTCH1-GLI1 Fusions.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5844813/)).
+PTCH1 encodes patched 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLI1 encodes GLI family zinc finger 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PTCH1::GLI1 was identified by targeted RNA sequencing and corroborated by FISH in a mesenchymal tumor. This is a rearrangement and is distinct from an isolated PTCH1 loss-of-function mutation. ([A Distinct Malignant Epithelioid Neoplasm With GLI1 Gene Rearrangements, Frequent S100 Protein Expression, and Metastatic Potential: Expanding the Spectrum of Pathologic Entities With ACTB/MALAT1/PTCH1-GLI1 Fusions.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5844813/)). A molecularly confirmed primary renal mesenchymal tumor carried PTCH1::GLI1, extending the reported anatomic spectrum of this pair. ([Primary GLI1-altered mesenchymal tumor in the kidney with PTCH1-GLI1 gene fusion: case report and literature review.](https://pubmed.ncbi.nlm.nih.gov/43073954)).
 
 ## RREB1::MRTFB
 
@@ -3248,7 +3248,7 @@ RREB1 encodes ras responsive element binding protein 1. ([HGNC identity snapshot
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ICA1L encodes islet cell autoantigen 1 like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SRF::ICA1L was identified in cellular myoid neoplasms in the molecular series. These lesions show a partial smooth-muscle phenotype and are not assigned uniformly benign behavior from fusion identity alone. ([Novel SRF-ICA1L Fusions in Cellular Myoid Neoplasms With Potential For Malignant Behavior.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6904430/)).
+SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ICA1L encodes islet cell autoantigen 1 like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SRF::ICA1L was identified in cellular myoid neoplasms in the molecular series. These lesions show a partial smooth-muscle phenotype and are not assigned uniformly benign behavior from fusion identity alone. ([Novel SRF-ICA1L Fusions in Cellular Myoid Neoplasms With Potential For Malignant Behavior.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6904430/)). SRF::ICA1L activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The study identified a cryptic transactivation domain in ICA1L. ([SRF fusion oncogenes encode constitutively activated chimeric transcription factors in myoid soft tissue tumors.](https://pubmed.ncbi.nlm.nih.gov/43058344)).
 
 ## SRF::NCOA2
 
@@ -3258,7 +3258,7 @@ SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenam
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). SRF::NCOA2 was confirmed in an infantile spindle cell rhabdomyosarcoma and its derived cell line. Cell-line drug experiments do not constitute established patient treatment efficacy for this exact pair. ([Establishment and Characterization of a Cell Line (S-RMS1) Derived from an Infantile Spindle Cell Rhabdomyosarcoma with <i>SRF-NCOA2</i> Fusion Transcript.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8196948/)).
+SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). SRF::NCOA2 was confirmed in an infantile spindle cell rhabdomyosarcoma and its derived cell line. Cell-line drug experiments do not constitute established patient treatment efficacy for this exact pair. ([Establishment and Characterization of a Cell Line (S-RMS1) Derived from an Infantile Spindle Cell Rhabdomyosarcoma with <i>SRF-NCOA2</i> Fusion Transcript.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8196948/)). RNA and confirmatory RT-PCR identified an SRF exon 6 to NCOA2 exon 12 junction in a posterior-neck spindle cell rhabdomyosarcoma in a seven-month-old child. ([Recurrent NCOA2 gene rearrangements in congenital/infantile spindle cell rhabdomyosarcoma.](https://pubmed.ncbi.nlm.nih.gov/23463663)).
 
 ## SRF::RELA
 
@@ -3268,7 +3268,7 @@ SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenam
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RELA encodes p65, a transcriptional subunit of the NF-kappaB complex. ([RELA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5970)). SRF::RELA was detected by RNA sequencing and validated by RT-PCR and FISH in cellular myofibroma/myopericytoma. The molecularly defined myoid tumor association is distinct from RELA-rearranged ependymoma. ([Recurrent SRF-RELA Fusions Define a Novel Subset of Cellular Myofibroma/Myopericytoma: A Potential Diagnostic Pitfall With Sarcomas With Myogenic Differentiation.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5391281/)).
+SRF encodes serum response factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RELA encodes p65, a transcriptional subunit of the NF-kappaB complex. ([RELA — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5970)). SRF::RELA was detected by RNA sequencing and validated by RT-PCR and FISH in cellular myofibroma/myopericytoma. The molecularly defined myoid tumor association is distinct from RELA-rearranged ependymoma. ([Recurrent SRF-RELA Fusions Define a Novel Subset of Cellular Myofibroma/Myopericytoma: A Potential Diagnostic Pitfall With Sarcomas With Myogenic Differentiation.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5391281/)). SRF::RELA activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The RELA partner supplied a transactivation domain. ([SRF fusion oncogenes encode constitutively activated chimeric transcription factors in myoid soft tissue tumors.](https://pubmed.ncbi.nlm.nih.gov/43058344)).
 
 ## SS18::ZBTB7A
 
@@ -3298,7 +3298,7 @@ TCF12 encodes transcription factor 12. ([HGNC identity snapshot](https://www.gen
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-TRIM27 encodes tripartite motif containing 27. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). TRIM27::RET was documented in the molecular thyroid carcinoma cohort. This occurrence evidence does not establish exact-pair treatment outcomes in thyroid or salivary intraductal carcinoma. ([Clinicopathologic features of kinase fusion-related thyroid carcinomas: an integrative analysis with molecular characterization.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7688509/)).
+TRIM27 encodes tripartite motif containing 27. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ([RET — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5979)). TRIM27::RET was documented in the molecular thyroid carcinoma cohort. This occurrence evidence does not establish exact-pair treatment outcomes in thyroid or salivary intraductal carcinoma. ([Clinicopathologic features of kinase fusion-related thyroid carcinomas: an integrative analysis with molecular characterization.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7688509/)). The thyroid carcinoma series documented a TRIM27 exon 3 to RET exon 12 junction in case 61. The patient developed lung recurrence. ([Clinicopathologic features of kinase fusion-related thyroid carcinomas](https://uscap.org/wp-content/uploads/2022/09/2021_Clinicopathologic-features-of-kinase-fusion-related-thyroid-carcinomas-an-integrative-analysis-with-molecular-characterization.pdf)).
 
 ## TRPS1::PLAG1
 
@@ -3402,13 +3402,13 @@ MNX1 encodes motor neuron and pancreas homeobox 1. ([HGNC identity snapshot](htt
 
 ## MXI1::NUTM1
 
-**Tumor scope:** MXI1::NUTM1-rearranged abdominopelvic neoplasm.
+**Tumor scope:** MXI1::NUTM1-rearranged abdominopelvic neoplasm; MAD::NUT fusion sarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-MXI1 encodes MAX interactor 1, dimerization protein. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MXI1::NUTM1 was identified by sequencing in a NUT-positive abdominopelvic neoplasm despite negative NUT break-apart FISH. Its lineage classification requires the morphologic and immunophenotypic findings, rather than fusion identity alone. ([Case report: NUT carcinoma with MXI1::NUTM1 fusion characterized by abdominopelvic lesions and ovarian masses in a middle-aged female.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890191/)).
+MXI1 encodes MAX interactor 1, dimerization protein. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). MXI1::NUTM1 was identified by sequencing in a NUT-positive abdominopelvic neoplasm despite negative NUT break-apart FISH. Its lineage classification requires the morphologic and immunophenotypic findings, rather than fusion identity alone. ([Case report: NUT carcinoma with MXI1::NUTM1 fusion characterized by abdominopelvic lesions and ovarian masses in a middle-aged female.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890191/)). A clinicopathologic series identified MXI1::NUTM1 in 5 of nine NUTM1-positive sarcomas within the MAD::NUT group. The study classified the cohort by integrated morphology and fusion partner. ([MAD::NUT Fusion Sarcoma: A Sarcoma Class With NUTM1, NUTM2A, and NUTM2G Fusions and Possibly Distinctive Subtypes.](https://pubmed.ncbi.nlm.nih.gov/39921028)).
 
 ## NPM1::TYK2
 
@@ -3438,7 +3438,7 @@ NR4A3 encodes an orphan nuclear-receptor transcription factor. ([NR4A3 — NCBI 
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PAX8 encodes paired box 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLIS3 encodes GLIS family zinc finger 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication. ([PAX8-GLIS3 gene fusion is a pathognomonic genetic alteration of hyalinizing trabecular tumors of the thyroid.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442035/)).
+PAX8 encodes paired box 8. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). GLIS3 encodes GLIS family zinc finger 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX8::GLIS3 was confirmed in the discovery and validation hyalinizing trabecular thyroid tumor cohorts using RNA sequencing, RT-PCR and/or FISH. This supports the diagnostic association without establishing a treatment-selection indication. ([PAX8-GLIS3 gene fusion is a pathognomonic genetic alteration of hyalinizing trabecular tumors of the thyroid.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442035/)). GLIS fusion-positive hyalinizing trabecular tumors showed increased GLIS expression, extracellular matrix gene expression and collagen deposition in the discovery study. PAX8::GLIS3 predominated among the GLIS fusions. ([GLIS Rearrangement is a Genomic Hallmark of Hyalinizing Trabecular Tumor of the Thyroid Gland.](https://pubmed.ncbi.nlm.nih.gov/30648929)).
 
 ## PLAGL1::EP300
 
@@ -3528,7 +3528,7 @@ TEAD1 encodes TEA domain transcription factor 1. ([HGNC identity snapshot](https
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-THADA encodes THADA armadillo repeat containing. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). THADA/IGF2BP3 alterations were reported in thyroid nodules with follicular-patterned histology, including NIFTP and malignancy. The finding is not by itself a diagnosis of invasive carcinoma or an established treatment biomarker. ([The Difference in Clinical Behavior of Gene Fusions Involving <i>RET/PTC</i> Fusions and <i>THADA/IGF2BP3</i> Fusions in Thyroid Nodules.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10340223/)).
+THADA encodes THADA armadillo repeat containing. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). IGF2BP3 encodes insulin like growth factor 2 mRNA binding protein 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). THADA/IGF2BP3 alterations were reported in thyroid nodules with follicular-patterned histology, including NIFTP and malignancy. The finding is not by itself a diagnosis of invasive carcinoma or an established treatment biomarker. ([The Difference in Clinical Behavior of Gene Fusions Involving <i>RET/PTC</i> Fusions and <i>THADA/IGF2BP3</i> Fusions in Thyroid Nodules.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10340223/)). In the thyroid fusion study, rearrangements placed IGF2BP3 under regulatory influence from THADA. The study linked increased IGF2BP3 with increased IGF2 and IGF1R pathway signaling in experimental systems. ([THADA fusion is a mechanism of IGF2BP3 activation and IGF1R signaling in thyroid cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5338560)).
 
 ## TRIM33::RET
 
@@ -3568,7 +3568,7 @@ ZEB2 encodes zinc finger E-box binding homeobox 2. ([HGNC identity snapshot](htt
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PCDH11X encodes protocadherin 11 X-linked. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment. ([Functional Annotation of ESR1 Gene Fusions in Estrogen Receptor-Positive Breast Cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6171747/)).
+ESR1 encodes estrogen receptor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PCDH11X encodes protocadherin 11 X-linked. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment. ([Functional Annotation of ESR1 Gene Fusions in Estrogen Receptor-Positive Breast Cancer.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6171747/)). An ESR1 exon 6 to PCDH11X fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition. ([Functional Annotation of ESR1 Gene Fusions in Estrogen Receptor-Positive Breast Cancer.](https://pubmed.ncbi.nlm.nih.gov/30089255)).
 
 ## ZFP64::NCOA2
 
@@ -3608,7 +3608,7 @@ CREB3L2 encodes a bZIP transcriptional activator. ([CREB3L2 — NCBI Gene](https
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-CITED2 encodes a transcriptional cofactor that interacts with CBP/p300. ([CITED2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10370)). PRDM10 encodes PR/SET domain 10. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker. ([Overlapping morphological, immunohistochemical and genetic features of superficial CD34-positive fibroblastic tumor and PRDM10-rearranged soft tissue tumor](https://www.nature.com/articles/s41379-021-00991-8)).
+CITED2 encodes a transcriptional cofactor that interacts with CBP/p300. ([CITED2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10370)). PRDM10 encodes PR/SET domain 10. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). CITED2::PRDM10 was detected in the molecular study of PRDM10-rearranged soft tissue tumors and superficial CD34-positive fibroblastic tumors. The exact partner supports a molecular association, interpreted with morphology, rather than an established treatment biomarker. ([Overlapping morphological, immunohistochemical and genetic features of superficial CD34-positive fibroblastic tumor and PRDM10-rearranged soft tissue tumor](https://www.nature.com/articles/s41379-021-00991-8)). A superficial CD34-positive fibroblastic tumor with CITED2::PRDM10 developed a rib metastasis after resection. This individual case documents metastatic potential within the reported diagnostic spectrum. ([Superficial CD34-positive fibroblastic tumor with locoregional metastasis: a case report.](https://pubmed.ncbi.nlm.nih.gov/41114795)).
 
 ## MED12::PRDM10
 
@@ -3704,13 +3704,13 @@ EIF3E encodes eukaryotic translation initiation factor 3 subunit E. ([HGNC ident
 
 ## PTPRK::RSPO3
 
-**Tumor scope:** Colorectal carcinoma.
+**Tumor scope:** Colorectal carcinoma; Small intestinal adenocarcinoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PTPRK encodes protein tyrosine phosphatase receptor type K. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RSPO3 encodes R-spondin 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study. ([Seshagiri et al. (2012), recurrent R-spondin fusions in colon cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/)).
+PTPRK encodes protein tyrosine phosphatase receptor type K. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). RSPO3 encodes R-spondin 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PTPRK::RSPO3 was identified and junction-validated in colon tumors with increased RSPO3 expression. Conditioned medium from the tested fusion construct enhanced Wnt-reporter signaling; no approved fusion-selected treatment is established by this study. ([Seshagiri et al. (2012), recurrent R-spondin fusions in colon cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690621/)). A series identified PTPRK exon 1 to RSPO3 exon 2 in five of 115 profiled small intestinal adenocarcinomas, including four jejunal and one duodenal tumor. ([Small Intestinal Adenocarcinoma With PTPRK::RSPO3 Fusion: Clinicopathologic Characteristics, Molecular Landscape, and Disease Outcome of Five Patients.](https://pubmed.ncbi.nlm.nih.gov/43042555)).
 
 ## ACIN1::NUTM1
 
@@ -3720,17 +3720,17 @@ PTPRK encodes protein tyrosine phosphatase receptor type K. ([HGNC identity snap
 
 **Clinical treatment classification:** other supported. Primary evidence supports the reported transcript structure in infant B-lymphoblastic leukemia.
 
-ACIN1 encodes apoptotic chromatin condensation inducer 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain. ([Cryptic recurrent ACIN1–NUTM1 fusions in non-KMT2A-rearranged infant acute lymphoblastic leukemia](https://pubmed.ncbi.nlm.nih.gov/31515871/)).
+ACIN1 encodes apoptotic chromatin condensation inducer 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). ACIN1::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In two infants with B-lymphoblastic leukemia lacking a KMT2A rearrangement, ACIN1::NUTM1 arose from cryptic rearrangements. The reported transcripts joined ACIN1 exon 3 or 4 to NUTM1 exon 3, retaining the ACIN1 SAP DNA-binding domain. ([Cryptic recurrent ACIN1–NUTM1 fusions in non-KMT2A-rearranged infant acute lymphoblastic leukemia](https://pubmed.ncbi.nlm.nih.gov/31515871/)). An infant ALL cell line carrying ACIN1::NUTM1 and a separate fusion-inducible ALL model both showed increased HOXA9, HOXA10, SKIDA1 and BMI1 expression. The inducible system links these transcriptional changes to the fusion. ([A characteristic gene expression profile regulated by ACIN1::NUTM1 fusion in a newly identified infant leukaemic cell line and an ACIN1::NUTM1-inducible model.](https://pubmed.ncbi.nlm.nih.gov/40884014)).
 
 ## AFAP1::NTRK2
 
-**Tumor scope:** Pediatric low-grade glioma; Lower-grade glioma (TCGA study category).
+**Tumor scope:** Pediatric low-grade glioma; Lower-grade glioma (TCGA study category); Glioma.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-AFAP1 encodes actin filament associated protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)).
+AFAP1 encodes actin filament associated protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). AFAP1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AFAP1::NTRK2 was reported in Lower-grade glioma (TCGA study category) specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). A Canadian diagnostic series reported AFAP1::NTRK2 in a glioma that also carried BRAF p.V600E. The co-occurring alteration is case-specific. ([Prevalence of NTRK Fusions in Canadian Solid Tumour Cancer Patients.](https://pubmed.ncbi.nlm.nih.gov/36194351)).
 
 ## AGK::BRAF
 
@@ -3740,7 +3740,7 @@ AFAP1 encodes actin filament associated protein 1. ([HGNC identity snapshot](htt
 
 **Clinical treatment classification:** limited clinical. Patient-level or limited clinical findings are retained, but the required exact-pair multi-patient evidence plus matching established indication was not verified.
 
-AGK encodes acylglycerol kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells. ([Ricarte-Filho et al. (2013), kinase fusions in radiation-associated thyroid cancer](https://www.jci.org/articles/view/69766)). AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study. ([Vojnic et al. (2019), acquired BRAF fusions and EGFR-inhibitor resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486868/)). In a predominantly sporadic pediatric papillary thyroid carcinoma cohort, AGK::BRAF was detected in 19% and was associated with younger age and distant metastasis. This was an association within the study cohort. ([AGK-BRAF is associated with distant metastasis and younger age in pediatric papillary thyroid carcinoma](https://pubmed.ncbi.nlm.nih.gov/30924609/)).
+AGK encodes acylglycerol kinase. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. ([BRAF — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/673)). AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. ([Stransky et al. (2014), landscape of kinase fusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/)). AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. ([Ross et al., distribution of BRAF fusions in solid tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049644/)). The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells. ([Ricarte-Filho et al. (2013), kinase fusions in radiation-associated thyroid cancer](https://www.jci.org/articles/view/69766)). AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study. ([Vojnic et al. (2019), acquired BRAF fusions and EGFR-inhibitor resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486868/)). In a predominantly sporadic pediatric papillary thyroid carcinoma cohort, AGK::BRAF was detected in 19% and was associated with younger age and distant metastasis. This was an association within the study cohort. ([AGK-BRAF is associated with distant metastasis and younger age in pediatric papillary thyroid carcinoma](https://pubmed.ncbi.nlm.nih.gov/30924609/)). In the PCCL3 thyroid-cell model, AGK::BRAF increased MEK and ERK phosphorylation and reduced sodium–iodide symporter expression and iodide uptake. The iodide-uptake finding is experimental. ([AGK::BRAF fusion activates MAPK signaling, promotes genomic instability, and reduces NIS expression in thyroid cancer cells.](https://pubmed.ncbi.nlm.nih.gov/42801159)).
 
 ## AKAP9::BRAF
 
@@ -3846,11 +3846,11 @@ BICD2 encodes BICD cargo adaptor 2. ([HGNC identity snapshot](https://www.genena
 
 **Tumor scope:** Pediatric B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-BRD9 encodes bromodomain containing 9. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). BRD9::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+BRD9 encodes bromodomain containing 9. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). BRD9::NUTM1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). Whole-transcriptome RNA sequencing identified BRD9::NUTM1 in one infant in a four-case NUTM1-rearranged B-ALL series. The predefined diagnostic RT-PCR panel lacked NUTM1 fusion targets. ([Clinical and molecular features of NUTM1-rearranged B-ALL in two infants and two children: a four-case series.](https://pubmed.ncbi.nlm.nih.gov/43044305)). BRD9::NUTM1 induced serially transplantable B-cell progenitor leukemia in vivo. The experimental leukemia resembled early B-lineage NUTM1-rearranged ALL. ([Comprehensive molecular and functional analysis of NUTM1-rearranged leukemia.](https://pubmed.ncbi.nlm.nih.gov/41460961)).
 
 ## BTBD1::NTRK3
 
@@ -3940,7 +3940,7 @@ CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](
 
 **Clinical treatment classification:** other supported. An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.
 
-CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23152)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). CIC::NUTM1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A clinicopathologic series of six CIC::NUTM1 sarcomas included primaries in the CNS, paravertebral soft tissue, epidural space and lung. This fusion supports a CIC-rearranged sarcoma in a compatible tumor and NUTM1 positivity alone does not determine lineage. ([Clinicopathologic Features of CIC-NUTM1 Sarcomas](https://pubmed.ncbi.nlm.nih.gov/30407212/)).
+CIC encodes capicua, an HMG-box transcriptional repressor. ([CIC — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23152)). NUTM1 encodes NUT family member 1. ([NUTM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/256646)). CIC::NUTM1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A clinicopathologic series of six CIC::NUTM1 sarcomas included primaries in the CNS, paravertebral soft tissue, epidural space and lung. This fusion supports a CIC-rearranged sarcoma in a compatible tumor and NUTM1 positivity alone does not determine lineage. ([Clinicopathologic Features of CIC-NUTM1 Sarcomas](https://pubmed.ncbi.nlm.nih.gov/30407212/)). In modeled cancers, CIC::NUTM1 regulated a transcriptional program that depended on a C-terminal NUTM1 functional region. ([Modeling of Capicua Family Fusion Oncoprotein-Driven Cancers Reveals Gene-Specific Functionality.](https://pubmed.ncbi.nlm.nih.gov/41575738)).
 
 ## CLIP1::ALK
 
@@ -4008,13 +4008,13 @@ DDX3Y encodes DEAD-box helicase 3 Y-linked. ([HGNC identity snapshot](https://ww
 
 ## DIAPH2::NTRK2
 
-**Tumor scope:** Pediatric low-grade glioma.
+**Tumor scope:** Pediatric low-grade glioma; NTRK2 fusion-positive glioneuronal neoplasm.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-DIAPH2 encodes diaphanous related formin 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). DIAPH2::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+DIAPH2 encodes diaphanous related formin 2. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). DIAPH2::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A kinase-fused glioneuronal neoplasm in the cIMPACT-NOW reporting example carried DIAPH2::NTRK2 and matched the GNT_KinF_A methylation class with high confidence. The integrated example was reported as NTRK2 fusion-positive glioneuronal neoplasm, not elsewhere classified. ([cIMPACT-NOW update 9: CNS tumor DNA methylation profiling recommendations](https://pure.amsterdamumc.nl/ws/portalfiles/portal/138550364/Cimpact-now-update-9.pdf)).
 
 ## EEF1G::ROS1
 
@@ -4074,7 +4074,7 @@ EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ([EP300 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2033)). ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). EP300::ETV6 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. ([EP300 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2033)). ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). EP300::ETV6 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In relapsed pediatric AML, RNA analysis detected an in-frame EP300 exon 1 to ETV6 exon 3 transcript alongside ETV6 exon 5 to EP300 exon 2. Together the transcripts supported an insertion involving ETV6 exons 3–5. ([ETV6 fusions from insertions of exons 3-5 in pediatric hematologic malignancies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10690910)).
 
 ## ERC2::RAF1
 
@@ -4110,11 +4110,11 @@ ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal olig
 
 **Tumor scope:** Pediatric acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). INO80D encodes INO80 complex subunit D. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ETV6::INO80D was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ([ETV6 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2120)). INO80D encodes INO80 complex subunit D. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ETV6::INO80D was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A reported ETV6::INO80D product retains the ETV6 SAM region. In the tested Ba/F3 assay, the fusion did not support IL-3-independent growth. ([Molecular characterization of PRKCE::ETV6 and reciprocal ETV6::INO80D](https://molcellped.springeropen.com/counter/pdf/10.1186/s40348-025-00208-x)).
 
 ## ETV6::SKAP1
 
@@ -4128,13 +4128,13 @@ ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal olig
 
 ## EWSR1::CREM
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Intracranial mesenchymal tumor with FET::CREB fusion.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). CREM encodes cAMP responsive element modulator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::CREM was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ([EWSR1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2130)). CREM encodes cAMP responsive element modulator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). EWSR1::CREM was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). An integrated intracranial mesenchymal tumor series identified EWSR1::CREM in 21 of 65 tumors with documented fusion partners. These counts describe the typed tumors in that series. ([Intracranial mesenchymal tumor, FET::CREB fusion-positive: An integrative analysis of 81 cases.](https://pubmed.ncbi.nlm.nih.gov/41569358)).
 
 ## EWSR1::ELF5
 
@@ -4158,13 +4158,13 @@ EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate tr
 
 ## FGFR2::CTNNA3
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified.
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Polymorphous low-grade neuroepithelial tumor of the young.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). CTNNA3 encodes catenin alpha 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR2::CTNNA3 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. ([FGFR2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2263)). CTNNA3 encodes catenin alpha 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FGFR2::CTNNA3 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). RNA sequencing identified an FGFR2::CTNNA3 transcript incorporating CTNNA3 exons 14–18 in a polymorphous low-grade neuroepithelial tumor of the young. The original report provides a molecularly characterized PLNTY association. ([Polymorphous low-grade neuroepithelial tumor of the young](https://pmc.ncbi.nlm.nih.gov/articles/pmid/27812792/)).
 
 ## FGFR2::SHTN1
 
@@ -4198,13 +4198,13 @@ FUS encodes an RNA-binding protein involved in RNA processing and transcriptiona
 
 ## FUS::NFATC2
 
-**Tumor scope:** Pediatric Ewing sarcoma.
+**Tumor scope:** Pediatric Ewing sarcoma; FUS::NFATC2-rearranged sarcoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). NFATC2 encodes a nuclear-factor-of-activated-T-cells transcription factor. ([NFATC2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4773)). FUS::NFATC2 was reported in specimens labeled as Pediatric Ewing sarcoma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+FUS encodes an RNA-binding protein involved in RNA processing and transcriptional regulation. ([FUS — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2521)). NFATC2 encodes a nuclear-factor-of-activated-T-cells transcription factor. ([NFATC2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4773)). FUS::NFATC2 was reported in specimens labeled as Pediatric Ewing sarcoma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A clinicopathologic series identified FUS::NFATC2 in seven osseous sarcomas. Lung metastases occurred in two of six patients with available follow-up. The study classifies these lesions within NFATC2-rearranged sarcoma. ([Sarcomas With EWSR1::NFATC2 and FUS::NFATC2 Gene Fusions Arising in Soft Tissue and Bone: A Clinicopathologic Study of 32 Cases Emphasizing Their Wide Morphologic and Clinical Spectrum.](https://pubmed.ncbi.nlm.nih.gov/42547032)).
 
 ## FYCO1::RAF1
 
@@ -4228,13 +4228,13 @@ GATA2 encodes a zinc-finger transcription factor required for hematopoietic stem
 
 ## GKAP1::NTRK2
 
-**Tumor scope:** Pediatric brain tumor, subtype unspecified; Glioblastoma (trial diagnosis).
+**Tumor scope:** Pediatric brain tumor, subtype unspecified; Glioblastoma (trial diagnosis); Pilocytic astrocytoma; NTRK fusion-positive solid tumors, histology unspecified.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** limited clinical. A single entrectinib trial patient has a response marker; larotrectinib Table 7 instead lists two SD and one PD among three GKAP1 patients. No drug-response transfer or multi-patient responding cohort cleared.
 
-GKAP1 encodes G kinase anchoring protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
+GKAP1 encodes G kinase anchoring protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). GKAP1::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The GKAP1::NTRK2 glioblastoma patient in STARTRK-NG has a confirmed objective-response marker on the entrectinib swimmer plot. That marker combines complete and partial responses, so this review does not assign a specific response category from that panel. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)). An eleven-year-old with a progressing, fusion-positive pilocytic astrocytoma had tumor growth arrest after starting larotrectinib. The report describes stabilization in this case. ([Discovery of a rare GKAP1-NTRK2 fusion in a pediatric low-grade glioma, leading to targeted treatment with TRK-inhibitor larotrectinib.](https://pubmed.ncbi.nlm.nih.gov/33820494)). In the FDA larotrectinib label efficacy table, three patients with GKAP1::NTRK2 had two stable disease results and one progressive disease result. This is the reported exact-partner subgroup. ([Vitrakvi prescribing information, FDA, section 14](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210861s012lbl.pdf)).
 
 ## GOLGB1::JAK2
 
@@ -4350,13 +4350,13 @@ JAKMIP2 encodes janus kinase and microtubule interacting protein 2. ([HGNC ident
 
 ## KANK1::NTRK2
 
-**Tumor scope:** Pediatric low-grade glioma; CNS ganglioneuroblastoma (trial diagnosis).
+**Tumor scope:** Pediatric low-grade glioma; CNS ganglioneuroblastoma (trial diagnosis); Brain pleomorphic xanthoastrocytoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** limited clinical. Patient-level or limited clinical findings are retained, but the required exact-pair multi-patient evidence plus matching established indication was not verified.
 
-KANK1 encodes KN motif and ankyrin repeat domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). KANK1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with KANK1::NTRK2 and CNS ganglioneuroblastoma (trial diagnosis) had a confirmed partial response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)).
+KANK1 encodes KN motif and ankyrin repeat domains 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. ([NTRK2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4915)). KANK1::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In STARTRK-NG, the patient with KANK1::NTRK2 and CNS ganglioneuroblastoma (trial diagnosis) had a confirmed partial response to entrectinib on blinded independent central review. This is a partner-specific trial observation, not a response rate for all tumors carrying this fusion. ([Desai et al. (2022), STARTRK-NG entrectinib trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9527518/)). A child with a recurrent disseminated CNS tumor carrying KANK1::NTRK2 had a sustained response to larotrectinib. Histology initially suggested anaplastic ependymoma, while DNA methylation was most consistent with pleomorphic xanthoastrocytoma. ([Durable response to larotrectinib in a child with recurrent disseminated CNS tumor and KANK1::NTRK2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8509924/)).
 
 ## KAT6A::NCOA2
 
@@ -4420,13 +4420,13 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 ## KMT2A::ACTN4
 
-**Tumor scope:** Pediatric acute myeloid leukemia.
+**Tumor scope:** Pediatric acute myeloid leukemia; Acute lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). ACTN4 encodes actinin alpha 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::ACTN4 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). ACTN4 encodes actinin alpha 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::ACTN4 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The 2023 KMT2A recombinome documented direct KMT2A::ACTN4 in one pediatric AML and one adult ALL case. ([Meyer et al., The KMT2A recombinome of acute leukemias in 2023](https://www.nature.com/articles/s41375-023-01877-1.pdf)).
 
 ## KMT2A::AFF3
 
@@ -4440,13 +4440,13 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 ## KMT2A::AFF4
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; Acute lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). AFF4 encodes ALF transcription elongation factor 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::AFF4 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). AFF4 encodes ALF transcription elongation factor 4. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::AFF4 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The 2023 KMT2A recombinome documented direct KMT2A::AFF4 in two infant ALL cases. ([Meyer et al., The KMT2A recombinome of acute leukemias in 2023](https://www.nature.com/articles/s41375-023-01877-1.pdf)).
 
 ## KMT2A::ARFIP1
 
@@ -4512,11 +4512,11 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 **Tumor scope:** Pediatric acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). LASP1 encodes LIM and SH3 protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::LASP1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). LASP1 encodes LIM and SH3 protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). KMT2A::LASP1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The original infant AML report identified an in-frame KMT2A::LASP1 transcript with t(11;17)(q23;q21). The fusion did not transform myeloid progenitors in the in vitro assay used in that study. ([The human LASP1 gene is fused to MLL in an acute myeloid leukemia with t(11;17)(q23;q21).](https://pubmed.ncbi.nlm.nih.gov/12527918)).
 
 ## KMT2A::LYN
 
@@ -4580,13 +4580,13 @@ KMT2A encodes a chromatin regulator that controls developmental and hematopoieti
 
 ## KMT2A::PICALM
 
-**Tumor scope:** Pediatric acute myeloid leukemia.
+**Tumor scope:** Pediatric acute myeloid leukemia; Acute lymphoblastic leukemia; Adult acute myeloid leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). PICALM encodes a clathrin-associated adaptor involved in endocytosis. ([PICALM — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8301)). KMT2A::PICALM was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. ([KMT2A — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4297)). PICALM encodes a clathrin-associated adaptor involved in endocytosis. ([PICALM — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/8301)). KMT2A::PICALM was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The 2023 KMT2A recombinome documented direct KMT2A::PICALM in one infant ALL, one infant AML, one pediatric ALL and one adult AML case. ([Meyer et al., The KMT2A recombinome of acute leukemias in 2023](https://www.nature.com/articles/s41375-023-01877-1.pdf)).
 
 ## KMT2A::RELA
 
@@ -4760,13 +4760,13 @@ MEF2D encodes a MADS-box transcription factor involved in differentiation and ce
 
 ## MEIS1::FOXO1
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; MEIS1-rearranged sarcoma.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-MEIS1 encodes Meis homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FOXO1 encodes a forkhead-family transcription factor. ([FOXO1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2308)). MEIS1::FOXO1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MEIS1 encodes Meis homeobox 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). FOXO1 encodes a forkhead-family transcription factor. ([FOXO1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/2308)). MEIS1::FOXO1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A multi-institutional MEIS1-rearranged sarcoma series identified MEIS1::FOXO1 in 1 of 20 tumors. The study evaluated outcomes by methylation and copy-number subgroup. ([Integrated Clinicopathologic and Multiomic Profiling Reveals MEIS1-Rearranged Sarcoma as a Distinct Entity With 2 Prognostic Subgroups.](https://www.sciencedirect.com/science/article/pii/S0893395226000840)).
 
 ## MLLT10::DDX10
 
@@ -4850,13 +4850,13 @@ MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. (
 
 ## MYB::GATA1
 
-**Tumor scope:** Pediatric acute myeloid leukemia.
+**Tumor scope:** Pediatric acute myeloid leukemia; Acute basophilic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. ([MYB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4602)). GATA1 encodes GATA binding protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MYB::GATA1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+MYB encodes a DNA-binding transcriptional regulator involved in hematopoiesis. ([MYB — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4602)). GATA1 encodes GATA binding protein 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). MYB::GATA1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). MYB::GATA1 was reported in acute basophilic leukemia with t(X;6)(p11;q23) in male infants. Experimental work on the fusion supported perturbed basophil development and leukemia-associated signaling. ([MYB-GATA1 fusion promotes basophilic leukaemia](https://pubmed.ncbi.nlm.nih.gov/28418072/)).
 
 ## MYO5A::NTRK3
 
@@ -4916,17 +4916,17 @@ NONO encodes an RNA-binding protein involved in RNA processing and nuclear organ
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. ([NPM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4869)). CCDC28A encodes coiled-coil domain containing 28A. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NPM1::CCDC28A was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. ([NPM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4869)). CCDC28A encodes coiled-coil domain containing 28A. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NPM1::CCDC28A was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). Transcriptome profiling in a pediatric AML cohort found three NPM1::CCDC28A-positive cases. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases. ([Analysis of rare driving events in pediatric acute myeloid leukemia](https://pmc.ncbi.nlm.nih.gov/articles/PMC9827169)).
 
 ## NPM1::HAUS1
 
-**Tumor scope:** Pediatric acute myeloid leukemia.
+**Tumor scope:** Pediatric acute myeloid leukemia; Acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. ([NPM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4869)). HAUS1 encodes HAUS augmin like complex subunit 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NPM1::HAUS1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+NPM1 encodes nucleophosmin, a nucleolar protein involved in ribosome assembly and protein trafficking. ([NPM1 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4869)). HAUS1 encodes HAUS augmin like complex subunit 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NPM1::HAUS1 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). Transcriptome profiling in a pediatric AML cohort found one NPM1::HAUS1-positive case. The study described cytoplasmic NPM1 and HOXA/B expression across NPM1-rearranged cases. ([Analysis of rare driving events in pediatric acute myeloid leukemia](https://pmc.ncbi.nlm.nih.gov/articles/PMC9827169)). Two AMLs with t(5;18)(q35;q21) had NPM1::HAUS1 junctions predicted to encode the same product. The tested fusion showed cytoplasmic as well as nuclear localization, consistent with a fusion-associated change in NPM1 localization. ([A novel mechanism of NPM1 cytoplasmic localization in AML: recurrent NPM1–HAUS1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5004474/)).
 
 ## NR1D1::MAML1
 
@@ -4966,7 +4966,7 @@ NRF1 encodes nuclear respiratory factor 1. ([HGNC identity snapshot](https://www
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BPTF encodes bromodomain PHD finger transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BPTF was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BPTF encodes bromodomain PHD finger transcription factor. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BPTF was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The tested NUP98::BPTF construct transformed murine hematopoietic stem/progenitor cells. Mutating the BPTF PHD-finger residues needed for H3K4me3 recognition abolished this transforming activity in the assay. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)). The pediatric AML NUP98 profiling series identified one NUP98::BPTF-positive case. ([Comprehensive molecular and clinical characterization of NUP98 fusions in pediatric AML](https://haematologica.org/article/download/haematol.2022.281653/75396)).
 
 ## NUP98::BRWD3
 
@@ -4976,7 +4976,7 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BRWD3 encodes bromodomain and WD repeat domain containing 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BRWD3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). BRWD3 encodes bromodomain and WD repeat domain containing 3. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::BRWD3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). The pediatric AML NUP98 profiling series identified one NUP98::BRWD3-positive case. ([Comprehensive molecular and clinical characterization of NUP98 fusions in pediatric AML](https://haematologica.org/article/download/haematol.2022.281653/75396)).
 
 ## NUP98::CADM1
 
@@ -5006,7 +5006,7 @@ NUP98 encodes a nuclear pore protein with an amino-terminal region involved in t
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). PHF23 encodes PHD finger protein 23. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)).
+NUP98 encodes a nuclear pore protein with an amino-terminal region involved in transport and transcriptional regulation. ([NUP98 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/4928)). PHF23 encodes PHD finger protein 23. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). NUP98::PHF23 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). NUP98::PHF23 contains a PHF23 PHD finger that recognizes methylated histone H3 lysine 4. The tested fusion transformed murine hematopoietic stem/progenitor cells, with the histone-binding PHD finger contributing to leukemic transformation. ([Mechanistic insights into chromatin targeting by leukemic NUP98-PHF23 fusion](https://www.nature.com/articles/s41467-020-17098-4)). The pediatric AML NUP98 profiling series identified two NUP98::PHF23-positive cases. ([Comprehensive molecular and clinical characterization of NUP98 fusions in pediatric AML](https://haematologica.org/article/download/haematol.2022.281653/75396)).
 
 ## NUP98::PRRX1
 
@@ -5070,13 +5070,13 @@ PAX3 encodes a paired-box transcription factor involved in development. ([PAX3 �
 
 ## PAX3::NCOA2
 
-**Tumor scope:** Pediatric medulloblastoma; Rhabdomyosarcoma.
+**Tumor scope:** Pediatric medulloblastoma; Rhabdomyosarcoma; Primary CNS rhabdomyosarcoma.
 
 **Evidence:** Primary fusion results checked.
 
 **Clinical treatment classification:** other supported. An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.
 
-PAX3 encodes a paired-box transcription factor involved in development. ([PAX3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5077)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). PAX3::NCOA2 was reported in specimens labeled as Pediatric medulloblastoma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the rhabdomyosarcoma series, two PAX3::NCOA2 tumors shared a PAX3 exon 7 to NCOA2 exon 12 junction. Expression of the tested fusion promoted anchorage-independent growth in NIH 3T3 cells. ([Recurrent PAX3::NCOA1 and PAX3::NCOA2 in rhabdomyosarcoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC2808450/)).
+PAX3 encodes a paired-box transcription factor involved in development. ([PAX3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5077)). NCOA2 encodes a nuclear-receptor transcriptional coactivator. ([NCOA2 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/10499)). PAX3::NCOA2 was reported in specimens labeled as Pediatric medulloblastoma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). In the rhabdomyosarcoma series, two PAX3::NCOA2 tumors shared a PAX3 exon 7 to NCOA2 exon 12 junction. Expression of the tested fusion promoted anchorage-independent growth in NIH 3T3 cells. ([Recurrent PAX3::NCOA1 and PAX3::NCOA2 in rhabdomyosarcoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC2808450/)). A primary intracranial rhabdomyosarcoma with alveolar methylation classification carried an in-frame PAX3 exon 7 to NCOA2 exon 12 fusion. ([Primary CNS Alveolar Rhabdomyosarcoma: Importance of Epigenetic and Transcriptomic Assays for Accurate Diagnosis.](https://pubmed.ncbi.nlm.nih.gov/31553442)).
 
 ## PAX5::AUTS2
 
@@ -5102,11 +5102,11 @@ PAX5 encodes a paired-box transcription factor required for B-cell identity. ([P
 
 **Tumor scope:** Pediatric B-lymphoblastic leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. ([CBFA2T3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/863)). PAX5::CBFA2T3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. ([CBFA2T3 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/863)). PAX5::CBFA2T3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). RNA profiling in a European pediatric B-other ALL cohort identified PAX5 exons 1–5 joined to CBFA2T3 exons 2–12 in one case, with loss of the 3′ portion of PAX5. ([Genomic landscape of pediatric B-other acute lymphoblastic leukemia in a consecutive European cohort](https://haematologica.org/article/view/8970/63809)). Functional assays showed PAX5::CBFA2T3 suppressing normal PAX5 transcriptional activity through both DNA-binding competition and repression mediated by CBFA2T3. ([Two-way inhibition of PAX5 transcriptional activity by PAX5::CBFA2T3](https://febs.onlinelibrary.wiley.com/doi/10.1002/2211-5463.70087)).
 
 ## PAX5::DACH1
 
@@ -5116,7 +5116,7 @@ PAX5 encodes a paired-box transcription factor required for B-cell identity. ([P
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). DACH1 encodes dachshund family transcription factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::DACH1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). DACH1 encodes dachshund family transcription factor 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::DACH1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). RNA sequencing identified an in-frame PAX5::DACH1 transcript in an independent pediatric B-cell precursor ALL cohort. ([Identification of ETV6-RUNX1-like and DUX4-rearranged subtypes in pediatric B-cell precursor ALL](https://www.nature.com/articles/ncomms11790)).
 
 ## PAX5::ESRRA
 
@@ -5150,43 +5150,43 @@ PAX5 encodes a paired-box transcription factor required for B-cell identity. ([P
 
 ## PAX5::FOXP1
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). FOXP1 encodes forkhead box P1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::FOXP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). FOXP1 encodes forkhead box P1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::FOXP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A population-based B-ALL series documented a PAX5::FOXP1 case with dic(3;9). ([Low incidence of ABL-class and JAK-STAT signaling pathway alterations in uniformly treated pediatric and adult B-cell acute lymphoblastic leukemia patients using MRD risk-directed approach - a population-based study.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339)).
 
 ## PAX5::GREB1L
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). GREB1L encodes GREB1 like retinoic acid receptor coactivator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::GREB1L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). GREB1L encodes GREB1 like retinoic acid receptor coactivator. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::GREB1L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A population-based B-ALL series documented a PAX5::GREB1L case with t(9;18). ([Low incidence of ABL-class and JAK-STAT signaling pathway alterations in uniformly treated pediatric and adult B-cell acute lymphoblastic leukemia patients using MRD risk-directed approach - a population-based study.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339)).
 
 ## PAX5::NCOA5
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). NCOA5 encodes nuclear receptor coactivator 5. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::NCOA5 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). NCOA5 encodes nuclear receptor coactivator 5. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::NCOA5 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A population-based B-ALL series documented a PAX5::NCOA5 case with t(9;20). ([Low incidence of ABL-class and JAK-STAT signaling pathway alterations in uniformly treated pediatric and adult B-cell acute lymphoblastic leukemia patients using MRD risk-directed approach - a population-based study.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339)).
 
 ## PAX5::NOL4L
 
-**Tumor scope:** Pediatric B-lymphoblastic leukemia.
+**Tumor scope:** Pediatric B-lymphoblastic leukemia; B-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). NOL4L encodes nucleolar protein 4 like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::NOL4L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+PAX5 encodes a paired-box transcription factor required for B-cell identity. ([PAX5 — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/5079)). NOL4L encodes nucleolar protein 4 like. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). PAX5::NOL4L was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). A population-based B-ALL series documented a PAX5::NOL4L case with dic(9;20). ([Low incidence of ABL-class and JAK-STAT signaling pathway alterations in uniformly treated pediatric and adult B-cell acute lymphoblastic leukemia patients using MRD risk-directed approach - a population-based study.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8006339)).
 
 ## PAX5::ZNF276
 
@@ -5266,7 +5266,7 @@ PPFIBP1 encodes PPFIB scaffold protein 1. ([HGNC identity snapshot](https://www.
 
 **Clinical treatment classification:** other supported. Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.
 
-PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)).
+PPP1CB encodes protein phosphatase 1 catalytic subunit beta. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). ALK encodes a receptor tyrosine kinase involved in neural development. ([ALK — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/238)). PPP1CB::ALK was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ganglioglioma; Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). PPP1CB::ALK expressed in immortalized normal human astrocytes induced intracranial tumors in NSG mice; matched kinase-dead controls did not form tumors. This supports kinase-dependent tumorigenicity in the tested infant-glioma model. ([Postlmayr et al. (2026), distinct ALK/ROS1 fusions in infant glioma](https://doi.org/10.1016/j.celrep.2026.117046)). Molecular profiling found PPP1CB::ALK in a long-term survivor with a childhood hemispheric glioma, supporting retrospective classification as infant-type hemispheric glioma. The report concerns one patient with this fusion. ([ALK- and NTRK1 fusion-positive infant-type hemispheric glioma: retrospective molecular reclassification of two survivors](https://academic.oup.com/neuro-onc-peds/article/2/4/wuag061/9016693?searchresult=1)).
 
 ## PSIP1::NUP214
 
@@ -5370,13 +5370,13 @@ SFPQ encodes an RNA-binding protein involved in splicing and transcriptional reg
 
 ## SFPQ::ZFP36L2
 
-**Tumor scope:** Pediatric acute myeloid leukemia.
+**Tumor scope:** Pediatric acute myeloid leukemia; T-lymphoblastic leukemia.
 
 **Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
 
 **Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
 
-SFPQ encodes an RNA-binding protein involved in splicing and transcriptional regulation. ([SFPQ — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6421)). ZFP36L2 encodes ZFP36 like 2 zinc finger CCCH-type. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SFPQ::ZFP36L2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+SFPQ encodes an RNA-binding protein involved in splicing and transcriptional regulation. ([SFPQ — NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/6421)). ZFP36L2 encodes ZFP36 like 2 zinc finger CCCH-type. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). SFPQ::ZFP36L2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). An in-frame SFPQ::ZFP36L2 transcript was identified in an adult T-ALL case with chromothripsis and a HOXA expression profile. The case provides a separate lineage context for the fusion. ([Chromothripsis is a frequent event and underlies typical genetic changes in early T-cell precursor lymphoblastic leukemia in adults.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9613476)).
 
 ## SLMAP::NTRK2
 
@@ -5622,11 +5622,11 @@ XPO1 encodes exportin 1. ([HGNC identity snapshot](https://www.genenames.org/dow
 
 **Tumor scope:** Pediatric acute myeloid leukemia.
 
-**Evidence:** Primary cohort observation only; functional and clinical significance not adjudicated.
+**Evidence:** Primary fusion results checked.
 
-**Clinical treatment classification:** observation only. Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.
+**Clinical treatment classification:** other supported. The retained evidence includes a pair-specific diagnostic, biological or experimental finding.
 
-XPO1 encodes exportin 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TNRC18 encodes trinucleotide repeat containing 18. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). XPO1::TNRC18 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)).
+XPO1 encodes exportin 1. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). TNRC18 encodes trinucleotide repeat containing 18. ([HGNC identity snapshot](https://www.genenames.org/download/archive/)). XPO1::TNRC18 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. ([Liu et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076316/)). RNA sequencing identified in-frame XPO1::TNRC18 in two children in an AML cohort. The predicted fusion preserves an exportin-like domain of XPO1. ([Distinct genomic landscape of Chinese pediatric acute myeloid leukemia impacts clinical risk classification](https://www.nature.com/articles/s41467-022-29336-y)).
 
 ## YAP1::SIRAL1
 

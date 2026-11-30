@@ -88,6 +88,32 @@ def fusion_summary(record):
     return summary
 
 
+def copy_number_loss_drafts(gene, library, record):
+    symbol = gene['symbol']
+    if record['x_linked']:
+        one = (f'A validated one-copy loss involving {symbol} is interpreted relative to the local '
+               'X-chromosome baseline. Deletion of the only baseline copy removes the covered sequence. '
+               'When a genomic copy remains, its functional contribution depends on allelic expression.')
+    else:
+        one = (f'Validated single-copy loss of {symbol} from a diploid local baseline leaves one '
+               'genomic copy. This can reduce gene dosage. The function of the retained allele '
+               'requires separate evidence.')
+    two = (f'Validated deletion of both tumor copies of {symbol} across the gene or a functionally '
+           'essential interval supports biallelic inactivation.')
+    if record['x_linked']:
+        two += ' This wording applies when two copies were present at baseline and both are absent in the tumor.'
+    return {
+        'checked_on': library['checked_on'],
+        'source_ids': library['source_ids'],
+        'notes': library['notes'],
+        'context': record['context'],
+        'drafts': [
+            {'label': 'One-copy loss', 'text': one, 'source_ids': library['source_ids']},
+            {'label': 'Two-copy loss', 'text': two, 'source_ids': library['source_ids']},
+        ],
+    }
+
+
 def build(write):
     manifest = read('manifest.json')
     genes = [read(file) for file in manifest['gene_files']]
@@ -96,6 +122,8 @@ def build(write):
     disruptions = index_by_gene(read(manifest['disruption_file']))
     comment_overrides = read(manifest['report_comment_override_file'])
     sources = {source['id']: source for source in read(manifest['source_file'])}
+    copy_number_loss = read('copy-number-loss.json')
+    copy_number_loss_by_gene = {record['gene_id']: record for record in copy_number_loss['records']}
     diseases = {d['id']: d for d in read(manifest['disease_file'])}
     fusion_diseases = read(manifest['fusion_disease_file'])
     for disease in fusion_diseases:
@@ -147,6 +175,9 @@ def build(write):
             gene_variants.append(projected)
         addendum = dict(variants=gene_variants, disruptions=disruptions[gene_id],
                         fda=list(refs.values()), intake=intake[gene_id])
+        if gene_id in copy_number_loss_by_gene:
+            addendum['copy_number_loss'] = copy_number_loss_drafts(
+                gene, copy_number_loss, copy_number_loss_by_gene[gene_id])
         cited.update(source_ids(addendum))
         cited.update(source_ids(details))
         addendum['source_ids'] = sorted(cited)
@@ -166,6 +197,8 @@ def build(write):
                         *(hotspot['terms'] if hotspot else []), *sorted(fusion_terms[gene_id]),
                         *(term for r in fda_refs[gene_id] for term in (r['therapy'], r['biomarker'], r['criteria'])),
                         *(value for row in intake[gene_id] for value in row['fields'].values())]
+        if gene_id in copy_number_loss_by_gene:
+            search_terms.append('copy-number deletion one-copy loss single-copy loss two-copy loss biallelic inactivation')
         listing.append(dict(id=gene_id, symbol=gene['symbol'], name=gene['name'], roles=gene['roles'],
                             path=path, bucket=bucket, disease_ids=disease_ids,
                             search=' '.join(dict.fromkeys(word for term in search_terms if term

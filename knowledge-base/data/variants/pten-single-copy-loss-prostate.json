@@ -13,13 +13,14 @@
     ],
     "definition": "Validated loss of one copy from a diploid local baseline with one tumor copy retained.",
     "source_ids": [
-      "primary-pmid-29029453"
+      "primary-pmid-29029453",
+      "acmg-neoplastic-cna-ngs-2026"
     ],
     "copy_number": {
       "extent": "gene",
       "assay": "Validated DNA copy-number assay",
       "criterion": "Validated loss of one copy from a diploid local baseline with one tumor copy retained.",
-      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
     }
   },
   "disease_id": "atlas-e-prad",
@@ -32,15 +33,16 @@
     ]
   },
   "applicability_notes": [
-    "Use the applicable assay result for any protein-expression or treatment biomarker assessment."
+    "Use the applicable assay result for any protein-expression or treatment biomarker assessment.",
+    "Assess a potential second hit in the retained PTEN allele separately."
   ],
   "editorial": {
     "status": "draft",
     "author": "Codex — source-linked draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 1,
-    "change_note": "Report-prompted evidence update."
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Refined copy-state interpretation using the submitted templates and claim-specific sources."
   }
 }

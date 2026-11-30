@@ -13,13 +13,14 @@
     ],
     "definition": "Validated deletion of both functional tumor copies across the specified interval.",
     "source_ids": [
-      "smarcb1-epithelioid-sarcoma-fish"
+      "smarcb1-epithelioid-sarcoma-fish",
+      "acmg-neoplastic-cna-ngs-2026"
     ],
     "copy_number": {
       "extent": "gene",
       "assay": "Validated DNA copy-number assay",
       "criterion": "Validated deletion of both functional tumor copies across the specified interval.",
-      "baseline": "Assess local ploidy, tumor purity, subclonality and assay resolution."
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
     }
   },
   "disease_id": "atlas-nm-episarc",
@@ -32,15 +33,16 @@
     ]
   },
   "applicability_notes": [
-    "Use morphology and immunophenotype for the differential diagnosis."
+    "Use morphology and immunophenotype for the differential diagnosis.",
+    "For partial deletions, review coverage of relevant SMARCB1 coding sequence and correlate with nuclear INI1 expression."
   ],
   "editorial": {
     "status": "draft",
     "author": "Codex — source-linked draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-29",
-    "revision": 1,
-    "change_note": "Report-prompted evidence update."
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Refined copy-state interpretation using the submitted templates and claim-specific sources."
   }
 }

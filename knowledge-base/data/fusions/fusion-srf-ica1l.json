@@ -84,13 +84,36 @@
           "document_sha256": "b17561e96f0123c72689782903670dfe3e8a3953e0341e2b22a24820a6a12e3e"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "SRF::ICA1L activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The study identified a cryptic transactivation domain in ICA1L.",
+      "source_ids": [
+        "interpretation-43058344"
+      ],
+      "tumor_contexts": [
+        "Cellular myoid neoplasm with SRF::ICA1L fusion"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "c8ff01c7f54ab6a3d37b373be17a08a302ee92db2de19a020a4c19adc4a13c61",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-43058344",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43058344",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "SRF encodes serum response factor. ICA1L encodes islet cell autoantigen 1 like. SRF::ICA1L was identified in cellular myoid neoplasms in the molecular series. These lesions show a partial smooth-muscle phenotype and are not assigned uniformly benign behavior from fusion identity alone.",
+    "text": "SRF encodes serum response factor. ICA1L encodes islet cell autoantigen 1 like. SRF::ICA1L was identified in cellular myoid neoplasms in the molecular series. These lesions show a partial smooth-muscle phenotype and are not assigned uniformly benign behavior from fusion identity alone. SRF::ICA1L activated SRF target promoters and muscle-related gene expression in mesenchymal cell assays. The study identified a cryptic transactivation domain in ICA1L.",
     "source_ids": [
       "hgnc",
-      "report140-pmc6904430"
+      "report140-pmc6904430",
+      "interpretation-43058344"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,33 +122,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "5c31e19b6fa89fcbf6e163d27bbe40c687753932448c2b06a246fb0e1ccfea6f",
+  "text_sha256": "1c62e0f889a9ac9406d35a9ddf57358ac15f5ffd1866cc9a3c9b8c1fec172d94",
   "clinical_assessment": {
     "label": "SRF::ICA1L",
-    "record_text_sha256": "5c31e19b6fa89fcbf6e163d27bbe40c687753932448c2b06a246fb0e1ccfea6f",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "1c62e0f889a9ac9406d35a9ddf57358ac15f5ffd1866cc9a3c9b8c1fec172d94",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6904430"
+      "report140-pmc6904430",
+      "interpretation-43058344"
     ],
     "retained_evidence_types": [
-      "diagnostic_association"
+      "diagnostic_association",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

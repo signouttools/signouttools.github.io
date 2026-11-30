@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric low-grade glioma"
+    "Pediatric low-grade glioma",
+    "NTRK2 fusion-positive glioneuronal neoplasm"
   ],
   "disease_ids": [
-    "fusion-context-15fb253dea61"
+    "fusion-context-15fb253dea61",
+    "fusion-context-ntrk2-fusion-positive-glioneuronal-neoplasm"
   ],
   "sections": [
     {
@@ -84,49 +86,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A kinase-fused glioneuronal neoplasm in the cIMPACT-NOW reporting example carried DIAPH2::NTRK2 and matched the GNT_KinF_A methylation class with high confidence. The integrated example was reported as NTRK2 fusion-positive glioneuronal neoplasm, not elsewhere classified.",
+      "source_ids": [
+        "interpretation-reference-104"
+      ],
+      "tumor_contexts": [
+        "NTRK2 fusion-positive glioneuronal neoplasm"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "77b122af1203d1cd17b0197b866fa14cf7687fdf6b8a2db9b91dd5c99e83be75",
+      "fulltext_audit_status": "reference_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-reference-104",
+          "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/138550364/Cimpact-now-update-9.pdf",
+          "location": "Figure 4, layered diagnostic example and accompanying note.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "guideline"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DIAPH2 encodes diaphanous related formin 2. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. DIAPH2::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "DIAPH2 encodes diaphanous related formin 2. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. DIAPH2::NTRK2 was reported in specimens labeled as Pediatric low-grade glioma in the RNA-sequencing cohort of Liu et al. A kinase-fused glioneuronal neoplasm in the cIMPACT-NOW reporting example carried DIAPH2::NTRK2 and matched the GNT_KinF_A methylation class with high confidence. The integrated example was reported as NTRK2 fusion-positive glioneuronal neoplasm, not elsewhere classified.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-reference-104"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "f8fa0b92030d494587c4dcf3f4ab365f2fd4eb2c649904031301d3f1dbd44b04",
+  "text_sha256": "3e10557897e44b0cb7c01b30b925f8076d2965ddd1fb9f740a5b850abe9b642d",
   "clinical_assessment": {
     "label": "DIAPH2::NTRK2",
-    "record_text_sha256": "f8fa0b92030d494587c4dcf3f4ab365f2fd4eb2c649904031301d3f1dbd44b04",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "3e10557897e44b0cb7c01b30b925f8076d2965ddd1fb9f740a5b850abe9b642d",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "The retained evidence includes a pair-specific diagnostic, biological or experimental finding.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "interpretation-reference-104"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

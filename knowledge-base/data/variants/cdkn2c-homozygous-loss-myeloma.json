@@ -1,0 +1,46 @@
+{
+  "id": "cdkn2c-homozygous-loss-myeloma",
+  "gene_id": "HGNC:1789",
+  "label": "CDKN2C homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2C copy-number loss",
+      "CDKN2C biallelic loss"
+    ],
+    "definition": "Validated homozygous deletion involving CDKN2C in the tumor.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated homozygous deletion involving CDKN2C in the tumor.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-myeloma",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "Homozygous deletion of CDKN2C has been documented in plasma cell myeloma. The deleted interval may include additional genes on chromosome 1p.",
+    "source_ids": [
+      "primary-pmid-18829482"
+    ]
+  },
+  "applicability_notes": [
+    "Document the extent of the 1p deletion if resolved. Interpret this finding with the rest of the myeloma genomic profile."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added from the submitted copy-number loss review."
+  }
+}

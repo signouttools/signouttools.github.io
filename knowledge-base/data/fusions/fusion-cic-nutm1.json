@@ -110,15 +110,38 @@
           "access_level": "primary_abstract"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In modeled cancers, CIC::NUTM1 regulated a transcriptional program that depended on a C-terminal NUTM1 functional region.",
+      "source_ids": [
+        "interpretation-41575738"
+      ],
+      "tumor_contexts": [
+        "CIC-rearranged undifferentiated round cell sarcoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "fc4c1a8a505f729e16692784d7a863e512dfabc6be2ceb2e104375e5c1fafa8d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-41575738",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41575738",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CIC encodes capicua, an HMG-box transcriptional repressor. NUTM1 encodes NUT family member 1. CIC::NUTM1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. A clinicopathologic series of six CIC::NUTM1 sarcomas included primaries in the CNS, paravertebral soft tissue, epidural space and lung. This fusion supports a CIC-rearranged sarcoma in a compatible tumor and NUTM1 positivity alone does not determine lineage.",
+    "text": "CIC encodes capicua, an HMG-box transcriptional repressor. NUTM1 encodes NUT family member 1. CIC::NUTM1 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. A clinicopathologic series of six CIC::NUTM1 sarcomas included primaries in the CNS, paravertebral soft tissue, epidural space and lung. This fusion supports a CIC-rearranged sarcoma in a compatible tumor and NUTM1 positivity alone does not determine lineage. In modeled cancers, CIC::NUTM1 regulated a transcriptional program that depended on a C-terminal NUTM1 functional region.",
     "source_ids": [
       "ncbi-23152",
       "ncbi-256646",
       "liu-2023-pediatric-cohort",
-      "cic-nutm1-sarcoma-series"
+      "cic-nutm1-sarcoma-series",
+      "interpretation-41575738"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -140,10 +163,10 @@
     "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "4343dd71da9da8152e2f9403c62faf237a9e82b10919c54bf2a727744b044cc8",
+  "text_sha256": "3b7a93f76eec8a48a662f0c092b77881f04407411aca14b97b905dc85b585a34",
   "clinical_assessment": {
     "label": "CIC::NUTM1",
-    "record_text_sha256": "4343dd71da9da8152e2f9403c62faf237a9e82b10919c54bf2a727744b044cc8",
+    "record_text_sha256": "3b7a93f76eec8a48a662f0c092b77881f04407411aca14b97b905dc85b585a34",
     "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
@@ -152,10 +175,12 @@
     "source_ids": [],
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
-      "cic-nutm1-sarcoma-series"
+      "cic-nutm1-sarcoma-series",
+      "interpretation-41575738"
     ],
     "retained_evidence_types": [
       "diagnostic_association",
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -84,13 +84,36 @@
           "document_sha256": "580caf6e61d6941ed9a6751f51840fb1dcf9e074ae37a23bf9542fc4862c2fc9"
         }
       ]
+    },
+    {
+      "kind": "functional_evidence",
+      "text": "An ESR1 exon 6 to PCDH11X fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition.",
+      "source_ids": [
+        "interpretation-30089255"
+      ],
+      "tumor_contexts": [
+        "Endocrine-resistant estrogen-receptor-positive breast cancer"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "b5ff9dcca9aa03ef5eeb0b43e5161a4dff4c5cfbbb9b07a9f3a59e2cb19cafb7",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "interpretation-30089255",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30089255",
+          "location": "Primary abstract, fusion-specific experimental results.",
+          "scope": "Scope is limited to the named directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ESR1 encodes estrogen receptor 1. PCDH11X encodes protocadherin 11 X-linked. ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment.",
+    "text": "ESR1 encodes estrogen receptor 1. PCDH11X encodes protocadherin 11 X-linked. ESR1::PCDH11X was detected in an endocrine-refractory breast cancer recurrence. Engineered breast cancer cells showed estrogen-independent and fulvestrant-resistant growth; inhibitor experiments are model evidence rather than a proven fusion-selected patient treatment. An ESR1 exon 6 to PCDH11X fusion promoted cell motility and lung metastasis in experimental breast cancer systems. The tested fusion-driven models retained sensitivity to CDK4/6 inhibition.",
     "source_ids": [
       "hgnc",
-      "report140-pmc6171747"
+      "report140-pmc6171747",
+      "interpretation-30089255"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -99,30 +122,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d566c086d77d456abd0c92498c5fbb9b5b4f6a378b328fee5fbd61f6ae486ab0",
+  "text_sha256": "4f2e633e0caaa83c5e2ad6e74a882db91fd00209019e121652949588ec81ff17",
   "clinical_assessment": {
     "label": "ESR1::PCDH11X",
-    "record_text_sha256": "d566c086d77d456abd0c92498c5fbb9b5b4f6a378b328fee5fbd61f6ae486ab0",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "4f2e633e0caaa83c5e2ad6e74a882db91fd00209019e121652949588ec81ff17",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc6171747"
+      "report140-pmc6171747",
+      "interpretation-30089255"
     ],
     "retained_evidence_types": [
       "experimental_function"
