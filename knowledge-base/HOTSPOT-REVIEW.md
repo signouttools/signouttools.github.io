@@ -6,7 +6,7 @@ Updated 2026-11-26. The user authorized stage-two drafting while unresolved stag
 
 ## Coverage
 
-- **1,326 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 18 SARA review genes.
+- **1,398 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes.
 - **432 distinct HGNC genes** from 433 submitted symbols across all three original release workbooks. **Zero unrepresented genes.**
 - **1,633 residue/indel-region records** and **4,468 source allele annotations**, each with a cited recurrence draft.
 - **112 conditional disruption/truncation comments** for genes selected for loss-of-function review. These do not classify every truncation as pathogenic.
@@ -63,7 +63,17 @@ The GRCh37 ClinVar snapshot contained coding missense SNV leads at 293 positions
 
 New entries include ABL1 V299L on BCR::ABL1 after tyrosine kinase inhibitor treatment in chronic myeloid leukemia, NOTCH1 V1576E, L1593P and R1598P in T-cell acute lymphoblastic leukemia, and H3C3 p.Lys28Met in diffuse midline glioma. For POLE codon 424, the endometrial carcinoma draft cites evidence for c.1270C>A (p.Leu424Ile). SARA’s bundled snapshot instead flags c.1270C>G (p.Leu424Val).
 
-553 positions lack an exact-variant draft after this pass. The position ledger records the snapshot screen across the full set. Primary-source adjudication was focused on selected alleles. Indels, splice alterations and alleles absent from the snapshot may need separate review.
+553 positions lacked an exact-variant draft at that checkpoint. The position ledger records the snapshot screen across the full set. Primary-source review focused on selected alleles.
+
+### Review of the 553 open Core positions
+
+The continuation added **14 exact-allele drafts across 12 positions and 8 genes**. The bundled ClinVar snapshot matched 11 of the added records by genomic allele. Primary studies supplied the tumor context for each addition.
+
+The additional snapshot screen found SNV rows with consequence fields beyond the original missense-only screen at 172 positions. At 78 of those positions, at least one row included a nonsense annotation. A row may describe effects on multiple transcripts. Position-level overlap does not establish a transcript-specific consequence.
+
+H3C4 p.Lys28Met was documented in a posterior fossa group A ependymoma classified by DNA methylation. JAK1 p.Tyr652His was documented in two hematologic tumor contexts, with c.1954T>C confirmed independently of the different alternate allele at the same position in the bundled snapshot. KIT p.Ala829Pro was observed in treated GIST. The PDGFRA p.Asp846Tyr and p.Tyr849Cys imatinib findings came from cell-based experiments.
+
+**541 positions remain open.** The continuation records the additional screen for all 553 positions and the source decisions for selected candidates. KBTBD4 Pro311 and KRAS Arg68 remain open because the studies reviewed identified the protein changes without an exact coding assignment for the cited tumor observations.
 
 ## FDA evidence: source index complete; current labels checked; eligibility not adjudicated
 

@@ -1,0 +1,42 @@
+{
+  "id": "kras-e63k-pilocytic-astrocytoma",
+  "gene_id": "HGNC:6407",
+  "label": "KRAS E63K",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_004985.5",
+    "hgvs_c": "c.187G>A",
+    "hgvs_p": "p.Glu63Lys",
+    "aliases": [
+      "E63K",
+      "p.E63K",
+      "KRAS p.Glu63Lys"
+    ],
+    "definition": "This exact nucleotide substitution on the stated transcript.",
+    "source_ids": [
+      "sara-selector-clinvar-2498256"
+    ]
+  },
+  "disease_id": "curation-intogen-PAST",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "KRAS p.Glu63Lys was detected in a juvenile pilocytic astrocytoma of the tectum. Separate functional experiments found increased downstream signaling for the same substitution.",
+    "source_ids": [
+      "sara-core-next-kras-e63k-pilocytic",
+      "primary-pmid-31289513"
+    ]
+  },
+  "applicability_notes": [
+    "The clinical evidence is one pilocytic astrocytoma case. The signaling result comes from a separate experimental model."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after exact-allele and tumor-context review of unmatched SARA Core positions."
+  }
+}

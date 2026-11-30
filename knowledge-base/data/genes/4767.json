@@ -30,16 +30,23 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
       "source_ids": [
-        "panel-impact505",
-        "panel-tso500"
+        "primary-pmid-36104744"
       ]
     }
   },
   "germline_status": "not_established_in_reviewed_sources",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "curation-390ac0cee0a0",
+      "mechanism": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
+      "source_ids": [
+        "primary-pmid-36104744"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -84,10 +91,15 @@
         "ncbi-8351",
         "uniprot-P68431"
       ]
+    },
+    "somatic": {
+      "text": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
+      "source_ids": [
+        "primary-pmid-36104744"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

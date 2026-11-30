@@ -61,7 +61,8 @@ if sara_path.exists():
 
 core_followup_path = root / 'curation/sara-core-hotspot-followup.json'
 if core_followup_path.exists():
-    summary = load(core_followup_path)['summary']
+    core_followup = load(core_followup_path)
+    summary = core_followup['summary']
     followup_section = [
         '## SARA Core follow-up',
         '',
@@ -71,9 +72,23 @@ if core_followup_path.exists():
         '',
         'New entries include ABL1 V299L on BCR::ABL1 after tyrosine kinase inhibitor treatment in chronic myeloid leukemia, NOTCH1 V1576E, L1593P and R1598P in T-cell acute lymphoblastic leukemia, and H3C3 p.Lys28Met in diffuse midline glioma. For POLE codon 424, the endometrial carcinoma draft cites evidence for c.1270C>A (p.Leu424Ile). SARA’s bundled snapshot instead flags c.1270C>G (p.Leu424Val).',
         '',
-        f'{summary["remaining_positions_without_exact_record"]} positions lack an exact-variant draft after this pass. The position ledger records the snapshot screen across the full set. Primary-source adjudication was focused on selected alleles. Indels, splice alterations and alleles absent from the snapshot may need separate review.',
+        f'{summary["remaining_positions_without_exact_record"]} positions lacked an exact-variant draft at that checkpoint. The position ledger records the snapshot screen across the full set. Primary-source review focused on selected alleles.',
         '',
     ]
+    continuation = core_followup.get('continuation')
+    if continuation:
+        followup_section.extend([
+            '### Review of the 553 open Core positions',
+            '',
+            f'The continuation added **{continuation["added_record_count"]} exact-allele drafts across {continuation["accepted_position_count"]} positions and {continuation["gene_count"]} genes**. The bundled ClinVar snapshot matched {continuation["accepted_with_exact_snapshot_match"]} of the added records by genomic allele. Primary studies supplied the tumor context for each addition.',
+            '',
+            f'The additional snapshot screen found SNV rows with consequence fields beyond the original missense-only screen at {continuation["positions_with_additional_snapshot_snv_consequence_rows"]} positions. At {continuation["positions_with_snapshot_nonsense_consequence_rows"]} of those positions, at least one row included a nonsense annotation. A row may describe effects on multiple transcripts. Position-level overlap does not establish a transcript-specific consequence.',
+            '',
+            'H3C4 p.Lys28Met was documented in a posterior fossa group A ependymoma classified by DNA methylation. JAK1 p.Tyr652His was documented in two hematologic tumor contexts, with c.1954T>C confirmed independently of the different alternate allele at the same position in the bundled snapshot. KIT p.Ala829Pro was observed in treated GIST. The PDGFRA p.Asp846Tyr and p.Tyr849Cys imatinib findings came from cell-based experiments.',
+            '',
+            f'**{continuation["remaining_open_positions"]} positions remain open.** The continuation records the additional screen for all 553 positions and the source decisions for selected candidates. KBTBD4 Pro311 and KRAS Arg68 remain open because the studies reviewed identified the protein changes without an exact coding assignment for the cited tumor observations.',
+            '',
+        ])
     fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
     text[fda_heading:fda_heading] = followup_section
 (root/'HOTSPOT-REVIEW.md').write_text('\n'.join(text)+'\n')

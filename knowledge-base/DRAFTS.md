@@ -3990,9 +3990,9 @@ Curation note (outside report text): germline_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-H3C4 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8351](https://www.ncbi.nlm.nih.gov/gene/8351), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)).
+H3C4 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8351](https://www.ncbi.nlm.nih.gov/gene/8351), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)). H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling. ([PMID 36104744](https://pubmed.ncbi.nlm.nih.gov/36104744/)).
 
-Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+Curation note (outside report text): germline_association_requires_curation.
 
 ## H3C6
 

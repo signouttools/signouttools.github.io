@@ -64372,16 +64372,23 @@
         ]
       },
       "somatic": {
-        "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+        "text": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
         "source_ids": [
-          "panel-impact505",
-          "panel-tso500"
+          "primary-pmid-36104744"
         ]
       }
     },
     "germline_status": "not_established_in_reviewed_sources",
     "germline_associations": [],
-    "somatic_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-390ac0cee0a0",
+        "mechanism": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
+        "source_ids": [
+          "primary-pmid-36104744"
+        ]
+      }
+    ],
     "mosaic_associations": [],
     "panel_memberships": [
       {
@@ -64426,11 +64433,16 @@
           "ncbi-8351",
           "uniprot-P68431"
         ]
+      },
+      "somatic": {
+        "text": "H3C4 p.Lys28Met was reported in posterior fossa group A ependymoma classified by DNA methylation profiling.",
+        "source_ids": [
+          "primary-pmid-36104744"
+        ]
       }
     },
     "report_gaps": [
-      "germline_association_requires_curation",
-      "somatic_association_requires_curation"
+      "germline_association_requires_curation"
     ]
   },
   {
@@ -73341,6 +73353,20 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-h-meitl",
+        "mechanism": "A JAK1 pseudokinase-domain substitution was documented in monomorphic epitheliotropic intestinal T-cell lymphoma.",
+        "source_ids": [
+          "sara-core-next-jak1-meitl-supp"
+        ]
+      },
+      {
+        "disease_id": "atlas-h-ball",
+        "mechanism": "A JAK1 p.Tyr652His subclone was documented in B-lymphoblastic leukemia.",
+        "source_ids": [
+          "sara-core-next-jak1-y652h-ball"
         ]
       }
     ],
@@ -109015,6 +109041,13 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "kb-pediatric-myofibroma",
+        "mechanism": "PDGFRB mutations occur in familial infantile myofibromatosis and in sporadic pediatric myofibromas.",
+        "source_ids": [
+          "sara-core-next-pdgfrb-familial"
         ]
       }
     ],
@@ -155849,6 +155882,13 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "kb-chordoid-meningioma",
+        "mechanism": "Exact TRAF7 WD40-domain substitutions were documented in a sequencing cohort of chordoid meningiomas.",
+        "source_ids": [
+          "sara-core-next-traf7-chordoid"
         ]
       }
     ],
