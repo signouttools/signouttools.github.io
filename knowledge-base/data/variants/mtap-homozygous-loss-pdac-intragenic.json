@@ -1,0 +1,45 @@
+{
+  "id": "mtap-homozygous-loss-pdac-intragenic",
+  "gene_id": "HGNC:7413",
+  "label": "MTAP homozygous intragenic deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MTAP homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of the affected MTAP interval.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of the affected MTAP interval.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "A pancreatic ductal adenocarcinoma cohort documented homozygous deletions extending from CDKN2A into only the 3′ portion of MTAP.",
+    "source_ids": [
+      "primary-pmid-28720843"
+    ]
+  },
+  "applicability_notes": [
+    "Specify the affected MTAP exons or interval when resolved."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

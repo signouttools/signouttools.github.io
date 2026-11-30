@@ -1,0 +1,46 @@
+{
+  "id": "rb1-single-copy-loss-cll",
+  "gene_id": "HGNC:9884",
+  "label": "RB1 single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "RB1 hemizygous deletion",
+      "RB1 heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving RB1 with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving RB1 with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-cll",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Single-copy RB1 deletion was documented in a chronic lymphocytic leukemia specimen with a 13q14 deletion extending through RB1.",
+    "source_ids": [
+      "primary-pmid-30733830"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm that the deleted interval includes RB1. Smaller 13q14 deletions can spare the gene."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cdkn2b-single-copy-loss-oligodendroglioma",
+  "gene_id": "HGNC:1788",
+  "label": "CDKN2B single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2B hemizygous deletion",
+      "CDKN2B heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving CDKN2B with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving CDKN2B with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-nm-oligo",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Single-copy deletion at 9p21 involving the CDKN2A/B locus was documented in IDH-mutant, 1p/19q-codeleted oligodendroglioma in a tumor SNP array cohort.",
+    "source_ids": [
+      "primary-pmid-41802222"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm the copy state at CDKN2B and document the deletion interval."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

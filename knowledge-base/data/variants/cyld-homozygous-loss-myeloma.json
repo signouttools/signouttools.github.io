@@ -1,0 +1,45 @@
+{
+  "id": "cyld-homozygous-loss-myeloma",
+  "gene_id": "HGNC:2584",
+  "label": "CYLD homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CYLD homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of CYLD.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of CYLD.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-myeloma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Homozygous deletion spanning CYLD was identified in 4 samples annotated as plasma cell myeloma in a published SNP array study. The tumor-adjusted copy-number model called zero copies across the gene.",
+    "source_ids": [
+      "primary-pmid-29089486"
+    ]
+  },
+  "applicability_notes": [
+    "This is an observation from the study cohort. Confirm coverage across the gene in the specimen being interpreted."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

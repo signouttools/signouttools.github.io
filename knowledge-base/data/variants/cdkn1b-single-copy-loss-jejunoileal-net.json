@@ -1,0 +1,46 @@
+{
+  "id": "cdkn1b-single-copy-loss-jejunoileal-net",
+  "gene_id": "HGNC:1785",
+  "label": "CDKN1B single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN1B hemizygous deletion",
+      "CDKN1B heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving CDKN1B with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving CDKN1B with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-jejunoileal-neuroendocrine-tumor",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "FISH identified one remaining CDKN1B copy in a subset of small intestinal neuroendocrine tumors. The study did not find a correlation with p27 staining intensity.",
+    "source_ids": [
+      "primary-pmid-33509126"
+    ]
+  },
+  "applicability_notes": [
+    "Use the resolved genomic copy number and document 12p deletion extent when available."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

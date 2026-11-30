@@ -1,0 +1,45 @@
+{
+  "id": "msh6-homozygous-loss-pdac",
+  "gene_id": "HGNC:7329",
+  "label": "MSH6 homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MSH6 homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of the affected MSH6 interval.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of the affected MSH6 interval.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "A resected pancreatic ductal adenocarcinoma with homozygous MSH6 deletion showed a high number of somatic sequence variants, consistent with a mismatch repair-deficient phenotype.",
+    "source_ids": [
+      "primary-pmid-28720843"
+    ]
+  },
+  "applicability_notes": [
+    "Use validated MSI or mismatch repair testing to establish the tumor phenotype."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

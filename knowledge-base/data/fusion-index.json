@@ -6922,8 +6922,8 @@
       ],
       "clinical_assessment": {
         "label": "COL1A1::PDGFB",
-        "record_text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "3414e0ed6a98e1545b7a5082e9caa6c1563a47cee9fea5476fe7b719f8e98777",
+        "reviewed_on": "2026-11-30",
         "classification": "clinically_established",
         "meets_clinical_threshold": true,
         "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -6940,7 +6940,7 @@
             "clinical_source_ids": [
               "audit-sarcoma-dfsp"
             ],
-            "clinical_location": "Primary trial Table 1 and eligible-patient response analysis; imatinib section 1.7",
+            "clinical_location": "Primary trial Table 1 and eligible-patient response analysis; imatinib section 1.8",
             "indication": "Adults with unresectable, recurrent and/or metastatic DFSP.",
             "regulatory_source_ids": [
               "cta-imatinib-label"
@@ -6953,10 +6953,14 @@
           "cta-imatinib-label"
         ],
         "retained_claim_source_ids": [
-          "audit-sarcoma-dfsp"
+          "audit-sarcoma-dfsp",
+          "unresolved-rutkowski-dfsp",
+          "unresolved-fda-imatinib-2026"
         ],
         "retained_evidence_types": [
+          "clinical_cohort_response",
           "fusion_mechanism",
+          "regulatory_indication",
           "therapeutics"
         ],
         "specialist_approved": false
@@ -6964,16 +6968,16 @@
       "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
+        "audited_on": "2026-11-30",
         "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
       }
     },
@@ -10295,11 +10299,13 @@
       "aliases": [],
       "tumor_contexts": [
         "Pilocytic astrocytoma",
-        "Other NTRK-rearranged gliomas"
+        "Other NTRK-rearranged gliomas",
+        "Primary CNS tumors with NTRK fusions"
       ],
       "disease_ids": [
         "curation-intogen-PAST",
-        "fusion-context-b9a624b1c3b1"
+        "fusion-context-b9a624b1c3b1",
+        "fusion-context-primary-cns-ntrk-fusions"
       ],
       "clinical_disease_ids": [
         "curation-intogen-PAST",
@@ -10307,8 +10313,8 @@
       ],
       "clinical_assessment": {
         "label": "NACC2::NTRK2",
-        "record_text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "435c4ef29eccc84b5b55f652e0315886988c2e2558569a4eb729b35587b81a48",
+        "reviewed_on": "2026-11-30",
         "classification": "clinically_established",
         "meets_clinical_threshold": true,
         "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -10339,9 +10345,11 @@
         ],
         "retained_claim_source_ids": [
           "audit-solid-ntrk2-pa",
-          "fda-laro"
+          "fda-laro",
+          "unresolved-doz-cns-trial"
         ],
         "retained_evidence_types": [
+          "cohort_detection",
           "fusion_mechanism",
           "therapeutics"
         ],
@@ -10350,16 +10358,16 @@
       "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
+        "audited_on": "2026-11-30",
         "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
       }
     },
@@ -12006,23 +12014,26 @@
         "WBSCR11::ALK"
       ],
       "tumor_contexts": [
-        "Thyroid carcinoma"
+        "Thyroid carcinoma",
+        "Papillary thyroid carcinoma"
       ],
       "disease_ids": [
-        "thyroid"
+        "thyroid",
+        "atlas-v-papillary-thyroid-carcinoma"
       ],
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "GTF2IRD1::ALK",
-        "record_text_sha256": "13e35b36061bc6ba8d299c166ff4c0527169a6e94c90e07dd1e1a74d8a7da75d",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "8327f18cf7e3d25e4e88f31a73f91af4a9d81fb40990d8847414bb1f0cf6479a",
+        "reviewed_on": "2026-11-30",
         "classification": "observation_only",
         "meets_clinical_threshold": false,
         "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "adult-stransky-2014"
+          "adult-stransky-2014",
+          "unresolved-vanden-borre-thyroid"
         ],
         "retained_evidence_types": [
           "cohort_detection"
@@ -12032,16 +12043,16 @@
       "evidence_scope": "cohort_observation",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-28",
-        "source_checked_on": "2026-11-28",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-30",
         "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
       }
     },
@@ -17471,17 +17482,20 @@
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "ETV3::NCOA2",
-        "record_text_sha256": "54dc649875ffbbf08686faacfe4355bde33c5ec1e8130e37d425bf7658a4ebed",
-        "reviewed_on": "2026-11-28",
-        "classification": "other_supported",
+        "record_text_sha256": "17a5d091eaff42d7d237caca3f26b532fb73e04af808c803612f0dc76c1996f5",
+        "reviewed_on": "2026-11-30",
+        "classification": "limited_clinical",
         "meets_clinical_threshold": false,
-        "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+        "reason": "A cladribine response was reported in one ETV3::NCOA2-positive case of indeterminate dendritic cell histiocytosis. The report does not establish fusion-predictive benefit.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "report140-pmc11808610"
+          "report140-pmc11808610",
+          "unresolved-etv3-ncoa2-ogm",
+          "unresolved-etv3-ncoa2-junction"
         ],
         "retained_evidence_types": [
+          "case_response",
           "diagnostic_association"
         ],
         "specialist_approved": false
@@ -17489,16 +17503,16 @@
       "evidence_scope": "pair_specific_review",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-28",
-        "source_checked_on": "2026-11-28",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-30",
         "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
@@ -23908,8 +23922,8 @@
       ],
       "clinical_assessment": {
         "label": "CLIP1::ALK",
-        "record_text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "816ed73556918eb0e8fdb7155afb1ece8e48ed8e609b37c82a6c1dd0d3472820",
+        "reviewed_on": "2026-11-30",
         "classification": "clinically_established",
         "meets_clinical_threshold": true,
         "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -23963,10 +23977,15 @@
         "retained_claim_source_ids": [
           "liu-2023-pediatric-cohort",
           "clinical-rare-alk-2026",
-          "clinical-alectinib-fda-2026"
+          "clinical-alectinib-fda-2026",
+          "unresolved-pinsolle-clip1-alk",
+          "unresolved-vendrell-alk"
         ],
         "retained_evidence_types": [
           "clinical_cohort_response",
+          "clinical_treatment_observation",
+          "cohort_detection",
+          "predicted_architecture",
           "regulatory_indication",
           "tumor_relevance"
         ],
@@ -23977,14 +23996,14 @@
         "status": "draft",
         "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-28",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-30",
         "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
@@ -24141,13 +24160,15 @@
         "Pediatric low-grade glioma",
         "Inflammatory myofibroblastic tumor",
         "Adult advanced non-small cell lung cancer",
-        "Adult ALK-positive metastatic non-small cell lung cancer"
+        "Adult ALK-positive metastatic non-small cell lung cancer",
+        "Rhabdomyosarcoma"
       ],
       "disease_ids": [
         "fusion-context-15fb253dea61",
         "fusion-context-9f98d303a12b",
         "fusion-context-e9f19e5ea462",
-        "fusion-context-1c00840790f2"
+        "fusion-context-1c00840790f2",
+        "atlas-nm-rms"
       ],
       "clinical_disease_ids": [
         "atlas-v-lung-adenocarcinoma",
@@ -24158,8 +24179,8 @@
       ],
       "clinical_assessment": {
         "label": "DCTN1::ALK",
-        "record_text_sha256": "ae7bf42d08b265cde586e357d21ef3f0ce3d8d8e47a053befdde3dafaa721abb",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "f74dc519fac2c40c9fa6dd4b80b9cf15883b6d428335b43e5e4f2818784854ff",
+        "reviewed_on": "2026-11-30",
         "classification": "clinically_established",
         "meets_clinical_threshold": true,
         "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -24219,11 +24240,14 @@
           "liu-2023-pediatric-cohort",
           "actionable-startrk-ng",
           "clinical-rare-alk-2026",
-          "clinical-alectinib-fda-2026"
+          "clinical-alectinib-fda-2026",
+          "unresolved-dctn1-alk-uterine-imt",
+          "unresolved-dctn1-alk-rms"
         ],
         "retained_evidence_types": [
           "case_response",
           "clinical_cohort_response",
+          "diagnostic_association",
           "regulatory_indication",
           "tumor_relevance"
         ],
@@ -24234,14 +24258,14 @@
         "status": "draft",
         "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-28",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-28",
+        "audited_on": "2026-11-30",
         "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
       }
     },
@@ -28605,25 +28629,29 @@
         "MLL::USP9X"
       ],
       "tumor_contexts": [
-        "Pediatric B-lymphoblastic leukemia"
+        "Pediatric B-lymphoblastic leukemia",
+        "Acute lymphoblastic leukemia"
       ],
       "disease_ids": [
-        "fusion-context-d1a5bc0ed7fb"
+        "fusion-context-d1a5bc0ed7fb",
+        "refseq-tumor-3c15c755a555"
       ],
       "clinical_disease_ids": [],
       "clinical_assessment": {
         "label": "KMT2A::USP9X",
-        "record_text_sha256": "834dd3d52332a09f84ae5f568efcaf44c0c38228160218c56ee3a5dbd8871c2c",
-        "reviewed_on": "2026-11-28",
+        "record_text_sha256": "4963423391c4fe05f2519f5f2a53c7db82d851c0bd814cced79dca2b0f04d21f",
+        "reviewed_on": "2026-11-30",
         "classification": "observation_only",
         "meets_clinical_threshold": false,
         "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
         "settings": [],
         "source_ids": [],
         "retained_claim_source_ids": [
-          "liu-2023-pediatric-cohort"
+          "liu-2023-pediatric-cohort",
+          "unresolved-shao-all-rna"
         ],
         "retained_evidence_types": [
+          "cohort_detection",
           "tumor_relevance"
         ],
         "specialist_approved": false,
@@ -28635,16 +28663,16 @@
       "evidence_scope": "cohort_observation",
       "editorial": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "drafted_on": "2026-11-27",
-        "source_checked_on": "2026-11-27",
+        "source_checked_on": "2026-11-30",
         "reviewer": null,
         "pathologist_review": "pending",
         "disclaimer": "Pathologist review needed — LLM-generated summary/review."
       },
       "audit": {
         "status": "primary_fulltext_supported",
-        "audited_on": "2026-11-27",
+        "audited_on": "2026-11-30",
         "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
       }
     },

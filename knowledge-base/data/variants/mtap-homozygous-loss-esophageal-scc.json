@@ -1,0 +1,45 @@
+{
+  "id": "mtap-homozygous-loss-esophageal-scc",
+  "gene_id": "HGNC:7413",
+  "label": "MTAP homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MTAP homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of MTAP.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of MTAP.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-esophageal-squamous-cell-carcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Homozygous deletion spanning MTAP was identified in 9 samples annotated as esophageal squamous cell carcinoma in a published SNP array study. The tumor-adjusted copy-number model called zero copies across the gene.",
+    "source_ids": [
+      "primary-pmid-29089486"
+    ]
+  },
+  "applicability_notes": [
+    "This is an observation from the study cohort. Confirm coverage across the gene in the specimen being interpreted."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "tnfaip3-homozygous-loss-classic-hodgkin",
+  "gene_id": "HGNC:11896",
+  "label": "TNFAIP3 homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "TNFAIP3 homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of the affected TNFAIP3 interval.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of the affected TNFAIP3 interval.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-hodgkin",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Homozygous TNFAIP3 deletion was detected by locus-specific FISH in CD30-positive malignant cells from classic Hodgkin lymphoma specimens.",
+    "source_ids": [
+      "primary-pmid-23039325"
+    ]
+  },
+  "applicability_notes": [
+    "Use a copy-number result that can be assigned to the neoplastic population."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

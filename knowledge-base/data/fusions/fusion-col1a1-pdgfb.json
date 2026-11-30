@@ -97,14 +97,60 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_cohort_evidence",
+      "text": "In a retrospective series of 31 patients with advanced, cytogenetically confirmed COL1A1::PDGFB-positive dermatofibrosarcoma protuberans treated with imatinib, 21 had partial response, six stable disease and four progressive disease. Five-year progression-free survival was 58% overall, 93% in classic tumors and 33% in fibrosarcomatous tumors.",
+      "source_ids": [
+        "unresolved-rutkowski-dfsp"
+      ],
+      "tumor_contexts": [
+        "Dermatofibrosarcoma protuberans"
+      ],
+      "evidence_type": "clinical_cohort_response",
+      "claim_sha256": "793a78f4dacc253b25a6ecf66f1dca938d603b866ac9714823ed51bb25da763b",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-rutkowski-dfsp",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28365129/",
+          "location": "Primary abstract, Patients and Methods and Results.",
+          "scope": "The same series supplied all denominators and outcome estimates. Counts are reported separately from the pooled phase II trials and do not imply an independent combined sample.",
+          "access_level": "primary_abstract"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_indication",
+      "text": "The FDA Gleevec label includes adult patients with unresectable, recurrent and/or metastatic dermatofibrosarcoma protuberans. This indication is defined by histology and clinical setting.",
+      "source_ids": [
+        "unresolved-fda-imatinib-2026"
+      ],
+      "tumor_contexts": [
+        "Dermatofibrosarcoma protuberans"
+      ],
+      "evidence_type": "regulatory_indication",
+      "claim_sha256": "0646638b39c32dfdd8eaff0ab9faf4d86e01ab9962fc6ae401866f42ef82ae29",
+      "fulltext_audit_status": "official_regulatory_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-fda-imatinib-2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021588s067lbl.pdf",
+          "location": "Section 1.8, Dermatofibrosarcoma Protuberans.",
+          "scope": "The prescribing indication is histology-based. The retrospective study supplies the separate exact-pair outcome evidence.",
+          "access_level": "official_regulatory"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "COL1A1 encodes the alpha-1 chain of type I collagen. PDGFB encodes the B-chain ligand of platelet-derived growth factor. COL1A1::PDGFB is a recurrent fusion in dermatofibrosarcoma protuberans, including fibrosarcomatous tumors. Imatinib demonstrated clinical activity in advanced COL1A1::PDGFB-associated dermatofibrosarcoma protuberans, including fibrosarcomatous tumors, in pooled phase II trials.",
+    "text": "COL1A1 encodes the alpha-1 chain of type I collagen. PDGFB encodes the B-chain ligand of platelet-derived growth factor. COL1A1::PDGFB is a recurrent fusion in dermatofibrosarcoma protuberans, including fibrosarcomatous tumors. Imatinib demonstrated clinical activity in advanced COL1A1::PDGFB-associated dermatofibrosarcoma protuberans, including fibrosarcomatous tumors, in pooled phase II trials. In a retrospective series of 31 patients with advanced, cytogenetically confirmed COL1A1::PDGFB-positive dermatofibrosarcoma protuberans treated with imatinib, 21 had partial response, six stable disease and four progressive disease. Five-year progression-free survival was 58% overall, 93% in classic tumors and 33% in fibrosarcomatous tumors. The FDA Gleevec label includes adult patients with unresectable, recurrent and/or metastatic dermatofibrosarcoma protuberans. This indication is defined by histology and clinical setting.",
     "source_ids": [
       "ncbi-1277",
       "ncbi-5155",
-      "audit-sarcoma-dfsp"
+      "audit-sarcoma-dfsp",
+      "unresolved-rutkowski-dfsp",
+      "unresolved-fda-imatinib-2026"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
@@ -114,23 +160,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6",
+  "text_sha256": "3414e0ed6a98e1545b7a5082e9caa6c1563a47cee9fea5476fe7b719f8e98777",
   "clinical_assessment": {
     "label": "COL1A1::PDGFB",
-    "record_text_sha256": "ef175fb292524a74149d16b562d3a4439d1187ed20944bbbbf8653577ab213d6",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "3414e0ed6a98e1545b7a5082e9caa6c1563a47cee9fea5476fe7b719f8e98777",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -147,7 +193,7 @@
         "clinical_source_ids": [
           "audit-sarcoma-dfsp"
         ],
-        "clinical_location": "Primary trial Table 1 and eligible-patient response analysis; imatinib section 1.7",
+        "clinical_location": "Primary trial Table 1 and eligible-patient response analysis; imatinib section 1.8",
         "indication": "Adults with unresectable, recurrent and/or metastatic DFSP.",
         "regulatory_source_ids": [
           "cta-imatinib-label"
@@ -160,10 +206,14 @@
       "cta-imatinib-label"
     ],
     "retained_claim_source_ids": [
-      "audit-sarcoma-dfsp"
+      "audit-sarcoma-dfsp",
+      "unresolved-rutkowski-dfsp",
+      "unresolved-fda-imatinib-2026"
     ],
     "retained_evidence_types": [
+      "clinical_cohort_response",
       "fusion_mechanism",
+      "regulatory_indication",
       "therapeutics"
     ],
     "specialist_approved": false

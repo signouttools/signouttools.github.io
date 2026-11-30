@@ -1,0 +1,46 @@
+{
+  "id": "tnfaip3-single-copy-loss-classic-hodgkin",
+  "gene_id": "HGNC:11896",
+  "label": "TNFAIP3 single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "TNFAIP3 hemizygous deletion",
+      "TNFAIP3 heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving TNFAIP3 with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving TNFAIP3 with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-hodgkin",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Heterozygous TNFAIP3 deletion was detected in CD30-positive malignant cells from classic Hodgkin lymphoma specimens using locus-specific FISH.",
+    "source_ids": [
+      "primary-pmid-23039325"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm one retained TNFAIP3 copy in the neoplastic cells and account for chromosome 6 ploidy."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

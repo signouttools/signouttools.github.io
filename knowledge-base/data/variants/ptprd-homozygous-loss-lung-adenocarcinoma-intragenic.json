@@ -1,0 +1,45 @@
+{
+  "id": "ptprd-homozygous-loss-lung-adenocarcinoma-intragenic",
+  "gene_id": "HGNC:9668",
+  "label": "PTPRD homozygous intragenic deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "PTPRD homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of the affected PTPRD interval.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "intragenic",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of the affected PTPRD interval.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-lung-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "An intragenic PTPRD interval was called at zero copies in a lung adenocarcinoma specimen in a published SNP array study.",
+    "source_ids": [
+      "primary-pmid-29089486"
+    ]
+  },
+  "applicability_notes": [
+    "Specify the affected transcript and exon span. The study interval was within PTPRD."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "atm-single-copy-loss-cll",
+  "gene_id": "HGNC:795",
+  "label": "ATM single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "ATM hemizygous deletion",
+      "ATM heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving ATM with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving ATM with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-cll",
+  "includes_descendants": false,
+  "interpretation_scope": "biological",
+  "comment": {
+    "text": "In chronic lymphocytic leukemia, loss of one ATM copy can occur through an interstitial 11q deletion. The retained ATM allele can also carry an inactivating alteration.",
+    "source_ids": [
+      "primary-pmid-27588518"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm the deletion spans ATM and assess the retained allele independently."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

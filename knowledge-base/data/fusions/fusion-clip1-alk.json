@@ -138,16 +138,84 @@
           "retrieval_note": "Official FDA prescribing-information PDF body inspected through web."
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A case report identified CLIP1::ALK in advanced non-small-cell lung cancer with neuroendocrine features.",
+      "source_ids": [
+        "unresolved-pinsolle-clip1-alk"
+      ],
+      "tumor_contexts": [
+        "Adult advanced non-small cell lung cancer"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "168127cef853637c1b58e4ba3a32c12d27d4121d2acbdd477a233c8326c65c1d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-pinsolle-clip1-alk",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1525730419301056",
+          "location": "Publisher preview, title and Introduction.",
+          "scope": "The publisher preview names the directed pair and tumor features. The full case and its outcomes could not be verified from this article.",
+          "access_level": "primary_abstract"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "In a lung adenocarcinoma specimen, RT-PCR and Sanger sequencing confirmed an in-frame CLIP1 exon 22 to ALK exon 20 junction retaining the ALK kinase domain.",
+      "source_ids": [
+        "unresolved-vendrell-alk"
+      ],
+      "tumor_contexts": [
+        "Adult advanced non-small cell lung cancer"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "e32d7bea818c60fc441f2ba2a661a50a10ce74529959eeee83c964021e9577a9",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-vendrell-alk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5624911/",
+          "location": "Table 1, Results and Figure 2D–E.",
+          "scope": "The junction was experimentally confirmed and the retained domain was inferred from the transcript. Table 1, Figure 2 and the Discussion identify S37 as CLIP1::ALK and S35 as GCC2::ALK. The opening sentence of the validation subsection transposes those IDs.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_followup",
+      "text": "In one patient with CLIP1::ALK-positive lung adenocarcinoma treated with crizotinib, skeletal metastases stabilized and brain metastases progressed.",
+      "source_ids": [
+        "unresolved-vendrell-alk"
+      ],
+      "tumor_contexts": [
+        "Adult advanced non-small cell lung cancer"
+      ],
+      "evidence_type": "clinical_treatment_observation",
+      "claim_sha256": "8b61c9ac87d6f283d20c3a9f43d2b4db9f5cf5dafdf3f5e12d5524858c443669",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-vendrell-alk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5624911/",
+          "location": "Results, patient S37 treatment paragraph, and Table 1.",
+          "scope": "The report describes site-specific outcomes for S37 and provides no formal overall response category for this observation. Table 1, Figure 2 and the Discussion identify S37 as CLIP1::ALK and S35 as GCC2::ALK. The opening sentence of the validation subsection transposes those IDs.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CLIP1 encodes CAP-Gly domain containing linker protein 1. ALK encodes a receptor tyrosine kinase involved in neural development. CLIP1::ALK was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants. Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors.",
+    "text": "CLIP1 encodes CAP-Gly domain containing linker protein 1. ALK encodes a receptor tyrosine kinase involved in neural development. CLIP1::ALK was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. In the international multicenter advanced-NSCLC cohort, three explicitly named CLIP1::ALK patients responded to their first ALK inhibitor: one complete response with alectinib and two partial responses with lorlatinib. This small retrospective subgroup supports clinical activity in NSCLC, with limited precision for individual drugs and variants. Alectinib has an FDA indication for adults with ALK-positive metastatic NSCLC detected by an FDA-approved test. This indication is based on ALK positivity and the clinical setting; it is not a separate approval of CLIP1::ALK or an indication for pediatric brain tumors. A case report identified CLIP1::ALK in advanced non-small-cell lung cancer with neuroendocrine features. In a lung adenocarcinoma specimen, RT-PCR and Sanger sequencing confirmed an in-frame CLIP1 exon 22 to ALK exon 20 junction retaining the ALK kinase domain. In one patient with CLIP1::ALK-positive lung adenocarcinoma treated with crizotinib, skeletal metastases stabilized and brain metastases progressed.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
       "liu-2023-pediatric-cohort",
       "clinical-rare-alk-2026",
-      "clinical-alectinib-fda-2026"
+      "clinical-alectinib-fda-2026",
+      "unresolved-pinsolle-clip1-alk",
+      "unresolved-vendrell-alk"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -159,21 +227,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820",
+  "text_sha256": "816ed73556918eb0e8fdb7155afb1ece8e48ed8e609b37c82a6c1dd0d3472820",
   "clinical_assessment": {
     "label": "CLIP1::ALK",
-    "record_text_sha256": "1028de3469778d6ac7a9a3e62e1194e0c9ec571030b3ce2e576ebe8068547820",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "816ed73556918eb0e8fdb7155afb1ece8e48ed8e609b37c82a6c1dd0d3472820",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -227,10 +295,15 @@
     "retained_claim_source_ids": [
       "liu-2023-pediatric-cohort",
       "clinical-rare-alk-2026",
-      "clinical-alectinib-fda-2026"
+      "clinical-alectinib-fda-2026",
+      "unresolved-pinsolle-clip1-alk",
+      "unresolved-vendrell-alk"
     ],
     "retained_evidence_types": [
       "clinical_cohort_response",
+      "clinical_treatment_observation",
+      "cohort_detection",
+      "predicted_architecture",
       "regulatory_indication",
       "tumor_relevance"
     ],

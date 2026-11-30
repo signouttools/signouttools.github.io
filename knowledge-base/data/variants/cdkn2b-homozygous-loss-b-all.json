@@ -1,0 +1,45 @@
+{
+  "id": "cdkn2b-homozygous-loss-b-all",
+  "gene_id": "HGNC:1788",
+  "label": "CDKN2B homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2B homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of the affected CDKN2B interval.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of the affected CDKN2B interval.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-ball",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Homozygous loss at CDKN2A/B was documented by multiplex ligation-dependent probe amplification in pediatric B-cell acute lymphoblastic leukemia.",
+    "source_ids": [
+      "primary-pmid-39843811"
+    ]
+  },
+  "applicability_notes": [
+    "Use a result that establishes the copy state at CDKN2B. Interpret it with the leukemia subtype and the rest of the copy-number profile."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

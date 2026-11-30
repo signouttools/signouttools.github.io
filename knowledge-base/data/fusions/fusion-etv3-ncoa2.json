@@ -84,14 +84,82 @@
           "document_sha256": "35346f0fd352ca3fbede5973a879ef17e7dcf42c6e7d5892b5a0d2aba59161da"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "In an adolescent with indeterminate dendritic cell histiocytosis, optical genome mapping identified a t(1;8)(q23.1;q13.3) rearrangement consistent with ETV3::NCOA2 after targeted sequencing found no explanatory variant.",
+      "source_ids": [
+        "unresolved-etv3-ncoa2-ogm"
+      ],
+      "tumor_contexts": [
+        "Indeterminate dendritic cell histiocytosis"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "241a13f05242116a1c9f3b8c655fcd9e18cb5b7803f2222c5ed1688eee4a53dd",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-etv3-ncoa2-ogm",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140050/",
+          "location": "Case description and Figure 2C–D.",
+          "scope": "This is a DNA-level result in a single case. The report does not specify an RNA junction.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "In this ETV3::NCOA2-positive case, cutaneous lesions completely resolved on cladribine after progression on prednisone plus methotrexate. The report documented no relapse at eight months.",
+      "source_ids": [
+        "unresolved-etv3-ncoa2-ogm"
+      ],
+      "tumor_contexts": [
+        "Indeterminate dendritic cell histiocytosis"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "3a90bb211ab59faca156574773c5463f23f54cd7e48539a4a558be233139f309",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-etv3-ncoa2-ogm",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140050/",
+          "location": "Case description, treatment and follow-up paragraphs.",
+          "scope": "The outcome is limited to this patient and does not establish that the fusion predicts cladribine benefit.",
+          "access_level": "primary_fulltext"
+        }
+      ]
+    },
+    {
+      "kind": "fusion_architecture",
+      "text": "A separate case of indeterminate dendritic cell histiocytosis had an ETV3 exon 4 to NCOA2 exon 14 transcript confirmed by RT-PCR and sequencing, with NCOA2 break-apart FISH support.",
+      "source_ids": [
+        "unresolved-etv3-ncoa2-junction"
+      ],
+      "tumor_contexts": [
+        "Indeterminate dendritic cell histiocytosis"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "cf78ceb03b4526c7044ebf015b7f6726525479bd5c5088f9e713a27f4167c256",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-etv3-ncoa2-junction",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39494947/",
+          "location": "Primary abstract, RT-PCR, sequencing and FISH results.",
+          "scope": "A distinct case with direct transcript-junction evidence. The exon assignment does not apply to the optical-genome-mapping case.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ETV3 encodes ETS variant transcription factor 3. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ETV3::NCOA2 was documented in indeterminate dendritic cell histiocytosis in the molecular series. The study's CD1a-positive, Langerin-negative lesional findings help distinguish this association from Langerhans cell histiocytosis.",
+    "text": "ETV3 encodes ETS variant transcription factor 3. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ETV3::NCOA2 was documented in indeterminate dendritic cell histiocytosis in the molecular series. The study's CD1a-positive, Langerin-negative lesional findings help distinguish this association from Langerhans cell histiocytosis. In an adolescent with indeterminate dendritic cell histiocytosis, optical genome mapping identified a t(1;8)(q23.1;q13.3) rearrangement consistent with ETV3::NCOA2 after targeted sequencing found no explanatory variant. In this ETV3::NCOA2-positive case, cutaneous lesions completely resolved on cladribine after progression on prednisone plus methotrexate. The report documented no relapse at eight months. A separate case of indeterminate dendritic cell histiocytosis had an ETV3 exon 4 to NCOA2 exon 14 transcript confirmed by RT-PCR and sequencing, with NCOA2 break-apart FISH support.",
     "source_ids": [
       "hgnc",
       "ncbi-10499",
-      "report140-pmc11808610"
+      "report140-pmc11808610",
+      "unresolved-etv3-ncoa2-ogm",
+      "unresolved-etv3-ncoa2-junction"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -100,32 +168,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "54dc649875ffbbf08686faacfe4355bde33c5ec1e8130e37d425bf7658a4ebed",
+  "text_sha256": "17a5d091eaff42d7d237caca3f26b532fb73e04af808c803612f0dc76c1996f5",
   "clinical_assessment": {
     "label": "ETV3::NCOA2",
-    "record_text_sha256": "54dc649875ffbbf08686faacfe4355bde33c5ec1e8130e37d425bf7658a4ebed",
-    "reviewed_on": "2026-11-28",
-    "classification": "other_supported",
+    "record_text_sha256": "17a5d091eaff42d7d237caca3f26b532fb73e04af808c803612f0dc76c1996f5",
+    "reviewed_on": "2026-11-30",
+    "classification": "limited_clinical",
     "meets_clinical_threshold": false,
-    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "reason": "A cladribine response was reported in one ETV3::NCOA2-positive case of indeterminate dendritic cell histiocytosis. The report does not establish fusion-predictive benefit.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "report140-pmc11808610"
+      "report140-pmc11808610",
+      "unresolved-etv3-ncoa2-ogm",
+      "unresolved-etv3-ncoa2-junction"
     ],
     "retained_evidence_types": [
+      "case_response",
       "diagnostic_association"
     ],
     "specialist_approved": false

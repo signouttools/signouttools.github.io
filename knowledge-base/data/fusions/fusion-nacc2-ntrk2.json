@@ -17,11 +17,13 @@
   "aliases": [],
   "tumor_contexts": [
     "Pilocytic astrocytoma",
-    "Other NTRK-rearranged gliomas"
+    "Other NTRK-rearranged gliomas",
+    "Primary CNS tumors with NTRK fusions"
   ],
   "disease_ids": [
     "curation-intogen-PAST",
-    "fusion-context-b9a624b1c3b1"
+    "fusion-context-b9a624b1c3b1",
+    "fusion-context-primary-cns-ntrk-fusions"
   ],
   "sections": [
     {
@@ -101,15 +103,38 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Two participants in a larotrectinib analysis of 33 patients with primary CNS tumors carried NACC2::NTRK2. The authors gave outcomes for the combined cohort and did not link a response to either participant.",
+      "source_ids": [
+        "unresolved-doz-cns-trial"
+      ],
+      "tumor_contexts": [
+        "Primary CNS tumors with NTRK fusions"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "f9cef0325eb29d2eccc1e7d50fb61c188f7b47348df3ad22de9b3d16899f7bfb",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-doz-cns-trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159442/",
+          "location": "Discussion paragraph reporting individual NTRK2 partners and the Results efficacy summaries.",
+          "scope": "This establishes trial representation. The fusion-positive CNS cases cannot be assigned outcomes or pooled with the exact-pair counts in the prescribing label because overlap is unresolved.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NACC2 encodes NACC family member 2. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. NACC2::NTRK2 was verified by PCR in pilocytic astrocytoma. The product retains the NTRK2 kinase region; partner-mediated dimerization was proposed from retained partner domains rather than directly measured in that discovery study. An expressed oncogenic NTRK fusion is a TRK-inhibitor biomarker in qualifying advanced solid tumors; larotrectinib criteria include prior progression or no satisfactory alternatives and absence of known acquired TRK resistance mutations.",
+    "text": "NACC2 encodes NACC family member 2. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. NACC2::NTRK2 was verified by PCR in pilocytic astrocytoma. The product retains the NTRK2 kinase region; partner-mediated dimerization was proposed from retained partner domains rather than directly measured in that discovery study. An expressed oncogenic NTRK fusion is a TRK-inhibitor biomarker in qualifying advanced solid tumors; larotrectinib criteria include prior progression or no satisfactory alternatives and absence of known acquired TRK resistance mutations. Two participants in a larotrectinib analysis of 33 patients with primary CNS tumors carried NACC2::NTRK2. The authors gave outcomes for the combined cohort and did not link a response to either participant.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
       "audit-solid-ntrk2-pa",
-      "fda-laro"
+      "fda-laro",
+      "unresolved-doz-cns-trial"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
@@ -118,23 +143,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813",
+  "text_sha256": "435c4ef29eccc84b5b55f652e0315886988c2e2558569a4eb729b35587b81a48",
   "clinical_assessment": {
     "label": "NACC2::NTRK2",
-    "record_text_sha256": "f3228e8e77f66e4bb5e3b64633f708d153e6f6a53c7685a0e60b86228cf91813",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "435c4ef29eccc84b5b55f652e0315886988c2e2558569a4eb729b35587b81a48",
+    "reviewed_on": "2026-11-30",
     "classification": "clinically_established",
     "meets_clinical_threshold": true,
     "reason": "Exact directed-pair multi-patient clinical evidence and an established indication were verified in the listed treatment setting(s).",
@@ -165,9 +190,11 @@
     ],
     "retained_claim_source_ids": [
       "audit-solid-ntrk2-pa",
-      "fda-laro"
+      "fda-laro",
+      "unresolved-doz-cns-trial"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "fusion_mechanism",
       "therapeutics"
     ],

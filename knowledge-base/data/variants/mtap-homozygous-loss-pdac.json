@@ -1,0 +1,45 @@
+{
+  "id": "mtap-homozygous-loss-pdac",
+  "gene_id": "HGNC:7413",
+  "label": "MTAP homozygous deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "MTAP homozygous copy-number loss"
+    ],
+    "definition": "Validated loss of all genomic copies of MTAP.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "gene",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated loss of all genomic copies of MTAP.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-v-pancreatic-ductal-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Whole-gene homozygous MTAP deletion was documented in pancreatic ductal adenocarcinoma as part of a 9p21.3 deletion that also encompassed CDKN2A. The same cohort documented deletions restricted to the 3′ portion of MTAP.",
+    "source_ids": [
+      "primary-pmid-28720843"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm that the loss spans MTAP before applying the whole-gene interpretation."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cdkn2c-single-copy-loss-myeloma",
+  "gene_id": "HGNC:1789",
+  "label": "CDKN2C single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2C hemizygous deletion",
+      "CDKN2C heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving CDKN2C with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving CDKN2C with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-h-myeloma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Single-copy CDKN2C loss was documented in plasma cell myeloma and can occur as part of a broader 1p deletion.",
+    "source_ids": [
+      "primary-pmid-18829482"
+    ]
+  },
+  "applicability_notes": [
+    "Confirm one retained CDKN2C copy and record the extent of 1p loss."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}

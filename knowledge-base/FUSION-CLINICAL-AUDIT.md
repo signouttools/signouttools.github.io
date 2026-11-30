@@ -12,14 +12,16 @@ The November 30 review added individual patient outcomes for AGAP3::BRAF, ETV6::
 
 The citation follow-up added limited clinical evidence for CARS1::ALK and CCDC88C::FLT3. It also added separate patient observations to the existing limited evidence for GKAP1::NTRK2 and KANK1::NTRK2. [Citation follow-up](FUSION-REPORT-UPDATES.md#remaining-interpretation-citations--2026-11-30).
 
+The follow-up on seven citations added limited clinical evidence for ETV3::NCOA2 based on one cladribine response in indeterminate dendritic cell histiocytosis. Whether the fusion predicts benefit is unknown. [Follow-up on seven citations](FUSION-REPORT-UPDATES.md#follow-up-on-seven-citations--2026-11-30).
+
 ## Evidence classes
 
 | Class | Entries | Meaning |
 | --- | ---: | --- |
 | Clinically proven treatment evidence | 34 | Exact directed-pair multi-patient clinical evidence plus an established treatment indication in the listed setting. |
-| Limited clinical evidence | 24 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
+| Limited clinical evidence | 25 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
 | Indication context only | 29 | A class- or histology-based indication is documented; exact-pair clinical response linkage is unverified. |
-| Other supported evidence | 287 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
+| Other supported evidence | 286 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
 | Unproven observations | 186 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
 
 “Treatment threshold not met” includes all four non-established classes. An established diagnostic fusion such as RUNX1::RUNX1T1 is not mislabeled as a detection-only observation merely because it lacks a fusion-selected treatment claim in this audit.

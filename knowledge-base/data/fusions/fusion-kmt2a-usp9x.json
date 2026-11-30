@@ -18,10 +18,12 @@
     "MLL::USP9X"
   ],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Acute lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "refseq-tumor-3c15c755a555"
   ],
   "sections": [
     {
@@ -86,14 +88,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "expression_observation",
+      "text": "An acute lymphoblastic leukemia RNA-sequencing analysis listed KMT2A::USP9X in the group with higher mRNA abundance for the 5′ partner KMT2A.",
+      "source_ids": [
+        "unresolved-shao-all-rna"
+      ],
+      "tumor_contexts": [
+        "Acute lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "2dcdd4be390756e095433079d889d0f7662cd67d1087c13783b58128c1bed6c8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-shao-all-rna",
+          "url": "https://haematologica.org/article/view/12991",
+          "location": "Results RNA-sequencing analysis and Figure 1D, cluster II.",
+          "scope": "This is an expression association in combined datasets. The figure does not give a pair-specific patient assignment, establish independence from the prior TARGET observation, or show a functional assay for the pair.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. USP9X encodes ubiquitin specific peptidase 9 X-linked. KMT2A::USP9X was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. USP9X encodes ubiquitin specific peptidase 9 X-linked. KMT2A::USP9X was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. An acute lymphoblastic leukemia RNA-sequencing analysis listed KMT2A::USP9X in the group with higher mRNA abundance for the 5′ partner KMT2A.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "unresolved-shao-all-rna"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,32 +128,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "834dd3d52332a09f84ae5f568efcaf44c0c38228160218c56ee3a5dbd8871c2c",
+  "text_sha256": "4963423391c4fe05f2519f5f2a53c7db82d851c0bd814cced79dca2b0f04d21f",
   "clinical_assessment": {
     "label": "KMT2A::USP9X",
-    "record_text_sha256": "834dd3d52332a09f84ae5f568efcaf44c0c38228160218c56ee3a5dbd8871c2c",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "4963423391c4fe05f2519f5f2a53c7db82d851c0bd814cced79dca2b0f04d21f",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "unresolved-shao-all-rna"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

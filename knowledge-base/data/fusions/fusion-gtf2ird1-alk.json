@@ -18,10 +18,12 @@
     "WBSCR11::ALK"
   ],
   "tumor_contexts": [
-    "Thyroid carcinoma"
+    "Thyroid carcinoma",
+    "Papillary thyroid carcinoma"
   ],
   "disease_ids": [
-    "thyroid"
+    "thyroid",
+    "atlas-v-papillary-thyroid-carcinoma"
   ],
   "sections": [
     {
@@ -89,14 +91,37 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A genomic profiling series detected GTF2IRD1::ALK in papillary thyroid carcinoma from a nine-year-old patient.",
+      "source_ids": [
+        "unresolved-vanden-borre-thyroid"
+      ],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "b77b7b87c42795d29096ef5a1e5b342d88c9d625fbe43030d22b1b2bcb991ce2",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "unresolved-vanden-borre-thyroid",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344643/",
+          "location": "Results, Figures 3–4 and the ALK paragraph in the Discussion.",
+          "scope": "One exact-pair pediatric tumor in the profiling series. The article does not establish a clinical response or a pair-specific functional result.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "GTF2IRD1 encodes GTF2I repeat domain containing 1. ALK encodes a receptor tyrosine kinase involved in neural development. GTF2IRD1::ALK was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "GTF2IRD1 encodes GTF2I repeat domain containing 1. ALK encodes a receptor tyrosine kinase involved in neural development. GTF2IRD1::ALK was reported in Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. A genomic profiling series detected GTF2IRD1::ALK in papillary thyroid carcinoma from a nine-year-old patient.",
     "source_ids": [
       "hgnc",
       "ncbi-238",
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "unresolved-vanden-borre-thyroid"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,30 +130,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "13e35b36061bc6ba8d299c166ff4c0527169a6e94c90e07dd1e1a74d8a7da75d",
+  "text_sha256": "8327f18cf7e3d25e4e88f31a73f91af4a9d81fb40990d8847414bb1f0cf6479a",
   "clinical_assessment": {
     "label": "GTF2IRD1::ALK",
-    "record_text_sha256": "13e35b36061bc6ba8d299c166ff4c0527169a6e94c90e07dd1e1a74d8a7da75d",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "8327f18cf7e3d25e4e88f31a73f91af4a9d81fb40990d8847414bb1f0cf6479a",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "unresolved-vanden-borre-thyroid"
     ],
     "retained_evidence_types": [
       "cohort_detection"

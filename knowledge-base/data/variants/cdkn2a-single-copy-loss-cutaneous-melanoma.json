@@ -1,0 +1,46 @@
+{
+  "id": "cdkn2a-single-copy-loss-cutaneous-melanoma",
+  "gene_id": "HGNC:1787",
+  "label": "CDKN2A single-copy deletion",
+  "selector": {
+    "kind": "copy_number_loss",
+    "transcript": null,
+    "hgvs_c": null,
+    "hgvs_p": null,
+    "aliases": [
+      "CDKN2A hemizygous deletion",
+      "CDKN2A heterozygous deletion"
+    ],
+    "definition": "Validated deletion involving CDKN2A with one genomic copy retained from a diploid local baseline.",
+    "source_ids": [
+      "acmg-neoplastic-cna-ngs-2026"
+    ],
+    "copy_number": {
+      "extent": "locus",
+      "assay": "Validated DNA copy-number assay",
+      "criterion": "Validated deletion involving CDKN2A with one genomic copy retained from a diploid local baseline.",
+      "baseline": "Interpret relative to local tumor ploidy and account for purity, subclonality and assay resolution."
+    }
+  },
+  "disease_id": "atlas-e-melanoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "Single-copy CDKN2A deletion was documented by FISH in an early invasive cutaneous melanoma component in a study of melanocytic lesion progression.",
+    "source_ids": [
+      "primary-pmid-26559571"
+    ]
+  },
+  "applicability_notes": [
+    "The source evaluated distinct histologic areas. Apply the copy-number finding to the sampled tumor component."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added after review of disease-specific evidence for the exact copy state."
+  }
+}
