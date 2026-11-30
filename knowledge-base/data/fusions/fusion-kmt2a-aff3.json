@@ -19,10 +19,12 @@
     "MLL::AFF3"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Acute lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "refseq-tumor-3c15c755a555"
   ],
   "sections": [
     {
@@ -88,14 +90,47 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The 2023 KMT2A recombinome recorded direct KMT2A::AFF3 in four infant and seven pediatric ALL cases. The original AML cohort finding represents a separate observation. An infant with KMT2A::AFF3 presented with AML and had a switch to a lymphoid phenotype at relapse in a single-cell profiling study.",
+      "source_ids": [
+        "meyer-kmt2a-recombinome-2023",
+        "kmt2a-aff3-lineage-switch"
+      ],
+      "tumor_contexts": [
+        "Acute lymphoblastic leukemia",
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "f88d966e25f55840d399e464e28fbebaf4828cd4ac915679ae629ab10b93bbea",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "meyer-kmt2a-recombinome-2023",
+          "url": "https://www.nature.com/articles/s41375-023-01877-1.pdf",
+          "location": "Table 1, direct partner row 14, AFF3.",
+          "scope": "First source supports the initial diagnosis and its cohort findings.",
+          "access_level": "primary_fulltext"
+        },
+        {
+          "source_id": "kmt2a-aff3-lineage-switch",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10793439/",
+          "location": "Primary Results and figure panel depicting the KMT2A::AFF3 case at diagnosis and relapse.",
+          "scope": "Second source supports the additional lineage finding.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. AFF3 encodes ALF transcription elongation factor 3. KMT2A::AFF3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. AFF3 encodes ALF transcription elongation factor 3. KMT2A::AFF3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The 2023 KMT2A recombinome recorded direct KMT2A::AFF3 in four infant and seven pediatric ALL cases. The original AML cohort finding represents a separate observation. An infant with KMT2A::AFF3 presented with AML and had a switch to a lymphoid phenotype at relapse in a single-cell profiling study.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023",
+      "kmt2a-aff3-lineage-switch"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,32 +140,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "75c3d5e4c664cd54f7930419c9b3c83f8138aa6ff4f81b6f0d76e97bbcd011d6",
+  "text_sha256": "23538adaf7c9f930cdc0bf3df8f1d63f1cb2221569c0c352bd53b35139839f89",
   "clinical_assessment": {
     "label": "KMT2A::AFF3",
-    "record_text_sha256": "75c3d5e4c664cd54f7930419c9b3c83f8138aa6ff4f81b6f0d76e97bbcd011d6",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "23538adaf7c9f930cdc0bf3df8f1d63f1cb2221569c0c352bd53b35139839f89",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023",
+      "kmt2a-aff3-lineage-switch"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

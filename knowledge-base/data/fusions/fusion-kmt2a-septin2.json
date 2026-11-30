@@ -89,14 +89,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The 2023 KMT2A recombinome documented direct KMT2A::SEPTIN2 in one pediatric AML case.",
+      "source_ids": [
+        "meyer-kmt2a-recombinome-2023"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "02058865220be799de9d5a42e4663800b97e2c57b498d7c577af1c46b6363d04",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "meyer-kmt2a-recombinome-2023",
+          "url": "https://www.nature.com/articles/s41375-023-01877-1.pdf",
+          "location": "Table 1, direct partner row 72, SEPTIN2.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. SEPTIN2 encodes septin 2. KMT2A::SEPTIN2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. SEPTIN2 encodes septin 2. KMT2A::SEPTIN2 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The 2023 KMT2A recombinome documented direct KMT2A::SEPTIN2 in one pediatric AML case.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -106,32 +129,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "475441d4702c4691d7709dc87e6cfc33be20ef924328a3398a3173aa205f8325",
+  "text_sha256": "b11a98906d722fbdca86d9a07b1658b484869613270397fa6361db1348c2ddfd",
   "clinical_assessment": {
     "label": "KMT2A::SEPTIN2",
-    "record_text_sha256": "475441d4702c4691d7709dc87e6cfc33be20ef924328a3398a3173aa205f8325",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "b11a98906d722fbdca86d9a07b1658b484869613270397fa6361db1348c2ddfd",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

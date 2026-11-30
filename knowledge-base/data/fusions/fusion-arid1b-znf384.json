@@ -86,14 +86,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An independent pediatric ALL series identified a translocation creating ARID1B::ZNF384. Outcome data were reported for the broader ZNF384-rearranged group.",
+      "source_ids": [
+        "arid1b-znf384-pediatric-ball"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "fcc460c09f2b2557d00b16406393573b2d72078ba09fe7e3854fcdfeffc1dcdb",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "arid1b-znf384-pediatric-ball",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27392123/",
+          "location": "Primary abstract, exact ARID1B partner in the pediatric ALL cohort.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ARID1B encodes AT-rich interaction domain 1B. ZNF384 encodes a zinc-finger transcriptional regulator. ARID1B::ZNF384 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "ARID1B encodes AT-rich interaction domain 1B. ZNF384 encodes a zinc-finger transcriptional regulator. ARID1B::ZNF384 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. An independent pediatric ALL series identified a translocation creating ARID1B::ZNF384. Outcome data were reported for the broader ZNF384-rearranged group.",
     "source_ids": [
       "hgnc",
       "ncbi-171017",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "arid1b-znf384-pediatric-ball"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -103,32 +126,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "05a850acb9a5ce0bb7dcc723dfcf1323cdad21f280965aef62b3dca4c12770e1",
+  "text_sha256": "f38394f8cb026355a865769375cf360926ff9fa82dca99917a5d6b25625d4fb8",
   "clinical_assessment": {
     "label": "ARID1B::ZNF384",
-    "record_text_sha256": "05a850acb9a5ce0bb7dcc723dfcf1323cdad21f280965aef62b3dca4c12770e1",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "f38394f8cb026355a865769375cf360926ff9fa82dca99917a5d6b25625d4fb8",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "arid1b-znf384-pediatric-ball"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -1,6 +1,6 @@
 {
   "drafted_on": "2026-11-27",
-  "audited_on": "2026-11-29",
+  "audited_on": "2026-11-30",
   "total_entries": 560,
   "previously_drafted_entries": 186,
   "held_entries": [],
@@ -403,20 +403,20 @@
     "ZKSCAN1::BRAF",
     "ZNF767P::BRAF"
   ],
-  "source_count": 466,
-  "source_registry_count": 562,
+  "source_count": 501,
+  "source_registry_count": 599,
   "partner_count": 532,
   "clinical_sections": {
     "partner_function": 1121,
-    "fusion_mechanism": 211,
+    "fusion_mechanism": 223,
     "therapeutics": 79,
-    "prognosis": 32,
+    "clinical_evidence": 17,
+    "prognosis": 34,
     "tumor_relevance": 364,
     "clinical_cohort_evidence": 5,
-    "independent_observation": 16,
+    "independent_observation": 57,
     "clinical_indication": 4,
     "adult_case_observation": 5,
-    "clinical_evidence": 14,
     "therapeutic_models": 2,
     "fusion_architecture": 1
   },
@@ -433,7 +433,7 @@
     }
   ],
   "audit_decision_counts": {
-    "retain": 509,
+    "retain": 567,
     "narrow": 224,
     "remove": 7
   },
@@ -526,8 +526,8 @@
     ]
   },
   "evidence_scope_counts": {
-    "interpretive_draft": 332,
-    "cohort_observation": 228
+    "interpretive_draft": 360,
+    "cohort_observation": 200
   },
   "expansion_batches": [
     {
@@ -586,14 +586,20 @@
       "entry_count": 2,
       "claim_count": 2,
       "reviewed_on": "2026-11-29"
+    },
+    {
+      "file": "review-cohort-zzzzz-interpretation-findings.json",
+      "entry_count": 58,
+      "claim_count": 58,
+      "reviewed_on": "2026-11-30"
     }
   ],
   "clinical_treatment_classifications": {
     "clinically_established": 34,
-    "other_supported": 248,
-    "indication_only": 31,
-    "limited_clinical": 19,
-    "observation_only": 228
+    "other_supported": 274,
+    "limited_clinical": 22,
+    "indication_only": 30,
+    "observation_only": 200
   },
   "clinical_treatment_audit_file": "fusion-clinical-audit.json"
 }

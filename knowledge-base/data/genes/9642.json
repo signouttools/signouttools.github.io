@@ -28,15 +28,30 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "Recurrent somatic PTPN1 variants have been identified in primary mediastinal large B-cell lymphoma and classical Hodgkin lymphoma.",
       "source_ids": [
-        "panel-heme468"
+        "primary-pmid-24531327"
       ]
     }
   },
   "germline_status": "uncertain",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-h-pmbl",
+      "mechanism": "Recurrent somatic PTPN1 variants have been identified in primary mediastinal large B-cell lymphoma and classical Hodgkin lymphoma.",
+      "source_ids": [
+        "primary-pmid-24531327"
+      ]
+    },
+    {
+      "disease_id": "atlas-h-hodgkin",
+      "mechanism": "Recurrent somatic PTPN1 variants have been identified in primary mediastinal large B-cell lymphoma and classical Hodgkin lymphoma.",
+      "source_ids": [
+        "primary-pmid-24531327"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -57,9 +72,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Integrated distinct, source-supported claims from the final submitted-description review.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -69,10 +84,15 @@
         "ncbi-5770",
         "uniprot-P18031"
       ]
+    },
+    "somatic": {
+      "text": "Recurrent somatic PTPN1 variants have been identified in primary mediastinal large B-cell lymphoma and classical Hodgkin lymphoma.",
+      "source_ids": [
+        "primary-pmid-24531327"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

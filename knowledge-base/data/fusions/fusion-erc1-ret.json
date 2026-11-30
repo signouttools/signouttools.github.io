@@ -23,11 +23,13 @@
   ],
   "tumor_contexts": [
     "Breast invasive carcinoma",
-    "Thyroid carcinoma"
+    "Thyroid carcinoma",
+    "Pancreas ductal adenocarcinoma"
   ],
   "disease_ids": [
     "fusion-context-d0fa33e5401b",
-    "thyroid"
+    "thyroid",
+    "fusion-context-425e4fc5a2c4"
   ],
   "sections": [
     {
@@ -98,14 +100,37 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Sequencing with Sanger confirmation identified ERC1::RET in one pancreatic ductal adenocarcinoma. The patient declined targeted therapy, so the case supplies evidence of detection in pancreatic cancer.",
+      "source_ids": [
+        "erc1-ret-pdac-case"
+      ],
+      "tumor_contexts": [
+        "Pancreas ductal adenocarcinoma"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "c47ab9e7d5602da1cb6df511b298f9422c853107c37e42af93ce310c2892ea73",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "erc1-ret-pdac-case",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34733735/",
+          "location": "Primary abstract and Figure 3, exact-pair detection and the absence of therapy in the case.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ERC1 encodes ELKS/RAB6-interacting/CAST family member 1. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ERC1::RET was reported in Breast invasive carcinoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "ERC1 encodes ELKS/RAB6-interacting/CAST family member 1. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ERC1::RET was reported in Breast invasive carcinoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. Sequencing with Sanger confirmation identified ERC1::RET in one pancreatic ductal adenocarcinoma. The patient declined targeted therapy, so the case supplies evidence of detection in pancreatic cancer.",
     "source_ids": [
       "hgnc",
       "ncbi-5979",
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "erc1-ret-pdac-case"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -114,30 +139,31 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "e683db0b5de717048ff39243d1d90d59e2b7b43593d730b7c0f539a2a49515d0",
+  "text_sha256": "69acaebc0ddc2709be51f0d3f44f4d361924c2d8be92f04a6430b41bf95040b7",
   "clinical_assessment": {
     "label": "ERC1::RET",
-    "record_text_sha256": "e683db0b5de717048ff39243d1d90d59e2b7b43593d730b7c0f539a2a49515d0",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "69acaebc0ddc2709be51f0d3f44f4d361924c2d8be92f04a6430b41bf95040b7",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "erc1-ret-pdac-case"
     ],
     "retained_evidence_types": [
       "cohort_detection"

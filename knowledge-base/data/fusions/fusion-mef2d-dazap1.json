@@ -85,49 +85,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "MEF2D::DAZAP1 was among the fusions detected by RNA sequencing in a distinct MEF2D-rearranged B-progenitor ALL group. The study reported outcomes for the broader MEF2D-rearranged group.",
+      "source_ids": [
+        "mef2d-dazap1-ball-cohort"
+      ],
+      "tumor_contexts": [
+        "Pediatric B-lymphoblastic leukemia"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "95941cc7420c0566e218e5e8cfeca5a974e5ca8dbb9d8efa2902d258b23aa450",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "mef2d-dazap1-ball-cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27824051/",
+          "location": "Primary abstract and Figure 1, exact partner and B-ALL cohort.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "MEF2D encodes a MADS-box transcription factor involved in differentiation and cell survival. DAZAP1 encodes DAZ associated protein 1. MEF2D::DAZAP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "MEF2D encodes a MADS-box transcription factor involved in differentiation and cell survival. DAZAP1 encodes DAZ associated protein 1. MEF2D::DAZAP1 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. MEF2D::DAZAP1 was among the fusions detected by RNA sequencing in a distinct MEF2D-rearranged B-progenitor ALL group. The study reported outcomes for the broader MEF2D-rearranged group.",
     "source_ids": [
       "ncbi-4209",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "mef2d-dazap1-ball-cohort"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d0f5043f17c1ae1720a6247f0d1df73c7a1d0ba274e0110fff6bfb01f661c725",
+  "text_sha256": "1e41e059f1c8a0adcba0574b581dd7a98a1c989f39d21e03cbf72108d580be04",
   "clinical_assessment": {
     "label": "MEF2D::DAZAP1",
-    "record_text_sha256": "d0f5043f17c1ae1720a6247f0d1df73c7a1d0ba274e0110fff6bfb01f661c725",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "1e41e059f1c8a0adcba0574b581dd7a98a1c989f39d21e03cbf72108d580be04",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "mef2d-dazap1-ball-cohort"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

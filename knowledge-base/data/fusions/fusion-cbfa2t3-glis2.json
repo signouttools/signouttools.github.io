@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric AML, often megakaryoblastic"
+    "Pediatric AML, often megakaryoblastic",
+    "Pediatric acute myeloid leukemia"
   ],
   "disease_ids": [
-    "fusion-context-3136f564768f"
+    "fusion-context-3136f564768f",
+    "fusion-context-e365fd0b9b83"
   ],
   "sections": [
     {
@@ -80,14 +82,36 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "prognosis",
+      "text": "Among 237 children with cytogenetically normal AML, 20 had CBFA2T3::GLIS2 and half of those 20 were outside the FAB M7 subgroup. Five-year event-free survival in this cohort was 27.4% in fusion-positive children versus 59.6% in the remaining children.",
+      "source_ids": [
+        "masetti-cbfa2t3-glis2-cn-aml"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "claim_sha256": "b3dd65e95aaa03400a9d8896693df52ccdf9bd76dc24dee5df6f488cb2efe73f",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "masetti-cbfa2t3-glis2-cn-aml",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23407549/",
+          "location": "Primary abstract, validation cohort and event-free survival results.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. GLIS2 encodes a zinc-finger transcriptional regulator. CBFA2T3::GLIS2 was identified in pediatric non-Down-syndrome acute megakaryoblastic leukemia by molecular screening in an international cohort.",
+    "text": "CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. GLIS2 encodes a zinc-finger transcriptional regulator. CBFA2T3::GLIS2 was identified in pediatric non-Down-syndrome acute megakaryoblastic leukemia by molecular screening in an international cohort. Among 237 children with cytogenetically normal AML, 20 had CBFA2T3::GLIS2 and half of those 20 were outside the FAB M7 subgroup. Five-year event-free survival in this cohort was 27.4% in fusion-positive children versus 59.6% in the remaining children.",
     "source_ids": [
       "ncbi-863",
       "ncbi-84662",
-      "amkl-intergroup-primary"
+      "amkl-intergroup-primary",
+      "masetti-cbfa2t3-glis2-cn-aml"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -96,33 +120,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "a20fdb8b901bb9e53227b8949c569b88063852b5535efd3607aada799b177f69",
+  "text_sha256": "7984ff4dad70e976346e12abd9a1b2ec50c843e2efa55cee590bcf5690ad10f6",
   "clinical_assessment": {
     "label": "CBFA2T3::GLIS2",
-    "record_text_sha256": "a20fdb8b901bb9e53227b8949c569b88063852b5535efd3607aada799b177f69",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "7984ff4dad70e976346e12abd9a1b2ec50c843e2efa55cee590bcf5690ad10f6",
+    "reviewed_on": "2026-11-30",
     "classification": "other_supported",
     "meets_clinical_threshold": false,
     "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "amkl-intergroup-primary"
+      "amkl-intergroup-primary",
+      "masetti-cbfa2t3-glis2-cn-aml"
     ],
     "retained_evidence_types": [
-      "fusion_mechanism"
+      "fusion_mechanism",
+      "prognosis"
     ],
     "specialist_approved": false
   },

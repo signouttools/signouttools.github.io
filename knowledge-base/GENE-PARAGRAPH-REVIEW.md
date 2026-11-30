@@ -2,7 +2,7 @@
 
 Completed the source pass for all **1,251 remaining short entries**. **887 paragraphs were expanded or materially clarified**; each remaining entry has an explicit retention decision.
 
-Across the full 1,308-gene library, **467 paragraphs are 80–300 words**, **841 are shorter**, and **0 are longer. The range is a soft editorial target. A short paragraph is not an unfinished source-review task.
+Across the full 1,308-gene library, **486 paragraphs are 80–300 words**, **822 are shorter**, and **0 are longer. The range is a soft editorial target. A short paragraph is not an unfinished source-review task.
 
 ## Sources and scope
 
@@ -29,7 +29,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ABL1 | 59 | 166 | expanded from reviewed protein function |
 | ABL2 | 43 | 114 | expanded from reviewed protein function |
 | ABRAXAS1 | 34 | 41 | expanded from reviewed protein function |
-| ABTB3 | 30 | 30 | retained after source review |
+| ABTB3 | 30 | 38 | retained after source review |
 | ACADS | 42 | 129 | expanded from reviewed protein function |
 | ACP6 | 35 | 40 | expanded from reviewed protein function |
 | ACSBG2 | 37 | 52 | expanded from reviewed protein function |
@@ -56,10 +56,10 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ALOX12B | 40 | 87 | expanded from reviewed protein function |
 | ALPK1 | 65 | 95 | expanded from reviewed protein function |
 | AMACR | 41 | 52 | retained after source review |
-| AMER1 | 62 | 103 | expanded from reviewed protein function |
+| AMER1 | 62 | 118 | expanded from reviewed protein function |
 | AMPD1 | 31 | 49 | retained after source review |
 | ANKRD11 | 36 | 82 | expanded from reviewed protein function |
-| ANKRD26 | 26 | 38 | expanded from reviewed protein function |
+| ANKRD26 | 26 | 62 | expanded from reviewed protein function |
 | ANKZF1 | 39 | 93 | expanded from reviewed protein function |
 | APLNR | 24 | 66 | expanded from reviewed protein function |
 | APOBR | 33 | 41 | expanded from reviewed protein function |
@@ -85,10 +85,10 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ARIH1 | 35 | 109 | expanded from reviewed protein function |
 | ARL16 | 24 | 57 | expanded from reviewed protein function |
 | ASAP1 | 52 | 105 | expanded from reviewed protein function |
-| ASF1B | 26 | 93 | expanded from reviewed protein function |
+| ASF1B | 26 | 106 | expanded from reviewed protein function |
 | ASPSCR1 | 43 | 52 | retained after source review |
 | ASXL1 | 43 | 119 | expanded from reviewed protein function |
-| ASXL2 | 74 | 110 | expanded from reviewed protein function |
+| ASXL2 | 74 | 123 | expanded from reviewed protein function |
 | ATF1 | 64 | 86 | retained after source review |
 | ATG2B | 27 | 113 | expanded from reviewed protein function |
 | ATL2 | 38 | 33 | retained after source review |
@@ -96,9 +96,9 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ATP6AP1 | 41 | 114 | expanded from reviewed protein function |
 | ATP6AP2 | 59 | 76 | retained after source review |
 | ATP6V1B2 | 35 | 91 | expanded from reviewed protein function |
-| ATRX | 50 | 96 | expanded from reviewed protein function |
+| ATRX | 50 | 112 | expanded from reviewed protein function |
 | ATXN2 | 38 | 38 | retained after source review |
-| ATXN7 | 26 | 57 | expanded from reviewed protein function |
+| ATXN7 | 26 | 75 | expanded from reviewed protein function |
 | ATXN7L3 | 37 | 69 | expanded from reviewed protein function |
 | AURKA | 46 | 96 | expanded from reviewed protein function |
 | AURKB | 38 | 81 | expanded from reviewed protein function |
@@ -107,7 +107,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | AXL | 39 | 107 | expanded from reviewed protein function |
 | B2M | 51 | 63 | retained after source review |
 | BABAM1 | 20 | 94 | expanded from reviewed protein function |
-| BABAM2 | 35 | 80 | expanded from reviewed protein function |
+| BABAM2 | 35 | 86 | expanded from reviewed protein function |
 | BACH2 | 57 | 60 | retained after source review |
 | BAP1 | 48 | 91 | expanded from reviewed protein function |
 | BARD1 | 29 | 90 | expanded from reviewed protein function |
@@ -142,13 +142,13 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | BUB1B | 48 | 64 | expanded from reviewed protein function |
 | C3orf70 | 33 | 33 | retained after source review |
 | C6 | 39 | 114 | expanded from reviewed protein function |
-| CA9 | 30 | 30 | retained after source review |
+| CA9 | 30 | 49 | retained after source review |
 | CADM2 | 21 | 21 | retained after source review |
 | CALR | 32 | 109 | expanded from reviewed protein function |
 | CAMTA1 | 65 | 74 | retained after source review |
 | CANT1 | 44 | 65 | expanded from reviewed protein function |
 | CAPN1 | 42 | 42 | retained after source review |
-| CARD11 | 66 | 105 | expanded from reviewed protein function |
+| CARD11 | 66 | 123 | expanded from reviewed protein function |
 | CARM1 | 35 | 67 | expanded from reviewed protein function |
 | CARMN | 25 | 25 | retained after targeted source review |
 | CASP8 | 71 | 62 | expanded from reviewed protein function |
@@ -163,7 +163,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CCND2 | 66 | 66 | retained after source review |
 | CCND3 | 62 | 62 | retained after source review |
 | CCNE1 | 44 | 54 | retained after source review |
-| CCNQ | 46 | 46 | retained after source review |
+| CCNQ | 46 | 56 | retained after source review |
 | CCR4 | 43 | 59 | retained after source review |
 | CCT8 | 33 | 59 | expanded from reviewed protein function |
 | CD274 | 51 | 52 | retained after source review |
@@ -175,19 +175,19 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CD70 | 45 | 59 | retained after source review |
 | CD74 | 62 | 88 | expanded from reviewed protein function |
 | CD79A | 42 | 59 | expanded from reviewed protein function |
-| CD79B | 63 | 63 | retained after source review |
+| CD79B | 63 | 80 | retained after source review |
 | CDC42 | 38 | 58 | expanded from reviewed protein function |
 | CDC73 | 64 | 119 | expanded from reviewed protein function |
 | CDCA7L | 21 | 30 | expanded from reviewed protein function |
 | CDH11 | 58 | 62 | retained after source review |
 | CDH4 | 23 | 27 | retained after source review |
-| CDK12 | 44 | 64 | expanded from reviewed protein function |
+| CDK12 | 44 | 85 | expanded from reviewed protein function |
 | CDK4 | 63 | 63 | retained after source review |
 | CDK6 | 38 | 70 | expanded from reviewed protein function |
 | CDK8 | 77 | 136 | expanded from reviewed protein function |
 | CDKN1A | 49 | 68 | expanded from reviewed protein function |
 | CDKN1B | 71 | 100 | expanded from reviewed protein function |
-| CDKN1C | 61 | 61 | retained after source review |
+| CDKN1C | 61 | 72 | retained after source review |
 | CDKN2B | 54 | 67 | retained after source review |
 | CDKN2B-AS1 | 24 | 56 | expanded targeted editorial synthesis |
 | CDKN2C | 49 | 65 | retained after source review |
@@ -197,11 +197,11 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CENPA | 26 | 79 | expanded from reviewed protein function |
 | CEP43 | 29 | 29 | retained after source review |
 | CEP63 | 38 | 48 | expanded from reviewed protein function |
-| CEP89 | 31 | 31 | retained after source review |
+| CEP89 | 31 | 48 | retained after source review |
 | CFAP20 | 32 | 42 | expanded from reviewed protein function |
 | CFAP44 | 30 | 45 | retained after source review |
 | CFAP90 | 27 | 27 | retained after source review |
-| CHD2 | 65 | 103 | expanded from reviewed protein function |
+| CHD2 | 65 | 111 | expanded from reviewed protein function |
 | CHD3 | 43 | 73 | expanded from reviewed protein function |
 | CHD4 | 66 | 94 | expanded from reviewed protein function |
 | CHD7 | 56 | 56 | retained after source review |
@@ -221,12 +221,12 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CMTR2 | 36 | 58 | expanded from reviewed protein function |
 | CNOT9 | 33 | 87 | expanded from reviewed protein function |
 | COBL | 27 | 48 | expanded from reviewed protein function |
-| COL12A1 | 47 | 47 | retained after source review |
+| COL12A1 | 47 | 59 | retained after source review |
 | COL1A1 | 65 | 80 | retained after source review |
 | COL1A2 | 53 | 53 | retained after source review |
 | COL21A1 | 11 | 52 | expanded targeted editorial synthesis |
 | COL6A3 | 57 | 57 | retained after source review |
-| COL7A1 | 50 | 50 | retained after source review |
+| COL7A1 | 50 | 66 | retained after source review |
 | COP1 | 31 | 54 | expanded from reviewed protein function |
 | CR1 | 37 | 96 | expanded from reviewed protein function |
 | CRB1 | 47 | 58 | expanded from reviewed protein function |
@@ -244,8 +244,8 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CSDE1 | 41 | 41 | retained after source review |
 | CSF1 | 41 | 70 | expanded from reviewed protein function |
 | CSF1R | 52 | 129 | expanded from reviewed protein function |
-| CSF3R | 59 | 59 | retained after source review |
-| CSNK1A1 | 35 | 35 | retained after source review |
+| CSF3R | 59 | 75 | retained after source review |
+| CSNK1A1 | 35 | 49 | retained after source review |
 | CSPG5 | 30 | 30 | retained after source review |
 | CTCF | 68 | 105 | expanded from reviewed protein function |
 | CTLA4 | 51 | 63 | expanded from reviewed protein function |
@@ -261,7 +261,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | CYP4A11 | 33 | 97 | expanded from reviewed protein function |
 | CYP7B1 | 52 | 95 | expanded from reviewed protein function |
 | CYSLTR2 | 39 | 51 | retained after source review |
-| DAXX | 35 | 94 | expanded from reviewed protein function |
+| DAXX | 35 | 110 | expanded from reviewed protein function |
 | DCAF13 | 35 | 87 | expanded from reviewed protein function |
 | DCLRE1C | 41 | 90 | expanded from reviewed protein function |
 | DCTN1 | 52 | 90 | expanded from reviewed protein function |
@@ -279,9 +279,9 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | DHRS4 | 30 | 46 | expanded from reviewed protein function |
 | DHX15 | 29 | 53 | expanded from reviewed protein function |
 | DIS3 | 38 | 66 | expanded from reviewed protein function |
-| DIS3L2 | 39 | 75 | expanded from reviewed protein function |
+| DIS3L2 | 39 | 92 | expanded from reviewed protein function |
 | DKC1 | 48 | 68 | expanded from reviewed protein function |
-| DLK1 | 31 | 31 | retained after source review |
+| DLK1 | 31 | 58 | retained after source review |
 | DMC1 | 31 | 61 | expanded from reviewed protein function |
 | DMRT1 | 72 | 127 | expanded from reviewed protein function |
 | DNAH11 | 46 | 60 | expanded from reviewed protein function |
@@ -297,9 +297,9 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | DTX1 | 45 | 88 | expanded from reviewed protein function |
 | DUSP16 | 33 | 42 | retained after source review |
 | DUSP2 | 47 | 47 | retained after source review |
-| DUSP22 | 52 | 70 | expanded from reviewed protein function |
+| DUSP22 | 52 | 84 | expanded from reviewed protein function |
 | DUSP4 | 27 | 63 | retained after source review |
-| DUX4 | 63 | 71 | expanded from reviewed protein function |
+| DUX4 | 63 | 107 | expanded from reviewed protein function |
 | E2F3 | 52 | 60 | expanded from reviewed protein function |
 | EBF2 | 38 | 63 | expanded from reviewed protein function |
 | EED | 59 | 107 | expanded from reviewed protein function |
@@ -316,8 +316,8 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ELANE | 44 | 60 | expanded from reviewed protein function |
 | ELF3 | 55 | 64 | expanded from reviewed protein function |
 | ELL | 39 | 60 | expanded from reviewed protein function |
-| ELOC | 47 | 47 | retained after source review |
-| ELP1 | 39 | 66 | expanded targeted editorial synthesis |
+| ELOC | 47 | 66 | retained after source review |
+| ELP1 | 39 | 107 | expanded targeted editorial synthesis |
 | EME1 | 16 | 40 | retained after source review |
 | EMILIN2 | 38 | 47 | expanded from reviewed protein function |
 | EML4 | 50 | 92 | expanded from reviewed protein function |
@@ -332,7 +332,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | EPHA5 | 28 | 87 | expanded from reviewed protein function |
 | EPHA7 | 49 | 78 | expanded from reviewed protein function |
 | EPHB1 | 22 | 71 | expanded from reviewed protein function |
-| EPOR | 39 | 39 | retained after source review |
+| EPOR | 39 | 74 | retained after source review |
 | ERBB2 | 77 | 76 | retained after source review |
 | ERBB3 | 69 | 124 | expanded from reviewed protein function |
 | ERBB4 | 53 | 101 | expanded from reviewed protein function |
@@ -349,7 +349,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | ESCO2 | 37 | 37 | retained after source review |
 | ESR1 | 53 | 106 | expanded from reviewed protein function |
 | ETAA1 | 32 | 32 | retained after source review |
-| ETNK1 | 32 | 32 | retained after source review |
+| ETNK1 | 32 | 57 | retained after source review |
 | ETS1 | 37 | 40 | retained after source review |
 | ETV1 | 56 | 59 | retained after source review |
 | ETV4 | 47 | 79 | expanded from reviewed protein function |
@@ -359,11 +359,11 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | EWSR1 | 35 | 95 | expanded from reviewed protein function |
 | EXO1 | 25 | 55 | expanded from reviewed protein function |
 | EXOSC6 | 14 | 78 | expanded from reviewed protein function |
-| EXT1 | 44 | 44 | retained after source review |
-| EXT2 | 48 | 48 | retained after source review |
+| EXT1 | 44 | 56 | retained after source review |
+| EXT2 | 48 | 60 | retained after source review |
 | EYA4 | 52 | 103 | expanded from reviewed protein function |
 | EZH1 | 36 | 101 | expanded from reviewed protein function |
-| EZH2 | 47 | 141 | expanded from reviewed protein function |
+| EZH2 | 47 | 161 | expanded from reviewed protein function |
 | EZHIP | 43 | 73 | expanded from reviewed protein function |
 | FAAP100 | 14 | 63 | expanded from reviewed protein function |
 | FAAP20 | 31 | 40 | expanded from reviewed protein function |
@@ -385,15 +385,15 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | FAS | 72 | 102 | expanded from reviewed protein function |
 | FAT1 | 64 | 64 | retained after source review |
 | FAT3 | 35 | 35 | retained after source review |
-| FBXO11 | 62 | 127 | expanded from reviewed protein function |
-| FBXW7 | 63 | 106 | expanded from reviewed protein function |
+| FBXO11 | 62 | 140 | expanded from reviewed protein function |
+| FBXW7 | 63 | 117 | expanded from reviewed protein function |
 | FEV | 51 | 69 | retained after source review |
 | FGF1 | 43 | 80 | expanded from reviewed protein function |
 | FGF10 | 44 | 44 | retained after source review |
 | FGF14 | 28 | 28 | retained after source review |
 | FGF19 | 40 | 51 | retained after source review |
 | FGF2 | 30 | 45 | expanded from reviewed protein function |
-| FGF23 | 67 | 67 | retained after source review |
+| FGF23 | 67 | 78 | retained after source review |
 | FGF3 | 53 | 53 | retained after source review |
 | FGF4 | 38 | 71 | expanded from reviewed protein function |
 | FGF5 | 29 | 72 | expanded from reviewed protein function |
@@ -404,15 +404,15 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | FGFR2 | 70 | 112 | expanded from reviewed protein function |
 | FGFR3 | 74 | 96 | expanded from reviewed protein function |
 | FGFR4 | 45 | 108 | expanded from reviewed protein function |
-| FH | 60 | 60 | retained after source review |
+| FH | 60 | 74 | retained after source review |
 | FHL2 | 38 | 59 | expanded from reviewed protein function |
 | FIP1L1 | 35 | 94 | expanded from reviewed protein function |
-| FLCN | 55 | 115 | expanded from reviewed protein function |
+| FLCN | 55 | 126 | expanded from reviewed protein function |
 | FLI1 | 74 | 95 | retained after source review |
 | FLT1 | 45 | 56 | expanded from reviewed protein function |
 | FLT3 | 39 | 87 | expanded from reviewed protein function |
 | FLT4 | 65 | 99 | expanded from reviewed protein function |
-| FN1 | 70 | 73 | expanded from reviewed protein function |
+| FN1 | 70 | 83 | expanded from reviewed protein function |
 | FOLR1 | 44 | 72 | expanded from reviewed protein function |
 | FOS | 36 | 59 | expanded from reviewed protein function |
 | FOSB | 42 | 67 | expanded from reviewed protein function |
@@ -438,12 +438,12 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | GAB2 | 34 | 72 | expanded from reviewed protein function |
 | GABRA6 | 33 | 33 | retained after source review |
 | GALNT12 | 27 | 69 | expanded from reviewed protein function |
-| GATA1 | 64 | 64 | retained after source review |
-| GATA2 | 48 | 55 | expanded from reviewed protein function |
+| GATA1 | 64 | 84 | retained after source review |
+| GATA2 | 48 | 70 | expanded from reviewed protein function |
 | GATA3 | 71 | 68 | expanded from reviewed protein function |
 | GATA4 | 72 | 70 | expanded from reviewed protein function |
-| GATA6 | 76 | 76 | retained after source review |
-| GBA1 | 40 | 64 | expanded from reviewed protein function |
+| GATA6 | 76 | 84 | retained after source review |
+| GBA1 | 40 | 77 | expanded from reviewed protein function |
 | GEN1 | 30 | 64 | expanded from reviewed protein function |
 | GFI1 | 64 | 80 | expanded from reviewed protein function |
 | GFI1B | 68 | 87 | expanded from reviewed protein function |
@@ -453,7 +453,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | GLIS2 | 63 | 74 | retained after source review |
 | GNA11 | 63 | 117 | expanded from reviewed protein function |
 | GNA12 | 30 | 40 | expanded from reviewed protein function |
-| GNA13 | 49 | 71 | expanded from reviewed protein function |
+| GNA13 | 49 | 88 | expanded from reviewed protein function |
 | GNA14 | 28 | 46 | retained after source review |
 | GNAQ | 53 | 121 | expanded from reviewed protein function |
 | GNAS | 64 | 105 | expanded targeted editorial synthesis |
@@ -464,7 +464,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | GPRIN2 | 31 | 31 | retained after source review |
 | GPS2 | 40 | 87 | expanded from reviewed protein function |
 | GREB1 | 27 | 27 | retained after source review |
-| GREM1 | 35 | 27 | expanded from reviewed protein function |
+| GREM1 | 35 | 44 | expanded from reviewed protein function |
 | GRIN2A | 61 | 88 | expanded from reviewed protein function |
 | GRIPAP1 | 42 | 62 | expanded from reviewed protein function |
 | GRM1 | 48 | 82 | expanded from reviewed protein function |
@@ -516,7 +516,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | HGF | 77 | 77 | retained after source review |
 | HIF1A | 31 | 46 | expanded from reviewed protein function |
 | HLA-A | 46 | 77 | expanded from reviewed protein function |
-| HLA-B | 47 | 86 | expanded from reviewed protein function |
+| HLA-B | 47 | 38 | expanded from reviewed protein function |
 | HLA-C | 49 | 85 | expanded from reviewed protein function |
 | HLF | 56 | 66 | retained after source review |
 | HMBS | 44 | 38 | expanded from reviewed protein function |
@@ -527,7 +527,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | HNRNPK | 46 | 56 | expanded from reviewed protein function |
 | HOOK1 | 23 | 63 | expanded from reviewed protein function |
 | HOOK2 | 31 | 60 | expanded from reviewed protein function |
-| HOXA9 | 37 | 83 | expanded from reviewed protein function |
+| HOXA9 | 37 | 102 | expanded from reviewed protein function |
 | HOXB13 | 46 | 49 | retained after source review |
 | HOXB2 | 37 | 40 | retained after source review |
 | HSD11B1 | 33 | 66 | expanded targeted editorial synthesis |
@@ -553,8 +553,8 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | IL10 | 30 | 103 | expanded from reviewed protein function |
 | IL17RB | 28 | 28 | retained after source review |
 | IL3 | 24 | 54 | expanded from reviewed protein function |
-| IL6ST | 62 | 104 | expanded from reviewed protein function |
-| IL7R | 52 | 52 | retained after source review |
+| IL6ST | 62 | 118 | expanded from reviewed protein function |
+| IL7R | 52 | 66 | retained after source review |
 | ING1 | 33 | 33 | retained after source review |
 | INHA | 25 | 70 | expanded from reviewed protein function |
 | INHBA | 31 | 97 | expanded from reviewed protein function |
@@ -582,13 +582,13 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | JUN | 37 | 48 | retained after source review |
 | JUNB | 63 | 72 | expanded from reviewed protein function |
 | KANK4 | 29 | 29 | retained after source review |
-| KAT6A | 71 | 85 | expanded from reviewed protein function |
+| KAT6A | 71 | 96 | expanded from reviewed protein function |
 | KAT6B | 61 | 72 | retained after source review |
 | KAT8 | 37 | 106 | expanded from reviewed protein function |
 | KBTBD4 | 33 | 106 | expanded from reviewed protein function |
 | KCNH5 | 47 | 92 | expanded from reviewed protein function |
 | KCNJ12 | 36 | 78 | expanded from reviewed protein function |
-| KCNJ8 | 46 | 87 | expanded from reviewed protein function |
+| KCNJ8 | 46 | 98 | expanded from reviewed protein function |
 | KCNQ1 | 43 | 66 | expanded from reviewed protein function |
 | KCNQ5 | 43 | 83 | expanded from reviewed protein function |
 | KDM5A | 34 | 72 | expanded from reviewed protein function |
@@ -596,7 +596,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | KDM6A | 56 | 86 | expanded from reviewed protein function |
 | KDR | 70 | 75 | retained after source review |
 | KEAP1 | 60 | 81 | expanded from reviewed protein function |
-| KEL | 22 | 22 | retained after source review |
+| KEL | 22 | 36 | retained after source review |
 | KHDRBS2 | 31 | 63 | expanded from reviewed protein function |
 | KIAA1549 | 34 | 56 | retained after source review |
 | KIF1B | 29 | 29 | retained after source review |
@@ -615,7 +615,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | KMT5A | 47 | 47 | retained after source review |
 | KNSTRN | 33 | 85 | expanded from reviewed protein function |
 | KSR2 | 32 | 48 | retained after source review |
-| L1CAM | 49 | 49 | retained after source review |
+| L1CAM | 49 | 58 | retained after source review |
 | LAMC1 | 30 | 30 | retained after source review |
 | LAMP1 | 31 | 44 | expanded from reviewed protein function |
 | LATS1 | 47 | 83 | expanded from reviewed protein function |
@@ -625,7 +625,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | LCK | 46 | 76 | expanded from reviewed protein function |
 | LENG8 | 26 | 26 | retained after targeted source review |
 | LEUTX | 51 | 51 | retained after source review |
-| LIG4 | 38 | 85 | expanded from reviewed protein function |
+| LIG4 | 38 | 95 | expanded from reviewed protein function |
 | LINC01187 | 13 | 13 | retained limited functional evidence |
 | LMNA | 57 | 72 | expanded from reviewed protein function |
 | LMO1 | 34 | 58 | retained after source review |
@@ -649,7 +649,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | MAGEC1 | 32 | 61 | expanded targeted editorial synthesis |
 | MAGI2 | 45 | 71 | expanded from reviewed protein function |
 | MAGOH | 37 | 93 | expanded from reviewed protein function |
-| MALAT1 | 44 | 81 | expanded targeted editorial synthesis |
+| MALAT1 | 44 | 94 | expanded targeted editorial synthesis |
 | MALT1 | 69 | 113 | expanded from reviewed protein function |
 | MAML2 | 47 | 60 | retained after source review |
 | MAML3 | 48 | 48 | retained after source review |
@@ -677,8 +677,8 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | MDM2 | 30 | 81 | expanded from reviewed protein function |
 | MDM4 | 46 | 46 | retained after source review |
 | MEAF6 | 37 | 97 | expanded from reviewed protein function |
-| MECOM | 65 | 113 | expanded from reviewed protein function |
-| MED12 | 71 | 111 | expanded from reviewed protein function |
+| MECOM | 65 | 126 | expanded from reviewed protein function |
+| MED12 | 71 | 122 | expanded from reviewed protein function |
 | MED28 | 45 | 101 | expanded from reviewed protein function |
 | MEF2A | 33 | 76 | expanded from reviewed protein function |
 | MEF2B | 57 | 60 | retained after source review |
@@ -693,7 +693,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | MICA | 34 | 34 | retained after source review |
 | MIR143 | 33 | 73 | expanded targeted editorial synthesis |
 | MIR17HG | 53 | 83 | expanded targeted editorial synthesis |
-| MITF | 58 | 93 | expanded from reviewed protein function |
+| MITF | 58 | 106 | expanded from reviewed protein function |
 | MKI67 | 27 | 92 | expanded from reviewed protein function |
 | MLH3 | 32 | 32 | retained after source review |
 | MLLT1 | 21 | 85 | expanded from reviewed protein function |
@@ -782,7 +782,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | NR4A3 | 64 | 97 | expanded from reviewed protein function |
 | NRG1 | 48 | 71 | expanded from reviewed protein function |
 | NSD1 | 68 | 78 | retained after source review |
-| NSD2 | 66 | 81 | expanded from reviewed protein function |
+| NSD2 | 66 | 100 | expanded from reviewed protein function |
 | NSD3 | 49 | 59 | expanded targeted editorial synthesis |
 | NT5C2 | 45 | 54 | retained after source review |
 | NT5C3A | 43 | 43 | retained after source review |
@@ -862,7 +862,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | PIK3R3 | 32 | 32 | retained after source review |
 | PIM1 | 52 | 87 | expanded from reviewed protein function |
 | PKD1 | 51 | 82 | expanded from reviewed protein function |
-| PKD2 | 51 | 61 | expanded from reviewed protein function |
+| PKD2 | 51 | 71 | expanded from reviewed protein function |
 | PKHD1 | 40 | 128 | expanded from reviewed protein function |
 | PLAG1 | 74 | 77 | retained after source review |
 | PLAGL1 | 64 | 64 | retained after source review |
@@ -886,17 +886,17 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | POLQ | 56 | 94 | expanded from reviewed protein function |
 | POM121 | 30 | 47 | expanded from reviewed protein function |
 | POT1 | 61 | 63 | expanded from reviewed protein function |
-| POU5F1 | 54 | 65 | expanded from reviewed protein function |
-| PPARG | 64 | 72 | expanded from reviewed protein function |
-| PPM1D | 78 | 93 | expanded from reviewed protein function |
+| POU5F1 | 54 | 79 | expanded from reviewed protein function |
+| PPARG | 64 | 91 | expanded from reviewed protein function |
+| PPM1D | 78 | 115 | expanded from reviewed protein function |
 | PPP1R10 | 41 | 103 | expanded from reviewed protein function |
 | PPP2R1A | 72 | 106 | expanded from reviewed protein function |
 | PPP2R2A | 37 | 88 | expanded from reviewed protein function |
 | PPP4R2 | 38 | 67 | expanded from reviewed protein function |
-| PPP6C | 52 | 71 | expanded from reviewed protein function |
+| PPP6C | 52 | 85 | expanded from reviewed protein function |
 | PRCC | 24 | 33 | retained after source review |
 | PRDM1 | 61 | 107 | expanded from reviewed protein function |
-| PRDM10 | 41 | 41 | retained after source review |
+| PRDM10 | 41 | 59 | retained after source review |
 | PRDM14 | 38 | 74 | expanded from reviewed protein function |
 | PRDM6 | 42 | 71 | expanded from reviewed protein function |
 | PREX2 | 54 | 72 | expanded from reviewed protein function |
@@ -920,19 +920,19 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | PTK2B | 36 | 69 | expanded from reviewed protein function |
 | PTN | 27 | 73 | expanded from reviewed protein function |
 | PTP4A1 | 27 | 36 | expanded from reviewed protein function |
-| PTPN1 | 36 | 49 | expanded from reviewed protein function |
+| PTPN1 | 36 | 66 | expanded from reviewed protein function |
 | PTPN11 | 73 | 83 | expanded from reviewed protein function |
 | PTPN14 | 52 | 84 | expanded from reviewed protein function |
 | PTPN2 | 33 | 87 | expanded from reviewed protein function |
-| PTPRB | 45 | 45 | retained after source review |
-| PTPRD | 48 | 48 | retained after source review |
+| PTPRB | 45 | 54 | retained after source review |
+| PTPRD | 48 | 58 | retained after source review |
 | PTPRS | 29 | 61 | expanded from reviewed protein function |
 | PTPRT | 40 | 40 | retained after source review |
 | PUM3 | 32 | 66 | expanded from reviewed protein function |
 | PVT1 | 45 | 78 | expanded targeted editorial synthesis |
 | QKI | 47 | 99 | expanded from reviewed protein function |
 | RAB35 | 28 | 89 | expanded from reviewed protein function |
-| RAC1 | 69 | 123 | expanded from reviewed protein function |
+| RAC1 | 69 | 140 | expanded from reviewed protein function |
 | RAC2 | 54 | 57 | retained after source review |
 | RAD21 | 69 | 69 | retained after source review |
 | RAD50 | 48 | 126 | expanded from reviewed protein function |
@@ -946,7 +946,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | RARA | 47 | 86 | expanded from reviewed protein function |
 | RASA1 | 57 | 70 | expanded from reviewed protein function |
 | RBBP8 | 45 | 106 | expanded from reviewed protein function |
-| RBM10 | 41 | 72 | expanded targeted editorial synthesis |
+| RBM10 | 41 | 88 | expanded targeted editorial synthesis |
 | RBM15 | 38 | 128 | expanded from reviewed protein function |
 | RBM39 | 35 | 78 | expanded from reviewed protein function |
 | RBMX | 41 | 61 | expanded from reviewed protein function |
@@ -982,7 +982,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | RPS6KB1 | 32 | 86 | expanded from reviewed protein function |
 | RPS6KB2 | 29 | 45 | expanded from reviewed protein function |
 | RPTOR | 40 | 62 | expanded from reviewed protein function |
-| RRAGC | 37 | 109 | expanded from reviewed protein function |
+| RRAGC | 37 | 125 | expanded from reviewed protein function |
 | RRAS | 34 | 34 | retained after source review |
 | RRAS2 | 53 | 53 | retained after source review |
 | RRBP1 | 34 | 34 | retained after source review |
@@ -1009,7 +1009,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | SDHAF2 | 40 | 105 | expanded from reviewed protein function |
 | SDHB | 66 | 75 | expanded from reviewed protein function |
 | SDHC | 65 | 65 | retained after source review |
-| SDHD | 71 | 71 | retained after source review |
+| SDHD | 71 | 89 | retained after source review |
 | SEMA4B | 22 | 34 | expanded from reviewed protein function |
 | SERP2 | 15 | 49 | expanded from reviewed protein function |
 | SERPINA1 | 30 | 50 | expanded from reviewed protein function |
@@ -1028,7 +1028,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | SETD5 | 54 | 80 | expanded from reviewed protein function |
 | SETD6 | 28 | 45 | expanded from reviewed protein function |
 | SETD7 | 27 | 49 | expanded from reviewed protein function |
-| SETDB1 | 47 | 63 | expanded from reviewed protein function |
+| SETDB1 | 47 | 79 | expanded from reviewed protein function |
 | SETDB2 | 32 | 48 | expanded from reviewed protein function |
 | SF3B1 | 31 | 122 | expanded from reviewed protein function |
 | SFPQ | 43 | 94 | expanded from reviewed protein function |
@@ -1046,11 +1046,11 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | SLAMF1 | 28 | 55 | expanded from reviewed protein function |
 | SLC16A13 | 31 | 31 | retained after source review |
 | SLC25A13 | 50 | 100 | expanded from reviewed protein function |
-| SLC27A5 | 38 | 65 | expanded from reviewed protein function |
+| SLC27A5 | 38 | 80 | expanded from reviewed protein function |
 | SLC34A2 | 64 | 77 | retained after source review |
 | SLC3A2 | 16 | 50 | expanded from reviewed protein function |
 | SLC44A1 | 48 | 65 | expanded from reviewed protein function |
-| SLC4A11 | 54 | 66 | expanded from reviewed protein function |
+| SLC4A11 | 54 | 83 | expanded from reviewed protein function |
 | SLCO1B7 | 39 | 39 | retained limited functional evidence |
 | SLFN11 | 28 | 48 | expanded from reviewed protein function |
 | SLIT2 | 42 | 45 | expanded from reviewed protein function |
@@ -1081,7 +1081,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | SOCS3 | 31 | 61 | expanded from reviewed protein function |
 | SOS1 | 50 | 72 | expanded targeted editorial synthesis |
 | SOX10 | 52 | 68 | expanded from reviewed protein function |
-| SOX11 | 77 | 85 | expanded from reviewed protein function |
+| SOX11 | 77 | 103 | expanded from reviewed protein function |
 | SOX17 | 66 | 66 | retained after source review |
 | SOX2 | 62 | 97 | expanded from reviewed protein function |
 | SOX9 | 62 | 94 | expanded from reviewed protein function |
@@ -1098,7 +1098,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | SRP19 | 36 | 56 | expanded from reviewed protein function |
 | SRP54 | 45 | 99 | expanded from reviewed protein function |
 | SRP72 | 40 | 109 | expanded from reviewed protein function |
-| SRSF2 | 22 | 72 | expanded from reviewed protein function |
+| SRSF2 | 22 | 82 | expanded from reviewed protein function |
 | SRY | 45 | 50 | expanded from reviewed protein function |
 | SS18 | 46 | 85 | expanded from reviewed protein function |
 | SS18L1 | 31 | 56 | expanded from reviewed protein function |
@@ -1136,7 +1136,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | TBXT | 43 | 67 | expanded from reviewed protein function |
 | TCF20 | 45 | 45 | retained after source review |
 | TCF3 | 59 | 79 | expanded from reviewed protein function |
-| TCF4 | 70 | 70 | retained after source review |
+| TCF4 | 70 | 85 | retained after source review |
 | TCF7L2 | 71 | 90 | expanded from reviewed protein function |
 | TCL1A | 45 | 45 | retained after source review |
 | TDG | 29 | 109 | expanded from reviewed protein function |
@@ -1149,12 +1149,12 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | TET1 | 56 | 80 | expanded from reviewed protein function |
 | TET3 | 48 | 80 | expanded from reviewed protein function |
 | TEX12 | 14 | 41 | expanded from reviewed protein function |
-| TFCP2 | 51 | 67 | expanded from reviewed protein function |
+| TFCP2 | 51 | 84 | expanded from reviewed protein function |
 | TFEB | 49 | 119 | expanded from reviewed protein function |
 | TFG | 61 | 77 | expanded from reviewed protein function |
 | TFRC | 49 | 72 | expanded from reviewed protein function |
 | TGFBR1 | 55 | 133 | expanded from reviewed protein function |
-| TGFBR2 | 60 | 130 | expanded from reviewed protein function |
+| TGFBR2 | 60 | 143 | expanded from reviewed protein function |
 | TGFBR3 | 37 | 69 | expanded from reviewed protein function |
 | TGFBRAP1 | 32 | 71 | expanded from reviewed protein function |
 | THBD | 40 | 92 | expanded from reviewed protein function |
@@ -1188,15 +1188,15 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | TRAF7 | 61 | 107 | expanded from reviewed protein function |
 | TRAK1 | 31 | 63 | expanded from reviewed protein function |
 | TRB | 22 | 60 | expanded targeted editorial synthesis |
-| TRG | 20 | 59 | expanded targeted editorial synthesis |
+| TRG | 20 | 76 | expanded targeted editorial synthesis |
 | TRIM11 | 31 | 69 | expanded from reviewed protein function |
 | TRIM27 | 50 | 86 | expanded from reviewed protein function |
 | TRIM33 | 46 | 46 | retained after source review |
 | TRIM37 | 40 | 68 | expanded from reviewed protein function |
 | TRIM65 | 35 | 86 | expanded from reviewed protein function |
-| TRIP13 | 54 | 85 | expanded from reviewed protein function |
+| TRIP13 | 54 | 99 | expanded from reviewed protein function |
 | TROAP | 23 | 23 | retained after source review |
-| TRPS1 | 63 | 78 | expanded from reviewed protein function |
+| TRPS1 | 63 | 90 | expanded from reviewed protein function |
 | TRUB1 | 33 | 70 | expanded from reviewed protein function |
 | TSC1 | 62 | 90 | expanded from reviewed protein function |
 | TSC2 | 60 | 109 | expanded from reviewed protein function |
@@ -1215,7 +1215,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | UBXN11 | 30 | 48 | expanded from reviewed protein function |
 | UCHL1 | 45 | 74 | expanded from reviewed protein function |
 | UIMC1 | 32 | 67 | expanded from reviewed protein function |
-| ULK4 | 27 | 27 | retained after source review |
+| ULK4 | 27 | 38 | retained after source review |
 | UPF1 | 30 | 99 | expanded from reviewed protein function |
 | UROD | 41 | 41 | retained after source review |
 | USP28 | 28 | 50 | expanded from reviewed protein function |
@@ -1245,7 +1245,7 @@ Run `python3 "knowledge-base/scripts/expand-gene-paragraphs.py"`, then `python3 
 | XRCC1 | 32 | 57 | expanded from reviewed protein function |
 | XRCC2 | 30 | 83 | expanded from reviewed protein function |
 | XRCC3 | 28 | 68 | expanded from reviewed protein function |
-| XRCC4 | 50 | 97 | expanded from reviewed protein function |
+| XRCC4 | 50 | 117 | expanded from reviewed protein function |
 | XRCC5 | 31 | 77 | expanded from reviewed protein function |
 | XRCC6 | 32 | 76 | expanded from reviewed protein function |
 | YAP1 | 69 | 125 | expanded from reviewed protein function |

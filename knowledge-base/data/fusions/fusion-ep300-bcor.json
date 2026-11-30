@@ -17,11 +17,13 @@
   "aliases": [],
   "tumor_contexts": [
     "Pediatric brain tumor, subtype unspecified",
-    "Pediatric ependymoma"
+    "Pediatric ependymoma",
+    "CNS neuroepithelial tumor with EP300::BCOR fusion"
   ],
   "disease_ids": [
     "fusion-context-423a9a5a9014",
-    "fusion-context-10a46607941b"
+    "fusion-context-10a46607941b",
+    "fusion-context-ep300-bcor-cns"
   ],
   "sections": [
     {
@@ -87,49 +89,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "Two CNS tumors with EP300::BCOR clustered near the BCOR internal tandem duplication group on methylation profiling. The sequenced fusion joined EP300 exon 31 to BCOR exon 4 in frame. The specific N-terminal BCOR antibody used in the study did not detect the altered protein in these cases.",
+      "source_ids": [
+        "ep300-bcor-cns-methylation"
+      ],
+      "tumor_contexts": [
+        "CNS neuroepithelial tumor with EP300::BCOR fusion"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "ad887c80028d756bf690f678db8a968ca1b5b3cae465672708e2a00ab66b3889",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ep300-bcor-cns-methylation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33138864/",
+          "location": "Figures 3–4, in-frame junction, antibody epitope and methylation distribution.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. BCOR encodes a BCL6-interacting transcriptional corepressor. EP300::BCOR was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ependymoma in the RNA-sequencing cohort of Liu et al.",
+    "text": "EP300 encodes p300, a transcriptional coactivator and histone acetyltransferase. BCOR encodes a BCL6-interacting transcriptional corepressor. EP300::BCOR was reported in specimens labeled as Pediatric brain tumor, subtype unspecified; Pediatric ependymoma in the RNA-sequencing cohort of Liu et al. Two CNS tumors with EP300::BCOR clustered near the BCOR internal tandem duplication group on methylation profiling. The sequenced fusion joined EP300 exon 31 to BCOR exon 4 in frame. The specific N-terminal BCOR antibody used in the study did not detect the altered protein in these cases.",
     "source_ids": [
       "ncbi-2033",
       "ncbi-54880",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "ep300-bcor-cns-methylation"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304",
+  "text_sha256": "304e512adc5ac6b1ecdcda7671797391ff4342216214015d0923b13960ed17de",
   "clinical_assessment": {
     "label": "EP300::BCOR",
-    "record_text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "304e512adc5ac6b1ecdcda7671797391ff4342216214015d0923b13960ed17de",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "ep300-bcor-cns-methylation"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

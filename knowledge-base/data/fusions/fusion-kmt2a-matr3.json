@@ -19,10 +19,12 @@
     "MLL::MATR3"
   ],
   "tumor_contexts": [
-    "Pediatric B-lymphoblastic leukemia"
+    "Pediatric B-lymphoblastic leukemia",
+    "Acute lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-d1a5bc0ed7fb"
+    "fusion-context-d1a5bc0ed7fb",
+    "refseq-tumor-3c15c755a555"
   ],
   "sections": [
     {
@@ -88,14 +90,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The 2023 KMT2A recombinome documented direct KMT2A::MATR3 in one adult ALL case.",
+      "source_ids": [
+        "meyer-kmt2a-recombinome-2023"
+      ],
+      "tumor_contexts": [
+        "Acute lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "fc8a80e7c85f91b6c5a5fc624b12002cf99b43665fe544f4ac93a2a6abe1546b",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "meyer-kmt2a-recombinome-2023",
+          "url": "https://www.nature.com/articles/s41375-023-01877-1.pdf",
+          "location": "Table 1, direct partner row 61, MATR3.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. MATR3 encodes matrin 3. KMT2A::MATR3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. MATR3 encodes matrin 3. KMT2A::MATR3 was reported in specimens labeled as Pediatric B-lymphoblastic leukemia in the RNA-sequencing cohort of Liu et al. The 2023 KMT2A recombinome documented direct KMT2A::MATR3 in one adult ALL case.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,32 +130,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "d09189b8beec0b5878ad49b323e2b2a1f511047950795e5e76ff8779a58125a8",
+  "text_sha256": "fcc8abd325a58c91551a57ecec944b46d162490a87af4fd42fde34b21bd913c6",
   "clinical_assessment": {
     "label": "KMT2A::MATR3",
-    "record_text_sha256": "d09189b8beec0b5878ad49b323e2b2a1f511047950795e5e76ff8779a58125a8",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "fcc8abd325a58c91551a57ecec944b46d162490a87af4fd42fde34b21bd913c6",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

@@ -89,49 +89,74 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "The CEP85L::ROS1 fusion identified in glioblastoma promoted anchorage-independent growth in NIH 3T3 cells and tumor formation in a mouse model. These results support transforming activity in the tested models.",
+      "source_ids": [
+        "kim-cep85l-ros1-function"
+      ],
+      "tumor_contexts": [
+        "Glioblastoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "b01261e32b6ab4b36d5a2d1f58481420c23b00183b325f1896deb077ed69bc7c",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "kim-cep85l-ros1-function",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863662/",
+          "location": "Results, Figure 3C–D and Figure S6A–B.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CEP85L encodes centrosomal protein 85L. ROS1 encodes a transmembrane receptor tyrosine kinase. CEP85L::ROS1 was reported in Glioblastoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "CEP85L encodes centrosomal protein 85L. ROS1 encodes a transmembrane receptor tyrosine kinase. CEP85L::ROS1 was reported in Glioblastoma specimens in the TCGA kinase-fusion analysis of Stransky et al. The CEP85L::ROS1 fusion identified in glioblastoma promoted anchorage-independent growth in NIH 3T3 cells and tumor formation in a mouse model. These results support transforming activity in the tested models.",
     "source_ids": [
       "hgnc",
       "ncbi-6098",
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "kim-cep85l-ros1-function"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d3ecd02e1f8ec4a18f6377e4b264ce5000d966121c8aa2f3e2b45369be3f6deb",
+  "text_sha256": "128c0b5cf59e4bb8107c6dc7cb1e07aa682d109270d0895e120aee265e18d02f",
   "clinical_assessment": {
     "label": "CEP85L::ROS1",
-    "record_text_sha256": "d3ecd02e1f8ec4a18f6377e4b264ce5000d966121c8aa2f3e2b45369be3f6deb",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "128c0b5cf59e4bb8107c6dc7cb1e07aa682d109270d0895e120aee265e18d02f",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "adult-stransky-2014"
+      "adult-stransky-2014",
+      "kim-cep85l-ros1-function"
     ],
     "retained_evidence_types": [
-      "cohort_detection"
+      "cohort_detection",
+      "experimental_function"
     ],
     "specialist_approved": false
   },

@@ -99,48 +99,73 @@
           "retrieval_note": "Official indication or classification text inspected; not labeled primary research."
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "In one patient with metastatic salivary secretory carcinoma and RNA-confirmed ETV6::RET, pralsetinib produced an investigator-assessed complete response. Progression occurred about 14 months after treatment began. RET p.L730V was detected at progression in tissue and plasma as a candidate acquired resistance alteration.",
+      "source_ids": [
+        "etv6-ret-pralsetinib-secretory-carcinoma"
+      ],
+      "tumor_contexts": [
+        "Salivary secretory carcinoma"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "131cdfbc059204fb300902117882afddf1fd397eaf900ccf2fe879f6634a18a0",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "etv6-ret-pralsetinib-secretory-carcinoma",
+          "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1967793/full",
+          "location": "Case presentation, Figure 1 treatment timeline and response, Figure 2 and Table 1 molecular findings.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ETV6::RET has been confirmed by molecular analysis in salivary secretory carcinoma. It is an alternative to the more common ETV6::NTRK3-associated form. For RET-fusion-positive locally advanced or metastatic solid tumors, selpercatinib is US-approved from age 2 years after prior systemic treatment or when no satisfactory alternative exists; this is a RET biomarker-class indication.",
+    "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. RET encodes a receptor tyrosine kinase activated by GDNF-family ligands and their coreceptors. ETV6::RET has been confirmed by molecular analysis in salivary secretory carcinoma. It is an alternative to the more common ETV6::NTRK3-associated form. For RET-fusion-positive locally advanced or metastatic solid tumors, selpercatinib is US-approved from age 2 years after prior systemic treatment or when no satisfactory alternative exists; this is a RET biomarker-class indication. In one patient with metastatic salivary secretory carcinoma and RNA-confirmed ETV6::RET, pralsetinib produced an investigator-assessed complete response. Progression occurred about 14 months after treatment began. RET p.L730V was detected at progression in tissue and plasma as a candidate acquired resistance alteration.",
     "source_ids": [
       "ncbi-2120",
       "ncbi-5979",
       "audit-solid-etv6-ret",
-      "fda-ret"
+      "fda-ret",
+      "etv6-ret-pralsetinib-secretory-carcinoma"
     ]
   },
   "evidence_scope": "Retained claims carry explicit audit evidence; reference and regulatory evidence is not labeled primary full text.",
   "curation_notes": [],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "477b7f8e5bb04eb1e00e8f8ab40f3023f5ad9a65703dc39b21b4d5b394060eb5",
+  "text_sha256": "be7d90eef7e03f35ade7a22592a0fe768ccd4619210781113a9e4ac82db73790",
   "clinical_assessment": {
     "label": "ETV6::RET",
-    "record_text_sha256": "477b7f8e5bb04eb1e00e8f8ab40f3023f5ad9a65703dc39b21b4d5b394060eb5",
-    "reviewed_on": "2026-11-28",
-    "classification": "indication_only",
+    "record_text_sha256": "be7d90eef7e03f35ade7a22592a0fe768ccd4619210781113a9e4ac82db73790",
+    "reviewed_on": "2026-11-30",
+    "classification": "limited_clinical",
     "meets_clinical_threshold": false,
-    "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
+    "reason": "An exact-pair patient response is documented in a single case in the stated disease. The case does not meet the multi-patient treatment evidence threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
       "audit-solid-etv6-ret",
-      "fda-ret"
+      "fda-ret",
+      "etv6-ret-pralsetinib-secretory-carcinoma"
     ],
     "retained_evidence_types": [
+      "case_response",
       "fusion_mechanism",
       "therapeutics"
     ],

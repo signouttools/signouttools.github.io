@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "audited_on": "2026-11-28",
+  "audited_on": "2026-11-30",
   "policy": {
     "name": "Exact-pair established treatment evidence",
     "requirements": [
@@ -15,10 +15,10 @@
   },
   "classification_counts": {
     "clinically_established": 34,
-    "other_supported": 248,
-    "indication_only": 31,
-    "limited_clinical": 19,
-    "observation_only": 228
+    "other_supported": 274,
+    "limited_clinical": 22,
+    "indication_only": 30,
+    "observation_only": 200
   },
   "entry_count": 560,
   "added_sources": [
@@ -489,18 +489,20 @@
     },
     {
       "label": "ETV6::RET",
-      "record_text_sha256": "477b7f8e5bb04eb1e00e8f8ab40f3023f5ad9a65703dc39b21b4d5b394060eb5",
-      "reviewed_on": "2026-11-28",
-      "classification": "indication_only",
+      "record_text_sha256": "be7d90eef7e03f35ade7a22592a0fe768ccd4619210781113a9e4ac82db73790",
+      "reviewed_on": "2026-11-30",
+      "classification": "limited_clinical",
       "meets_clinical_threshold": false,
-      "reason": "Regulatory or histology/class treatment context is retained; it does not establish this exact pair’s clinical response in the relevant tumor.",
+      "reason": "An exact-pair patient response is documented in a single case in the stated disease. The case does not meet the multi-patient treatment evidence threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
         "audit-solid-etv6-ret",
-        "fda-ret"
+        "fda-ret",
+        "etv6-ret-pralsetinib-secretory-carcinoma"
       ],
       "retained_evidence_types": [
+        "case_response",
         "fusion_mechanism",
         "therapeutics"
       ],
@@ -1875,18 +1877,20 @@
     },
     {
       "label": "CBFA2T3::GLIS2",
-      "record_text_sha256": "a20fdb8b901bb9e53227b8949c569b88063852b5535efd3607aada799b177f69",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "7984ff4dad70e976346e12abd9a1b2ec50c843e2efa55cee590bcf5690ad10f6",
+      "reviewed_on": "2026-11-30",
       "classification": "other_supported",
       "meets_clinical_threshold": false,
       "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "amkl-intergroup-primary"
+        "amkl-intergroup-primary",
+        "masetti-cbfa2t3-glis2-cn-aml"
       ],
       "retained_evidence_types": [
-        "fusion_mechanism"
+        "fusion_mechanism",
+        "prognosis"
       ],
       "specialist_approved": false
     },
@@ -2267,18 +2271,20 @@
     },
     {
       "label": "ETV6::ABL1",
-      "record_text_sha256": "0797143db9213a4295ad61d22271db6bb9e5842353abcacf1f6a4356a0fdcfe6",
-      "reviewed_on": "2026-11-28",
-      "classification": "other_supported",
+      "record_text_sha256": "b5e95fd5fb9a222dbd23c2a0f34d450e6c61154e525197ba59c0a2b386a28b25",
+      "reviewed_on": "2026-11-30",
+      "classification": "limited_clinical",
       "meets_clinical_threshold": false,
-      "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+      "reason": "An exact-pair patient response is documented in a single case in the stated disease. The case does not meet the multi-patient treatment evidence threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
         "phlike",
-        "crlf2"
+        "crlf2",
+        "bochicchio-etv6-abl1-imatinib"
       ],
       "retained_evidence_types": [
+        "case_response",
         "fusion_mechanism",
         "therapeutics"
       ],
@@ -4537,8 +4543,8 @@
     },
     {
       "label": "BAIAP2L1::MET",
-      "record_text_sha256": "65af91282dc696220352c7da9720ff51a7f94e6872b16881dce5cf8be71bd997",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "00ea3eca5d32714094c44611d49613bb81e14e5cfa8d1f2d2caaa3b51672bb72",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -4548,14 +4554,15 @@
         "adult-stransky-2014"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
     {
       "label": "C8orf34::MET",
-      "record_text_sha256": "b2fc68ce9f7c598abdc2fa83a2812353580c85f451f889488c4e0025b9d4ff74",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "11ab89c8b11933064d4dc72efdac549b4b6e090603d2a46403bdc3b1371e4f31",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -4565,7 +4572,8 @@
         "adult-stransky-2014"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
@@ -4673,8 +4681,8 @@
     },
     {
       "label": "ANXA4::PKN1",
-      "record_text_sha256": "2c94d0763fe09025605d498ecc421cff0a9a45f88700901e3d41fcd4bb2ea7cf",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "324a5806afdd4e8091914ae5fa8f78a1beb281942f65f107405e0c33c6bd6f21",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -4684,14 +4692,15 @@
         "adult-stransky-2014"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
     {
       "label": "TECR::PKN1",
-      "record_text_sha256": "b36d86854db918e84410be61c1a062323dc74c5f26a9fa9139082dce63903146",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "11ef739b77beef7a8f786d13f0ae2746142621af246fab873fd284f82561c67d",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -4701,7 +4710,8 @@
         "adult-stransky-2014"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
@@ -4809,15 +4819,16 @@
     },
     {
       "label": "ERC1::RET",
-      "record_text_sha256": "e683db0b5de717048ff39243d1d90d59e2b7b43593d730b7c0f539a2a49515d0",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "69acaebc0ddc2709be51f0d3f44f4d361924c2d8be92f04a6430b41bf95040b7",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "adult-stransky-2014"
+        "adult-stransky-2014",
+        "erc1-ret-pdac-case"
       ],
       "retained_evidence_types": [
         "cohort_detection"
@@ -4877,18 +4888,20 @@
     },
     {
       "label": "CEP85L::ROS1",
-      "record_text_sha256": "d3ecd02e1f8ec4a18f6377e4b264ce5000d966121c8aa2f3e2b45369be3f6deb",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "128c0b5cf59e4bb8107c6dc7cb1e07aa682d109270d0895e120aee265e18d02f",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "adult-stransky-2014"
+        "adult-stransky-2014",
+        "kim-cep85l-ros1-function"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "experimental_function"
       ],
       "specialist_approved": false
     },
@@ -4911,18 +4924,19 @@
     },
     {
       "label": "TRIO::TERT",
-      "record_text_sha256": "0495a3557ca85df18101acbdba9f4577e3d67e5e46c97bc7d8b9cc895c451ee3",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "ac7974d16158a71ed4658a964306a694df61dde5e20ba054e363bc7bdc955eb8",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
         "adult-stransky-2014"
       ],
       "retained_evidence_types": [
-        "cohort_detection"
+        "cohort_detection",
+        "predicted_architecture"
       ],
       "specialist_approved": false
     },
@@ -4945,17 +4959,19 @@
     },
     {
       "label": "AGAP3::BRAF",
-      "record_text_sha256": "1f8b742acbae8d1fb2cf8c609d995eafc23ffeef28ad10b0393c5e00024eecde",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "4d4f9ec312c099d65f5a647341da9d18c140ccad282fabcb0ee5b5bd3d71b2a0",
+      "reviewed_on": "2026-11-30",
+      "classification": "limited_clinical",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An exact-pair patient response is documented in a single case in the stated disease. The case does not meet the multi-patient treatment evidence threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "adult-ross-2016"
+        "adult-ross-2016",
+        "moran-agap3-braf-melanoma"
       ],
       "retained_evidence_types": [
+        "case_response",
         "predicted_architecture"
       ],
       "specialist_approved": false
@@ -7464,8 +7480,8 @@
     },
     {
       "label": "AGK::BRAF",
-      "record_text_sha256": "69ac209b59967d30d43035280a511ee9f31a07cbf35f31e3bb20a5c8afabdca5",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "2af85d03cc8d9097801a923ad4e7d0a3e7b0afc90170f289998d94e0870959fb",
+      "reviewed_on": "2026-11-30",
       "classification": "limited_clinical",
       "meets_clinical_threshold": false,
       "reason": "Patient-level or limited clinical findings are retained, but the required exact-pair multi-patient evidence plus matching established indication was not verified.",
@@ -7476,13 +7492,15 @@
         "adult-stransky-2014",
         "adult-ross-2016",
         "adult-jci-agk",
-        "adult-braf-ar"
+        "adult-braf-ar",
+        "cordioli-agk-braf-pediatric-ptc"
       ],
       "retained_evidence_types": [
         "clinical_resistance_association",
         "cohort_detection",
         "experimental_function",
         "predicted_architecture",
+        "prognosis",
         "tumor_relevance"
       ],
       "specialist_approved": false
@@ -7571,17 +7589,19 @@
     },
     {
       "label": "ARID1B::ZNF384",
-      "record_text_sha256": "05a850acb9a5ce0bb7dcc723dfcf1323cdad21f280965aef62b3dca4c12770e1",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "f38394f8cb026355a865769375cf360926ff9fa82dca99917a5d6b25625d4fb8",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "arid1b-znf384-pediatric-ball"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7653,17 +7673,19 @@
     },
     {
       "label": "BEND5::NTRK2",
-      "record_text_sha256": "a41525972074dae8dff7a005d171f6957e8d96deb4df36349a103456a6ed85a1",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "e345e9413ecbcff83a25282f5e02d9492e28da71800a8b0f52ae4557126051f4",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "galvan-bend5-ntrk2-pxa"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7737,17 +7759,19 @@
     },
     {
       "label": "ZFTA::MAML2",
-      "record_text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "251254e4e7af0659aec0ba56b10781081ea3e25b8e987bf2667d8f3c650a5125",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "zfta-yap1-ependymoma-case"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7758,17 +7782,19 @@
     },
     {
       "label": "ZFTA::NCOA2",
-      "record_text_sha256": "e923a27e969c73194ded89ca5f5d54b26632813ea6bb27b10c9835b8ebd45802",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "b1f945e066d69e2b831b5a1a6fc6c73f4f690b768d0f0abb21cd6674535065a4",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "zfta-ncoa2-ependymoma-series"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7779,17 +7805,19 @@
     },
     {
       "label": "ZFTA::YAP1",
-      "record_text_sha256": "54ad8eb037502ea3a6b8e798c2ea042704e0a70b726672b5e232a071d7abf6d6",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "14563aeb3720a82c50d8b597f6a58d5b499a364330f47dc3eb227a294c79fda1",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "zfta-yap1-ependymoma-case"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7800,17 +7828,19 @@
     },
     {
       "label": "CBFA2T3::GLIS3",
-      "record_text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "4f2ea4a8ad50a3066263c0cba5f654c2fb76f1f1696b2ba66920a537dd045059",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cbfa2t3-glis3-infant-aml"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7882,17 +7912,19 @@
     },
     {
       "label": "CIC::NUTM1",
-      "record_text_sha256": "2b9815166e2db733aa426fe860d6652816978323ddb5b8c326ce57b312a93190",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "4343dd71da9da8152e2f9403c62faf237a9e82b10919c54bf2a727744b044cc8",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cic-nutm1-sarcoma-series"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -7988,17 +8020,19 @@
     },
     {
       "label": "CLIP2::ALK",
-      "record_text_sha256": "41b9d80b4312bddeec0b868de58a8c0d4a0f2d220207cdc2b269a0c1903a75cf",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "e2718813b43eb7c7a5ce70c8a1b800a7f209f9933f38fda3c1986401a43a3db5",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "clip2-alk-imt-leg"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8082,17 +8116,20 @@
     },
     {
       "label": "DDX3X::MLLT10",
-      "record_text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "b933991b1eb73f96cb932118e87c70ac8337df42713a920b18a543ebf7c3ac3a",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8103,17 +8140,19 @@
     },
     {
       "label": "DDX3Y::MLLT10",
-      "record_text_sha256": "78fbddd6d2e8bb50d0582f655d3c88b542f32199d8019ff5d82c0958e5ecfdd7",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "6d2b342ddcb2ed3d5c1cd5764444abb2d2a9bd3174b64fa82dda13cb0e07e1b1",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cohort-mllt10-pediatric-aml-cohort"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8225,17 +8264,19 @@
     },
     {
       "label": "EP300::BCOR",
-      "record_text_sha256": "66efaa59d3c8ca0671bc6dd0177145227186d0510905979bf2cfca2abe504304",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "304e512adc5ac6b1ecdcda7671797391ff4342216214015d0923b13960ed17de",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "ep300-bcor-cns-methylation"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8267,17 +8308,19 @@
     },
     {
       "label": "ERC2::RAF1",
-      "record_text_sha256": "2fc94109f059b0e99ed91bb1a2c6dec646dbf412b52aa5f44a5e02982e5b9600",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "67309edc9b11d485a52a69a4b9e964841528850cba6080933b11894be9af1790",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "erc2-raf1-ganglioglioma"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8393,17 +8436,19 @@
     },
     {
       "label": "EWSR1::ELF5",
-      "record_text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "dce07e955bc911d41f1dcce0c2cc974c9cf43c7896e89768ddb7d46b4fa39301",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "endo-ewsr1-elf5-aml"
       ],
       "retained_evidence_types": [
+        "experimental_function",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8414,17 +8459,19 @@
     },
     {
       "label": "EWSR1::KLF15",
-      "record_text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "42d0dbb126547f816be7ca98b76310306c86fa15cfed3b2bf11a3048a03b661e",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "ewsr1-klf15-myoepithelial-methylation"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8456,17 +8503,19 @@
     },
     {
       "label": "FGFR2::SHTN1",
-      "record_text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "92d237baa1a333863cef8a914a954e991100563f2e15d60167fd131c465f65f7",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "fgfr2-shtn1-shootin1-study"
       ],
       "retained_evidence_types": [
+        "experimental_function",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8477,17 +8526,19 @@
     },
     {
       "label": "FUS::FEV",
-      "record_text_sha256": "d4fb66f851e290ab3982f5cb29ccc239ae3be84486b36df0c6d5a99a1a27143e",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "981009a0c8499ef8e2276349bd5dd141b441be542e6e2b4a1cf2990e88bf82eb",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "fus-fev-ewing-series"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8498,17 +8549,19 @@
     },
     {
       "label": "FUS::FLI1",
-      "record_text_sha256": "8b88c1c04ebec49b66c5631bba366bdd85d692ca12292fc87eebe037bab64327",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "1e7d97f0acdae3ee0bc4b6996aa00b1213564ea34b899f09b33d5ad8c4758586",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "dorwal-fus-fli1-ewing"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -8762,17 +8815,19 @@
     },
     {
       "label": "HMGA2::NCOR2",
-      "record_text_sha256": "1859c5a333369e3e65e29a07e3cd8c169b0270235f3e56bb5fb060939692ba63",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "bf0a5d2999fdf86a744374d09451f395f8ff6caeba18c80f740db6ba378c44a8",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "hmga2-ncor2-giant-cell-cohort"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9008,17 +9063,19 @@
     },
     {
       "label": "KMT2A::ABI1",
-      "record_text_sha256": "dc763bc7a13e8a4bea3f41d21debf7877ef67c676d1eb6c716820d40c83b33ff",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "5f408ef807eea2a177012728d9192762ccb46c822e1948fa3a3f083217f8c154",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9050,17 +9107,20 @@
     },
     {
       "label": "KMT2A::AFF3",
-      "record_text_sha256": "75c3d5e4c664cd54f7930419c9b3c83f8138aa6ff4f81b6f0d76e97bbcd011d6",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "23538adaf7c9f930cdc0bf3df8f1d63f1cb2221569c0c352bd53b35139839f89",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023",
+        "kmt2a-aff3-lineage-switch"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9134,17 +9194,19 @@
     },
     {
       "label": "KMT2A::CREBBP",
-      "record_text_sha256": "92dc00c76423fc607c73e58b04b557fd37e54a66095871bcaf6cdfac9e3b8b32",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "934330f9f69eea72feaeefb6668b0e34bd3dddefabfac7f4796b1537770cf26c",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9155,17 +9217,19 @@
     },
     {
       "label": "KMT2A::DCP1A",
-      "record_text_sha256": "ad1d9202eff91818fd5a1b8ed90f219f87a63a96e80f0909a0a71c9bf4d8f670",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "7f6637e07b9e047c53bc663073126de177968a434f0d648df4756d606c3ea581",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9197,17 +9261,19 @@
     },
     {
       "label": "KMT2A::FNBP1",
-      "record_text_sha256": "ff7926ab58b8535818782cf6fe70fee9208453bbc5293f8bfe837b5099599c0f",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "a5f8d11985bc2aa17bd4cf122be0ef1b6411402997413cc17469b29171b77a46",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9260,17 +9326,19 @@
     },
     {
       "label": "KMT2A::MAML2",
-      "record_text_sha256": "6d3322ad6774045f33a2a89159ed65c373b2a08b51fb21ffb925aeb156557a7a",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "5ae56c8d80ae54e26ae8481e23c1daffb92ff948e980cd30be017cbe12f8204c",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9281,17 +9349,19 @@
     },
     {
       "label": "KMT2A::MATR3",
-      "record_text_sha256": "d09189b8beec0b5878ad49b323e2b2a1f511047950795e5e76ff8779a58125a8",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "fcc8abd325a58c91551a57ecec944b46d162490a87af4fd42fde34b21bd913c6",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9302,17 +9372,19 @@
     },
     {
       "label": "KMT2A::MLLT11",
-      "record_text_sha256": "433eefa04f525d19970571ce2a30510af30fcf08df103101829c75bf848fe66a",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "867ae7405cf9610e2069fd396a85f65ba6b42a9e0594ba4adef1ba98aacb70a0",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9323,17 +9395,19 @@
     },
     {
       "label": "KMT2A::MYO1F",
-      "record_text_sha256": "d3844e77bab89fae8cda8fed32cf7cc6533d52a99f3808e7083596b4d34c9a02",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "6e6f30dd5c38540c6aff972f6532c79cd1a33d5880282faf1427eebacce78f20",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9428,17 +9502,19 @@
     },
     {
       "label": "KMT2A::SEPTIN2",
-      "record_text_sha256": "475441d4702c4691d7709dc87e6cfc33be20ef924328a3398a3173aa205f8325",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "b11a98906d722fbdca86d9a07b1658b484869613270397fa6361db1348c2ddfd",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9449,17 +9525,19 @@
     },
     {
       "label": "KMT2A::SEPTIN6",
-      "record_text_sha256": "96b24697a647fb94b98b79bfd11503c22011a7884e12cce7b63d2c1824d00eff",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "e2308ce62383ce7681b32e9b9217017a87f905b5bf9742a877d66a1f0baaa037",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9470,17 +9548,19 @@
     },
     {
       "label": "KMT2A::SEPTIN9",
-      "record_text_sha256": "223283ac9cb3e55c3c268dff9c610111781ad8eaad8a66856709d671b4c4f929",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "4e6e6790493d21374b9ff11bf50d767b0a13224194258c37869a99dcb191c635",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9491,17 +9571,19 @@
     },
     {
       "label": "KMT2A::USP2",
-      "record_text_sha256": "9ae6a2e671dce7ec7c28dcb2ddb95c97c6098bb8dd9d06172e251c1e6c72d304",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "29ae08fd62a0e927569a7f3f7b9ae3c749e868f1f0e99ac9edbd84b3b823ad98",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "meyer-kmt2a-recombinome-2023"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9694,17 +9776,19 @@
     },
     {
       "label": "MEF2D::DAZAP1",
-      "record_text_sha256": "d0f5043f17c1ae1720a6247f0d1df73c7a1d0ba274e0110fff6bfb01f661c725",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "1e41e059f1c8a0adcba0574b581dd7a98a1c989f39d21e03cbf72108d580be04",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "mef2d-dazap1-ball-cohort"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9799,17 +9883,19 @@
     },
     {
       "label": "MN1::FLI1",
-      "record_text_sha256": "997af6144650ce0c3e6f45e4bdd61ba567743d51437d7de50599b38bb3fddb19",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "f43ed4cffd83c638ce0dc278041bd420311822ae240f9f78add72c5bdccfe1d3",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "dang-mn1-fli1-amkl-models"
       ],
       "retained_evidence_types": [
+        "experimental_function",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9820,17 +9906,19 @@
     },
     {
       "label": "MN1::PATZ1",
-      "record_text_sha256": "47b4b763e01f3fc18fa213ab5776ef03707d75fb79bef00bb63ed9234d650094",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "0ece7b981344e53cd271c5b9bfd44a2cf61a0a2b726e497c0f9e58732cd6bf36",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "alhalabi-mn1-patz1-cns"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -9965,17 +10053,20 @@
     },
     {
       "label": "NAP1L1::MLLT10",
-      "record_text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "b8af311150ab442d131ad8d5b8b262fe933be6860b72cde2de9c2ddd8fafbaa4",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10215,17 +10306,19 @@
     },
     {
       "label": "NUP98::JADE2",
-      "record_text_sha256": "da5700d340d031f3f369eba547473a684fe2c48cfe3617afeb3e2ad52ac31ba5",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "bf6f7bf52c3900405220550041af25cf70f0236abbb20161723b4b7222503052",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "nup98-pediatric-myeloid-spectrum"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10255,17 +10348,19 @@
     },
     {
       "label": "NUP98::PRRX1",
-      "record_text_sha256": "7d89469e9f84cd37fbac4e0797789aceed5118a3e675285edd665a23094e4312",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "9c845cebb467ccb74932d8c27962738fc8fe471f6496e0d1ea8bcf1b6d761a74",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "nup98-prrx1-aml-case"
       ],
       "retained_evidence_types": [
+        "predicted_architecture",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10276,17 +10371,19 @@
     },
     {
       "label": "NUP98::RAP1GDS1",
-      "record_text_sha256": "3d2713a9db532800f21d964269cffc5fbb18169222693c8a8df34e9884ff96bf",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "72e9cca8f2f87cd876aa408cf0635c332b52d5d20a67aa5e84506318fa687557",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "hussey-nup98-rap1gds1-tall"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10297,17 +10394,19 @@
     },
     {
       "label": "NUP98::ZFX",
-      "record_text_sha256": "f1e0f0e3173b7df3753a1866e9b9f67400f29d743d6d501ea19db48b804af54a",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "70ffa07b49fa17bd46bd9e1f6f7f6898b24b1d391e78c643fcaf2bb6746b382f",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "nup98-pediatric-myeloid-spectrum"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10358,17 +10457,19 @@
     },
     {
       "label": "PAX3::NCOA1",
-      "record_text_sha256": "a1aeb04f75cb122ce9df67c11b7a098e416240426f5f870b3b096705c832cbb4",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "7d0e1da83704f480d62ee166e233c315235a01ba74853cccd43fd661f37ca91e",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "pax3-ncoa-rhabdomyosarcoma"
       ],
       "retained_evidence_types": [
+        "experimental_function",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10379,17 +10480,19 @@
     },
     {
       "label": "PAX3::NCOA2",
-      "record_text_sha256": "d0a7be85b4e24ebdb0e8ba593201a1e1cabfdfabaa3822df910e5420f84fbee3",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "4a6ff4d8fe09f6f7566f08fccbb7037d22ccb97e48d7d84e1a9781508471961d",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "pax3-ncoa-rhabdomyosarcoma"
       ],
       "retained_evidence_types": [
+        "experimental_function",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -10936,17 +11039,19 @@
     },
     {
       "label": "RUNX1::USP42",
-      "record_text_sha256": "0f24274536936c274e90a73e41e176c80265f8588f96b0108ba10541e573eabd",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "b7a6307f7a031d3d387c15d9a0487a565cd825d5d2204fbf91c9b95800d1397b",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "runx1-usp42-aml-discovery"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -11041,17 +11146,19 @@
     },
     {
       "label": "SMARCA2::ZNF362",
-      "record_text_sha256": "08056632176ee4319e3a071c37449218b3d8f0fc49f15b2ea928d9a9661c9d2f",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "e616e208a746e697c1a6f8935ba269a12f156cfc21fa957c45c5154e695c992e",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "bcp-all-1223-znf362"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -11062,17 +11169,19 @@
     },
     {
       "label": "SMARCA2::ZNF384",
-      "record_text_sha256": "8b75fe7d20ead2a8ff545e94e090c8d0c9890ad796bbac2fb690400d4f71b368",
-      "reviewed_on": "2026-11-28",
-      "classification": "observation_only",
+      "record_text_sha256": "e5f9335e49eed3e6d70ca097022bd9661e9c521f2eb6f15f3cfae4874e80319c",
+      "reviewed_on": "2026-11-30",
+      "classification": "other_supported",
       "meets_clinical_threshold": false,
-      "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+      "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "bcp-all-1223-znf362"
       ],
       "retained_evidence_types": [
+        "diagnostic_association",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -11294,17 +11403,19 @@
     },
     {
       "label": "TEC::MLLT10",
-      "record_text_sha256": "72e672f33f6d60cbc5c319c235db9071d91b54437ec529a76a99dfde05a17f0d",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "ff50891fb805fbe12bed326aa99d9e9e6c7ed2f67ba38d144b602c106d3854ff",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cohort-mllt10-pediatric-aml-cohort"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,
@@ -11475,17 +11586,20 @@
     },
     {
       "label": "XPO1::MLLT10",
-      "record_text_sha256": "a17e588c896e601075b6c1f7e8475af128cac3aa5e6654522615d8bf2aafd710",
-      "reviewed_on": "2026-11-28",
+      "record_text_sha256": "5981ce20631289c3bbb484e7865e367a168b8d516fd00e4f6efdd5a193bc1da0",
+      "reviewed_on": "2026-11-30",
       "classification": "observation_only",
       "meets_clinical_threshold": false,
       "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
       "settings": [],
       "source_ids": [],
       "retained_claim_source_ids": [
-        "liu-2023-pediatric-cohort"
+        "liu-2023-pediatric-cohort",
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
       ],
       "retained_evidence_types": [
+        "cohort_detection",
         "tumor_relevance"
       ],
       "specialist_approved": false,

@@ -101,15 +101,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "clinical_evidence",
+      "text": "An adult with an ETV6::ABL1-positive myeloid neoplasm treated with imatinib alone maintained a molecular response and complete hematologic response at follow-up beyond one year. This outcome is from one myeloid-neoplasm case.",
+      "source_ids": [
+        "bochicchio-etv6-abl1-imatinib"
+      ],
+      "tumor_contexts": [
+        "Myeloid/lymphoid neoplasm with ETV6::ABL1"
+      ],
+      "evidence_type": "case_response",
+      "claim_sha256": "d0f583669be684fbb125e83c4735a43b6fa3be48a90451f31e1953d0628a2568",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "bochicchio-etv6-abl1-imatinib",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38203288/",
+          "location": "Primary abstract, the imatinib-treated case and follow-up response.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. ETV6::ABL1 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval.",
+    "text": "ETV6 encodes an ETS-family transcriptional repressor with an amino-terminal oligomerization domain. ABL1 encodes a nonreceptor tyrosine kinase involved in cell division, adhesion and stress responses. ETV6::ABL1 is a kinase fusion documented in Ph-like B-ALL. The reported fusion preserves the tyrosine-kinase region. ABL-class kinase inhibitors showed activity in experimental kinase-fusion ALL systems; these findings support investigation rather than a pair-specific approval. An adult with an ETV6::ABL1-positive myeloid neoplasm treated with imatinib alone maintained a molecular response and complete hematologic response at follow-up beyond one year. This outcome is from one myeloid-neoplasm case.",
     "source_ids": [
       "ncbi-2120",
       "ncbi-25",
       "phlike",
-      "crlf2"
+      "crlf2",
+      "bochicchio-etv6-abl1-imatinib"
     ]
   },
   "evidence_scope": "Claim-specific primary Results/Figure/Table review where recorded; otherwise narrowed official-reference support. No inaccessible article is certified as reviewed.",
@@ -119,33 +142,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "Primary body/results support the retained fusion claims identified below. Gene-partner descriptions were checked separately against gene or identity references. Unsupported subclaims were removed. Specialist approval remains pending."
   },
-  "text_sha256": "0797143db9213a4295ad61d22271db6bb9e5842353abcacf1f6a4356a0fdcfe6",
+  "text_sha256": "b5e95fd5fb9a222dbd23c2a0f34d450e6c61154e525197ba59c0a2b386a28b25",
   "clinical_assessment": {
     "label": "ETV6::ABL1",
-    "record_text_sha256": "0797143db9213a4295ad61d22271db6bb9e5842353abcacf1f6a4356a0fdcfe6",
-    "reviewed_on": "2026-11-28",
-    "classification": "other_supported",
+    "record_text_sha256": "b5e95fd5fb9a222dbd23c2a0f34d450e6c61154e525197ba59c0a2b386a28b25",
+    "reviewed_on": "2026-11-30",
+    "classification": "limited_clinical",
     "meets_clinical_threshold": false,
-    "reason": "Retained diagnostic, occurrence, biological or experimental findings do not establish the required clinical treatment evidence.",
+    "reason": "An exact-pair patient response is documented in a single case in the stated disease. The case does not meet the multi-patient treatment evidence threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
       "phlike",
-      "crlf2"
+      "crlf2",
+      "bochicchio-etv6-abl1-imatinib"
     ],
     "retained_evidence_types": [
+      "case_response",
       "fusion_mechanism",
       "therapeutics"
     ],

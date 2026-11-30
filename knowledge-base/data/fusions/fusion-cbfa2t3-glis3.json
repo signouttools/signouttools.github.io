@@ -87,14 +87,37 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "RNA sequencing and junction sequencing confirmed CBFA2T3::GLIS3 in an infant with chemotherapy-refractory AML. This is an individual case and does not define partner-specific prognosis.",
+      "source_ids": [
+        "cbfa2t3-glis3-infant-aml"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "d89163127ddb9dcb5ce764bfed7be4eb7b60f4e2a1e8399f8a4afcd86f620c0d",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cbfa2t3-glis3-infant-aml",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35927023/",
+          "location": "Primary abstract and Figure 1, case and Sanger-confirmed fusion junction.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. GLIS3 encodes GLIS family zinc finger 3. CBFA2T3::GLIS3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "CBFA2T3 encodes a transcriptional corepressor involved in hematopoietic differentiation. GLIS3 encodes GLIS family zinc finger 3. CBFA2T3::GLIS3 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. RNA sequencing and junction sequencing confirmed CBFA2T3::GLIS3 in an infant with chemotherapy-refractory AML. This is an individual case and does not define partner-specific prognosis.",
     "source_ids": [
       "ncbi-863",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cbfa2t3-glis3-infant-aml"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -104,32 +127,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e",
+  "text_sha256": "4f2ea4a8ad50a3066263c0cba5f654c2fb76f1f1696b2ba66920a537dd045059",
   "clinical_assessment": {
     "label": "CBFA2T3::GLIS3",
-    "record_text_sha256": "31cd5890bd38a93193964d6c0443aec4d19ee522d03b7f86e417c5bf2cf0fe6e",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "4f2ea4a8ad50a3066263c0cba5f654c2fb76f1f1696b2ba66920a537dd045059",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cbfa2t3-glis3-infant-aml"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

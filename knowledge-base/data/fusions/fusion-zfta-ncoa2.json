@@ -18,10 +18,12 @@
     "C11orf95::NCOA2"
   ],
   "tumor_contexts": [
-    "Pediatric ependymoma"
+    "Pediatric ependymoma",
+    "Supratentorial ependymoma, ZFTA fusion-positive"
   ],
   "disease_ids": [
-    "fusion-context-10a46607941b"
+    "fusion-context-10a46607941b",
+    "fusion-context-6f5328aac10b"
   ],
   "sections": [
     {
@@ -88,49 +90,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "ZFTA::NCOA2 is an alternative fusion documented in molecularly characterized supratentorial ZFTA-fused tumors. Histology varied across the non-RELA series, supporting integrated assessment with site and methylation findings.",
+      "source_ids": [
+        "zfta-ncoa2-ependymoma-series"
+      ],
+      "tumor_contexts": [
+        "Supratentorial ependymoma, ZFTA fusion-positive"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "d4b5228a45d6e14e6a1a8bb23bfc09a0e7e4b4fab0f1cc78ff869b1517265d74",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "zfta-ncoa2-ependymoma-series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34389065/",
+          "location": "Primary abstract, non-RELA ZFTA study and NCOA2 partner analysis.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ZFTA encodes a nuclear zinc-finger transcriptional regulator. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ZFTA::NCOA2 was reported in specimens labeled as Pediatric ependymoma in the RNA-sequencing cohort of Liu et al.",
+    "text": "ZFTA encodes a nuclear zinc-finger transcriptional regulator. NCOA2 encodes a nuclear-receptor transcriptional coactivator. ZFTA::NCOA2 was reported in specimens labeled as Pediatric ependymoma in the RNA-sequencing cohort of Liu et al. ZFTA::NCOA2 is an alternative fusion documented in molecularly characterized supratentorial ZFTA-fused tumors. Histology varied across the non-RELA series, supporting integrated assessment with site and methylation findings.",
     "source_ids": [
       "ncbi-65998",
       "ncbi-10499",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "zfta-ncoa2-ependymoma-series"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "e923a27e969c73194ded89ca5f5d54b26632813ea6bb27b10c9835b8ebd45802",
+  "text_sha256": "b1f945e066d69e2b831b5a1a6fc6c73f4f690b768d0f0abb21cd6674535065a4",
   "clinical_assessment": {
     "label": "ZFTA::NCOA2",
-    "record_text_sha256": "e923a27e969c73194ded89ca5f5d54b26632813ea6bb27b10c9835b8ebd45802",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "b1f945e066d69e2b831b5a1a6fc6c73f4f690b768d0f0abb21cd6674535065a4",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "zfta-ncoa2-ependymoma-series"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

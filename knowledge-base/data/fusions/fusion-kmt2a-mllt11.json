@@ -18,10 +18,12 @@
     "MLL::MLLT11"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Adult acute myeloid leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "aml"
   ],
   "sections": [
     {
@@ -88,14 +90,38 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The 2023 KMT2A recombinome documented direct KMT2A::MLLT11 in 13 infant, 10 pediatric and four adult AML cases.",
+      "source_ids": [
+        "meyer-kmt2a-recombinome-2023"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia",
+        "Adult acute myeloid leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "ed5ea52cabc49eb52ec26c5491770865fc94440d8d3fbbcfdc37a001780cc022",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "meyer-kmt2a-recombinome-2023",
+          "url": "https://www.nature.com/articles/s41375-023-01877-1.pdf",
+          "location": "Table 1, direct partner row 10, MLLT11.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. MLLT11 encodes MLLT11 transcription factor 7 cofactor. KMT2A::MLLT11 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "KMT2A encodes a chromatin regulator that controls developmental and hematopoietic transcription, including HOX genes. MLLT11 encodes MLLT11 transcription factor 7 cofactor. KMT2A::MLLT11 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The 2023 KMT2A recombinome documented direct KMT2A::MLLT11 in 13 infant, 10 pediatric and four adult AML cases.",
     "source_ids": [
       "ncbi-4297",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,32 +131,34 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "433eefa04f525d19970571ce2a30510af30fcf08df103101829c75bf848fe66a",
+  "text_sha256": "867ae7405cf9610e2069fd396a85f65ba6b42a9e0594ba4adef1ba98aacb70a0",
   "clinical_assessment": {
     "label": "KMT2A::MLLT11",
-    "record_text_sha256": "433eefa04f525d19970571ce2a30510af30fcf08df103101829c75bf848fe66a",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "867ae7405cf9610e2069fd396a85f65ba6b42a9e0594ba4adef1ba98aacb70a0",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "meyer-kmt2a-recombinome-2023"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

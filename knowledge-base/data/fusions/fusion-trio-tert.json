@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Sarcoma"
+    "Sarcoma",
+    "Liposarcoma"
   ],
   "disease_ids": [
-    "fusion-context-2d96901c773d"
+    "fusion-context-2d96901c773d",
+    "atlas-nm-lipo"
   ],
   "sections": [
     {
@@ -88,48 +90,71 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "Two liposarcomas in the TCGA series had TRIO::TERT transcripts predicted to retain telomerase domains from TERT and showed elevated TERT expression. The study inferred the protein product from the junction sequence.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Liposarcoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "bd37940fb6fdf5243c2dfe6d74ca3762ce462ba1e6d9ad7156a0a24db8d8c133",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Results, TRIO–TERT fusions in sarcoma and Figure 5A–B.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "TRIO encodes trio Rho guanine nucleotide exchange factor. TERT encodes telomerase reverse transcriptase. TRIO::TERT was reported in Sarcoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "TRIO encodes trio Rho guanine nucleotide exchange factor. TERT encodes telomerase reverse transcriptase. TRIO::TERT was reported in Sarcoma specimens in the TCGA kinase-fusion analysis of Stransky et al. Two liposarcomas in the TCGA series had TRIO::TERT transcripts predicted to retain telomerase domains from TERT and showed elevated TERT expression. The study inferred the protein product from the junction sequence.",
     "source_ids": [
       "hgnc",
       "adult-stransky-2014"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "No drug-family eligibility or prognosis inferred from occurrence; named evidence type and tumor scope retained per section."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "0495a3557ca85df18101acbdba9f4577e3d67e5e46c97bc7d8b9cc895c451ee3",
+  "text_sha256": "ac7974d16158a71ed4658a964306a694df61dde5e20ba054e363bc7bdc955eb8",
   "clinical_assessment": {
     "label": "TRIO::TERT",
-    "record_text_sha256": "0495a3557ca85df18101acbdba9f4577e3d67e5e46c97bc7d8b9cc895c451ee3",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "ac7974d16158a71ed4658a964306a694df61dde5e20ba054e363bc7bdc955eb8",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
       "adult-stransky-2014"
     ],
     "retained_evidence_types": [
-      "cohort_detection"
+      "cohort_detection",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

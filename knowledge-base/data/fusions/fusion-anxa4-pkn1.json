@@ -90,10 +90,32 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "The predicted ANXA4::PKN1 protein lacks the PKN1 amino-terminal region that normally helps restrain kinase activity. The authors proposed that loss of this region could increase PKN1 signaling.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Liver hepatocellular carcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "686f00f80ceacd35ad5335694cd515ed38e5cec5b12d832f8e50d28c74e68410",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Results, kinases involved in novel fusions, PKN1 truncations.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ANXA4 encodes annexin A4. PKN1 encodes protein kinase N1. ANXA4::PKN1 was reported in Liver hepatocellular carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "ANXA4 encodes annexin A4. PKN1 encodes protein kinase N1. ANXA4::PKN1 was reported in Liver hepatocellular carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. The predicted ANXA4::PKN1 protein lacks the PKN1 amino-terminal region that normally helps restrain kinase activity. The authors proposed that loss of this region could increase PKN1 signaling.",
     "source_ids": [
       "hgnc",
       "adult-stransky-2014"
@@ -105,23 +127,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "2c94d0763fe09025605d498ecc421cff0a9a45f88700901e3d41fcd4bb2ea7cf",
+  "text_sha256": "324a5806afdd4e8091914ae5fa8f78a1beb281942f65f107405e0c33c6bd6f21",
   "clinical_assessment": {
     "label": "ANXA4::PKN1",
-    "record_text_sha256": "2c94d0763fe09025605d498ecc421cff0a9a45f88700901e3d41fcd4bb2ea7cf",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "324a5806afdd4e8091914ae5fa8f78a1beb281942f65f107405e0c33c6bd6f21",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -131,7 +153,8 @@
       "adult-stransky-2014"
     ],
     "retained_evidence_types": [
-      "cohort_detection"
+      "cohort_detection",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

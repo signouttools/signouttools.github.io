@@ -19,10 +19,12 @@
     "CBFA2::USP42"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "Acute myeloid leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "aml"
   ],
   "sections": [
     {
@@ -87,49 +89,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "The discovery report linked RUNX1::USP42 in AML to a cryptic t(7;21)(p22;q22), illustrating that the fusion may be present even when routine cytogenetics does not resolve the rearrangement.",
+      "source_ids": [
+        "runx1-usp42-aml-discovery"
+      ],
+      "tumor_contexts": [
+        "Acute myeloid leukemia"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "b2573178df93320353b170b0695e6be88aaeb584cfe07623406384731f0a2150",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "runx1-usp42-aml-discovery",
+          "url": "https://www.nature.com/articles/2404076",
+          "location": "Article title and main body, discovery case with cytogenetically cryptic translocation.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "RUNX1 encodes the DNA-binding alpha subunit of core-binding factor, a regulator of hematopoiesis. USP42 encodes ubiquitin specific peptidase 42. RUNX1::USP42 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "RUNX1 encodes the DNA-binding alpha subunit of core-binding factor, a regulator of hematopoiesis. USP42 encodes ubiquitin specific peptidase 42. RUNX1::USP42 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. The discovery report linked RUNX1::USP42 in AML to a cryptic t(7;21)(p22;q22), illustrating that the fusion may be present even when routine cytogenetics does not resolve the rearrangement.",
     "source_ids": [
       "ncbi-861",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "runx1-usp42-aml-discovery"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "0f24274536936c274e90a73e41e176c80265f8588f96b0108ba10541e573eabd",
+  "text_sha256": "b7a6307f7a031d3d387c15d9a0487a565cd825d5d2204fbf91c9b95800d1397b",
   "clinical_assessment": {
     "label": "RUNX1::USP42",
-    "record_text_sha256": "0f24274536936c274e90a73e41e176c80265f8588f96b0108ba10541e573eabd",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "b7a6307f7a031d3d387c15d9a0487a565cd825d5d2204fbf91c9b95800d1397b",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "runx1-usp42-aml-discovery"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

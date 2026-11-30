@@ -18,10 +18,12 @@
     "C11orf95::MAML2"
   ],
   "tumor_contexts": [
-    "Pediatric ependymoma"
+    "Pediatric ependymoma",
+    "Supratentorial ependymoma, ZFTA fusion-positive"
   ],
   "disease_ids": [
-    "fusion-context-10a46607941b"
+    "fusion-context-10a46607941b",
+    "fusion-context-6f5328aac10b"
   ],
   "sections": [
     {
@@ -88,49 +90,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "A molecularly confirmed ZFTA::MAML2 supratentorial ependymoma clustered with other ZFTA-fused tumors in the study’s expression comparison.",
+      "source_ids": [
+        "zfta-yap1-ependymoma-case"
+      ],
+      "tumor_contexts": [
+        "Supratentorial ependymoma, ZFTA fusion-positive"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "b60c2cd6648ffc29819c0597bc5595377cb5384d9a9526b2aaf9a591d76344a2",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "zfta-yap1-ependymoma-case",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13540944/",
+          "location": "Case description and Figure 2G, ZFTA::MAML2-positive supratentorial comparator.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "ZFTA encodes a nuclear zinc-finger transcriptional regulator. MAML2 encodes a transcriptional coactivator in Notch signaling. ZFTA::MAML2 was reported in specimens labeled as Pediatric ependymoma in the RNA-sequencing cohort of Liu et al.",
+    "text": "ZFTA encodes a nuclear zinc-finger transcriptional regulator. MAML2 encodes a transcriptional coactivator in Notch signaling. ZFTA::MAML2 was reported in specimens labeled as Pediatric ependymoma in the RNA-sequencing cohort of Liu et al. A molecularly confirmed ZFTA::MAML2 supratentorial ependymoma clustered with other ZFTA-fused tumors in the study’s expression comparison.",
     "source_ids": [
       "ncbi-65998",
       "ncbi-84441",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "zfta-yap1-ependymoma-case"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c",
+  "text_sha256": "251254e4e7af0659aec0ba56b10781081ea3e25b8e987bf2667d8f3c650a5125",
   "clinical_assessment": {
     "label": "ZFTA::MAML2",
-    "record_text_sha256": "b618591ac0f84aae749d68a1939d2b319f15d8d8cce3f4c5866843d13dc34a1c",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "251254e4e7af0659aec0ba56b10781081ea3e25b8e987bf2667d8f3c650a5125",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "zfta-yap1-ependymoma-case"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

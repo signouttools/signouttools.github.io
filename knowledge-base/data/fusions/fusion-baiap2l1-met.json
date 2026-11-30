@@ -87,10 +87,32 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "The in-frame BAIAP2L1::MET transcript reported in papillary renal cell carcinoma joined a predicted coiled-coil region from BAIAP2L1 to the intracellular portion of MET, retaining the kinase domain. The domain structure is a sequence-based prediction.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Kidney renal papillary cell carcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "eb9c0257459432d4a873b5610969f85265b1cdd5910f0a5c991ad6a1717033eb",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Results, MET kinase fusions and Figure 4, predicted structure of the named transcript.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. BAIAP2L1::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "BAIAP2L1 encodes BAR/IMD domain containing adaptor protein 2 like 1. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. BAIAP2L1::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. The in-frame BAIAP2L1::MET transcript reported in papillary renal cell carcinoma joined a predicted coiled-coil region from BAIAP2L1 to the intracellular portion of MET, retaining the kinase domain. The domain structure is a sequence-based prediction.",
     "source_ids": [
       "hgnc",
       "ncbi-4233",
@@ -103,23 +125,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "65af91282dc696220352c7da9720ff51a7f94e6872b16881dce5cf8be71bd997",
+  "text_sha256": "00ea3eca5d32714094c44611d49613bb81e14e5cfa8d1f2d2caaa3b51672bb72",
   "clinical_assessment": {
     "label": "BAIAP2L1::MET",
-    "record_text_sha256": "65af91282dc696220352c7da9720ff51a7f94e6872b16881dce5cf8be71bd997",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "00ea3eca5d32714094c44611d49613bb81e14e5cfa8d1f2d2caaa3b51672bb72",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -129,7 +151,8 @@
       "adult-stransky-2014"
     ],
     "retained_evidence_types": [
-      "cohort_detection"
+      "cohort_detection",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

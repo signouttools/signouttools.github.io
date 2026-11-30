@@ -1,6 +1,6 @@
 # Fusion clinical treatment classification audit
 
-2026-11-28 · Specialist review pending — LLM-generated evidence audit.
+2026-11-30 · Specialist review pending — LLM-generated evidence audit.
 
 **All 560 existing entries are classified. 34 meet the clinical treatment threshold in a specified setting; 526 do not meet that threshold in this audit.** This classification does not certify specialist approval, diagnostic validity or clinical eligibility for an individual patient.
 
@@ -8,15 +8,17 @@
 
 The November 29 report update added transcript details to ACIN1::NUTM1 and ACTB::FOSB. ACIN1::NUTM1 moved from cohort observation to other supported evidence.
 
+The November 30 review added individual patient outcomes for AGAP3::BRAF, ETV6::ABL1 and ETV6::RET. Each is classified as limited clinical evidence. [Fusion interpretation update](FUSION-REPORT-UPDATES.md#fusion-interpretations-update--2026-11-30).
+
 ## Evidence classes
 
 | Class | Entries | Meaning |
 | --- | ---: | --- |
 | Clinically proven treatment evidence | 34 | Exact directed-pair multi-patient clinical evidence plus an established treatment indication in the listed setting. |
-| Limited clinical evidence | 19 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
-| Indication context only | 31 | A class- or histology-based indication is documented; exact-pair clinical response linkage is unverified. |
-| Other supported evidence | 248 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
-| Unproven observations | 228 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
+| Limited clinical evidence | 22 | Patient treatment, resistance or small-series evidence is retained, but the full treatment threshold was not verified. |
+| Indication context only | 30 | A class- or histology-based indication is documented; exact-pair clinical response linkage is unverified. |
+| Other supported evidence | 274 | Diagnostic, biological, occurrence or experimental findings are retained without a verified treatment claim. |
+| Unproven observations | 200 | Retained content reports detection or predicted architecture without an adjudicated functional or treatment claim. |
 
 “Treatment threshold not met” includes all four non-established classes. An established diagnostic fusion such as RUNX1::RUNX1T1 is not mislabeled as a detection-only observation merely because it lacks a fusion-selected treatment claim in this audit.
 

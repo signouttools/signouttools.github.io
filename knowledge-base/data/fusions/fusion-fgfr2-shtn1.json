@@ -91,49 +91,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "A characterized FGFR2::SHTN1 transcript retained the FGFR2 kinase domain. Oligomerization experiments on Shootin1 and structural modeling support a proposed model in which the retained Shootin1 coiled-coil region promotes ligand-independent FGFR2 activation.",
+      "source_ids": [
+        "fgfr2-shtn1-shootin1-study"
+      ],
+      "tumor_contexts": [
+        "Pediatric ganglioglioma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "01bc5695375f5dc59324ef24da574ac71f09a1dee9f8a7c2a4c3328993cd4246",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "fgfr2-shtn1-shootin1-study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41496852/",
+          "location": "Primary abstract and Figures 3, 5–6. Oligomerization was tested on Shootin1 variants and the fusion activation model was structural.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. SHTN1 encodes shootin 1. FGFR2::SHTN1 was reported in specimens labeled as Pediatric ganglioglioma in the RNA-sequencing cohort of Liu et al.",
+    "text": "FGFR2 encodes a fibroblast growth factor receptor tyrosine kinase. SHTN1 encodes shootin 1. FGFR2::SHTN1 was reported in specimens labeled as Pediatric ganglioglioma in the RNA-sequencing cohort of Liu et al. A characterized FGFR2::SHTN1 transcript retained the FGFR2 kinase domain. Oligomerization experiments on Shootin1 and structural modeling support a proposed model in which the retained Shootin1 coiled-coil region promotes ligand-independent FGFR2 activation.",
     "source_ids": [
       "ncbi-2263",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "fgfr2-shtn1-shootin1-study"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b",
+  "text_sha256": "92d237baa1a333863cef8a914a954e991100563f2e15d60167fd131c465f65f7",
   "clinical_assessment": {
     "label": "FGFR2::SHTN1",
-    "record_text_sha256": "de5b3dd5e063ff1f4c803f8e4bc8e351f48b83f7cce847f74bcbcd15b049184b",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "92d237baa1a333863cef8a914a954e991100563f2e15d60167fd131c465f65f7",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "fgfr2-shtn1-shootin1-study"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

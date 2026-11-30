@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "T-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "fusion-context-f1367cb5be80"
   ],
   "sections": [
     {
@@ -84,14 +86,47 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An independent pediatric AML cohort identified one case with XPO1::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. XPO1::MLLT10 was also identified in 2 T-ALL cases in an independent molecular cohort.",
+      "source_ids": [
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia",
+        "T-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "ca9fe69dc3eb3ff0673b801a1219cdaf6a0a04691cd78225aa271d729e8a3d95",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-mllt10-pediatric-aml-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11024924/",
+          "location": "Results, cohort description and Supplemental Table 1, XPO1 row(s).",
+          "scope": "First source supports the initial diagnosis and its cohort findings.",
+          "access_level": "primary_fulltext"
+        },
+        {
+          "source_id": "cohort-mllt10-tall-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791998/",
+          "location": "Results and Table 1, T-ALL specimens with XPO1 as an MLLT10 partner.",
+          "scope": "Second source supports the additional lineage finding.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "XPO1 encodes exportin 1. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. XPO1::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "XPO1 encodes exportin 1. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. XPO1::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. An independent pediatric AML cohort identified one case with XPO1::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. XPO1::MLLT10 was also identified in 2 T-ALL cases in an independent molecular cohort.",
     "source_ids": [
       "hgnc",
       "ncbi-8028",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -101,32 +136,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "a17e588c896e601075b6c1f7e8475af128cac3aa5e6654522615d8bf2aafd710",
+  "text_sha256": "5981ce20631289c3bbb484e7865e367a168b8d516fd00e4f6efdd5a193bc1da0",
   "clinical_assessment": {
     "label": "XPO1::MLLT10",
-    "record_text_sha256": "a17e588c896e601075b6c1f7e8475af128cac3aa5e6654522615d8bf2aafd710",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "5981ce20631289c3bbb484e7865e367a168b8d516fd00e4f6efdd5a193bc1da0",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

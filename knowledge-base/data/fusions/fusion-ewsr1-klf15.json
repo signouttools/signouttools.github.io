@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric solid tumor, subtype unspecified"
+    "Pediatric solid tumor, subtype unspecified",
+    "Myoepithelial tumor of soft tissue"
   ],
   "disease_ids": [
-    "fusion-context-180bf8abba7a"
+    "fusion-context-180bf8abba7a",
+    "fusion-context-53f893f46668"
   ],
   "sections": [
     {
@@ -84,49 +86,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "EWSR1::KLF15 was detected in four tumors within an epigenetically distinct group of soft tissue myoepithelial tumors. The fusion-positive tumors showed nuclear atypia and sometimes a primitive round cell component, supporting correlation with morphology and epithelial and myoepithelial markers.",
+      "source_ids": [
+        "ewsr1-klf15-myoepithelial-methylation"
+      ],
+      "tumor_contexts": [
+        "Myoepithelial tumor of soft tissue"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "645810a5b08eed942f8d223b6292f7d901064d8ea32edc1695e14d50e0ee5f99",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "ewsr1-klf15-myoepithelial-methylation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39636306/",
+          "location": "Primary abstract and Figure 3, fusion-positive cases and histology.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. KLF15 encodes KLF transcription factor 15. EWSR1::KLF15 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. KLF15 encodes KLF transcription factor 15. EWSR1::KLF15 was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. EWSR1::KLF15 was detected in four tumors within an epigenetically distinct group of soft tissue myoepithelial tumors. The fusion-positive tumors showed nuclear atypia and sometimes a primitive round cell component, supporting correlation with morphology and epithelial and myoepithelial markers.",
     "source_ids": [
       "ncbi-2130",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "ewsr1-klf15-myoepithelial-methylation"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202",
+  "text_sha256": "42d0dbb126547f816be7ca98b76310306c86fa15cfed3b2bf11a3048a03b661e",
   "clinical_assessment": {
     "label": "EWSR1::KLF15",
-    "record_text_sha256": "fd6889cc0bdfe723fdb4e5ba3517b1ec5d621f0aafb26bfb69205e339f80c202",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "42d0dbb126547f816be7ca98b76310306c86fa15cfed3b2bf11a3048a03b661e",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "ewsr1-klf15-myoepithelial-methylation"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

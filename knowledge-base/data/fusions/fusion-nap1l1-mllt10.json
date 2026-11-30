@@ -16,10 +16,12 @@
   ],
   "aliases": [],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "T-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "fusion-context-f1367cb5be80"
   ],
   "sections": [
     {
@@ -85,14 +87,47 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An independent pediatric AML cohort identified one case with NAP1L1::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. NAP1L1::MLLT10 was also identified in 4 T-ALL cases in an independent molecular cohort.",
+      "source_ids": [
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia",
+        "T-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "6fcabad7a18bf77d661557026f0c661267ecbd758234de4e16d6f4c0890c02de",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-mllt10-pediatric-aml-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11024924/",
+          "location": "Results, cohort description and Supplemental Table 1, NAP1L1 row(s).",
+          "scope": "First source supports the initial diagnosis and its cohort findings.",
+          "access_level": "primary_fulltext"
+        },
+        {
+          "source_id": "cohort-mllt10-tall-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791998/",
+          "location": "Results and Table 1, T-ALL specimens with NAP1L1 as an MLLT10 partner.",
+          "scope": "Second source supports the additional lineage finding.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "NAP1L1 encodes nucleosome assembly protein 1 like 1. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. NAP1L1::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "NAP1L1 encodes nucleosome assembly protein 1 like 1. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. NAP1L1::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. An independent pediatric AML cohort identified one case with NAP1L1::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. NAP1L1::MLLT10 was also identified in 4 T-ALL cases in an independent molecular cohort.",
     "source_ids": [
       "hgnc",
       "ncbi-8028",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -102,32 +137,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b",
+  "text_sha256": "b8af311150ab442d131ad8d5b8b262fe933be6860b72cde2de9c2ddd8fafbaa4",
   "clinical_assessment": {
     "label": "NAP1L1::MLLT10",
-    "record_text_sha256": "0c6d79e1f17a6bbd5f50b8fa6d6bd77845a34698bb4c1d9eb752d096a6af248b",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "b8af311150ab442d131ad8d5b8b262fe933be6860b72cde2de9c2ddd8fafbaa4",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

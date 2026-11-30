@@ -202,10 +202,31 @@
           "retrieval_note": "Indexed primary Results/table/figure body inspected; abstract alone not used."
         }
       ]
+    },
+    {
+      "kind": "prognosis",
+      "text": "In a predominantly sporadic pediatric papillary thyroid carcinoma cohort, AGK::BRAF was detected in 19% and was associated with younger age and distant metastasis. This was an association within the study cohort.",
+      "source_ids": [
+        "cordioli-agk-braf-pediatric-ptc"
+      ],
+      "tumor_contexts": [
+        "Papillary thyroid carcinoma"
+      ],
+      "claim_sha256": "33085158151ba84b986f36f890277bbd73bf93fdba2bb17a84fee0cbd6815c17",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cordioli-agk-braf-pediatric-ptc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30924609/",
+          "location": "Primary abstract, cohort results and clinicopathologic associations.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "AGK encodes acylglycerol kinase. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells. AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study.",
+    "text": "AGK encodes acylglycerol kinase. BRAF encodes a RAF-family serine/threonine kinase in the MAPK pathway. AGK::BRAF was reported in specimens labeled as Pediatric solid tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. AGK::BRAF was reported in Cutaneous melanoma; Thyroid carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. AGK::BRAF was identified by genomic profiling in adult cases labeled Brain pleomorphic xanthoastrocytoma; Cutaneous melanoma Spitzoid; Lung adenocarcinoma; Not pilocytic. Anaplastic oligodendroglioma in the series of Ross et al. The reported fusion was predicted to be in frame and retain the BRAF kinase domain. The AGK::BRAF construct identified in radiation-associated papillary thyroid carcinoma retained the BRAF kinase region and lacked its amino-terminal regulatory region. It increased MEK/ERK phosphorylation, growth and soft-agar colony formation in NIH3T3 cells. AGK::BRAF was detected in EGFR-mutant lung cancers after progression on EGFR inhibitors. Engineered lung-cancer models supported a resistance mechanism; combined EGFR/MEK inhibition was evaluated preclinically in this study. In a predominantly sporadic pediatric papillary thyroid carcinoma cohort, AGK::BRAF was detected in 19% and was associated with younger age and distant metastasis. This was an association within the study cohort.",
     "source_ids": [
       "hgnc",
       "ncbi-673",
@@ -213,7 +234,8 @@
       "adult-stransky-2014",
       "adult-ross-2016",
       "adult-jci-agk",
-      "adult-braf-ar"
+      "adult-braf-ar",
+      "cordioli-agk-braf-pediatric-ptc"
     ]
   },
   "evidence_scope": "pair_specific_review",
@@ -225,21 +247,21 @@
     "status": "draft",
     "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "69ac209b59967d30d43035280a511ee9f31a07cbf35f31e3bb20a5c8afabdca5",
+  "text_sha256": "2af85d03cc8d9097801a923ad4e7d0a3e7b0afc90170f289998d94e0870959fb",
   "clinical_assessment": {
     "label": "AGK::BRAF",
-    "record_text_sha256": "69ac209b59967d30d43035280a511ee9f31a07cbf35f31e3bb20a5c8afabdca5",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "2af85d03cc8d9097801a923ad4e7d0a3e7b0afc90170f289998d94e0870959fb",
+    "reviewed_on": "2026-11-30",
     "classification": "limited_clinical",
     "meets_clinical_threshold": false,
     "reason": "Patient-level or limited clinical findings are retained, but the required exact-pair multi-patient evidence plus matching established indication was not verified.",
@@ -250,13 +272,15 @@
       "adult-stransky-2014",
       "adult-ross-2016",
       "adult-jci-agk",
-      "adult-braf-ar"
+      "adult-braf-ar",
+      "cordioli-agk-braf-pediatric-ptc"
     ],
     "retained_evidence_types": [
       "clinical_resistance_association",
       "cohort_detection",
       "experimental_function",
       "predicted_architecture",
+      "prognosis",
       "tumor_relevance"
     ],
     "specialist_approved": false

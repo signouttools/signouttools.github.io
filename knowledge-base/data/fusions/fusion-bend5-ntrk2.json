@@ -18,10 +18,12 @@
     "C1orf165::NTRK2"
   ],
   "tumor_contexts": [
-    "Pediatric brain tumor, subtype unspecified"
+    "Pediatric brain tumor, subtype unspecified",
+    "Brain pleomorphic xanthoastrocytoma"
   ],
   "disease_ids": [
-    "fusion-context-423a9a5a9014"
+    "fusion-context-423a9a5a9014",
+    "fusion-context-fe330202740f"
   ],
   "sections": [
     {
@@ -86,49 +88,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "BEND5::NTRK2 was reported in a young adult with pleomorphic xanthoastrocytoma with anaplasia. This individual tumor provides a histologically specified association for the directed pair.",
+      "source_ids": [
+        "galvan-bend5-ntrk2-pxa"
+      ],
+      "tumor_contexts": [
+        "Brain pleomorphic xanthoastrocytoma"
+      ],
+      "evidence_type": "diagnostic_association",
+      "claim_sha256": "b08dbd241b36dc030980d413d2f73be68a30f323a83860ea49d8ed7de68a7f7e",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "galvan-bend5-ntrk2-pxa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40568680/",
+          "location": "Primary case report title, exact fusion and histology.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "BEND5 encodes BEN domain containing 5. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. BEND5::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al.",
+    "text": "BEND5 encodes BEN domain containing 5. NTRK2 encodes TRKB, a neurotrophin receptor tyrosine kinase. BEND5::NTRK2 was reported in specimens labeled as Pediatric brain tumor, subtype unspecified in the RNA-sequencing cohort of Liu et al. BEND5::NTRK2 was reported in a young adult with pleomorphic xanthoastrocytoma with anaplasia. This individual tumor provides a histologically specified association for the directed pair.",
     "source_ids": [
       "hgnc",
       "ncbi-4915",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "galvan-bend5-ntrk2-pxa"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "a41525972074dae8dff7a005d171f6957e8d96deb4df36349a103456a6ed85a1",
+  "text_sha256": "e345e9413ecbcff83a25282f5e02d9492e28da71800a8b0f52ae4557126051f4",
   "clinical_assessment": {
     "label": "BEND5::NTRK2",
-    "record_text_sha256": "a41525972074dae8dff7a005d171f6957e8d96deb4df36349a103456a6ed85a1",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "e345e9413ecbcff83a25282f5e02d9492e28da71800a8b0f52ae4557126051f4",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "galvan-bend5-ntrk2-pxa"
     ],
     "retained_evidence_types": [
+      "diagnostic_association",
       "tumor_relevance"
     ],
     "specialist_approved": false,

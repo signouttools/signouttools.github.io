@@ -20,9 +20,9 @@
       ]
     },
     "germline": {
-      "text": "The reviewed GenCC assertions do not establish a conflict-free strong or definitive constitutional disease relationship for this draft; limited or conflicting assertions require separate review.",
+      "text": "In facioscapulohumeral muscular dystrophy, altered regulation of the D4Z4 repeat array can permit expression of DUX4 in skeletal muscle.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-20724583"
       ]
     },
     "somatic": {
@@ -33,7 +33,15 @@
     }
   },
   "germline_status": "uncertain",
-  "germline_associations": [],
+  "germline_associations": [
+    {
+      "disease_id": "final-facioscapulohumeral",
+      "mechanism": "In facioscapulohumeral muscular dystrophy, altered regulation of the D4Z4 repeat array can permit expression of DUX4 in skeletal muscle.",
+      "source_ids": [
+        "primary-pmid-20724583"
+      ]
+    }
+  ],
   "somatic_associations": [
     {
       "disease_id": "atlas-h-ball",
@@ -65,9 +73,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Integrated distinct, source-supported claims from the final submitted-description review.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -78,14 +86,19 @@
         "uniprot-Q9UBX2"
       ]
     },
-    "somatic": {
-      "text": "Somatic alterations involving DUX4 have been reported in CIC-rearranged sarcoma, CNS CIC-rearranged sarcoma, and b-lymphoblastic leukemia/lymphoma.",
+    "germline": {
+      "text": "In facioscapulohumeral muscular dystrophy, altered regulation of the D4Z4 repeat array can permit expression of DUX4 in skeletal muscle.",
       "source_ids": [
-        "atlas-draft"
+        "primary-pmid-20724583"
+      ]
+    },
+    "somatic": {
+      "text": "Somatic alterations involving DUX4 have been reported in CIC-rearranged sarcoma, CNS CIC-rearranged sarcoma, and b-lymphoblastic leukemia/lymphoma. Rearrangements involving DUX4 define a subset of B-cell acute lymphoblastic leukemia, particularly in adolescents and young adults.",
+      "source_ids": [
+        "atlas-draft",
+        "primary-pmid-27019113"
       ]
     }
   },
-  "report_gaps": [
-    "germline_association_requires_curation"
-  ]
+  "report_gaps": []
 }

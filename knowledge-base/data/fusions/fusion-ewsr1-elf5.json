@@ -84,49 +84,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "RNA sequencing identified EWSR1::ELF5 in an AML case with t(11;22)(p13;q12). In experimental cells the fusion attenuated p53/p21 signaling and promoted transformation, and expressing cells formed tumors in mice.",
+      "source_ids": [
+        "endo-ewsr1-elf5-aml"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "22a04e6d17ca947809bce3e50ff8d0b939fa60942bba87bead5ae114cbc77432",
+      "fulltext_audit_status": "primary_abstract_supported",
+      "audit_evidence": [
+        {
+          "source_id": "endo-ewsr1-elf5-aml",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27627705/",
+          "location": "Primary abstract, AML case and functional results.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_abstract"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ELF5 encodes E74 like ETS transcription factor 5. EWSR1::ELF5 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "EWSR1 encodes an RNA-binding protein whose amino-terminal region can activate transcription. ELF5 encodes E74 like ETS transcription factor 5. EWSR1::ELF5 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. RNA sequencing identified EWSR1::ELF5 in an AML case with t(11;22)(p13;q12). In experimental cells the fusion attenuated p53/p21 signaling and promoted transformation, and expressing cells formed tumors in mice.",
     "source_ids": [
       "ncbi-2130",
       "hgnc",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "endo-ewsr1-elf5-aml"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf",
+  "text_sha256": "dce07e955bc911d41f1dcce0c2cc974c9cf43c7896e89768ddb7d46b4fa39301",
   "clinical_assessment": {
     "label": "EWSR1::ELF5",
-    "record_text_sha256": "c0933ee17b4240b5a576163ed3561d68be3dac78ad5c41010a2e5aa72f80b8bf",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "dce07e955bc911d41f1dcce0c2cc974c9cf43c7896e89768ddb7d46b4fa39301",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "endo-ewsr1-elf5-aml"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

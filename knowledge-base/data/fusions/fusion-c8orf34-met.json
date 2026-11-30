@@ -87,10 +87,32 @@
           "document_sha256": "5450eeaf447893984ad4ebc9b2084c447d916f7a2632740e934e775796e8f33d"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "The in-frame C8orf34::MET transcript reported in papillary renal cell carcinoma joined a predicted dimerization region from C8orf34 to the intracellular portion of MET, retaining the kinase domain. The domain structure is a sequence-based prediction.",
+      "source_ids": [
+        "adult-stransky-2014"
+      ],
+      "tumor_contexts": [
+        "Kidney renal papillary cell carcinoma"
+      ],
+      "evidence_type": "predicted_architecture",
+      "claim_sha256": "0a4f260088c81b1bfae18e288bf80e6c79706c6a15d9bb33b12d1efbb4aa3fc0",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "adult-stransky-2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175590/",
+          "location": "Results, MET kinase fusions and Figure 4, predicted structure of the named transcript.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "C8orf34 encodes chromosome 8 open reading frame 34. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. C8orf34::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al.",
+    "text": "C8orf34 encodes chromosome 8 open reading frame 34. MET encodes the hepatocyte-growth-factor receptor tyrosine kinase. C8orf34::MET was reported in Kidney renal papillary cell carcinoma specimens in the TCGA kinase-fusion analysis of Stransky et al. The in-frame C8orf34::MET transcript reported in papillary renal cell carcinoma joined a predicted dimerization region from C8orf34 to the intracellular portion of MET, retaining the kinase domain. The domain structure is a sequence-based prediction.",
     "source_ids": [
       "hgnc",
       "ncbi-4233",
@@ -103,23 +125,23 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-28",
-    "source_checked_on": "2026-11-28",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-28",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "b2fc68ce9f7c598abdc2fa83a2812353580c85f451f889488c4e0025b9d4ff74",
+  "text_sha256": "11ab89c8b11933064d4dc72efdac549b4b6e090603d2a46403bdc3b1371e4f31",
   "clinical_assessment": {
     "label": "C8orf34::MET",
-    "record_text_sha256": "b2fc68ce9f7c598abdc2fa83a2812353580c85f451f889488c4e0025b9d4ff74",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "11ab89c8b11933064d4dc72efdac549b4b6e090603d2a46403bdc3b1371e4f31",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
@@ -129,7 +151,8 @@
       "adult-stransky-2014"
     ],
     "retained_evidence_types": [
-      "cohort_detection"
+      "cohort_detection",
+      "predicted_architecture"
     ],
     "specialist_approved": false
   },

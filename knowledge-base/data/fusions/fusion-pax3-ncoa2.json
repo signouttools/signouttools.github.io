@@ -18,10 +18,12 @@
     "WS1::NCOA2"
   ],
   "tumor_contexts": [
-    "Pediatric medulloblastoma"
+    "Pediatric medulloblastoma",
+    "Rhabdomyosarcoma"
   ],
   "disease_ids": [
-    "fusion-context-a6f968cfac96"
+    "fusion-context-a6f968cfac96",
+    "atlas-nm-rms"
   ],
   "sections": [
     {
@@ -86,49 +88,74 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "fusion_mechanism",
+      "text": "In the rhabdomyosarcoma series, two PAX3::NCOA2 tumors shared a PAX3 exon 7 to NCOA2 exon 12 junction. Expression of the tested fusion promoted anchorage-independent growth in NIH 3T3 cells.",
+      "source_ids": [
+        "pax3-ncoa-rhabdomyosarcoma"
+      ],
+      "tumor_contexts": [
+        "Rhabdomyosarcoma"
+      ],
+      "evidence_type": "experimental_function",
+      "claim_sha256": "9343c3022fd97d46d9bcb024697e651d636469a4f6b9cf790870d17cfb3966a8",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "pax3-ncoa-rhabdomyosarcoma",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2808450/",
+          "location": "Results, Figure 6 RNA junctions and Figure 8A.",
+          "scope": "Exact directed pair and the stated disease, case or model.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "PAX3 encodes a paired-box transcription factor involved in development. NCOA2 encodes a nuclear-receptor transcriptional coactivator. PAX3::NCOA2 was reported in specimens labeled as Pediatric medulloblastoma in the RNA-sequencing cohort of Liu et al.",
+    "text": "PAX3 encodes a paired-box transcription factor involved in development. NCOA2 encodes a nuclear-receptor transcriptional coactivator. PAX3::NCOA2 was reported in specimens labeled as Pediatric medulloblastoma in the RNA-sequencing cohort of Liu et al. In the rhabdomyosarcoma series, two PAX3::NCOA2 tumors shared a PAX3 exon 7 to NCOA2 exon 12 junction. Expression of the tested fusion promoted anchorage-independent growth in NIH 3T3 cells.",
     "source_ids": [
       "ncbi-5077",
       "ncbi-10499",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "pax3-ncoa-rhabdomyosarcoma"
     ]
   },
-  "evidence_scope": "cohort_observation",
+  "evidence_scope": "pair_specific_review",
   "curation_notes": [
     "Transcript detection only. Functional orientation follows the authors' Supplementary Data 32; uncommon orientations are not corrected by reversing partners.",
     "Literature references in Supplementary Data 25 are candidates for claim-specific review, not verified citations."
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
-    "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
+    "audited_on": "2026-11-30",
+    "summary": "Pair-specific primary evidence supports the explicitly named experimental findings or individual clinical observations. Each section identifies its tumor/model and evidence type. Case responses, experimental inhibitor effects and resistance associations are distinct; no fusion-specific regulatory indication is inferred. Specialist approval remains pending."
   },
-  "text_sha256": "d0a7be85b4e24ebdb0e8ba593201a1e1cabfdfabaa3822df910e5420f84fbee3",
+  "text_sha256": "4a6ff4d8fe09f6f7566f08fccbb7037d22ccb97e48d7d84e1a9781508471961d",
   "clinical_assessment": {
     "label": "PAX3::NCOA2",
-    "record_text_sha256": "d0a7be85b4e24ebdb0e8ba593201a1e1cabfdfabaa3822df910e5420f84fbee3",
-    "reviewed_on": "2026-11-28",
-    "classification": "observation_only",
+    "record_text_sha256": "4a6ff4d8fe09f6f7566f08fccbb7037d22ccb97e48d7d84e1a9781508471961d",
+    "reviewed_on": "2026-11-30",
+    "classification": "other_supported",
     "meets_clinical_threshold": false,
-    "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
+    "reason": "An additional pair-specific diagnostic, occurrence, biological or experimental finding is documented. The retained evidence does not meet the established treatment threshold.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "pax3-ncoa-rhabdomyosarcoma"
     ],
     "retained_evidence_types": [
+      "experimental_function",
       "tumor_relevance"
     ],
     "specialist_approved": false,

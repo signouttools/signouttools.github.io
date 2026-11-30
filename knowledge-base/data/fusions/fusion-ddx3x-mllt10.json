@@ -18,10 +18,12 @@
     "DDX3::MLLT10"
   ],
   "tumor_contexts": [
-    "Pediatric acute myeloid leukemia"
+    "Pediatric acute myeloid leukemia",
+    "T-lymphoblastic leukemia"
   ],
   "disease_ids": [
-    "fusion-context-e365fd0b9b83"
+    "fusion-context-e365fd0b9b83",
+    "fusion-context-f1367cb5be80"
   ],
   "sections": [
     {
@@ -88,14 +90,47 @@
           "access_level": "primary_fulltext"
         }
       ]
+    },
+    {
+      "kind": "independent_observation",
+      "text": "An independent pediatric AML cohort identified two cases with DDX3X::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. DDX3X::MLLT10 was also identified in 8 T-ALL cases in an independent molecular cohort.",
+      "source_ids": [
+        "cohort-mllt10-pediatric-aml-cohort",
+        "cohort-mllt10-tall-cohort"
+      ],
+      "tumor_contexts": [
+        "Pediatric acute myeloid leukemia",
+        "T-lymphoblastic leukemia"
+      ],
+      "evidence_type": "cohort_detection",
+      "claim_sha256": "4a799587183ed34aecdfbce43d85f5f2c5b1004e350d66d4d39f8aace444149f",
+      "fulltext_audit_status": "primary_fulltext_supported",
+      "audit_evidence": [
+        {
+          "source_id": "cohort-mllt10-pediatric-aml-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11024924/",
+          "location": "Results, cohort description and Supplemental Table 1, DDX3X row(s).",
+          "scope": "First source supports the initial diagnosis and its cohort findings.",
+          "access_level": "primary_fulltext"
+        },
+        {
+          "source_id": "cohort-mllt10-tall-cohort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791998/",
+          "location": "Results and Table 1, T-ALL specimens with DDX3X as an MLLT10 partner.",
+          "scope": "Second source supports the additional lineage finding.",
+          "access_level": "primary_fulltext"
+        }
+      ]
     }
   ],
   "report_comment": {
-    "text": "DDX3X encodes DEAD-box helicase 3 X-linked. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. DDX3X::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al.",
+    "text": "DDX3X encodes DEAD-box helicase 3 X-linked. MLLT10 encodes AF10, a chromatin-associated regulator that recruits the H3K79 methyltransferase DOT1L. DDX3X::MLLT10 was reported in specimens labeled as Pediatric acute myeloid leukemia in the RNA-sequencing cohort of Liu et al. An independent pediatric AML cohort identified two cases with DDX3X::MLLT10 among 127 patients with MLLT10 fusions. The outcome analysis pooled uncommon partners. DDX3X::MLLT10 was also identified in 8 T-ALL cases in an independent molecular cohort.",
     "source_ids": [
       "hgnc",
       "ncbi-8028",
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ]
   },
   "evidence_scope": "cohort_observation",
@@ -105,32 +140,35 @@
   ],
   "editorial": {
     "status": "draft",
-    "revision": 2,
+    "revision": 3,
     "drafted_on": "2026-11-27",
-    "source_checked_on": "2026-11-27",
+    "source_checked_on": "2026-11-30",
     "reviewer": null,
     "pathologist_review": "pending",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "audit": {
     "status": "primary_fulltext_supported",
-    "audited_on": "2026-11-27",
+    "audited_on": "2026-11-30",
     "summary": "The cited primary supplementary table supports the reported directed fusion and specimen labels. This is a cohort observation; independent functional validation, diagnostic specificity, prognosis and treatment response have not been adjudicated. Partner descriptions use gene/identity references. Specialist approval remains pending."
   },
-  "text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc",
+  "text_sha256": "b933991b1eb73f96cb932118e87c70ac8337df42713a920b18a543ebf7c3ac3a",
   "clinical_assessment": {
     "label": "DDX3X::MLLT10",
-    "record_text_sha256": "46e55c5ad0887b863afcd9d599e9358f7de8017b85af0cfe1449285d9a5a07bc",
-    "reviewed_on": "2026-11-28",
+    "record_text_sha256": "b933991b1eb73f96cb932118e87c70ac8337df42713a920b18a543ebf7c3ac3a",
+    "reviewed_on": "2026-11-30",
     "classification": "observation_only",
     "meets_clinical_threshold": false,
     "reason": "Retained content reports detection/architecture only; no qualifying clinical treatment claim was established.",
     "settings": [],
     "source_ids": [],
     "retained_claim_source_ids": [
-      "liu-2023-pediatric-cohort"
+      "liu-2023-pediatric-cohort",
+      "cohort-mllt10-pediatric-aml-cohort",
+      "cohort-mllt10-tall-cohort"
     ],
     "retained_evidence_types": [
+      "cohort_detection",
       "tumor_relevance"
     ],
     "specialist_approved": false,

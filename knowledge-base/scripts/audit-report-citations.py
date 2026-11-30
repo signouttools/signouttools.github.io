@@ -59,7 +59,10 @@ frozen=load(policy_file).get('bindings',{}) if policy_file.exists() else {}
 tightened={('SRSF2','somatic'):'Somatic SRSF2 mutations occur in myelodysplastic neoplasms.',('ZRSR2','somatic'):'Somatic ZRSR2 mutations occur in myelodysplastic neoplasms.',('TERC','germline'):'Pathogenic constitutional TERC variants cause autosomal dominant dyskeratosis congenita, a telomere biology disorder associated with bone-marrow failure.',('MCL1','somatic'):'Focal MCL1 amplification has been observed across multiple cancer types. Functional studies demonstrate that amplified tumor cells can depend on MCL1 expression for survival.'}
 for g in genes:
  for part,sec in g['report_summary'].items():
-  if (g['symbol'],part) in tightened:sec['text']=tightened[(g['symbol'],part)]
+  fallback=tightened.get((g['symbol'],part))
+  approval=frozen.get(key(g,part),{})
+  if fallback and approval.get('text_sha256')!=hashlib.sha256(sec['text'].encode()).hexdigest():
+   sec['text']=fallback
 fulltext_path=root/'curation/fulltext-review-decisions.json'
 fulltext_decisions=load(fulltext_path).get('decisions',[]) if fulltext_path.exists() else []
 fulltext={(d['record_id'],d['pmid']):d for d in fulltext_decisions if d['decision']=='supports_specific_claim'}
