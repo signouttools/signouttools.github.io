@@ -73,23 +73,25 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "AGO1 encodes protein argonaute-1. It is required for RNA-mediated gene silencing (RNAi). It binds to short RNAs such as microRNAs (miRNAs) or short interfering RNAs (siRNAs), and represses the translation of mRNAs which are complementary to them. It is also required for transcriptional gene silencing (TGS) of promoter regions which are complementary to bound short antigene RNAs (agRNAs).",
+      "text": "AGO1 encodes Argonaute 1, which binds small guide RNAs and participates in RNA-induced silencing. It represses expression of target transcripts in conjunction with the guide RNA.",
       "source_ids": [
         "ncbi-26523",
-        "uniprot-Q9UL18"
+        "uniprot-Q9UL18",
+        "primary-pmid-19946268"
       ]
     },
     "germline": {
-      "text": "Pathogenic germline variants are associated with complex neurodevelopmental disorder (autosomal dominant); neurodevelopmental disorder with language delay and behavioral abnormalities, with or without seizures (autosomal dominant).",
+      "text": "De novo pathogenic AGO1 variants cause a heterogeneous neurodevelopmental disorder that can include developmental delay, intellectual disability, and seizures.",
       "source_ids": [
-        "gencc-snapshot"
+        "gencc-snapshot",
+        "primary-pmid-35060114"
       ]
     }
   },

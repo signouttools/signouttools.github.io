@@ -29,18 +29,23 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "Focal JUN amplification and overexpression have been documented in dedifferentiated liposarcoma.",
       "source_ids": [
-        "panel-FoundationOne",
-        "panel-heme468",
-        "panel-impact505",
-        "panel-tso500"
+        "primary-pmid-19449367"
       ]
     }
   },
   "germline_status": "not_established_in_reviewed_sources",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "kb-wdl-ddl",
+      "mechanism": "Focal JUN amplification and overexpression have been documented in dedifferentiated liposarcoma.",
+      "source_ids": [
+        "primary-pmid-19449367"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -95,9 +100,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -107,10 +112,15 @@
         "ncbi-3725",
         "uniprot-P05412"
       ]
+    },
+    "somatic": {
+      "text": "Focal JUN amplification and overexpression have been documented in dedifferentiated liposarcoma.",
+      "source_ids": [
+        "primary-pmid-19449367"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

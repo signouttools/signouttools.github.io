@@ -58,9 +58,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -70,10 +70,15 @@
         "ncbi-4298",
         "uniprot-Q03111"
       ]
+    },
+    "somatic": {
+      "text": "KMT2A::MLLT1 is a recurrent KMT2A rearrangement in acute leukemia.",
+      "source_ids": [
+        "kmt2a-recombinome"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

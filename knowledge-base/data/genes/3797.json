@@ -50,9 +50,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -62,10 +62,15 @@
         "ncbi-2354",
         "uniprot-P53539"
       ]
+    },
+    "somatic": {
+      "text": "SERPINE1::FOSB occurs in pseudomyogenic hemangioendothelioma and increases FOSB expression.",
+      "source_ids": [
+        "primary-pmid-24374978"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

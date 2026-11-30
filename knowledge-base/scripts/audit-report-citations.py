@@ -94,7 +94,15 @@ def apply(recordid,sec,gid,part,observations=None,allele=None):
    gene_part=G[gid]['report_summary'].get(part)
    if gene_part and hashlib.sha256(gene_part['text'].encode()).hexdigest()==reviewed['report_text_sha256']:
     proof=dict(kind='primary_fulltext_claim_review',scope=reviewed['support_scope'],location=reviewed['location'],pmcid=reviewed.get('pmcid'),access_url=reviewed.get('access_url'),fulltext_sha256=reviewed['fulltext_sha256'],reviewed_on=reviewed['reviewed_on'])
-  if frozen and (recordid not in frozen or frozen[recordid]['text_sha256']!=hashlib.sha256(sec['text'].encode()).hexdigest()):proof=None
+  approved=frozen.get(recordid)
+  if frozen:
+   if not approved or approved['text_sha256']!=hashlib.sha256(sec['text'].encode()).hexdigest():
+    proof=None
+   elif proof is None and recordid.startswith('gene:'):
+    for entry in approved['verified_pmids']:
+     if entry['source_id']==sid and entry['pmid']==pmid and entry.get('scope'):
+      proof={k:v for k,v in entry.items() if k not in ('pmid','source_id')}
+      break
   if proof:retained.append(sid);good.append(dict(pmid=pmid,source_id=sid,**proof));status='retained_with_specific_support'
   else:status='removed_unconfirmed_specific_support';proof=dict(scope='Abstract gene mention, assertion bibliography, or cohort membership alone is insufficient. Specific report-claim support was not confirmed; this is not a finding that the article is false or irrelevant to all uses.')
   decisions.append(dict(record_id=recordid,gene_id=gid,symbol=G[gid]['symbol'],part=part,pmid=pmid,source_id=sid,status=status,**proof))

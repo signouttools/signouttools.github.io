@@ -91,14 +91,14 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "PAX3 encodes paired box protein Pax-3. It participates in positive regulation of DNA-templated transcription and regulation of transcription by RNA polymerase II. Functional annotations also associate the protein with DNA-binding transcription factor activity and DNA-binding transcription factor activity, RNA polymerase II-specific.",
+      "text": "PAX3 encodes paired box protein Pax-3, a transcription factor. It participates in positive regulation of DNA-templated transcription and regulation of transcription by RNA polymerase II. Functional annotations also associate the protein with DNA-binding transcription factor activity and DNA-binding transcription factor activity, RNA polymerase II-specific.",
       "source_ids": [
         "ncbi-5077",
         "uniprot-P23760"
@@ -111,9 +111,10 @@
       ]
     },
     "somatic": {
-      "text": "Somatic alterations involving PAX3 have been reported in rhabdomyosarcoma and biphenotypic sinonasal sarcoma.",
+      "text": "Somatic alterations involving PAX3 have been reported in rhabdomyosarcoma and biphenotypic sinonasal sarcoma. PAX3::FOXO1 is a recurrent fusion in alveolar rhabdomyosarcoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "audit-sarcoma-rms"
       ]
     }
   },

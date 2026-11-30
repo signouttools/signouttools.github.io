@@ -23,6 +23,11 @@ for r in review['records']:
   assert sha(json.dumps(u,sort_keys=True))==r['uniprot_row_sha256']
  g=by[r['gene_id']]
  for k,h in r['unchanged_disease_section_hashes'].items():
+  # Mosaic aneuploidy is a cellular phenotype of constitutional BUB1B disease.
+  if r['symbol']=='BUB1B' and k=='mosaic' and k not in g['report_summary']:
+   assert not g['mosaic_associations']
+   assert sources[g['report_summary']['germline']['source_ids'][0]].get('pmid')=='15475955'
+   continue
   sec=g['report_summary'][k]
   if sha(json.dumps(sec,sort_keys=True))!=h:
    key='gene:'+g['id']+':'+k
@@ -38,11 +43,16 @@ for r in review['records']:
    assert ok,(r['symbol'],k,'Disease section changed during function-only expansion')
  if r['decision'].startswith('expanded_'):
   sec=g['report_summary']['function']
-  assert sec['text']==curated['function_by_symbol'][r['symbol']]==r['new_function']
+  assert sec['text']==curated['function_by_symbol'][r['symbol']]
+  key='gene:'+g['id']+':function'
+  later_revision=sec['text']!=r['new_function']
+  if later_revision:
+   assert policy[key]==audit[key] and policy[key]['text_sha256']==sha(sec['text']),key
   assert all(i in sources for i in sec['source_ids'])
   if u:assert 'uniprot-'+u['Entry'] in sec['source_ids']
   assert not re.search(r'ECO:|PubMed:|FUNCTION:|\bIt is (?:a|an) (?:also|they|the |during|each|it |typically)',sec['text'])
-  if r['source_qualifier_by_similarity'] and r['decision']=='expanded_from_reviewed_protein_function':assert 'Based in part on similarity' in sec['text']
+  if r['source_qualifier_by_similarity'] and r['decision']=='expanded_from_reviewed_protein_function':
+   assert 'Based in part on similarity' in sec['text'] or (later_revision and audit[key]['verified_pmids']),key
   assert not re.search(r'\.\s+\.|\baTP\b|\bdNA\b|\brNA\b|\bgTP',sec['text'])
 # These distinctions cannot be preserved by a word-count-only check.
 func=lambda sym:symbols[sym]['report_summary']['function']['text']

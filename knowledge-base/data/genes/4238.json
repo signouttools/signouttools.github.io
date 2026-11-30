@@ -61,14 +61,14 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "GFI1B encodes zinc finger protein Gfi-1b. It forms part of a RCOR-GFI-KDM1A-HDAC complex that suppresses, via histone deacetylase (HDAC) recruitment, a number of genes implicated in multilineage blood cell development and controls hematopoietic differentiation. It inhibits down-regulation of MYC and MYB as well as the cyclin-dependent kinase inhibitor CDKN1A/P21WAF1 in IL6-treated myelomonocytic cells. It suppresses GATA1-mediated stimulation of GFI1B promoter through protein interaction.",
+      "text": "GFI1B encodes zinc finger protein Gfi-1b, a transcriptional repressor. It forms part of a RCOR-GFI-KDM1A-HDAC complex that suppresses, via histone deacetylase (HDAC) recruitment, a number of genes implicated in multilineage blood cell development and controls hematopoietic differentiation. It inhibits down-regulation of MYC and MYB as well as the cyclin-dependent kinase inhibitor CDKN1A/P21WAF1 in IL6-treated myelomonocytic cells. It suppresses GATA1-mediated stimulation of GFI1B promoter through protein interaction.",
       "source_ids": [
         "ncbi-8328",
         "uniprot-Q5VTD9"
@@ -77,7 +77,8 @@
     "germline": {
       "text": "Pathogenic germline variants are associated with platelet-type bleeding disorder 17 (autosomal dominant).",
       "source_ids": [
-        "gencc-snapshot"
+        "gencc-snapshot",
+        "primary-pmid-23927492"
       ]
     },
     "somatic": {

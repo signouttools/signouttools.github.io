@@ -33,15 +33,23 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "Somatic deletions of PTPN2 have been reported in T-cell acute lymphoblastic leukemia and can enhance kinase signaling.",
       "source_ids": [
-        "panel-heme468"
+        "primary-pmid-20473312"
       ]
     }
   },
   "germline_status": "uncertain",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "refseq-tumor-8ff1af37fe44",
+      "mechanism": "Somatic deletions of PTPN2 have been reported in T-cell acute lymphoblastic leukemia and can enhance kinase signaling.",
+      "source_ids": [
+        "primary-pmid-20473312"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -62,9 +70,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -74,10 +82,15 @@
         "ncbi-5771",
         "uniprot-P17706"
       ]
+    },
+    "somatic": {
+      "text": "Somatic deletions of PTPN2 have been reported in T-cell acute lymphoblastic leukemia and can enhance kinase signaling.",
+      "source_ids": [
+        "primary-pmid-20473312"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

@@ -25,9 +25,9 @@
       ]
     },
     "germline": {
-      "text": "The reviewed GenCC assertions do not establish a conflict-free strong or definitive constitutional disease relationship for this draft; limited or conflicting assertions require separate review. Postzygotic mosaic associations are recorded separately.",
+      "text": "Biallelic pathogenic germline BUB1B variants cause mosaic variegated aneuploidy syndrome, a constitutional chromosome segregation disorder associated with childhood cancer predisposition.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-15475955"
       ]
     },
     "somatic": {
@@ -37,18 +37,18 @@
       ]
     }
   },
-  "germline_status": "uncertain",
-  "germline_associations": [],
-  "somatic_associations": [],
-  "mosaic_associations": [
+  "germline_status": "established",
+  "germline_associations": [
     {
       "disease_id": "gencc-MONDO-0009759",
-      "mechanism": "Postzygotic/mosaic disease context; constitutional versus mosaic applicability requires allele-specific review.",
+      "mechanism": "Autosomal recessive constitutional disease from biallelic pathogenic BUB1B variants, with mosaic aneuploidy across cells.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-15475955"
       ]
     }
   ],
+  "somatic_associations": [],
+  "mosaic_associations": [],
   "panel_memberships": [
     {
       "panel_id": "glioma_dfci_2020_dfci_oncopanel3",
@@ -68,9 +68,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -81,15 +81,14 @@
         "uniprot-O60566"
       ]
     },
-    "mosaic": {
-      "text": "Postzygotic mosaic variants are associated with mosaic variegated aneuploidy syndrome 1.",
+    "germline": {
+      "text": "Biallelic pathogenic germline BUB1B variants cause mosaic variegated aneuploidy syndrome, a constitutional chromosome segregation disorder associated with childhood cancer predisposition.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-15475955"
       ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
     "somatic_association_requires_curation"
   ]
 }

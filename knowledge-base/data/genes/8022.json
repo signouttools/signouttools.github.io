@@ -89,14 +89,14 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "NT5C2 encodes cytosolic purine 5'-nucleotidase. It participates in GMP metabolic process and IMP catabolic process. Functional annotations also associate the protein with 5'-deoxynucleotidase activity and 5'-nucleotidase activity.",
+      "text": "NT5C2 encodes a cytosolic nucleotidase in purine metabolism. It hydrolyzes inosine monophosphate and other purine nucleotides.",
       "source_ids": [
         "ncbi-22978",
         "uniprot-P49902"
@@ -108,9 +108,13 @@
         "gencc-snapshot",
         "primary-pmid-28327087"
       ]
+    },
+    "somatic": {
+      "text": "Acquired activating NT5C2 mutations have been identified in relapsed acute lymphoblastic leukemia. Mutant nucleotidase activity can reduce sensitivity to thiopurines.",
+      "source_ids": [
+        "primary-pmid-23377281"
+      ]
     }
   },
-  "report_gaps": [
-    "somatic_association_requires_curation"
-  ]
+  "report_gaps": []
 }

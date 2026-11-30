@@ -31,15 +31,23 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "Recurrent somatic RPS15 mutations have been identified in chronic lymphocytic leukemia.",
       "source_ids": [
-        "panel-heme468"
+        "primary-pmid-26675346"
       ]
     }
   },
   "germline_status": "uncertain",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-h-cll",
+      "mechanism": "Recurrent somatic RPS15 mutations have been identified in chronic lymphocytic leukemia.",
+      "source_ids": [
+        "primary-pmid-26675346"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -60,9 +68,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -72,10 +80,15 @@
         "ncbi-6209",
         "uniprot-P62841"
       ]
+    },
+    "somatic": {
+      "text": "Recurrent somatic RPS15 mutations have been identified in chronic lymphocytic leukemia.",
+      "source_ids": [
+        "primary-pmid-26675346"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

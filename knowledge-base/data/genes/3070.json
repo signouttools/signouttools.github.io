@@ -59,22 +59,27 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "DUSP4 encodes dual specificity protein phosphatase 4. It participates in signal transduction and dephosphorylation. Functional annotations also associate the protein with phosphatase activity and phosphoprotein phosphatase activity.",
+      "text": "DUSP4 encodes dual specificity protein phosphatase 4. It participates in signal transduction and dephosphorylation. Functional annotations also associate the protein with phosphatase activity and phosphoprotein phosphatase activity. DUSP4 is a dual-specificity phosphatase that can deactivate mitogen-activated protein kinases by removing phosphates from threonine and tyrosine residues.",
       "source_ids": [
         "ncbi-1846",
         "uniprot-Q13115"
       ]
+    },
+    "somatic": {
+      "text": "Reduced DUSP4 expression has been documented in basal-like breast cancer, and experimental loss increased MAP kinase signaling.",
+      "source_ids": [
+        "primary-pmid-23966295"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

@@ -147,14 +147,14 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 2,
-    "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 3,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "B2M encodes beta-2-microglobulin [Cleaved into: Beta-2-microglobulin form pI 5.3]. It participates in immune response and protein homotetramerization. Functional annotations also associate the protein with structural molecule activity.",
+      "text": "B2M encodes beta-2-microglobulin, the light chain that associates with major histocompatibility complex class I heavy chains and supports presentation of peptide antigens.",
       "source_ids": [
         "ncbi-567",
         "uniprot-P61769"
@@ -167,9 +167,10 @@
       ]
     },
     "somatic": {
-      "text": "Somatic alterations involving B2M have been reported in melanoma, malignant lymphoma, and non-Hodgkin lymphoma.",
+      "text": "Somatic alterations involving B2M have been reported in melanoma, malignant lymphoma, and non-Hodgkin lymphoma. B2M inactivation in diffuse large B-cell lymphoma can lead to loss of cell-surface MHC class I expression.",
       "source_ids": [
-        "intogen-20240920"
+        "intogen-20240920",
+        "primary-pmid-22137796"
       ]
     }
   },

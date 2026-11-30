@@ -136,9 +136,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 2,
-    "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 3,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -149,6 +149,12 @@
         "uniprot-Q15911"
       ]
     },
+    "germline": {
+      "text": "Common inherited variation at the ZFHX3 locus has been associated with atrial fibrillation susceptibility.",
+      "source_ids": [
+        "primary-pmid-19597492"
+      ]
+    },
     "somatic": {
       "text": "Somatic alterations involving ZFHX3 have been reported in vulva/Vagina, plasma cell myeloma, and endometrial carcinoma.",
       "source_ids": [
@@ -156,7 +162,5 @@
       ]
     }
   },
-  "report_gaps": [
-    "germline_association_requires_curation"
-  ]
+  "report_gaps": []
 }

@@ -32,11 +32,9 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "SMC3 mutations have been reported in myeloid neoplasms as part of a broader pattern involving cohesin genes.",
       "source_ids": [
-        "panel-glioma_dfci_2020_dfci_oncopanel3",
-        "panel-heme468",
-        "panel-tso500"
+        "primary-pmid-23955599"
       ]
     }
   },
@@ -57,7 +55,15 @@
       ]
     }
   ],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "gene-intake-myeloid-neoplasm",
+      "mechanism": "SMC3 mutations reported among cohesin complex gene alterations in myeloid neoplasms.",
+      "source_ids": [
+        "primary-pmid-23955599"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -101,9 +107,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -119,9 +125,13 @@
       "source_ids": [
         "gencc-snapshot"
       ]
+    },
+    "somatic": {
+      "text": "SMC3 mutations have been reported in myeloid neoplasms as part of a broader pattern involving cohesin genes.",
+      "source_ids": [
+        "primary-pmid-23955599"
+      ]
     }
   },
-  "report_gaps": [
-    "somatic_association_requires_curation"
-  ]
+  "report_gaps": []
 }

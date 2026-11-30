@@ -28,13 +28,9 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "An early tumor sequencing series identified somatic AKT2 sequence variants in a small subset of gastric and lung carcinomas.",
       "source_ids": [
-        "panel-FoundationOne",
-        "panel-glioma_dfci_2020_dfci_oncopanel3",
-        "panel-heme468",
-        "panel-impact505",
-        "panel-tso500"
+        "primary-pmid-17047397"
       ]
     }
   },
@@ -48,7 +44,22 @@
       ]
     }
   ],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-v-lung-adenocarcinoma",
+      "mechanism": "Somatic AKT2 missense variant reported in a targeted kinase-domain survey.",
+      "source_ids": [
+        "primary-pmid-17047397"
+      ]
+    },
+    {
+      "disease_id": "gene-intake-gastric-carcinoma",
+      "mechanism": "Somatic AKT2 mutation reported in a targeted kinase-domain survey.",
+      "source_ids": [
+        "primary-pmid-17047397"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -114,9 +125,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 2,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -133,9 +144,13 @@
         "gencc-snapshot",
         "primary-pmid-21979934"
       ]
+    },
+    "somatic": {
+      "text": "An early tumor sequencing series identified somatic AKT2 sequence variants in a small subset of gastric and lung carcinomas.",
+      "source_ids": [
+        "primary-pmid-17047397"
+      ]
     }
   },
-  "report_gaps": [
-    "somatic_association_requires_curation"
-  ]
+  "report_gaps": []
 }

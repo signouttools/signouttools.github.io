@@ -71,23 +71,25 @@
     "reviewer": null,
     "reviewed_on": null,
     "sources_checked_on": "2026-11-29",
-    "revision": 2,
-    "change_note": "Added focused evidence from the report comparison.",
+    "revision": 3,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "ABCB11 encodes bile salt export pump. It catalyzes the transport of the major hydrophobic bile salts, such as taurine and glycine-conjugated cholic acid across the canalicular membrane of hepatocytes in an ATP-dependent manner, therefore participates in hepatic bile acid homeostasis and consequently to lipid homeostasis through regulation of biliary lipid secretion in a bile salts dependent manner. It transports taurine-conjugated bile salts more rapidly than glycine-conjugated bile salts.",
+      "text": "ABCB11 encodes the bile salt export pump (BSEP), an ATP-dependent transporter at the canalicular membrane of hepatocytes. By exporting bile salts into bile, BSEP supports bile flow and hepatic bile acid homeostasis.",
       "source_ids": [
         "ncbi-8647",
-        "uniprot-O95342"
+        "uniprot-O95342",
+        "primary-pmid-23876151"
       ]
     },
     "germline": {
-      "text": "Biallelic pathogenic ABCB11 variants cause bile salt export pump deficiency, including progressive familial intrahepatic cholestasis type 2. Hepatocellular carcinoma and cholangiocarcinoma have been reported in patients with severe deficiency.",
+      "text": "Biallelic pathogenic ABCB11 variants cause bile salt export pump deficiency, including progressive familial intrahepatic cholestasis type 2. Hepatocellular carcinoma has been reported in severe deficiency. Cholangiocarcinoma has also been reported in children with absent BSEP expression.",
       "source_ids": [
         "gencc-snapshot",
-        "primary-pmid-18395098"
+        "primary-pmid-18395098",
+        "primary-pmid-17452236"
       ]
     }
   },

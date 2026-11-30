@@ -32,15 +32,23 @@
       ]
     },
     "somatic": {
-      "text": "The gene appears in specialty educational coverage, but a disease-specific somatic driver relationship has not been assigned in this draft; expression-marker or assay-context mentions are not mutation evidence.",
+      "text": "CLIP1::LTK retains the LTK kinase domain and has been identified in non-small cell lung carcinoma, where it can drive constitutive kinase signaling.",
       "source_ids": [
-        "education-amp-CutaneousMelanomas"
+        "primary-pmid-34819663"
       ]
     }
   },
   "germline_status": "uncertain",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "curation-intogen-NSCLC",
+      "mechanism": "CLIP1::LTK retains the LTK kinase domain and has been identified in non-small cell lung carcinoma, where it can drive constitutive kinase signaling.",
+      "source_ids": [
+        "primary-pmid-34819663"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [],
   "selection_reason": "Specialty educational coverage; confirm inclusion before prose; user authorized the complete proposed and reserve roster.",
@@ -49,9 +57,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -61,10 +69,15 @@
         "ncbi-6249",
         "uniprot-P30622"
       ]
+    },
+    "somatic": {
+      "text": "CLIP1::LTK retains the LTK kinase domain and has been identified in non-small cell lung carcinoma, where it can drive constitutive kinase signaling.",
+      "source_ids": [
+        "primary-pmid-34819663"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

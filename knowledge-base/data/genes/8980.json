@@ -58,7 +58,15 @@
     }
   ],
   "somatic_associations": [],
-  "mosaic_associations": [],
+  "mosaic_associations": [
+    {
+      "disease_id": "mosaic-pik3r2-polymicrogyria",
+      "mechanism": "Postzygotic mosaic PIK3R2 variants have been identified in individuals with bilateral perisylvian polymicrogyria.",
+      "source_ids": [
+        "primary-pmid-26520804"
+      ]
+    }
+  ],
   "panel_memberships": [
     {
       "panel_id": "impact505",
@@ -112,9 +120,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -126,10 +134,16 @@
       ]
     },
     "germline": {
-      "text": "Pathogenic germline variants are associated with overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes (autosomal dominant); megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1 (autosomal dominant).",
+      "text": "Pathogenic germline variants are associated with overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes (autosomal dominant); megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1 (autosomal dominant). Constitutional activating PIK3R2 variants cause a megalencephaly syndrome that can include polymicrogyria and hydrocephalus.",
       "source_ids": [
         "gencc-snapshot",
         "primary-pmid-22729224",
+        "primary-pmid-26520804"
+      ]
+    },
+    "mosaic": {
+      "text": "Postzygotic mosaic PIK3R2 variants have been identified in individuals with bilateral perisylvian polymicrogyria.",
+      "source_ids": [
         "primary-pmid-26520804"
       ]
     }

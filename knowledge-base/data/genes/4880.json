@@ -59,9 +59,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 2,
-    "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+    "sources_checked_on": "2026-11-29",
+    "revision": 3,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "review_notes": {
@@ -79,9 +79,11 @@
       ]
     },
     "somatic": {
-      "text": "Somatic alterations involving HEY1 have been reported in chondrosarcoma.",
+      "text": "Somatic alterations involving HEY1 have been reported in chondrosarcoma. HEY1::NCOA2 is a recurrent fusion in mesenchymal chondrosarcoma.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "audit-sarcoma-hey1",
+        "audit-sarcoma-nci-sts"
       ]
     }
   },

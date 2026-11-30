@@ -20,9 +20,9 @@
       ]
     },
     "germline": {
-      "text": "The reviewed GenCC assertions do not establish a conflict-free strong or definitive constitutional disease relationship for this draft; limited or conflicting assertions require separate review.",
+      "text": "Heterozygous SRP72 variants have been reported in families with aplastic anemia or myelodysplastic neoplasia.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-22541560"
       ]
     },
     "somatic": {
@@ -33,7 +33,15 @@
     }
   },
   "germline_status": "uncertain",
-  "germline_associations": [],
+  "germline_associations": [
+    {
+      "disease_id": "germline-srp72-aplasia-myelodysplasia",
+      "mechanism": "Heterozygous SRP72 variants have been reported in families with aplastic anemia or myelodysplastic neoplasia.",
+      "source_ids": [
+        "primary-pmid-22541560"
+      ]
+    }
+  ],
   "somatic_associations": [],
   "mosaic_associations": [],
   "panel_memberships": [
@@ -55,9 +63,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -67,10 +75,15 @@
         "ncbi-6731",
         "uniprot-O76094"
       ]
+    },
+    "germline": {
+      "text": "Heterozygous SRP72 variants have been reported in families with aplastic anemia or myelodysplastic neoplasia.",
+      "source_ids": [
+        "primary-pmid-22541560"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
     "somatic_association_requires_curation"
   ]
 }

@@ -23,9 +23,9 @@
       ]
     },
     "germline": {
-      "text": "No established constitutional disease association is assigned after the condition-specific evidence review; disputed or limited relationships are withheld rather than treated as positive findings.",
+      "text": "Biallelic pathogenic FOXI1 variants can cause distal renal tubular acidosis with sensorineural hearing loss.",
       "source_ids": [
-        "gencc-SGC-104692.2"
+        "primary-pmid-29242249"
       ]
     },
     "somatic": {
@@ -35,8 +35,16 @@
       ]
     }
   },
-  "germline_status": "uncertain",
-  "germline_associations": [],
+  "germline_status": "established",
+  "germline_associations": [
+    {
+      "disease_id": "gencc-MONDO-0018440",
+      "mechanism": "Biallelic pathogenic FOXI1 variants can cause distal renal tubular acidosis with sensorineural hearing loss.",
+      "source_ids": [
+        "primary-pmid-29242249"
+      ]
+    }
+  ],
   "somatic_associations": [],
   "mosaic_associations": [],
   "panel_memberships": [],
@@ -46,9 +54,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 2,
-    "change_note": "Stage-one LLM evidence review: disease-specific source adjudication and/or cohort-level somatic evidence. Pathologist review needed — LLM-generated summary/review.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 3,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "review_notes": {
@@ -64,10 +72,15 @@
         "ncbi-2299",
         "uniprot-Q12951"
       ]
+    },
+    "germline": {
+      "text": "Biallelic pathogenic FOXI1 variants can cause distal renal tubular acidosis with sensorineural hearing loss.",
+      "source_ids": [
+        "primary-pmid-29242249"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
     "somatic_association_requires_curation"
   ]
 }

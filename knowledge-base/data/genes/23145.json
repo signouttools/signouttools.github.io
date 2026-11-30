@@ -23,9 +23,9 @@
       ]
     },
     "germline": {
-      "text": "No constitutional disease assertion was retrieved in the reviewed GenCC snapshot; this does not exclude a germline association.",
+      "text": "A heterozygous MAFA p.Ser64Phe variant segregated with diabetes mellitus or insulinomatosis in affected families.",
       "source_ids": [
-        "gencc-snapshot"
+        "primary-pmid-29339498"
       ]
     },
     "somatic": {
@@ -35,8 +35,16 @@
       ]
     }
   },
-  "germline_status": "not_established_in_reviewed_sources",
-  "germline_associations": [],
+  "germline_status": "uncertain",
+  "germline_associations": [
+    {
+      "disease_id": "germline-mafa-insulinomatosis",
+      "mechanism": "A heterozygous MAFA p.Ser64Phe variant segregated with diabetes mellitus or insulinomatosis in affected families.",
+      "source_ids": [
+        "primary-pmid-29339498"
+      ]
+    }
+  ],
   "somatic_associations": [],
   "mosaic_associations": [],
   "panel_memberships": [],
@@ -46,22 +54,27 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
     "function": {
-      "text": "MAFA encodes transcription factor MafA. It participates in regulation of DNA-templated transcription and regulation of transcription by RNA polymerase II. Functional annotations also associate the protein with DNA-binding transcription factor activity and DNA-binding transcription activator activity, RNA polymerase II-specific.",
+      "text": "MAFA encodes transcription factor MafA. It participates in regulation of DNA-templated transcription and regulation of transcription by RNA polymerase II. Functional annotations also associate the protein with DNA-binding transcription factor activity and DNA-binding transcription activator activity, RNA polymerase II-specific. MAFA binds a regulatory element of the insulin gene and activates insulin gene transcription in pancreatic beta cells.",
       "source_ids": [
         "ncbi-389692",
         "uniprot-Q8NHW3"
       ]
+    },
+    "germline": {
+      "text": "A heterozygous MAFA p.Ser64Phe variant segregated with diabetes mellitus or insulinomatosis in affected families.",
+      "source_ids": [
+        "primary-pmid-29339498"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
     "somatic_association_requires_curation"
   ]
 }

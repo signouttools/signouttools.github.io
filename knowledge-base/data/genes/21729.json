@@ -29,15 +29,23 @@
       ]
     },
     "somatic": {
-      "text": "The gene appears in specialty educational coverage, but a disease-specific somatic driver relationship has not been assigned in this draft; expression-marker or assay-context mentions are not mutation evidence.",
+      "text": "IRF2BP2::RARA is a rare rearrangement identified in acute promyelocytic leukemia.",
       "source_ids": [
-        "education-amp-AML"
+        "primary-pmid-25583766"
       ]
     }
   },
   "germline_status": "uncertain",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-h-apl",
+      "mechanism": "IRF2BP2::RARA is a rare rearrangement identified in acute promyelocytic leukemia.",
+      "source_ids": [
+        "primary-pmid-25583766"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [],
   "selection_reason": "Specialty educational coverage; confirm inclusion before prose; user authorized the complete proposed and reserve roster.",
@@ -46,9 +54,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -58,10 +66,15 @@
         "ncbi-359948",
         "uniprot-Q7Z5L9"
       ]
+    },
+    "somatic": {
+      "text": "IRF2BP2::RARA is a rare rearrangement identified in acute promyelocytic leukemia.",
+      "source_ids": [
+        "primary-pmid-25583766"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

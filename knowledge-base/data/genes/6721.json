@@ -43,6 +43,13 @@
       "source_ids": [
         "atlas-draft"
       ]
+    },
+    {
+      "disease_id": "curation-intogen-NSCLC",
+      "mechanism": "CLIP1::LTK retains the LTK kinase domain and has been identified in non-small cell lung carcinoma, where it can drive constitutive kinase signaling.",
+      "source_ids": [
+        "primary-pmid-34819663"
+      ]
     }
   ],
   "mosaic_associations": [],
@@ -53,9 +60,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -67,9 +74,10 @@
       ]
     },
     "somatic": {
-      "text": "Somatic alterations involving LTK have been reported in kinase-altered spindle cell neoplasm (non-NTRK), malignant.",
+      "text": "Somatic alterations involving LTK have been reported in kinase-altered spindle cell neoplasm (non-NTRK), malignant. CLIP1::LTK retains the LTK kinase domain and has been identified in non-small cell lung carcinoma, where it can drive constitutive kinase signaling.",
       "source_ids": [
-        "atlas-draft"
+        "atlas-draft",
+        "primary-pmid-34819663"
       ]
     }
   },

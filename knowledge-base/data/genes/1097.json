@@ -303,8 +303,8 @@
     "reviewer": null,
     "reviewed_on": null,
     "sources_checked_on": "2026-11-29",
-    "revision": 3,
-    "change_note": "Added focused evidence from the report comparison.",
+    "revision": 4,
+    "change_note": "Reconciled the submitted gene description with retained gene evidence and claim-specific sources.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "review_notes": {
@@ -329,10 +329,12 @@
       ]
     },
     "somatic": {
-      "text": "Somatic activating BRAF mutations occur in melanoma, colorectal and thyroid carcinomas, lung carcinoma, and hairy cell leukemia, among other neoplasms.",
+      "text": "Somatic activating BRAF mutations occur in melanoma, colorectal and thyroid carcinomas, lung carcinoma, and hairy cell leukemia, among other neoplasms. In a subset of pilocytic astrocytomas, a tandem duplication produces KIAA1549::BRAF, retaining the kinase domain and activating MAPK signaling.",
       "source_ids": [
         "ncbi-braf",
-        "primary-pmid-22817889"
+        "primary-pmid-22817889",
+        "davies-2002",
+        "primary-pmid-18974108"
       ]
     }
   },

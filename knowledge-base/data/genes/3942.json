@@ -115,7 +115,15 @@
       ]
     }
   ],
-  "mosaic_associations": [],
+  "mosaic_associations": [
+    {
+      "disease_id": "mosaic-mtor-cortical-dysplasia",
+      "mechanism": "Postzygotic activating MTOR variants have been found in affected brain tissue from individuals with focal cortical dysplasia type II.",
+      "source_ids": [
+        "primary-pmid-26018084"
+      ]
+    }
+  ],
   "panel_memberships": [
     {
       "panel_id": "impact505",
@@ -180,9 +188,9 @@
     "author": "Codex — source-grounded annotation draft",
     "reviewer": null,
     "reviewed_on": null,
-    "sources_checked_on": "2026-11-26",
-    "revision": 1,
-    "change_note": "Initial structured-annotation draft; requires specialist review of wording, allele mechanism, and disease applicability.",
+    "sources_checked_on": "2026-11-30",
+    "revision": 2,
+    "change_note": "Reconciled additional submitted claims with focused literature and reference checks.",
     "disclaimer": "Pathologist review needed — LLM-generated summary/review."
   },
   "report_summary": {
@@ -198,6 +206,12 @@
       "source_ids": [
         "gencc-snapshot",
         "primary-pmid-26542245"
+      ]
+    },
+    "mosaic": {
+      "text": "Postzygotic activating MTOR variants have been found in affected brain tissue from individuals with focal cortical dysplasia type II.",
+      "source_ids": [
+        "primary-pmid-26018084"
       ]
     },
     "somatic": {
