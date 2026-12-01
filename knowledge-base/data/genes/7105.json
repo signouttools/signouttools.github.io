@@ -31,13 +31,12 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "A primary sequencing cohort reported this gene in Lung squamous cell carcinoma. The evidence documents tumor occurrence.",
       "source_ids": [
-        "panel-FoundationOne",
-        "panel-glioma_dfci_2020_dfci_oncopanel3",
-        "panel-heme468",
-        "panel-impact505",
-        "panel-tso500"
+        "sara541-study-msk_impact_2017",
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_2017",
+        "sara541-cohort-msk_impact_50k_2026"
       ]
     }
   },
@@ -65,7 +64,28 @@
       ]
     }
   ],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+      "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+      "source_ids": [
+        "sara541-study-msk_impact_2017",
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_2017",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
+    },
+    {
+      "disease_id": "atlas-e-melanoma",
+      "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+      "source_ids": [
+        "sara541-study-msk_impact_2017",
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_2017",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -150,9 +170,16 @@
         "gencc-snapshot",
         "primary-pmid-22080950"
       ]
+    },
+    "somatic": {
+      "text": "A primary sequencing cohort reported this gene in Lung squamous cell carcinoma. The evidence documents tumor occurrence.",
+      "source_ids": [
+        "sara541-study-msk_impact_2017",
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_2017",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
     }
   },
-  "report_gaps": [
-    "somatic_association_requires_curation"
-  ]
+  "report_gaps": []
 }

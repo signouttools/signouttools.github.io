@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-cic-q1110ter-ae6404c3ef",
+  "gene_id": "HGNC:14214",
+  "label": "CIC Q1110* (c.3328C>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_015125.5",
+    "hgvs_c": "c.3328C>T",
+    "hgvs_p": "p.Gln1110Ter",
+    "aliases": [
+      "Q1110*",
+      "p.Q1110*",
+      "CIC p.Gln1110Ter"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "sara-cohort-odg",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "CIC p.Gln1110Ter was reported in Oligodendroglioma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient. The MSK 50K cohort annotated its case as IDH-mutant and 1p/19q-codeleted.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

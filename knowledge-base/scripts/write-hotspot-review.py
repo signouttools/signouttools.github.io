@@ -91,5 +91,25 @@ if core_followup_path.exists():
         ])
     fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
     text[fda_heading:fda_heading] = followup_section
+
+primary_cohort_path = root / 'curation/sara-core-primary-cohort-review.json'
+if primary_cohort_path.exists():
+    review = load(primary_cohort_path)
+    summary = review['summary']
+    dispositions = summary['position_dispositions']
+    primary_section = [
+        '### Review of the 541 remaining Core positions',
+        '',
+        f'The mutation and tumor tables from {summary["study_count"]} published studies were searched at all {summary["positions_reviewed"]} remaining positions. The review added **{summary["added_variant_drafts"]:,} draft observations across {dispositions["verified_exact_tumor_occurrence"]} positions**. The [position ledger](curation/sara-core-primary-cohort-review.json) records exact coding and protein changes, tumor annotations, study-level counts, and the reasons individual calls were held.',
+        '',
+        f'{dispositions["cohort_lead_needs_exact_review"]} positions had leads that still need allele or tumor-context verification. {dispositions["no_matching_call_in_reviewed_primary_cohorts"]} positions had no qualifying call in the studies searched. The study tables vary in tumor representation, sequencing coverage, and eligible variant classes.',
+        '',
+        'KBTBD4 p.Pro311_Arg312dup was confirmed in medulloblastoma by checking the published insertion against the RefSeq coding sequence. DDX3X p.Arg276Lys was documented in SHH medulloblastoma. The gene roster now includes CSNK2B after its p.Arg86Cys substitution was verified in WNT medulloblastoma.',
+        '',
+        'The drafts record tumor occurrence. Keep each study’s patient counts separate because studies can reuse samples. Clinical significance requires claim-specific evidence and editorial review.',
+        '',
+    ]
+    fda_heading = text.index('## FDA evidence: source index complete; current labels checked; eligibility not adjudicated')
+    text[fda_heading:fda_heading] = primary_section
 (root/'HOTSPOT-REVIEW.md').write_text('\n'.join(text)+'\n')
 print('Wrote review report and',len(genes),'gene paragraphs')

@@ -1,0 +1,42 @@
+{
+  "id": "sara-core-pdgfra-p250t-bc230c3688",
+  "gene_id": "HGNC:8803",
+  "label": "PDGFRA P250T (c.748C>A)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_006206.6",
+    "hgvs_c": "c.748C>A",
+    "hgvs_p": "p.Pro250Thr",
+    "aliases": [
+      "P250T",
+      "p.P250T",
+      "PDGFRA p.Pro250Thr"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "atlas-nm-gbm",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "PDGFRA p.Pro250Thr was reported in Glioblastoma, IDH-Wildtype. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

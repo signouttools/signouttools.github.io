@@ -101,6 +101,37 @@ await run('init();');
 assert.equal(fields.tumor.value, 'fusion-context-db1c59b8f11b', 'Fusion URL alias selects the merged option');
 assert(!fields.entry, 'Fusion initialization must finish without a load error');
 
+run(`state.mode = 'genes'; state.letter = '';`);
+const searchHasGene = (query, symbol) => {
+  fields.search.value = query;
+  context.querySymbol = symbol;
+  return run('matchingGenes().some(g => g.symbol === querySymbol)');
+};
+fields.tumor.value = 'colorectal';
+assert(searchHasGene('BRAF', 'BRAF'));
+assert(searchHasGene('BRAF V600E', 'BRAF'));
+assert(!searchHasGene('BRAF V600K', 'BRAF'), 'Another BRAF allele cannot supply the colorectal link');
+fields.tumor.value = 'atlas-e-melanoma';
+assert(searchHasGene('BRAF V600K', 'BRAF'));
+fields.tumor.value = 'aml';
+assert(searchHasGene('IDH2 R140Q', 'IDH2'));
+assert(!searchHasGene('IDH2 R172S', 'IDH2'), 'Other alleles at IDH2 R172 cannot supply the AML link');
+fields.tumor.value = 'atlas-v-lung-adenocarcinoma';
+assert(!searchHasGene('EGFRvIII', 'EGFR'));
+assert(searchHasGene('EGFR L858R', 'EGFR'));
+const geneRecord = symbol => read(`data/${index.genes.find(gene => gene.symbol === symbol).path}`);
+context.observationGene = geneRecord('ACVR1');
+assert.equal(run('literatureObservationsFor(observationGene).length'), 0);
+fields.tumor.value = 'kb-diffuse-intrinsic-pontine-glioma';
+assert(searchHasGene('ACVR1 R258G', 'ACVR1'));
+assert.equal(run('literatureObservationsFor(observationGene).length'), 4);
+context.observationGene = geneRecord('PTEN');
+assert.equal(run('literatureObservationsFor(observationGene).length'), 0);
+fields.tumor.value = '';
+assert.equal(run('literatureObservationsFor(observationGene).length'), 1);
+fields.search.value = '';
+fields.tumor.value = 'colorectal';
+
 // General loss drafts are rendered only with unfiltered tumor scope.
 const atrx = index.genes.find(g => g.symbol === 'ATRX');
 const bucket = read(`data/browser/genes-${String(atrx.bucket).padStart(2, '0')}.json`);

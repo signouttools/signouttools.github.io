@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-smad2-s467p-71148672e1",
+  "gene_id": "HGNC:6768",
+  "label": "SMAD2 S467P (c.1399T>C)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_005901.6",
+    "hgvs_c": "c.1399T>C",
+    "hgvs_p": "p.Ser467Pro",
+    "aliases": [
+      "S467P",
+      "p.S467P",
+      "SMAD2 p.Ser467Pro"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "curation-intogen-COAD",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "SMAD2 p.Ser467Pro was reported in Colon Adenocarcinoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 3 patients.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

@@ -6,7 +6,7 @@ Updated 2026-11-26. The user authorized stage-two drafting while unresolved stag
 
 ## Coverage
 
-- **1,398 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes.
+- **1,399 gene drafts**: original 848 + 285 roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes.
 - **432 distinct HGNC genes** from 433 submitted symbols across all three original release workbooks. **Zero unrepresented genes.**
 - **1,633 residue/indel-region records** and **4,468 source allele annotations**, each with a cited recurrence draft.
 - **112 conditional disruption/truncation comments** for genes selected for loss-of-function review. These do not classify every truncation as pathogenic.
@@ -74,6 +74,16 @@ The additional snapshot screen found SNV rows with consequence fields beyond the
 H3C4 p.Lys28Met was documented in a posterior fossa group A ependymoma classified by DNA methylation. JAK1 p.Tyr652His was documented in two hematologic tumor contexts, with c.1954T>C confirmed independently of the different alternate allele at the same position in the bundled snapshot. KIT p.Ala829Pro was observed in treated GIST. The PDGFRA p.Asp846Tyr and p.Tyr849Cys imatinib findings came from cell-based experiments.
 
 **541 positions remain open.** The continuation records the additional screen for all 553 positions and the source decisions for selected candidates. KBTBD4 Pro311 and KRAS Arg68 remain open because the studies reviewed identified the protein changes without an exact coding assignment for the cited tumor observations.
+
+### Review of the 541 remaining Core positions
+
+The mutation and tumor tables from 10 published studies were searched at all 541 remaining positions. The review added **1,028 draft observations across 304 positions**. The [position ledger](curation/sara-core-primary-cohort-review.json) records exact coding and protein changes, tumor annotations, study-level counts, and the reasons individual calls were held.
+
+73 positions had leads that still need allele or tumor-context verification. 164 positions had no qualifying call in the studies searched. The study tables vary in tumor representation, sequencing coverage, and eligible variant classes.
+
+KBTBD4 p.Pro311_Arg312dup was confirmed in medulloblastoma by checking the published insertion against the RefSeq coding sequence. DDX3X p.Arg276Lys was documented in SHH medulloblastoma. The gene roster now includes CSNK2B after its p.Arg86Cys substitution was verified in WNT medulloblastoma.
+
+The drafts record tumor occurrence. Keep each study’s patient counts separate because studies can reuse samples. Clinical significance requires claim-specific evidence and editorial review.
 
 ## FDA evidence: source index complete; current labels checked; eligibility not adjudicated
 

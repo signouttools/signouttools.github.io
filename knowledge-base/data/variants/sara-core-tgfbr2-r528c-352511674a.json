@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-tgfbr2-r528c-352511674a",
+  "gene_id": "HGNC:11773",
+  "label": "TGFBR2 R528C (c.1582C>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_003242.6",
+    "hgvs_c": "c.1582C>T",
+    "hgvs_p": "p.Arg528Cys",
+    "aliases": [
+      "R528C",
+      "p.R528C",
+      "TGFBR2 p.Arg528Cys"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "curation-intogen-COAD",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "TGFBR2 p.Arg528Cys was reported in Colon Adenocarcinoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 6 patients.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

@@ -25,7 +25,9 @@ for d in sara_review['decisions']+followup_additions:
  assert g['id']==d['gene_id'] and set(d['roles'])<=set(g['roles'])
  assert set(d['disease_ids'])<={a['disease_id'] for a in g['somatic_associations']}
  assert all(id in sources for id in d['source_ids'])
-original_roster=[g for g in genes if g['selection_reason']!='Requested alteration intake.' and g['id'] not in sara_additions]
+original_roster=[g for g in genes if g['selection_reason'] not in {
+ 'Requested alteration intake.', 'SARA Core hotspot with a verified primary tumor cohort observation.'
+} and g['id'] not in sara_additions]
 assert len(original_roster)==1133+len(supplement['added_genes'])
 assert not r['stage_two_ready']
 assert r['disclaimer']=='Pathologist review needed — LLM-generated summary/review.'
@@ -60,4 +62,39 @@ assert remaining=={g['symbol'] for g in r['remaining_somatic_gaps']}
 old_missing={g['symbol'] for g in baseline['baseline_gene_flags'] if 'somatic_association_unassigned' in g['flags']}
 assert old_missing-remaining==set(r['newly_assigned_somatic_genes'])
 assert '`[${' not in (root/'app.js').read_text() and 'Source ${number}' not in (root/'app.js').read_text()
+
+core_followup=load(root/'curation/sara-core-hotspot-followup.json')
+core_cohorts=load(root/'curation/sara-core-primary-cohort-review.json')
+positions=core_cohorts['positions']
+summary=core_cohorts['summary']
+assert len(positions)==summary['positions_reviewed']==541
+assert {(p['gene'],p['residue']) for p in positions}=={
+ (p['gene'],p['residue']) for p in core_followup['positions'] if p['current_disposition']=='open'
+}
+assert Counter(p['disposition'] for p in positions)==summary['position_dispositions']
+studies=core_cohorts['studies']
+assert len(studies)==summary['study_count']
+drafts={}
+for p in positions:
+ hits=p['verified_cohort_rows']
+ assert bool(hits)==(p['disposition']=='verified_exact_tumor_occurrence')
+ for hit in hits:
+  record_id=hit['record_id']
+  if record_id not in drafts:
+   drafts[record_id]=load(root/'data/variants'/f'{record_id}.json')
+  draft=drafts[record_id]
+  selector=draft['selector']
+  assert (draft['gene_id'],selector['kind'],selector['hgvs_c'],selector['hgvs_p'])==(
+   by[p['gene']]['id'],'exact_variant',hit['coding_hgvs'],hit['protein_hgvs']
+  ),record_id
+  assert selector['transcript'].split('.')[0]==hit['transcript'].split('.')[0],record_id
+  assert draft['interpretation_scope']=='observation' and draft['editorial']['status']=='draft',record_id
+  for study,count in hit['study_patients'].items():
+   assert count>0 and studies[study]['data_source_id'] in draft['comment']['source_ids'],record_id
+  assert any(re.sub(r'[^a-z0-9]','',label.lower())==
+             re.sub(r'[^a-z0-9]','',diseases[draft['disease_id']]['name'].lower())
+             for label in hit['tumor_labels']),record_id
+ assert sum(lead['call_rows'] for lead in p.get('held_examples',[]))==sum(p['other_cohort_rows'].values())
+assert len(drafts)==summary['added_variant_drafts']
 print(f'Validated {len(r["newly_assigned_somatic_genes"])} newly assigned genes, 79 relationship decisions across 59 genes, named citation metadata, disclaimers, and unchanged stage-two examples. {len(remaining)} somatic gaps remain open.')
+print(f'Validated {len(positions)} SARA Core position dispositions and {len(drafts)} source-linked primary-cohort drafts.')

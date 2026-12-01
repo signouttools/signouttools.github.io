@@ -1,0 +1,65 @@
+{
+  "id": "HGNC:2460",
+  "symbol": "CSNK2B",
+  "name": "casein kinase 2 beta",
+  "ncbi_gene_id": "1460",
+  "aliases": [
+    "CK2B",
+    "CK2N",
+    "CSK2B",
+    "Ckb1",
+    "Ckb2",
+    "G5A"
+  ],
+  "roles": [
+    "other"
+  ],
+  "pathways": [],
+  "summary": {
+    "function": {
+      "text": "CSNK2B encodes the regulatory beta subunit of casein kinase 2.",
+      "source_ids": [
+        "sara541-ncbi-1460"
+      ]
+    },
+    "germline": {
+      "text": "A primary epilepsy study reported heterozygous de novo CSNK2B variants, including p.Arg86Cys.",
+      "source_ids": [
+        "sara541-csnk2b-germline"
+      ]
+    },
+    "somatic": {
+      "text": "Primary medulloblastoma sequencing reported CSNK2B p.Arg86Cys in a WNT medulloblastoma.",
+      "source_ids": [
+        "sara541-cohort-mbl_dkfz_2017",
+        "sara541-study-mbl_dkfz_2017"
+      ]
+    }
+  },
+  "germline_status": "uncertain",
+  "germline_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "atlas-nm-mb",
+      "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+      "source_ids": [
+        "sara541-study-mbl_dkfz_2017",
+        "sara541-cohort-mbl_dkfz_2017",
+        "sara541-csnk2b-clinvar"
+      ]
+    }
+  ],
+  "mosaic_associations": [],
+  "panel_memberships": [],
+  "selection_reason": "SARA Core hotspot with a verified primary tumor cohort observation.",
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Added HGNC identity and source-linked tumor context for the exact hotspot substitution.",
+    "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+  }
+}

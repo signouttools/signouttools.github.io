@@ -1,0 +1,42 @@
+{
+  "id": "sara-core-nf1-s144f-b85ae5e4f1",
+  "gene_id": "HGNC:7765",
+  "label": "NF1 S144F (c.431C>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_000267.3",
+    "hgvs_c": "c.431C>T",
+    "hgvs_p": "p.Ser144Phe",
+    "aliases": [
+      "S144F",
+      "p.S144F",
+      "NF1 p.Ser144Phe"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "curation-intogen-BLCA",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "NF1 p.Ser144Phe was reported in Bladder Urothelial Carcinoma. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

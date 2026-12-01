@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-kdr-e1097k-4b234594dd",
+  "gene_id": "HGNC:6307",
+  "label": "KDR E1097K (c.3289G>A)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_002253.4",
+    "hgvs_c": "c.3289G>A",
+    "hgvs_p": "p.Glu1097Lys",
+    "aliases": [
+      "E1097K",
+      "p.E1097K",
+      "KDR p.Glu1097Lys"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "atlas-e-melanoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "KDR p.Glu1097Lys was reported in Cutaneous Melanoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 3 patients.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

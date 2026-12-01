@@ -4,6 +4,22 @@ Reviewed 2026-11-27. All **606** selectable somatic tumor/source-context entries
 
 The reviewed registry is `data/tumor-type-aliases.json`. It explicitly lists source IDs for each group. The application resolves these IDs to a shared category before building the dropdown, applying filters, or restoring a bookmarked tumor filter. Original JSON evidence, source cohort labels/counts, and source IDs are retained. Search includes the original names and synonyms. No source cohort counts are added together.
 
+## Link coverage on 2026-11-30
+
+| Evidence in the knowledge base | Structured disease coverage |
+| --- | --- |
+| Somatic gene associations | 4,135 direct links across 890 of 1,398 genes |
+| Genes discoverable by tumor | 967 total, including 77 with hotspot or fusion links and no direct somatic gene association |
+| Authored alteration comments | All 266 have a disease ID, including 59 exact-variant comments and 152 copy-number loss comments |
+| Imported Cancer Hotspots records | All 1,633 sites and 4,468 alleles have tumor context. Each allele's disease IDs come from its own source cohort counts. |
+| Fusion records | All 560 have a mapped tumor context. Clinical treatment evidence has its own scope. |
+| Conditional disruption drafts | 105 of 112 have a disease ID. The remaining seven are general drafts. |
+| Additional literature variant observations | All eight have disease IDs after this review. Two describe non-tumor diseases and appear outside the tumor filter. |
+
+The remaining 431 genes have no indexed somatic tumor link. Constitutional and mosaic associations are displayed separately. The dropdown exposes 713 tumor and cohort options after alias consolidation, including broad categories and more specific diagnoses. Published cohort observations establish where an allele was reported. Diagnostic, prognostic, and treatment claims depend on the evidence attached to the individual record.
+
+When a recognized exact allele is searched with a tumor filter, the search checks the disease attached to that allele's record. For example, under colorectal carcinoma the index returns `BRAF V600E` and excludes `BRAF V600K`. Under acute myeloid leukemia it returns `IDH2 R140Q` and excludes `IDH2 R172S`. The [tumor filter test](scripts/test-tumor-types.mjs) checks those examples against the generated index. Free-text searches also index gene descriptions, aliases, disease names, and other narrative terms for discovery.
+
 ## Review decisions
 
 - Merge identical names and differences limited to case, punctuation, spacing, possessives, or the “(hotspot cohort)” suffix.

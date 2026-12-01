@@ -2,7 +2,7 @@
 
 Pathologist review needed — LLM-generated summary/review.
 
-All 1,398 entries remain drafts. Includes the original 1,133-gene roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
+All 1,399 entries remain drafts. Includes the original 1,133-gene roster, 172 hotspot supplement genes, 3 alteration-intake genes, and 90 SARA review genes. See EVIDENCE-REVIEW.md and HOTSPOT-REVIEW.md for limitations.
 
 ## ABCB11
 
@@ -3934,9 +3934,9 @@ Curation note (outside report text): germline_association_requires_curation, som
 
 Pathologist review needed — LLM-generated summary/review.
 
-H3C11 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8354](https://www.ncbi.nlm.nih.gov/gene/8354), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)).
+H3C11 encodes histone H3.1. Nucleosomes wrap and compact DNA into chromatin, limiting DNA accessibility to the cellular machineries which require DNA as a template. Histones thereby play a central role in transcription regulation, DNA repair, DNA replication and chromosomal stability. DNA accessibility is regulated via a complex set of post-translational modifications of histones, also called histone code, and nucleosome remodeling. ([NCBI Gene 8354](https://www.ncbi.nlm.nih.gov/gene/8354), [UniProt P68431](https://www.uniprot.org/uniprotkb/P68431/entry)). A primary sequencing cohort reported this gene in Bladder Urothelial Carcinoma. The evidence documents tumor occurrence. ([PMID 41895280](https://pubmed.ncbi.nlm.nih.gov/41895280/), [MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) cohort tables](https://datahub.assets.cbioportal.org/msk_impact_50k_2026.tar.gz)).
 
-Curation note (outside report text): germline_association_requires_curation, somatic_association_requires_curation.
+Curation note (outside report text): germline_association_requires_curation.
 
 ## H3C12
 
@@ -5594,9 +5594,7 @@ MIR17HG is a noncoding host gene for the MIR17-92 cluster, which contains at lea
 
 Pathologist review needed — LLM-generated summary/review.
 
-MITF encodes microphthalmia-associated transcription factor. It is a transcription factor that acts as a master regulator of melanocyte survival and differentiation as well as melanosome biogenesis. It binds to M-boxes (5'-TCATGTG-3') and symmetrical DNA sequences (E-boxes) (5'-CACGTG-3') found in the promoter of pigmentation genes, such as tyrosinase (TYR). It participates in the cellular response to amino acid availability by acting downstream of MTOR: in the presence of nutrients, MITF phosphorylation by MTOR promotes its inactivation. ([NCBI Gene 4286](https://www.ncbi.nlm.nih.gov/gene/4286), [UniProt O75030](https://www.uniprot.org/uniprotkb/O75030/entry)). Pathogenic germline variants are associated with Waardenburg syndrome type 2 (autosomal dominant); Waardenburg syndrome type 2A (autosomal dominant). The germline MITF p.Glu318Lys allele has been associated with increased susceptibility to melanoma. ([GenCC snapshot](https://thegencc.org/download), [PMID 22080950](https://pubmed.ncbi.nlm.nih.gov/22080950/)).
-
-Curation note (outside report text): somatic_association_requires_curation.
+MITF encodes microphthalmia-associated transcription factor. It is a transcription factor that acts as a master regulator of melanocyte survival and differentiation as well as melanosome biogenesis. It binds to M-boxes (5'-TCATGTG-3') and symmetrical DNA sequences (E-boxes) (5'-CACGTG-3') found in the promoter of pigmentation genes, such as tyrosinase (TYR). It participates in the cellular response to amino acid availability by acting downstream of MTOR: in the presence of nutrients, MITF phosphorylation by MTOR promotes its inactivation. ([NCBI Gene 4286](https://www.ncbi.nlm.nih.gov/gene/4286), [UniProt O75030](https://www.uniprot.org/uniprotkb/O75030/entry)). Pathogenic germline variants are associated with Waardenburg syndrome type 2 (autosomal dominant); Waardenburg syndrome type 2A (autosomal dominant). The germline MITF p.Glu318Lys allele has been associated with increased susceptibility to melanoma. ([GenCC snapshot](https://thegencc.org/download), [PMID 22080950](https://pubmed.ncbi.nlm.nih.gov/22080950/)). A primary sequencing cohort reported this gene in Lung squamous cell carcinoma. The evidence documents tumor occurrence. ([PMID 28481359](https://pubmed.ncbi.nlm.nih.gov/28481359/), [PMID 41895280](https://pubmed.ncbi.nlm.nih.gov/41895280/), [MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) cohort tables](https://datahub.assets.cbioportal.org/msk_impact_2017.tar.gz), [MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) cohort tables](https://datahub.assets.cbioportal.org/msk_impact_50k_2026.tar.gz)).
 
 ## MKI67
 
@@ -9298,9 +9296,7 @@ Curation note (outside report text): somatic_association_requires_curation.
 
 Pathologist review needed — LLM-generated summary/review.
 
-TEK encodes angiopoietin-1 receptor, a receptor tyrosine kinase. It is a tyrosine-protein kinase that acts as a cell-surface receptor for ANGPT1, ANGPT2 and ANGPT4 and regulates angiogenesis, endothelial cell survival, proliferation, migration, adhesion and cell spreading, reorganization of the actin cytoskeleton, but also maintenance of vascular quiescence. It has anti-inflammatory effects by preventing the leakage of pro-inflammatory plasma proteins and leukocytes from blood vessels. It is required for normal angiogenesis and heart development during embryogenesis. ([NCBI Gene 7010](https://www.ncbi.nlm.nih.gov/gene/7010), [UniProt Q02763](https://www.uniprot.org/uniprotkb/Q02763/entry)). Pathogenic germline variants are associated with TEK-related primary glaucoma (autosomal dominant); multiple cutaneous and mucosal venous malformations (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)).
-
-Curation note (outside report text): somatic_association_requires_curation.
+TEK encodes angiopoietin-1 receptor, a receptor tyrosine kinase. It is a tyrosine-protein kinase that acts as a cell-surface receptor for ANGPT1, ANGPT2 and ANGPT4 and regulates angiogenesis, endothelial cell survival, proliferation, migration, adhesion and cell spreading, reorganization of the actin cytoskeleton, but also maintenance of vascular quiescence. It has anti-inflammatory effects by preventing the leakage of pro-inflammatory plasma proteins and leukocytes from blood vessels. It is required for normal angiogenesis and heart development during embryogenesis. ([NCBI Gene 7010](https://www.ncbi.nlm.nih.gov/gene/7010), [UniProt Q02763](https://www.uniprot.org/uniprotkb/Q02763/entry)). Pathogenic germline variants are associated with TEK-related primary glaucoma (autosomal dominant); multiple cutaneous and mucosal venous malformations (autosomal dominant). ([GenCC snapshot](https://thegencc.org/download)). A primary sequencing cohort reported this gene in Breast Invasive Ductal Carcinoma. The evidence documents tumor occurrence. ([PMID 41895280](https://pubmed.ncbi.nlm.nih.gov/41895280/), [MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) cohort tables](https://datahub.assets.cbioportal.org/msk_impact_50k_2026.tar.gz)).
 
 ## TENT5C
 
@@ -10421,3 +10417,9 @@ Pathologist review needed — LLM-generated summary/review.
 ZRSR2 encodes a splicing factor important for recognition and processing of introns, particularly those handled by the minor spliceosome. It selectively interacts with the 3'-splice site of U2- and U12-type pre-mRNAs and promotes different steps in U2 and U12 intron splicing. ([NCBI Gene 8233](https://www.ncbi.nlm.nih.gov/gene/8233), [UniProt Q15696](https://www.uniprot.org/uniprotkb/Q15696/entry)). Somatic ZRSR2 mutations occur in myelodysplastic neoplasms. ([PMID 22389253](https://pubmed.ncbi.nlm.nih.gov/22389253/)).
 
 Curation note (outside report text): germline_association_requires_curation.
+
+## CSNK2B
+
+Pathologist review needed — LLM-generated summary/review.
+
+CSNK2B encodes the regulatory beta subunit of casein kinase 2. ([NCBI Gene 1460](https://www.ncbi.nlm.nih.gov/gene/1460/)). A primary epilepsy study reported heterozygous de novo CSNK2B variants, including p.Arg86Cys. ([Li et al., Scientific Reports 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6884442/)). Primary medulloblastoma sequencing reported CSNK2B p.Arg86Cys in a WNT medulloblastoma. ([Medulloblastoma (DKFZ, Nature 2017) cohort tables](https://datahub.assets.cbioportal.org/mbl_dkfz_2017.tar.gz), [PMID 28726821](https://pubmed.ncbi.nlm.nih.gov/28726821/)).

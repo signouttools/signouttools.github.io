@@ -32,9 +32,10 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "A primary sequencing cohort reported this gene in Breast Invasive Ductal Carcinoma. The evidence documents tumor occurrence.",
       "source_ids": [
-        "panel-impact505"
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
       ]
     }
   },
@@ -62,7 +63,16 @@
       ]
     }
   ],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "sara-cohort-idc",
+      "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+      "source_ids": [
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -101,9 +111,14 @@
       "source_ids": [
         "gencc-snapshot"
       ]
+    },
+    "somatic": {
+      "text": "A primary sequencing cohort reported this gene in Breast Invasive Ductal Carcinoma. The evidence documents tumor occurrence.",
+      "source_ids": [
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
     }
   },
-  "report_gaps": [
-    "somatic_association_requires_curation"
-  ]
+  "report_gaps": []
 }

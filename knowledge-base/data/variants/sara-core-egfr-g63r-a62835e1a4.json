@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-egfr-g63r-a62835e1a4",
+  "gene_id": "HGNC:3236",
+  "label": "EGFR G63R (c.187G>A)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_005228.5",
+    "hgvs_c": "c.187G>A",
+    "hgvs_p": "p.Gly63Arg",
+    "aliases": [
+      "G63R",
+      "p.G63R",
+      "EGFR p.Gly63Arg"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-pancan_pcawg_2020"
+    ]
+  },
+  "disease_id": "curation-intogen-GB",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "EGFR p.Gly63Arg was reported in Glioblastoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. Pan-cancer analysis of whole genomes (ICGC/TCGA, Nature 2020) reported this allele in 2 patients.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "sara541-study-pancan_pcawg_2020",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-pancan_pcawg_2020"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

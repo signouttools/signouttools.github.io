@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-cbl-h398n-06c3b7f344",
+  "gene_id": "HGNC:1541",
+  "label": "CBL H398N (c.1192C>A)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_005188.4",
+    "hgvs_c": "c.1192C>A",
+    "hgvs_p": "p.His398Asn",
+    "aliases": [
+      "H398N",
+      "p.H398N",
+      "CBL p.His398Asn"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "atlas-v-lung-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "CBL p.His398Asn was reported in Lung Adenocarcinoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

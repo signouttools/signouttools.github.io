@@ -1,0 +1,45 @@
+{
+  "id": "sara-core-tp53-e339ter-8a9bf9e1e8",
+  "gene_id": "HGNC:11998",
+  "label": "TP53 E339* (c.1015G>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_001126112.3",
+    "hgvs_c": "c.1015G>T",
+    "hgvs_p": "p.Glu339Ter",
+    "aliases": [
+      "E339*",
+      "p.E339*",
+      "TP53 p.Glu339Ter"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "atlas-e-prad",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "TP53 p.Glu339Ter was reported in Prostate Adenocarcinoma. MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017) reported this allele in 1 patient. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "sara541-study-msk_impact_2017",
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_2017",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

@@ -424,13 +424,18 @@
               "classification": {
                 "type": "string",
                 "minLength": 1
+              },
+              "disease_id": {
+                "type": "string",
+                "minLength": 1
               }
             },
             "required": [
               "labels",
               "text",
               "source_ids",
-              "classification"
+              "classification",
+              "disease_id"
             ]
           }
         }

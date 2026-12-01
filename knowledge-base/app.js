@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const DISCLAIMER = 'Pathologist review needed — LLM-generated summary/review.';
 const state = {
   genes: [], variants: [], diseases: [], sources: [], selected: null, letter: '', tab: 'gene',
-  diseaseMap: new Map(), searchMap: new Map(), hotspots: [], hotspotMap: new Map(),
+  diseaseMap: new Map(), searchMap: new Map(), alterationSearchTerms: new Set(), hotspots: [], hotspotMap: new Map(),
   hotspotCache: new Map(), geneDetails: new Map(), disruptions: [], fda: [], intake: [], copyNumberLoss: null,
   mode: 'genes', fusions: [], fusionSearchMap: new Map(), fusionDetails: new Map(), fusionLoaded: false,
   requests: new Map()
@@ -67,6 +67,9 @@ function variantInContext(variant) {
 }
 function commentsFor(gene) {
   return state.variants.filter(item => item.gene_id === gene.id && variantInContext(item));
+}
+function literatureObservationsFor(gene) {
+  return (gene.literature_variant_observations || []).filter(variantInContext);
 }
 function siteInContext(item) {
   return !($('category').value || $('tumor').value) || item.disease_ids.some(matchesDisease);
@@ -144,8 +147,14 @@ function matchingGenes() {
   const symbolMatch = gene => Number(tokens.includes(normalize(gene.symbol)));
   const filteringTumors = $('category').value || $('tumor').value;
   return state.genes.filter(gene => (!state.letter || gene.symbol.startsWith(state.letter)) &&
-    tokens.every(token => state.searchMap.get(gene.id).includes(token)) &&
+    tokens.every(token => {
+      if (filteringTumors && state.alterationSearchTerms.has(token)) {
+        return gene.alteration_search?.[token]?.some(variantInContext);
+      }
+      return state.searchMap.get(gene.id).includes(token);
+    }) &&
     (!filteringTumors || geneDiseaseIDs(gene).some(matchesDisease) ||
+      gene.inherited_variant_disease_ids?.some(disease_id => variantInContext({disease_id, includes_descendants: true})) ||
       state.hotspotMap.get(gene.id)?.disease_ids.some(matchesDisease) || fusionsForGene(gene).some(fusionInContext)))
     .sort((a, b) => symbolMatch(b) - symbolMatch(a) || a.symbol.localeCompare(b.symbol));
 }
@@ -412,10 +421,10 @@ function renderEntry(gene) {
   const extraCount = state.hotspotCache.has(gene.id) ? state.hotspotCache.get(gene.id).filter(siteInContext).length : state.hotspotMap.get(gene.id)?.site_count || 0;
   const disruptionCount = state.disruptions.filter(d => d.gene_id === gene.id && siteInContext(d)).length;
   const relatedFusions = fusionsForGene(gene).filter(fusionInContext);
-  const literatureCount = gene.literature_variant_observations?.length || 0;
+  const literatureObservations = literatureObservationsFor(gene);
   const copyNumberLoss = copyNumberLossForContext();
   const copyNumberCount = copyNumberLoss?.drafts.length || 0;
-  const tabEntries = [['gene', 'Gene overview'], ['variants', `Variant comments (${variants.length + extraCount + disruptionCount + literatureCount + copyNumberCount})`], ['fusions', `Fusions (${relatedFusions.length})`]];
+  const tabEntries = [['gene', 'Gene overview'], ['variants', `Variant comments (${variants.length + extraCount + disruptionCount + literatureObservations.length + copyNumberCount})`], ['fusions', `Fusions (${relatedFusions.length})`]];
   tabEntries.forEach(([tab, label], index) => {
     const button = el('button', {type: 'button', id: `tab-${tab}`, role: 'tab', 'aria-selected': String(state.tab === tab), 'aria-controls': `panel-${tab}`, tabindex: state.tab === tab ? '0' : '-1'}, label);
     button.addEventListener('click', () => { state.tab = tab; render(); $(`tab-${tab}`).focus(); });
@@ -442,13 +451,13 @@ function renderEntry(gene) {
     if (variants.length) renderVariants(panel, variants);
     if (copyNumberLoss) renderCopyNumberLoss(panel, copyNumberLoss);
     if (state.intake.length) renderIntake(panel);
-    if (gene.literature_variant_observations?.length) {
+    if (literatureObservations.length) {
       const section = el('section', {class: 'literature-variants'});
       section.append(el('h3', {}, 'Published variant observations'));
-      for (const observation of gene.literature_variant_observations) {
+      for (const observation of literatureObservations) {
         section.append(el('p', {}, observation.labels.join(', ')));
         section.append(citeText(observation, observation.source_ids));
-        section.append(el('p', {class: 'metadata'}, observation.classification));
+        section.append(el('p', {class: 'metadata'}, `${disease(observation.disease_id).name} · ${observation.classification}`));
       }
       panel.append(section);
     }
@@ -589,7 +598,8 @@ async function renderHotspots(panel, gene) {
   disruptions.forEach(d => panel.append(draftCard(d, d.label, 'Conditional loss-of-function interpretation · gene-level disease evidence')));
   const index = state.hotspotMap.get(gene.id);
   const copyNumberCount = copyNumberLossForContext()?.drafts.length || 0;
-  if (!index && !disruptions.length && !commentsFor(gene).length && !gene.literature_variant_observations?.length && !copyNumberCount) panel.append(el('p', {class: 'empty'}, 'No hotspot or disruption comment is assigned to this gene in the selected context.'));
+  const literatureCount = literatureObservationsFor(gene).length;
+  if (!index && !disruptions.length && !commentsFor(gene).length && !literatureCount && !copyNumberCount) panel.append(el('p', {class: 'empty'}, 'No hotspot or disruption comment is assigned to this gene in the selected context.'));
   if (index) {
     const loading = el('p', {role: 'status'}, 'Loading source-linked hotspot comments…'); panel.append(loading);
     try {
@@ -601,7 +611,7 @@ async function renderHotspots(panel, gene) {
       const count = el('p', {role: 'status'}); const list = el('div');
       panel.append(label, input, count, list);
       const items = state.hotspotCache.get(gene.id).filter(siteInContext);
-      $('tab-variants').textContent = `Variant comments (${items.length + disruptions.length + commentsFor(gene).length + (gene.literature_variant_observations?.length || 0) + copyNumberCount})`;
+      $('tab-variants').textContent = `Variant comments (${items.length + disruptions.length + commentsFor(gene).length + literatureCount + copyNumberCount})`;
       const draw = () => {
         const q = normalize(input.value.trim());
         const filtered = items.filter(s => normalize([s.residue, ...s.alleles.filter(siteInContext).map(a => a.label)].join(' ')).includes(q));
@@ -767,6 +777,7 @@ async function init() {
     state.hotspotMap = new Map(hotspots.map(h => [h.gene_id, h]));
     configureTumorTypes(tumorTypes);
     state.searchMap = new Map(genes.map(g => [g.id, normalize(g.search)]));
+    state.alterationSearchTerms = new Set(genes.flatMap(g => Object.keys(g.alteration_search || {})));
     const params = new URLSearchParams(location.search);
     state.mode = params.get('mode') === 'fusions' ? 'fusions' : 'genes';
     if (['clinically_established','not_established','limited_clinical','indication_only','other_supported','observation_only'].includes(params.get('evidence'))) $('fusion-evidence').value = params.get('evidence');

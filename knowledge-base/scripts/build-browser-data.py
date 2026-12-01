@@ -34,6 +34,32 @@ def index_by_gene(records):
     return grouped
 
 
+def alteration_search_index(variants, hotspot_sites, observations):
+    """Map searchable exact allele spellings to the context of that evidence row."""
+    contexts = defaultdict(set)
+
+    def add(labels, ids, descendants=False):
+        for label in filter(None, labels):
+            for word in unicodedata.normalize('NFKD', label.lower()).split():
+                token = word.rstrip(',;')
+                if re.fullmatch(r'(?:[a-z]\d+[a-z*]|[a-z]\d+_[a-z]\d+(?:delins|del|dup|ins)[a-z]*|'
+                                r'[a-z]\d+[a-z]fs(?:\*|ter)?\d*|[pcgnmr]\.[a-z0-9*+_>=():?-]+|rs\d+|'
+                                r'egfrviii|metex14|ex\d+(?:del|ins)|[a-z][a-z0-9]+-(?:itd|ptd|kdd|td))', token):
+                    contexts[token].update((id, descendants) for id in ids)
+
+    for record in variants:
+        selector = record['selector']
+        add([record['label'], selector['hgvs_c'], selector['hgvs_p'], *selector['aliases']],
+            [record['disease_id']], record['includes_descendants'])
+    for site in hotspot_sites:
+        for allele in site['alleles']:
+            add([allele['label']], allele['disease_ids'])
+    for observation in observations:
+        add(observation['labels'], [observation['disease_id']])
+    return {term: [dict(disease_id=id, includes_descendants=descendants)
+                   for id, descendants in sorted(scopes)] for term, scopes in sorted(contexts.items())}
+
+
 def import_intake(symbols):
     """Retain submitted rows verbatim, with stable gene links and table headings."""
     entries = defaultdict(list)
@@ -164,6 +190,7 @@ def build(write):
         cited = set(source_ids(gene))
         hotspot = hotspots.get(gene_id)
         details = read(hotspot['file']) if hotspot else []
+        observations = gene.get('literature_variant_observations', [])
         refs = {r['id']: r for r in fda_refs[gene_id]}
         for site in details:
             for variant in (site, *site['alleles']):
@@ -184,8 +211,11 @@ def build(write):
         buckets[bucket][gene_id] = addendum
         associations = (*gene['germline_associations'], *gene['somatic_associations'], *gene['mosaic_associations'])
         disease_ids = sorted({a['disease_id'] for a in gene['somatic_associations']}
-                             | {a['disease_id'] for a in gene_variants})
-        disease_terms = [term for a in associations for term in
+                             | {a['disease_id'] for a in gene_variants}
+                             | {a['disease_id'] for a in observations
+                                if diseases[a['disease_id']]['category'] not in ('constitutional', 'mosaic')}
+                             | {id for record in disruptions[gene_id] for id in record['disease_ids']})
+        disease_terms = [term for a in (*associations, *observations) for term in
                          (diseases[a['disease_id']]['name'], *diseases[a['disease_id']]['synonyms'])]
         variant_terms = [term for v in gene_variants for term in
                          (v['label'], v['selector']['hgvs_c'], v['selector']['hgvs_p'],
@@ -193,7 +223,7 @@ def build(write):
         sections = gene.get('report_summary', gene['summary'])
         search_terms = [gene['symbol'], gene['name'], *gene['aliases'], *gene['roles'], *gene['pathways'],
                         *(s['text'] for s in sections.values()), *disease_terms, *variant_terms,
-                        *(term for o in gene.get('literature_variant_observations', []) for term in (*o['labels'], o['text'])),
+                        *(term for o in observations for term in (*o['labels'], o['text'])),
                         *(hotspot['terms'] if hotspot else []), *sorted(fusion_terms[gene_id]),
                         *(term for r in fda_refs[gene_id] for term in (r['therapy'], r['biomarker'], r['criteria'])),
                         *(value for row in intake[gene_id] for value in row['fields'].values())]
@@ -203,6 +233,10 @@ def build(write):
                             path=path, bucket=bucket, disease_ids=disease_ids,
                             search=' '.join(dict.fromkeys(word for term in search_terms if term
                                                          for word in term.lower().split()))))
+        if allele_search := alteration_search_index(gene_variants, details, observations):
+            listing[-1]['alteration_search'] = allele_search
+        if inherited_ids := sorted({v['disease_id'] for v in gene_variants if v['includes_descendants']}):
+            listing[-1]['inherited_variant_disease_ids'] = inherited_ids
     for number, bucket in enumerate(buckets):
         cited = sorted({key for entry in bucket.values() for key in entry.pop('source_ids')})
         write(f'browser/genes-{number:02}.json',

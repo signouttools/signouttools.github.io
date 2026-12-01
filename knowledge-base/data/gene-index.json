@@ -1481,7 +1481,8 @@
         "source_ids": [
           "primary-pmid-24705252"
         ],
-        "classification": "Variant-specific functional evidence and tumor observation"
+        "classification": "Variant-specific functional evidence and tumor observation",
+        "disease_id": "kb-diffuse-intrinsic-pontine-glioma"
       },
       {
         "labels": [
@@ -1492,7 +1493,8 @@
         "source_ids": [
           "primary-pmid-24705252"
         ],
-        "classification": "Variant-specific functional evidence and tumor observation"
+        "classification": "Variant-specific functional evidence and tumor observation",
+        "disease_id": "kb-diffuse-intrinsic-pontine-glioma"
       },
       {
         "labels": [
@@ -1503,7 +1505,8 @@
         "source_ids": [
           "primary-pmid-24705252"
         ],
-        "classification": "Exact substitution observed in a tumor cohort"
+        "classification": "Exact substitution observed in a tumor cohort",
+        "disease_id": "kb-diffuse-intrinsic-pontine-glioma"
       },
       {
         "labels": [
@@ -1514,7 +1517,8 @@
         "source_ids": [
           "primary-pmid-24705252"
         ],
-        "classification": "Exact substitution observed in a tumor cohort"
+        "classification": "Exact substitution observed in a tumor cohort",
+        "disease_id": "kb-diffuse-intrinsic-pontine-glioma"
       }
     ]
   },
@@ -3173,6 +3177,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [
@@ -3503,6 +3515,24 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -3845,6 +3875,88 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-necnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thhc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UCS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-desm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -3953,7 +4065,8 @@
         "source_ids": [
           "alk-nbl-differential-kinase"
         ],
-        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models",
+        "disease_id": "atlas-nm-neuroblast"
       },
       {
         "labels": [
@@ -3964,7 +4077,8 @@
         "source_ids": [
           "alk-nbl-differential-kinase"
         ],
-        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models"
+        "classification": "Experimental activation and relative inhibitor sensitivity in neuroblastoma models",
+        "disease_id": "atlas-nm-neuroblast"
       }
     ]
   },
@@ -4411,6 +4525,40 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -5238,6 +5386,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -5642,6 +5798,48 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -7195,6 +7393,56 @@
         "mechanism": "One-copy loss involving ARID1A was observed in a genomic study of meningiomas arising in people with NF2-related schwannomatosis.",
         "source_ids": [
           "primary-pmid-32724039"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-anal-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sccnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -9948,6 +10196,22 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -10935,6 +11199,172 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-usc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-srcbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-plls",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gcemu",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-limnet",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ulms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mfh",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-updc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lupc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gnbl",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -12581,6 +13011,88 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-colorectal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-oovc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-plemeso",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -12992,6 +13504,54 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-abc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "primary-pmid-29713087",
+          "sara541-cohort-dlbcl_dfci_2018"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-scup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -14317,6 +14877,42 @@
         "mechanism": "In-frame internal tandem duplication in the C-terminal region of BCOR.",
         "source_ids": [
           "primary-pmid-28256570"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ulms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-CSCC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -15844,6 +16440,90 @@
           "primary-pmid-31519698"
         ],
         "mechanism": "In-frame kinase-domain deletion p.Asn486_Pro490del in a pancreatic adenocarcinoma case."
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-EGC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-soc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-updc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-vmm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-pancreatic-neuroendocrine-tumor",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-HNSC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -18517,6 +19197,26 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -19533,6 +20233,60 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-MGCT",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-tt",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-s-gist",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -22625,6 +23379,74 @@
         "source_ids": [
           "primary-pmid-29089486"
         ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcanos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mdlc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-cmc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -24821,6 +25643,134 @@
         "mechanism": "Homozygous deletion spanning CDKN2A was identified in 8 samples annotated as acute lymphoblastic leukemia in a published SNP array study. The tumor-adjusted copy-number model called zero copies across the gene.",
         "source_ids": [
           "primary-pmid-29089486"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-adnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gbad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gcemu",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gej",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thpd",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -27735,6 +28685,16 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-odg",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -30681,6 +31641,22 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -33005,6 +33981,88 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-CESC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcanos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-skac",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uuc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-acbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -36714,6 +37772,48 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uas",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -38112,6 +39212,92 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-csclc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ptad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ccov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-study-ucec_msk_2024",
+          "sara541-cohort-msk_impact_50k_2026",
+          "sara541-cohort-ucec_msk_2024"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aodg",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-spn",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thpa",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -40369,6 +41555,42 @@
         "source_ids": [
           "primary-pmid-35032896"
         ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-maap",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -40970,6 +42192,22 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-armm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-luca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -42366,6 +43604,14 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-salduct",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -44718,6 +45964,14 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-sebaceous",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -47826,6 +49080,70 @@
         "mechanism": "Inactivating EZH2 mutations occur in myeloid neoplasms.",
         "source_ids": [
           "primary-pmid-20601953"
+        ]
+      },
+      {
+        "disease_id": "atlas-h-et",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lgess",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-EGC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-esophageal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-tstad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -51187,6 +52505,78 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-erms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-plemeso",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-usc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -52855,6 +54245,14 @@
         "source_ids": [
           "primary-pmid-23583981"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [
@@ -53534,6 +54932,70 @@
         "mechanism": "Activating FGFR4 kinase-domain substitutions were identified and functionally studied in rhabdomyosarcoma.",
         "source_ids": [
           "primary-pmid-19809159"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-erms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -60983,6 +62445,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-ulms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -63653,16 +65123,25 @@
         ]
       },
       "somatic": {
-        "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+        "text": "A primary sequencing cohort reported this gene in Bladder Urothelial Carcinoma. The evidence documents tumor occurrence.",
         "source_ids": [
-          "panel-impact505",
-          "panel-tso500"
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     },
     "germline_status": "not_established_in_reviewed_sources",
     "germline_associations": [],
-    "somatic_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      }
+    ],
     "mosaic_associations": [],
     "panel_memberships": [
       {
@@ -63707,11 +65186,17 @@
           "ncbi-8354",
           "uniprot-P68431"
         ]
+      },
+      "somatic": {
+        "text": "A primary sequencing cohort reported this gene in Bladder Urothelial Carcinoma. The evidence documents tumor occurrence.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     },
     "report_gaps": [
-      "germline_association_requires_curation",
-      "somatic_association_requires_curation"
+      "germline_association_requires_curation"
     ]
   },
   {
@@ -72579,6 +74064,22 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-pcnsl",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pcnsl_msk_2024",
+          "sara541-cohort-pcnsl_msk_2024"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -72727,6 +74228,14 @@
         "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
         "source_ids": [
           "atlas-draft"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-DLBCLNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "primary-pmid-29713087",
+          "sara541-cohort-dlbcl_dfci_2018"
         ]
       }
     ],
@@ -74904,6 +76413,22 @@
         "source_ids": [
           "atlas-draft"
         ]
+      },
+      {
+        "disease_id": "atlas-nm-lms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -76234,6 +77759,16 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -77235,6 +78770,56 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-vmm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sem",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -78742,6 +80327,14 @@
         "source_ids": [
           "primary-pmid-28720843"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-lclc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -79213,6 +80806,88 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gbasc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-oral",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mfh",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -80128,6 +81803,24 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-ACYC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-fibrolamellar-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
         ]
       }
     ],
@@ -84930,6 +86623,84 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-bpscc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uccc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-blad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mxov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -88879,6 +90650,38 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-hepatocellular-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -90081,13 +91884,12 @@
         ]
       },
       "somatic": {
-        "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+        "text": "A primary sequencing cohort reported this gene in Lung squamous cell carcinoma. The evidence documents tumor occurrence.",
         "source_ids": [
-          "panel-FoundationOne",
-          "panel-glioma_dfci_2020_dfci_oncopanel3",
-          "panel-heme468",
-          "panel-impact505",
-          "panel-tso500"
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     },
@@ -90115,7 +91917,28 @@
         ]
       }
     ],
-    "somatic_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      }
+    ],
     "mosaic_associations": [],
     "panel_memberships": [
       {
@@ -90200,11 +92023,18 @@
           "gencc-snapshot",
           "primary-pmid-22080950"
         ]
+      },
+      "somatic": {
+        "text": "A primary sequencing cohort reported this gene in Lung squamous cell carcinoma. The evidence documents tumor occurrence.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     },
-    "report_gaps": [
-      "somatic_association_requires_curation"
-    ]
+    "report_gaps": []
   },
   {
     "id": "HGNC:7107",
@@ -90366,6 +92196,30 @@
         "mechanism": "Tumor mismatch-repair deficiency context; protein loss is not itself a sequence-mutation call.",
         "source_ids": [
           "amp-mmr-somatic"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -92137,6 +93991,86 @@
         "source_ids": [
           "primary-pmid-28720843"
         ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aastr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-eov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-NETNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -93083,6 +95017,48 @@
         "source_ids": [
           "sara-core-mtor-pnet",
           "primary-pmid-26432419"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -94396,6 +96372,90 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-cmc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-pancreatic-neuroendocrine-tumor",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-spir",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-necnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-phch",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -98262,6 +100322,248 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-v-anal-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-uveal",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-esophageal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lupc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ulms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-armm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thhc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uuc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lune",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-erms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-cmc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-extrahepatic-cholangiocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SCLC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-adnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-CSCC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -98507,6 +100809,30 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-empd",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -100493,6 +102819,56 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-ACYC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-luacc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BRCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-sebaceous",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -100780,6 +103156,22 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -102055,6 +104447,76 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mpt",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-esophageal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-extrahepatic-cholangiocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -107293,6 +109755,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-e-ess",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -108847,6 +111317,202 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-BCC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsft",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgnet",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SCLC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lupc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thap",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-NBL",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aastr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hnmucm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lune",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbwdnet",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -109048,6 +111714,40 @@
         "mechanism": "PDGFRB mutations occur in familial infantile myofibromatosis and in sporadic pediatric myofibromas.",
         "source_ids": [
           "sara-core-next-pdgfrb-familial"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -111567,6 +114267,80 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-usc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ccov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-oovc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -114915,6 +117689,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -115077,6 +117859,30 @@
         "mechanism": "Recurrent pathogenic POLE exonuclease-domain substitutions are associated with an ultramutated subset of endometrial carcinomas.",
         "source_ids": [
           "sara-pole-leon-castillo-2020"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -117240,6 +120046,38 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-iampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -119537,6 +122375,70 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-STAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [
@@ -120084,6 +122986,224 @@
         "source_ids": [
           "primary-pmid-29089486"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uccc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-astr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-adnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-tstad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-egct",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mrls",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-eov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-thpd",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-chordoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ptad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-usc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sem",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ocs",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-oral",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-parathyroid-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aastr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -120190,7 +123310,8 @@
         "source_ids": [
           "primary-pmid-9811831"
         ],
-        "classification": "Variant-specific functional evidence and a separate germline observation"
+        "classification": "Variant-specific functional evidence and a separate germline observation",
+        "disease_id": "gencc-MONDO-0008021"
       }
     ]
   },
@@ -120715,6 +123836,72 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-paasc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hnmucm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -122253,6 +125440,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -123083,6 +126278,22 @@
         "source_ids": [
           "primary-pmid-29089486"
         ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -123721,6 +126932,94 @@
         "mechanism": "Educational atlas reports rearrangement context; exact allele and disease applicability require review.",
         "source_ids": [
           "atlas-draft"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lune",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aluca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-intrahepatic-cholangiocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gcb",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "primary-pmid-29713087",
+          "sara541-cohort-dlbcl_dfci_2018"
         ]
       }
     ],
@@ -124762,6 +128061,22 @@
         "mechanism": "Single-copy RB1 deletion was documented in a chronic lymphocytic leukemia specimen with a 13q14 deletion extending through RB1.",
         "source_ids": [
           "primary-pmid-30733830"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-necnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -126316,6 +129631,72 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-thme",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-csclc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-lms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-umec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -126790,6 +130171,22 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -127749,6 +131146,22 @@
         "source_ids": [
           "atlas-draft"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -128460,6 +131873,14 @@
         "mechanism": "Reduced ROBO2 expression has been reported in pancreatic ductal adenocarcinoma. Experimental restoration restrained migratory and invasive behavior in pancreatic cancer models.",
         "source_ids": [
           "primary-pmid-34148491"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
         ]
       }
     ],
@@ -134506,6 +137927,38 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "atlas-v-thymic-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-aodg",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-oligo",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -138511,6 +141964,40 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-BRCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-brcanos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -138660,6 +142147,66 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-GBC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -139660,6 +143207,306 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "sara-cohort-brcnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-fibrolamellar-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-adrenocortical-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BRCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ceas",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-epdca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-GBC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-iampca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lxsc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SCLC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-plemeso",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-da",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gej",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uuc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-udmn",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prbasal",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-erms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "refseq-tumor-c266a271d920",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-abc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "primary-pmid-29713087",
+          "sara541-cohort-dlbcl_dfci_2018"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-blad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-nsclcpd",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ilc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-srcbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenosquamous-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ccov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -139940,6 +143787,38 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pstad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -140379,6 +144258,14 @@
         "mechanism": "One-copy loss involving SMARCE1 was observed in a genomic study of meningiomas arising in people with NF2-related schwannomatosis.",
         "source_ids": [
           "primary-pmid-32724039"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -140892,6 +144779,24 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -141865,6 +145770,30 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mdlc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -143134,6 +147063,72 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BCC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-BLCA",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-hepatocellular-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uca",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uccc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ccov",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -145103,6 +149098,14 @@
         "source_ids": [
           "intogen-20240920"
         ]
+      },
+      {
+        "disease_id": "curation-intogen-EGC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -146579,6 +150582,30 @@
         "mechanism": "Educational atlas reports sequence alteration context; exact allele and disease applicability require review.",
         "source_ids": [
           "atlas-draft"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-plbmeso",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -149542,9 +153569,10 @@
         ]
       },
       "somatic": {
-        "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+        "text": "A primary sequencing cohort reported this gene in Breast Invasive Ductal Carcinoma. The evidence documents tumor occurrence.",
         "source_ids": [
-          "panel-impact505"
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     },
@@ -149572,7 +153600,16 @@
         ]
       }
     ],
-    "somatic_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      }
+    ],
     "mosaic_associations": [],
     "panel_memberships": [
       {
@@ -149611,11 +153648,16 @@
         "source_ids": [
           "gencc-snapshot"
         ]
+      },
+      "somatic": {
+        "text": "A primary sequencing cohort reported this gene in Breast Invasive Ductal Carcinoma. The evidence documents tumor occurrence.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     },
-    "report_gaps": [
-      "somatic_association_requires_curation"
-    ]
+    "report_gaps": []
   },
   {
     "id": "HGNC:24712",
@@ -150313,7 +154355,8 @@
         "source_ids": [
           "primary-pmid-15814878"
         ],
-        "classification": "Study observations; variant pathogenicity has not been independently classified."
+        "classification": "Study observations; variant pathogenicity has not been independently classified.",
+        "disease_id": "gencc-MONDO-0015909"
       }
     ]
   },
@@ -150635,6 +154678,48 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -151735,6 +155820,192 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-cupnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-maap",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-urcc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-adnos",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-colorectal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-CSCC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-STAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gccap",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-gej",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ipmn",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-macr",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mpt",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-oral",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -154667,6 +158938,128 @@
         "source_ids": [
           "primary-pmid-29089486"
         ]
+      },
+      {
+        "disease_id": "atlas-v-appendiceal-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "sara541-cohort-msk_impact_2017"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-astro",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ctaap",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-dsrct",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-idc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-intrahepatic-cholangiocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lupc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-lxsc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ocs",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-odg",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-pancan_pcawg_2020",
+          "sara541-cohort-pancan_pcawg_2020"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-scup",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ulms",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-vmm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
       }
     ],
     "mosaic_associations": [],
@@ -155889,6 +160282,32 @@
         "mechanism": "Exact TRAF7 WD40-domain substitutions were documented in a sequencing cohort of chordoid meningiomas.",
         "source_ids": [
           "sara-core-next-traf7-chordoid"
+        ]
+      },
+      {
+        "disease_id": "melanoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SARCNOS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-nsclcpd",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -157321,6 +161740,152 @@
         "mechanism": "Cohort-level candidate sequence driver in IntOGen (combined q<0.1; at least 3 mutated samples). Statistical association does not classify an individual allele.",
         "source_ids": [
           "intogen-20240920"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-hgsoc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-READ",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-sbc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-COAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-mfh",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-lung-adenocarcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-PAAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-SCLC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-e-prad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pdc",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-STAD",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-v-anal-squamous-cell-carcinoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-ptad",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-pecoma",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-uec",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "atlas-nm-gbm",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UCS",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
+        ]
+      },
+      {
+        "disease_id": "sara-cohort-raml",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-msk_impact_2017",
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_2017",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -160431,6 +164996,14 @@
         "mechanism": "Homozygous deletion spanning VHL was identified in 4 samples annotated as non-small cell lung carcinoma in a published SNP array study. The tumor-adjusted copy-number model called zero copies across the gene.",
         "source_ids": [
           "primary-pmid-29089486"
+        ]
+      },
+      {
+        "disease_id": "curation-intogen-UTUC",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "hotspots-v3",
+          "sara541-cohort-msk_impact_50k_2026"
         ]
       }
     ],
@@ -166223,5 +170796,70 @@
     "report_gaps": [
       "germline_association_requires_curation"
     ]
+  },
+  {
+    "id": "HGNC:2460",
+    "symbol": "CSNK2B",
+    "name": "casein kinase 2 beta",
+    "ncbi_gene_id": "1460",
+    "aliases": [
+      "CK2B",
+      "CK2N",
+      "CSK2B",
+      "Ckb1",
+      "Ckb2",
+      "G5A"
+    ],
+    "roles": [
+      "other"
+    ],
+    "pathways": [],
+    "summary": {
+      "function": {
+        "text": "CSNK2B encodes the regulatory beta subunit of casein kinase 2.",
+        "source_ids": [
+          "sara541-ncbi-1460"
+        ]
+      },
+      "germline": {
+        "text": "A primary epilepsy study reported heterozygous de novo CSNK2B variants, including p.Arg86Cys.",
+        "source_ids": [
+          "sara541-csnk2b-germline"
+        ]
+      },
+      "somatic": {
+        "text": "Primary medulloblastoma sequencing reported CSNK2B p.Arg86Cys in a WNT medulloblastoma.",
+        "source_ids": [
+          "sara541-cohort-mbl_dkfz_2017",
+          "sara541-study-mbl_dkfz_2017"
+        ]
+      }
+    },
+    "germline_status": "uncertain",
+    "germline_associations": [],
+    "somatic_associations": [
+      {
+        "disease_id": "atlas-nm-mb",
+        "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+        "source_ids": [
+          "sara541-study-mbl_dkfz_2017",
+          "sara541-cohort-mbl_dkfz_2017",
+          "sara541-csnk2b-clinvar"
+        ]
+      }
+    ],
+    "mosaic_associations": [],
+    "panel_memberships": [],
+    "selection_reason": "SARA Core hotspot with a verified primary tumor cohort observation.",
+    "editorial": {
+      "status": "draft",
+      "author": "Codex — source-linked draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "sources_checked_on": "2026-11-30",
+      "revision": 1,
+      "change_note": "Added HGNC identity and source-linked tumor context for the exact hotspot substitution.",
+      "disclaimer": "Pathologist review needed — LLM-generated summary/review."
+    }
   }
 ]

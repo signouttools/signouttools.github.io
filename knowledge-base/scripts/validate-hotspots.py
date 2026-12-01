@@ -33,7 +33,8 @@ for kind,records in [('site',sites),('allele',alleles),('disruption',disruptions
  for item in records:shape(item,schema['$defs'][kind],kind+':'+item['id'])
 assert len(by_site)==len(sites)==r['site_count'];assert len(by_allele)==len(alleles)==r['allele_count']
 assert len({x['gene_id'] for x in sites})==r['canonical_hotspot_gene_count']
-later_intake_reasons={'Requested alteration intake.','SARA tumor suppressor evidence review.'}
+later_intake_reasons={'Requested alteration intake.','SARA tumor suppressor evidence review.',
+ 'SARA Core hotspot with a verified primary tumor cohort observation.'}
 assert sum(g['selection_reason'] not in later_intake_reasons for g in genes)==1133+len(r['added_genes'])
 assert r['unrepresented_genes']==[]
 assert all(m['gene_id'] in geneids for m in r['symbol_mapping'].values())
@@ -82,6 +83,7 @@ for i in index:
   for a in item['alleles']:
    observed=by_allele[a['id']]
    assert a['disease_ids']==sorted({'hotspots-cohort-'+code for row in observed['observations'] for code,count in row['tumor_counts'].items() if count})
+   assert a['disease_ids'] and set(a['disease_ids']) <= set(original['disease_ids'])
    assert all(id in diseases for id in a['disease_ids'])
    assert {k:v for k,v in a.items() if k!='disease_ids'}=={k:v for k,v in observed.items() if k!='observations'}
 if len(sys.argv)>1:

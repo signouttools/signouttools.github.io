@@ -31,16 +31,25 @@
       ]
     },
     "somatic": {
-      "text": "This gene is included in cancer-panel definitions, but a disease-specific somatic association has not been assigned from the alteration-context sources reviewed for this draft.",
+      "text": "A primary sequencing cohort reported this gene in Bladder Urothelial Carcinoma. The evidence documents tumor occurrence.",
       "source_ids": [
-        "panel-impact505",
-        "panel-tso500"
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
       ]
     }
   },
   "germline_status": "not_established_in_reviewed_sources",
   "germline_associations": [],
-  "somatic_associations": [],
+  "somatic_associations": [
+    {
+      "disease_id": "curation-intogen-BLCA",
+      "mechanism": "The cited primary tumor cohort reported an exact sequence-variant observation in this disease.",
+      "source_ids": [
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
+    }
+  ],
   "mosaic_associations": [],
   "panel_memberships": [
     {
@@ -85,10 +94,16 @@
         "ncbi-8354",
         "uniprot-P68431"
       ]
+    },
+    "somatic": {
+      "text": "A primary sequencing cohort reported this gene in Bladder Urothelial Carcinoma. The evidence documents tumor occurrence.",
+      "source_ids": [
+        "hotspots-v3",
+        "sara541-cohort-msk_impact_50k_2026"
+      ]
     }
   },
   "report_gaps": [
-    "germline_association_requires_curation",
-    "somatic_association_requires_curation"
+    "germline_association_requires_curation"
   ]
 }

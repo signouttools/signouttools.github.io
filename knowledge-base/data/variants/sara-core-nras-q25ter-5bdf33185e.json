@@ -1,0 +1,42 @@
+{
+  "id": "sara-core-nras-q25ter-5bdf33185e",
+  "gene_id": "HGNC:7989",
+  "label": "NRAS Q25* (c.73C>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_002524.5",
+    "hgvs_c": "c.73C>T",
+    "hgvs_p": "p.Gln25Ter",
+    "aliases": [
+      "Q25*",
+      "p.Q25*",
+      "NRAS p.Gln25Ter"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "atlas-v-esophageal-adenocarcinoma",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "NRAS p.Gln25Ter was reported in Esophageal Adenocarcinoma. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sara-core-nras-p34s-627b988bcd",
+  "gene_id": "HGNC:7989",
+  "label": "NRAS P34S (c.100C>T)",
+  "selector": {
+    "kind": "exact_variant",
+    "transcript": "NM_002524.5",
+    "hgvs_c": "c.100C>T",
+    "hgvs_p": "p.Pro34Ser",
+    "aliases": [
+      "P34S",
+      "p.P34S",
+      "NRAS p.Pro34Ser"
+    ],
+    "definition": "This exact coding allele on the stated transcript.",
+    "source_ids": [
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "disease_id": "sara-cohort-mup",
+  "includes_descendants": false,
+  "interpretation_scope": "observation",
+  "comment": {
+    "text": "NRAS p.Pro34Ser was reported in Melanoma of Unknown Primary. MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026) reported this allele in 1 patient.",
+    "source_ids": [
+      "hotspots-v3",
+      "sara541-cohort-msk_impact_50k_2026"
+    ]
+  },
+  "applicability_notes": [
+    "This is a tumor cohort occurrence. Counts from different studies may overlap."
+  ],
+  "editorial": {
+    "status": "draft",
+    "author": "Codex — source-linked draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "sources_checked_on": "2026-11-30",
+    "revision": 1,
+    "change_note": "Exact allele, transcript placement and tumor context verified in published primary-cohort tables."
+  }
+}

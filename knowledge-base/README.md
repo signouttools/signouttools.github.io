@@ -1,6 +1,8 @@
 # Knowledge Base — plan and draft implementation
 
-SARA Core hotspot continuation · 2026-11-30. Reviewed additional ClinVar consequence annotations across the 553 open positions and added **14 exact-allele drafts across 12 positions** after checking primary tumor evidence. **541 positions remain open.** [Core continuation results](HOTSPOT-REVIEW.md#review-of-the-553-open-core-positions).
+SARA Core primary-study review · 2026-11-30. Searched published mutation and tumor tables for all **541 remaining positions** and added **1,028 draft observations across 304 positions** with verified alleles and tumor contexts. The [position ledger](curation/sara-core-primary-cohort-review.json) documents found, held, and unmatched calls. [Primary-study review](HOTSPOT-REVIEW.md#review-of-the-541-remaining-core-positions).
+
+SARA Core hotspot continuation · 2026-11-30. Reviewed additional ClinVar consequence annotations across the 553 open positions and added **14 exact-allele drafts across 12 positions** after checking primary tumor evidence. That pass left 541 positions open for the primary-study review. [Core continuation results](HOTSPOT-REVIEW.md#review-of-the-553-open-core-positions).
 
 SARA tumor suppressor literature follow-up · 2026-11-30. Reviewed all 163 remaining candidates and added 72 source-linked gene drafts. The new entries include 48 scoped tumor suppressor roles and 24 tumor observations with the gene-level role unassigned. The other 91 candidates had limited or conflicting evidence, or the primary studies supported a different mechanism. The [curation record](curation/sara-tumor-suppressor-review.json) documents each decision and links the evidence for the additions.
 
