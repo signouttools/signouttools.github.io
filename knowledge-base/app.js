@@ -1,7 +1,7 @@
 /* The JSON records are authoritative. No patient data or persistent storage. */
 'use strict';
 const $ = id => document.getElementById(id);
-const DISCLAIMER = 'Pathologist review needed — LLM-generated summary/review.';
+const DISCLAIMER = 'Human review needed — LLM-generated summary/review.';
 const state = {
   genes: [], variants: [], diseases: [], sources: [], selected: null, letter: '', tab: 'gene',
   diseaseMap: new Map(), searchMap: new Map(), alterationSearchTerms: new Set(), hotspots: [], hotspotMap: new Map(),
